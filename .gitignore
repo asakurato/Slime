@@ -6,4 +6,5 @@
 *.mp4
 *.torrent
 *.txt
+!*_keyframes.txt
 *.png

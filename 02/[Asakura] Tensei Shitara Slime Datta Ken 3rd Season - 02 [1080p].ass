@@ -21,8 +21,9 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 02 [1080p].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Active Line: 1
-Video Position: 120
+Scroll Position: 358
+Active Line: 367
+Video Position: 32882
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -40,16 +41,16 @@ Style: Signs_Basic,Trebuchet MS,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:03.69,0:00:04.78,Main,Footman,0,0,0,,Lies!
-Dialogue: 0,0:00:04.98,0:00:06.86,Main,Footman,0,0,0,,That can't be possible!
-Dialogue: 0,0:00:13.03,0:00:15.58,Main,Kazalim,0,0,0,,My connection to Clayman has been severed.
-Dialogue: 0,0:00:16.12,0:00:19.42,Main,Kazalim,0,0,0,,I can no longer sense the soul \Nof the man I called my son.
+Dialogue: 0,0:00:05.11,0:00:06.86,Main,Footman,0,0,0,,That can't be possible!
+Dialogue: 0,0:00:13.22,0:00:15.58,Main,Kazalim,0,0,0,,My connection to Clayman has been severed.
+Dialogue: 0,0:00:16.25,0:00:19.42,Main,Kazalim,0,0,0,,I can no longer sense the soul \Nof the man I called my son.
 Dialogue: 0,0:00:19.75,0:00:24.17,Main,Kazalim,0,0,0,,I don't want to admit it, \Nbut this is true death.
-Dialogue: 0,0:00:27.30,0:00:31.34,Main,Yuuki,0,0,0,,This was my mistake. \NI underestimated the Demon Lords.
-Dialogue: 0,0:00:31.34,0:00:34.43,Main,Yuuki,0,0,0,,I should have acted with more prudence.
+Dialogue: 0,0:00:27.12,0:00:31.05,Main,Yuuki,0,0,0,,This was my mistake. \NI underestimated the Demon Lords.
+Dialogue: 0,0:00:31.54,0:00:34.43,Main,Yuuki,0,0,0,,I should have acted with more prudence.
 Dialogue: 0,0:00:34.43,0:00:36.35,Main,Laplace,0,0,0,,If that's how you're gonna talk...
 Dialogue: 0,0:00:36.35,0:00:38.18,Main,Laplace,0,0,0,,I'm the one who suggested it.
 Dialogue: 0,0:00:38.39,0:00:41.19,Main,Laplace,0,0,0,,Never would've thought \Nit'd end like this, y'know?
-Dialogue: 0,0:00:41.40,0:00:45.11,Main,Tear,0,0,0,,S-Still, it's such a relief \Nthat you're okay, Laplace!
+Dialogue: 0,0:00:41.54,0:00:45.11,Main,Tear,0,0,0,,S-Still, it's such a relief \Nthat you're okay, Laplace!
 Dialogue: 0,0:00:45.11,0:00:48.70,Main,Tear,0,0,0,,Valentine is the Demon Lord who was once \Nan even match for the president, right?
 Dialogue: 0,0:00:48.70,0:00:50.32,Main,Tear,0,0,0,,It's amazing that you won!
 Dialogue: 0,0:00:50.32,0:00:54.41,Main,Laplace,0,0,0,,Well, it was a new moon, \Na night when vampires' powers wane.
@@ -68,15 +69,15 @@ Dialogue: 0,0:01:24.73,0:01:26.52,Main,Yuuki,0,0,0,,That's right, Laplace.
 Dialogue: 0,0:01:26.52,0:01:30.20,Main,Yuuki,0,0,0,,It's not like you to become \Nthe bad guy on your own.
 Dialogue: 0,0:01:30.20,0:01:32.03,Main,Yuuki,0,0,0,,If anything, since I hired you,
 Dialogue: 0,0:01:32.03,0:01:35.24,Main,Yuuki,0,0,0,,I'd rather you let me have that title.
-Dialogue: 0,0:01:35.45,0:01:37.58,Main,Footman,0,0,0,,Is that so?
-Dialogue: 0,0:01:37.58,0:01:40.04,Main,Footman,0,0,0,,I apologize, Laplace.
+Dialogue: 0,0:01:35.66,0:01:37.69,Main,Footman,0,0,0,,Is that so?
+Dialogue: 0,0:01:37.69,0:01:40.04,Main,Footman,0,0,0,,I apologize, Laplace.
 Dialogue: 0,0:01:40.04,0:01:42.29,Main,Laplace,0,0,0,,Sure, whatever,
 Dialogue: 0,0:01:42.29,0:01:44.88,Main,Laplace,0,0,0,,but we're gonna look lame \Nif we get exposed.
-Dialogue: 0,0:01:45.29,0:01:48.09,Main,Kazalim,0,0,0,,I don't know what happened at that place,
+Dialogue: 0,0:01:45.66,0:01:48.09,Main,Kazalim,0,0,0,,I don't know what happened at that place,
 Dialogue: 0,0:01:48.09,0:01:51.09,Main,Kazalim,0,0,0,,but based on Demon Lord \NValentine's statements,
 Dialogue: 0,0:01:51.09,0:01:53.55,Main,Kazalim,0,0,0,,it seems there's no question \Nthat Clayman died.
-Dialogue: 0,0:01:53.76,0:01:56.80,Main,Laplace,0,0,0,,If only I coulda gotten \Nsome answers out of him...
-Dialogue: 0,0:01:57.01,0:01:58.14,Main,Kazalim,0,0,0,,No.
+Dialogue: 0,0:01:53.89,0:01:56.80,Main,Laplace,0,0,0,,If only I coulda gotten \Nsome answers out of him...
+Dialogue: 0,0:01:56.80,0:01:58.14,Main,Kazalim,0,0,0,,No.
 Dialogue: 0,0:01:58.14,0:02:00.31,Main,Kazalim,0,0,0,,It's good that you're safe, at least.
 Dialogue: 0,0:02:01.85,0:02:04.81,Main,Kazalim,0,0,0,,That said, this has turned \Ninto a bit of a mess.
 Dialogue: 0,0:02:04.81,0:02:06.02,Main,Yuuki,0,0,0,,True.
@@ -91,16 +92,16 @@ Dialogue: 0,0:02:24.00,0:02:26.38,Main,Footman,0,0,0,,but we can still make \Na 
 Dialogue: 0,0:02:26.38,0:02:29.63,Main,Yuuki,0,0,0,,That's why I called you all here today.
 Dialogue: 0,0:02:29.63,0:02:34.51,Main,Kazalim,0,0,0,,The base I entrusted to Clayman \Nwas destroyed overnight, as well.
 Dialogue: 0,0:02:34.51,0:02:35.55,Main,Laplace,0,0,0,,Say what?!
-Dialogue: 0,0:02:35.55,0:02:40.89,Main,Kazalim,0,0,0,,Unbelievably, that slime had sent only \Na small number of his followers.
+Dialogue: 0,0:02:35.95,0:02:40.89,Main,Kazalim,0,0,0,,Unbelievably, that slime had sent only \Na small number of his followers.
 Dialogue: 0,0:02:40.89,0:02:41.72,Main,Tear,0,0,0,,You're kidding!
 Dialogue: 0,0:02:41.72,0:02:42.81,Main,Footman,0,0,0,,It can't be!
 Dialogue: 0,0:02:42.81,0:02:46.73,Main,Footman,0,0,0,,You mean all the majin we saw on \Nthat battlefield were not their full force?
-Dialogue: 0,0:02:46.73,0:02:47.77,Main,Kazalim,0,0,0,,Exactly.
-Dialogue: 0,0:02:47.77,0:02:50.36,Main,Kazalim,0,0,0,,That slime used the battlefield as a decoy.
+Dialogue: 0,0:02:46.73,0:02:47.87,Main,Kazalim,0,0,0,,Exactly.
+Dialogue: 0,0:02:47.87,0:02:50.36,Main,Kazalim,0,0,0,,That slime used the battlefield as a decoy.
 Dialogue: 0,0:02:50.36,0:02:53.28,Main,Kazalim,0,0,0,,His real strategy was \Nto strike our stronghold.
 Dialogue: 0,0:02:53.82,0:02:58.74,Main,Yuuki,0,0,0,,Which is why I think we should \Nreexamine our future plans.
-Dialogue: 0,0:02:58.74,0:03:01.04,Main,Yuuki,0,0,0,,We might need to just be patient for now,
-Dialogue: 0,0:03:01.04,0:03:04.75,Main,Yuuki,0,0,0,,if we want to fulfill our \Ngoal of world conquest.
+Dialogue: 0,0:02:58.74,0:03:01.23,Main,Yuuki,0,0,0,,We might need to just be patient for now,
+Dialogue: 0,0:03:01.23,0:03:04.75,Main,Yuuki,0,0,0,,if we want to fulfill our \Ngoal of world conquest.
 Dialogue: 0,0:03:05.04,0:03:06.58,Main,Kazalim,0,0,0,,I agree.
 Dialogue: 0,0:03:06.58,0:03:10.38,Main,Kazalim,0,0,0,,It would seem we let ourselves \Nget a bit too arrogant.
 Dialogue: 0,0:03:10.38,0:03:11.92,Main,Laplace,0,0,0,,For sure.
@@ -116,31 +117,31 @@ Dialogue: 0,0:03:32.11,0:03:35.74,Main,Tear,0,0,0,,Huh? But you just said we \Ns
 Dialogue: 0,0:03:35.74,0:03:39.24,Main,Yuuki,0,0,0,,I won't {\i1}do{\i0} anything, \Nbut I can {\i1}say{\i0} something.
 Dialogue: 0,0:03:39.24,0:03:40.99,Main,Kazalim,0,0,0,,What are you planning?
 Dialogue: 0,0:03:40.99,0:03:44.75,Main,Laplace,0,0,0,,Oh, brother. Got some \Nnasty scheme cookin' again?
-Dialogue: 0,0:03:45.46,0:03:48.96,Main,Yuuki,0,0,0,,I'm thinking of setting \Nsomething up for him.
+Dialogue: 0,0:03:45.61,0:03:48.96,Main,Yuuki,0,0,0,,I'm thinking of setting \Nsomething up for him.
 Dialogue: 0,0:04:05.43,0:04:08.48,Show_Title,Title,0,0,0,,{\fad(1500,1)}That {\c&H471E13&}Time {\c&HCD9612&}I Got \N{\c&H471E13&}Reincarnated {\c&HCD9612&}as a {\c&H7E4F0A&}Slime
 Dialogue: 0,0:05:20.76,0:05:24.47,Signs_Basic,Text,0,0,0,,{\fad(625,0)\pos(960,846)\fnTimes New Roman\fs42\3c&HB56E96&\shad0\3a&H60&\bord12}Holy Empire {\fs60}Lubelius
 Dialogue: 0,0:05:24.76,0:05:29.18,Ep_Title,Title,0,0,0,,{\fad(1475,575)\fscy120}Episode 50: The Saint's Intentions
-Dialogue: 0,0:05:26.39,0:05:28.85,Italics_Top,Hinata,0,0,0,,The Holy Empire Lubelius.
-Dialogue: 0,0:05:29.56,0:05:32.77,Italics,Hinata,0,0,0,,This nation has achieved \Ntrue equality by leaving
+Dialogue: 0,0:05:26.59,0:05:28.85,Italics_Top,Hinata,0,0,0,,The Holy Empire Lubelius.
+Dialogue: 0,0:05:29.74,0:05:32.77,Italics,Hinata,0,0,0,,This nation has achieved \Ntrue equality by leaving
 Dialogue: 0,0:05:32.77,0:05:35.44,Italics,Hinata,0,0,0,,the administration \Nof its affairs to its god.
 Dialogue: 0,0:05:36.52,0:05:40.36,Italics,Hinata,0,0,0,,And the true identity of that god, Luminus,
 Dialogue: 0,0:05:40.36,0:05:43.41,Italics,Hinata,0,0,0,,is the Demon Lord Luminus Valentine.
-Dialogue: 0,0:05:43.99,0:05:46.53,Italics,Hinata,0,0,0,,The one and only opponent \NI've ever lost to.
-Dialogue: 0,0:05:47.29,0:05:48.79,Flashback,Shizu,0,0,0,,When you get lost,
+Dialogue: 0,0:05:44.11,0:05:46.53,Italics,Hinata,0,0,0,,The one and only opponent \NI've ever lost to.
+Dialogue: 0,0:05:47.44,0:05:48.79,Flashback,Shizu,0,0,0,,When you get lost,
 Dialogue: 0,0:05:49.50,0:05:51.41,Flashback,Shizu,0,0,0,,I want you to depend on me.
 Dialogue: 0,0:05:52.25,0:05:54.63,Italics,Hinata,0,0,0,,The way she handled things was too lenient.
-Dialogue: 0,0:05:54.88,0:05:56.04,Italics,Hinata,0,0,0,,Besides...
-Dialogue: 0,0:05:56.50,0:05:58.84,Italics,Hinata,0,0,0,,I can't continue to depend on her so much,
+Dialogue: 0,0:05:54.99,0:05:56.04,Italics,Hinata,0,0,0,,Besides...
+Dialogue: 0,0:05:56.67,0:05:58.84,Italics,Hinata,0,0,0,,I can't continue to depend on her so much,
 Dialogue: 0,0:05:58.84,0:06:00.42,Italics,Hinata,0,0,0,,or I'll lose myself.
 Dialogue: 0,0:06:01.30,0:06:04.59,Italics,Hinata,0,0,0,,The only thing I can count \Non in this world is my own strength.
 Dialogue: 0,0:06:05.18,0:06:07.18,Italics,Hinata,0,0,0,,And I've found it...
 Dialogue: 0,0:06:15.31,0:06:17.77,Italics,Hinata,0,0,0,,A place that will make me stronger.
 Dialogue: 0,0:06:21.44,0:06:23.61,Italics,Hinata,0,0,0,,I joined the Western Holy Church,
-Dialogue: 0,0:06:24.07,0:06:26.12,Italics,Hinata,0,0,0,,then became a Holy Knight within a year,
+Dialogue: 0,0:06:24.22,0:06:26.12,Italics,Hinata,0,0,0,,then became a Holy Knight within a year,
 Dialogue: 0,0:06:26.41,0:06:28.58,Italics,Hinata,0,0,0,,and became Captain \Nof the Holy Knights in two years.
-Dialogue: 0,0:06:29.33,0:06:32.12,Italics,Hinata,0,0,0,,But as I rose in status,
+Dialogue: 0,0:06:29.47,0:06:32.12,Italics,Hinata,0,0,0,,But as I rose in status,
 Dialogue: 0,0:06:32.12,0:06:34.79,Italics,Hinata,0,0,0,,I gradually came to see \Nthe true nature of the Church.
-Dialogue: 0,0:06:35.50,0:06:37.50,Italics,Hinata,0,0,0,,And then I realized...
+Dialogue: 0,0:06:35.68,0:06:37.50,Italics,Hinata,0,0,0,,And then I realized...
 Dialogue: 0,0:06:38.55,0:06:43.17,Italics,Hinata,0,0,0,,The Holy Emperor of Lubelius is, \Nin fact, a vampire named Louis,
 Dialogue: 0,0:06:43.17,0:06:46.89,Italics,Hinata,0,0,0,,who happens to be the older twin \Nbrother of Demon Lord Roy Valentine.
 Dialogue: 0,0:06:48.18,0:06:50.10,Italics,Hinata,0,0,0,,Meaning a vampire had \Ndeclared himself a god
@@ -156,49 +157,49 @@ Dialogue: 0,0:08:16.68,0:08:20.98,Flashback,Luminus,0,0,0,,What is justice? Is i
 Dialogue: 0,0:08:21.56,0:08:23.86,Flashback,Luminus,0,0,0,,And even if it is,
 Dialogue: 0,0:08:23.86,0:08:26.74,Flashback,Luminus,0,0,0,,what do you think gives \Na puny thing like you
 Dialogue: 0,0:08:26.74,0:08:30.95,Flashback,Luminus,0,0,0,,the right to judge \Nwhether my actions are evil?
-Dialogue: 0,0:08:31.24,0:08:35.20,Flashback,Luminus,0,0,0,,There is no justice \Nthat satisfies all free will.
+Dialogue: 0,0:08:31.38,0:08:35.20,Flashback,Luminus,0,0,0,,There is no justice \Nthat satisfies all free will.
 Dialogue: 0,0:08:35.45,0:08:39.33,Flashback,Luminus,0,0,0,,To think that you can make it so \Nis sheer arrogance.
 Dialogue: 0,0:08:39.33,0:08:40.83,Flashback,Luminus,0,0,0,,Am I wrong?
-Dialogue: 0,0:08:42.75,0:08:44.59,Flashback,Luminus,0,0,0,,I will grant you one week.
+Dialogue: 0,0:08:42.90,0:08:44.59,Flashback,Luminus,0,0,0,,I will grant you one week.
 Dialogue: 0,0:08:44.96,0:08:47.97,Flashback,Luminus,0,0,0,,As one capable of defeating \Nmy trusted retainers,
 Dialogue: 0,0:08:47.97,0:08:50.47,Flashback,Luminus,0,0,0,,I'm sure you can overcome \Nthe Trial of the Seven Luminaries.
-Dialogue: 0,0:08:50.68,0:08:52.18,Flashback,Luminus,0,0,0,,Only when you have done so
+Dialogue: 0,0:08:50.88,0:08:52.18,Flashback,Luminus,0,0,0,,Only when you have done so
 Dialogue: 0,0:08:52.18,0:08:54.72,Flashback,Luminus,0,0,0,,will I face you in earnest.
 Dialogue: 0,0:08:58.23,0:09:02.48,Italics,Hinata,0,0,0,,I made it through the trial \Nand challenged Lady Luminus again...
 Dialogue: 0,0:09:03.06,0:09:05.65,Italics,Hinata,0,0,0,,but I lost and surrendered to her.
-Dialogue: 0,0:09:09.15,0:09:14.24,Italics,Hinata,0,0,0,,Lady Luminus and the other vampires don't \Nnecessarily kill humans to live.
-Dialogue: 0,0:09:15.08,0:09:19.37,Italics,Hinata,0,0,0,,They only take a little bit of blood \Nand feed on the life energy in it.
-Dialogue: 0,0:09:19.66,0:09:24.25,Italics,Hinata,0,0,0,,High-ranking ones can survive for \Neternity without even doing that.
+Dialogue: 0,0:09:09.29,0:09:14.24,Italics,Hinata,0,0,0,,Lady Luminus and the other vampires don't \Nnecessarily kill humans to live.
+Dialogue: 0,0:09:15.22,0:09:19.30,Italics,Hinata,0,0,0,,They only take a little bit of blood \Nand feed on the life energy in it.
+Dialogue: 0,0:09:19.81,0:09:24.25,Italics,Hinata,0,0,0,,High-ranking ones can survive for \Neternity without even doing that.
 Dialogue: 0,0:09:25.75,0:09:30.72,Italics,Hinata,0,0,0,,The happier a human is, \Nthe more delicious their blood tastes,
 Dialogue: 0,0:09:30.72,0:09:32.97,Italics,Hinata,0,0,0,,but Lady Luminus strictly forbade
 Dialogue: 0,0:09:32.97,0:09:35.64,Italics,Hinata,0,0,0,,vampires from taking \Nlarge amounts of life energy.
-Dialogue: 0,0:09:36.26,0:09:38.68,Italics,Hinata,0,0,0,,Order and fairness \Nin this nation have persisted
+Dialogue: 0,0:09:36.43,0:09:38.68,Italics,Hinata,0,0,0,,Order and fairness \Nin this nation have persisted
 Dialogue: 0,0:09:38.68,0:09:42.15,Italics,Hinata,0,0,0,,to a degree unmatched throughout \Nthe rest of the Western Nations.
 Dialogue: 0,0:09:43.86,0:09:48.03,Italics,Hinata,0,0,0,,Which is precisely why \NI must protect Lady Luminus.
 Dialogue: 0,0:09:48.61,0:09:51.03,Italics,Hinata,0,0,0,,All to protect this utopia.
 Dialogue: 0,0:09:53.24,0:09:56.33,Main,Louis,0,0,0,,My brother died last night.
 Dialogue: 0,0:09:56.33,0:09:57.91,Main,Hinata,0,0,0,,You must be joking.
 Dialogue: 0,0:09:57.91,0:10:01.37,Main,Hinata,0,0,0,,Roy attended Walpurgis \Nas a Demon Lord, did he not?
-Dialogue: 0,0:10:01.75,0:10:04.25,Main,Louis,0,0,0,,It's true, Hinata.
-Dialogue: 0,0:10:04.25,0:10:07.63,Main,Louis,0,0,0,,You're aware that someone \Nsneaked in overnight, aren't you?
+Dialogue: 0,0:10:01.75,0:10:04.11,Main,Louis,0,0,0,,It's true, Hinata.
+Dialogue: 0,0:10:04.43,0:10:07.63,Main,Louis,0,0,0,,You're aware that someone \Nsneaked in overnight, aren't you?
 Dialogue: 0,0:10:07.96,0:10:13.64,Main,Louis,0,0,0,,The intruder murdered Roy, who had \Njust returned from Walpurgis, and fled.
 Dialogue: 0,0:10:15.30,0:10:16.30,Main,Hinata,0,0,0,,I see.
-Dialogue: 0,0:10:16.80,0:10:18.93,Italics,Hinata,0,0,0,,Roy was by no means a weak man.
-Dialogue: 0,0:10:18.93,0:10:20.85,Italics,Hinata,0,0,0,,He was more than competent enough
+Dialogue: 0,0:10:16.80,0:10:18.78,Italics,Hinata,0,0,0,,Roy was by no means a weak man.
+Dialogue: 0,0:10:19.13,0:10:20.85,Italics,Hinata,0,0,0,,He was more than competent enough
 Dialogue: 0,0:10:20.85,0:10:23.73,Italics,Hinata,0,0,0,,to be called a Demon Lord, \Neven if it was a false title.
-Dialogue: 0,0:10:24.40,0:10:29.03,Italics,Hinata,0,0,0,,Which means that clown \Nwas even stronger than a Demon Lord.
+Dialogue: 0,0:10:24.58,0:10:29.03,Italics,Hinata,0,0,0,,Which means that clown \Nwas even stronger than a Demon Lord.
 Dialogue: 0,0:10:29.57,0:10:30.94,Main,Hinata,0,0,0,,Well, no matter.
 Dialogue: 0,0:10:30.94,0:10:34.20,Main,Hinata,0,0,0,,So long as Lady Luminus is safe, \Nthere's no problem.
-Dialogue: 0,0:10:34.20,0:10:36.20,Main,Louis,0,0,0,,But there is a problem.
+Dialogue: 0,0:10:34.20,0:10:36.20,Main,Louis,0,0,0,,But there {\i1}is{\i0} a problem.
 Dialogue: 0,0:10:36.20,0:10:39.41,Main,Louis,0,0,0,,We sent Roy to shake them up \Nas a threat, and he died.
 Dialogue: 0,0:10:39.41,0:10:42.04,Main,Louis,0,0,0,,This may cause our followers to lose faith.
-Dialogue: 0,0:10:42.71,0:10:44.04,Main,Louis,0,0,0,,Incidentally...
-Dialogue: 0,0:10:44.37,0:10:47.59,Main,Louis,0,0,0,,I hear the Great Forest \Nof Jura remains stable,
+Dialogue: 0,0:10:42.84,0:10:44.04,Main,Louis,0,0,0,,Incidentally...
+Dialogue: 0,0:10:44.52,0:10:47.59,Main,Louis,0,0,0,,I hear the Great Forest \Nof Jura remains stable,
 Dialogue: 0,0:10:47.59,0:10:50.67,Main,Louis,0,0,0,,even though the Storm \NDragon Veldora has returned.
-Dialogue: 0,0:10:51.05,0:10:52.17,Main,Hinata,0,0,0,,True.
-Dialogue: 0,0:10:52.55,0:10:54.68,Main,Hinata,0,0,0,,I don't know the story \Nwith the Evil Dragon,
+Dialogue: 0,0:10:51.32,0:10:52.17,Main,Hinata,0,0,0,,True.
+Dialogue: 0,0:10:52.64,0:10:54.68,Main,Hinata,0,0,0,,I don't know the story \Nwith the Evil Dragon,
 Dialogue: 0,0:10:55.55,0:11:01.31,Main,Hinata,0,0,0,,but the forest is stable because I let \Nthat slime called Rimuru escape.
-Dialogue: 0,0:11:01.60,0:11:06.35,Main,Louis,0,0,0,,It seems it's true that the Kingdom \Nof Falmuth's army was destroyed.
+Dialogue: 0,0:11:01.79,0:11:06.35,Main,Louis,0,0,0,,It seems it's true that the Kingdom \Nof Falmuth's army was destroyed.
 Dialogue: 0,0:11:06.35,0:11:08.57,Main,Louis,0,0,0,,He must have been a tough opponent.
 Dialogue: 0,0:11:08.57,0:11:12.36,Main,Hinata,0,0,0,,The moment I captured \Nhim within the Holy Field
 Dialogue: 0,0:11:12.36,0:11:15.45,Main,Hinata,0,0,0,,was probably the best chance \NI'll ever have to kill him.
@@ -206,16 +207,16 @@ Dialogue: 0,0:11:15.70,0:11:19.45,Main,Louis,0,0,0,,Did you go easy on him after
 Dialogue: 0,0:11:19.74,0:11:21.12,Main,Hinata,0,0,0,,Of course not.
 Dialogue: 0,0:11:21.12,0:11:25.04,Main,Hinata,0,0,0,,Lady Luminus's goals do not \Nline up with that slime's.
 Dialogue: 0,0:11:25.46,0:11:29.96,Main,Hinata,0,0,0,,So I tried to ignore him \Nand get rid of that city, and yet...
-Dialogue: 0,0:11:30.25,0:11:33.21,Main,Louis,0,0,0,,The angels are about to act, then?
+Dialogue: 0,0:11:30.43,0:11:33.21,Main,Louis,0,0,0,,The angels are about to act, then?
 Dialogue: 0,0:11:33.55,0:11:34.47,Main,Hinata,0,0,0,,Yes.
-Dialogue: 0,0:11:34.76,0:11:37.55,Main,Hinata,0,0,0,,If we allow that city to continue \Ngrowing at its current pace,
+Dialogue: 0,0:11:34.88,0:11:37.55,Main,Hinata,0,0,0,,If we allow that city to continue \Ngrowing at its current pace,
 Dialogue: 0,0:11:37.55,0:11:39.22,Main,Hinata,0,0,0,,they most certainly will act.
 Dialogue: 0,0:11:39.22,0:11:40.72,Main,Louis,0,0,0,,That would be troublesome.
-Dialogue: 0,0:11:41.10,0:11:45.56,Main,Louis,0,0,0,,We want to secure total victory \Nin the next Great Tenma War, after all.
+Dialogue: 0,0:11:41.29,0:11:45.56,Main,Louis,0,0,0,,We want to secure total victory \Nin the next Great Tenma War, after all.
 Dialogue: 0,0:11:45.56,0:11:49.98,Main,Hinata,0,0,0,,Yes, which is why it \Nwouldn't do to be too hasty.
 Dialogue: 0,0:11:49.98,0:11:51.65,Main,Louis,0,0,0,,If you think about it,
 Dialogue: 0,0:11:51.65,0:11:55.74,Main,Louis,0,0,0,,maybe it was ultimately \Nbetter that you failed.
-Dialogue: 0,0:11:56.07,0:11:57.99,Main,Hinata,0,0,0,,What do you mean?
+Dialogue: 0,0:11:56.16,0:11:57.99,Main,Hinata,0,0,0,,What do you mean?
 Dialogue: 0,0:11:57.99,0:12:00.99,Main,Louis,0,0,0,,The Western Nations are likely \Nto come together as one
 Dialogue: 0,0:12:00.99,0:12:05.04,Main,Louis,0,0,0,,to counter the new threat that's appeared \Nin the Great Forest of Jura.
 Dialogue: 0,0:12:05.04,0:12:06.79,Main,Louis,0,0,0,,Now that Roy is dead,
@@ -239,20 +240,20 @@ Dialogue: 0,0:13:04.89,0:13:08.52,Main,Louis,0,0,0,,Panicking won't help. \NWe'l
 Dialogue: 0,0:13:08.52,0:13:12.69,Main,Hinata,0,0,0,,It will be depressing to report \Nyour brother's death to her, though.
 Dialogue: 0,0:13:12.69,0:13:14.19,Main,Louis,0,0,0,,I'm sure she'll be perturbed.
 Dialogue: 0,0:13:14.19,0:13:17.69,Main,Hinata,0,0,0,,She is kind, after all, unlike me.
-Dialogue: 0,0:13:17.86,0:13:18.90,Main,Louis,0,0,0,,Yes.
+Dialogue: 0,0:13:17.99,0:13:18.90,Main,Louis,0,0,0,,Yes.
 Dialogue: 0,0:13:18.90,0:13:22.16,Main,Louis,0,0,0,,In that case, I suppose \NI'm not very kind, either.
 Dialogue: 0,0:13:22.16,0:13:26.45,Main,Louis,0,0,0,,My younger brother is dead, \Nand I don't even feel sad.
 Dialogue: 0,0:13:33.17,0:13:35.96,Main,Luminus,0,0,0,,I see... So Roy is...
-Dialogue: 0,0:13:38.38,0:13:39.97,Main,Luminus,0,0,0,,What a fool.
+Dialogue: 0,0:13:38.53,0:13:39.97,Main,Luminus,0,0,0,,What a fool.
 Dialogue: 0,0:13:41.09,0:13:43.72,Main,Louis,0,0,0,,And what of Walpurgis?
-Dialogue: 0,0:13:47.72,0:13:50.69,Main,Luminus,0,0,0,,That's the gist of what \Nhappened last night.
+Dialogue: 0,0:13:47.72,0:13:50.36,Main,Luminus,0,0,0,,That's the gist of what \Nhappened last night.
 Dialogue: 0,0:13:50.69,0:13:54.69,Main,Luminus,0,0,0,,That blasted Evil Dragon \Ngot in my way at every turn.
 Dialogue: 0,0:13:55.57,0:13:57.11,Main,Luminus,0,0,0,,And Roy is just as bad.
-Dialogue: 0,0:13:57.57,0:14:02.16,Main,Luminus,0,0,0,,If he had been within my sight, \NI could have revived him.
+Dialogue: 0,0:13:57.73,0:14:02.16,Main,Luminus,0,0,0,,If he had been within my sight, \NI could have revived him.
 Dialogue: 0,0:14:02.99,0:14:04.70,Main,Hinata,0,0,0,,I'm very sorry.
 Dialogue: 0,0:14:04.70,0:14:07.37,Main,Hinata,0,0,0,,This happened because I let \Nthe intruder escape.
-Dialogue: 0,0:14:07.66,0:14:11.83,Main,Luminus,0,0,0,,No. You only followed my orders.
-Dialogue: 0,0:14:11.83,0:14:14.13,Main,Luminus,0,0,0,,It is I who should assume responsibility.
+Dialogue: 0,0:14:07.84,0:14:11.65,Main,Luminus,0,0,0,,No. You only followed my orders.
+Dialogue: 0,0:14:12.05,0:14:14.13,Main,Luminus,0,0,0,,It is I who should assume responsibility.
 Dialogue: 0,0:14:14.38,0:14:19.55,Main,Louis,0,0,0,,No, this happened because my brother \Ndidn't live up to your expectations.
 Dialogue: 0,0:14:19.55,0:14:21.76,Main,Louis,0,0,0,,Please do not blame yourself.
 Dialogue: 0,0:14:22.43,0:14:25.51,Main,Luminus,0,0,0,,This is not the time for mourning our loss.
@@ -275,9 +276,9 @@ Dialogue: 0,0:15:15.35,0:15:19.73,Main,Luminus,0,0,0,,If he goes on a rampage, t
 Dialogue: 0,0:15:20.82,0:15:22.74,Main,Louis,0,0,0,,That thing was a demon.
 Dialogue: 0,0:15:23.28,0:15:28.74,Main,Louis,0,0,0,,It turned even the beautiful \NNight Rose into a desolate ruin.
 Dialogue: 0,0:15:29.03,0:15:33.00,Italics,Hinata,0,0,0,,Still, if it comes to it, I will slay him.
-Dialogue: 0,0:15:36.21,0:15:40.21,Main,Luminus,0,0,0,,Hinata, I do not wish to lose you, as well.
+Dialogue: 0,0:15:36.43,0:15:40.21,Main,Luminus,0,0,0,,Hinata, I do not wish to lose you, as well.
 Dialogue: 0,0:15:40.21,0:15:41.55,Main,Luminus,0,0,0,,Restrain yourself.
-Dialogue: 0,0:15:41.88,0:15:42.67,Main,Hinata,0,0,0,,Yes, Lady.
+Dialogue: 0,0:15:42.04,0:15:42.67,Main,Hinata,0,0,0,,Yes, Lady.
 Dialogue: 0,0:15:43.55,0:15:48.14,Italics,Hinata,0,0,0,,Perhaps I was wrong to decide Rimuru was \Na monster and ignore everything he said.
 Dialogue: 0,0:15:48.97,0:15:50.72,Italics,Hinata,0,0,0,,In the name of upholding my creed, as well,
 Dialogue: 0,0:15:50.72,0:15:53.39,Italics,Hinata,0,0,0,,I don't want to believe \Nthat I handled it incorrectly.
@@ -288,7 +289,7 @@ Dialogue: 0,0:16:06.91,0:16:09.24,Main,Luminus,0,0,0,,What choice do we have but
 Dialogue: 0,0:16:09.24,0:16:13.08,Main,Luminus,0,0,0,,Fortunately, he has not officially \Nmade contact with the nonbelievers.
 Dialogue: 0,0:16:13.58,0:16:14.50,Main,Hinata,0,0,0,,Yes, but...
 Dialogue: 0,0:16:14.87,0:16:16.75,Main,Luminus,0,0,0,,Is there a problem?
-Dialogue: 0,0:16:17.00,0:16:20.21,Main,Hinata,0,0,0,,The city and roads that \Nthose monsters are building
+Dialogue: 0,0:16:17.14,0:16:20.21,Main,Hinata,0,0,0,,The city and roads that \Nthose monsters are building
 Dialogue: 0,0:16:20.21,0:16:23.00,Main,Hinata,0,0,0,,may potentially hasten the angels' advance.
 Dialogue: 0,0:16:23.34,0:16:26.01,Main,Luminus,0,0,0,,Oh, yes, there is that.
 Dialogue: 0,0:16:27.51,0:16:30.93,Main,Luminus,0,0,0,,It would be worse to make \Nenemies of Demon Lord Rimuru
@@ -296,7 +297,7 @@ Dialogue: 0,0:16:30.93,0:16:33.26,Main,Luminus,0,0,0,,and Storm Dragon Veldora, 
 Dialogue: 0,0:16:33.26,0:16:36.27,Main,Luminus,0,0,0,,And if they draw attention to themselves,
 Dialogue: 0,0:16:36.27,0:16:39.27,Main,Luminus,0,0,0,,maybe the flying bugs \Nwill target them instead.
 Dialogue: 0,0:16:40.19,0:16:42.57,Main,Luminus,0,0,0,,No use thinking about it right now.
-Dialogue: 0,0:16:42.98,0:16:47.07,Main,Hinata,0,0,0,,The teachings of Luminism that say \Nmonsters are humanity's common enemy
+Dialogue: 0,0:16:43.14,0:16:47.07,Main,Hinata,0,0,0,,The teachings of Luminism that say \Nmonsters are humanity's common enemy
 Dialogue: 0,0:16:47.07,0:16:51.03,Main,Hinata,0,0,0,,will end up completely \Noverturned by their city.
 Dialogue: 0,0:16:51.03,0:16:55.58,Main,Louis,0,0,0,,Why don't we make him our \Naccomplice as an evil Demon Lord?
 Dialogue: 0,0:16:55.87,0:16:57.08,Main,Luminus,0,0,0,,Not possible.
@@ -308,14 +309,14 @@ Dialogue: 0,0:17:15.27,0:17:16.39,Main,Luminus,0,0,0,,So he said.
 Dialogue: 0,0:17:17.02,0:17:21.98,Main,Luminus,0,0,0,,If not for his relationship with humans, \Nwe could use Louis's idea.
 Dialogue: 0,0:17:21.98,0:17:25.15,Main,Hinata,0,0,0,,Then all we can do right now \Nis keep an eye on things.
 Dialogue: 0,0:17:26.40,0:17:27.69,Main,Luminus,0,0,0,,Precisely.
-Dialogue: 0,0:17:27.69,0:17:30.86,Main,Luminus,0,0,0,,We need only resist taking rash \Naction and carry on as usual.
-Dialogue: 0,0:17:30.86,0:17:33.70,Main,Luminus,0,0,0,,Convey no more than \Nthe truth to our followers.
+Dialogue: 0,0:17:27.69,0:17:30.99,Main,Luminus,0,0,0,,We need only resist taking rash \Naction and carry on as usual.
+Dialogue: 0,0:17:30.99,0:17:33.70,Main,Luminus,0,0,0,,Convey no more than \Nthe truth to our followers.
 Dialogue: 0,0:17:33.70,0:17:36.91,Main,Luminus,0,0,0,,Tell them the Storm Dragon, \NVeldora, has returned.
 Dialogue: 0,0:17:37.20,0:17:40.42,Main,Louis,0,0,0,,What shall we do about Demon Lord Rimuru?
-Dialogue: 0,0:17:40.42,0:17:42.33,Main,Luminus,0,0,0,,Good question...
+Dialogue: 0,0:17:40.75,0:17:42.33,Main,Luminus,0,0,0,,Good question...
 Dialogue: 0,0:17:42.33,0:17:46.13,Main,Luminus,0,0,0,,Rimuru may be worth attempting \Npolitical negotiations with.
 Dialogue: 0,0:17:46.13,0:17:49.17,Main,Luminus,0,0,0,,We would be best off glossing over the \Nmatter with the Western Nations.
-Dialogue: 0,0:17:49.38,0:17:51.22,Main,Luminus,0,0,0,,Does that suit you, Hinata?
+Dialogue: 0,0:17:49.60,0:17:51.22,Main,Luminus,0,0,0,,Does that suit you, Hinata?
 Dialogue: 0,0:17:51.22,0:17:52.80,Main,Hinata,0,0,0,,Understood.
 Dialogue: 0,0:17:52.80,0:17:54.80,Main,Luminus,0,0,0,,Will this be a lingering grudge for you?
 Dialogue: 0,0:17:54.80,0:17:58.81,Main,Hinata,0,0,0,,A bit. I did try to kill him, after all.
@@ -339,7 +340,7 @@ Dialogue: 0,0:18:46.94,0:18:50.61,Main,Noble2,0,0,0,,Oh, yes! "Lightspeed" Masay
 Dialogue: 0,0:18:50.61,0:18:52.36,Main,Noble1,0,0,0,,Exactly.
 Dialogue: 0,0:18:52.36,0:18:55.62,Main,Noble1,0,0,0,,The one celebrated as \Nthe greatest Hero in history,
 Dialogue: 0,0:18:55.62,0:18:58.24,Main,Noble1,0,0,0,,who defeated his foes before \Nthey knew what was happening.
-Dialogue: 0,0:18:58.45,0:19:03.58,Main,Noble1,0,0,0,,Let's have him prove to Veldora that they \Ndon't call him "Lightspeed" for nothing!
+Dialogue: 0,0:18:58.60,0:19:03.58,Main,Noble1,0,0,0,,Let's have him prove to Veldora that they \Ndon't call him "Lightspeed" for nothing!
 Dialogue: 0,0:19:03.58,0:19:06.00,Main,Noble3,0,0,0,,Yes, that's the spirit!
 Dialogue: 0,0:19:06.00,0:19:08.25,Main,Noble3,0,0,0,,Let us exterminate those monsters!
 Dialogue: 0,0:19:08.25,0:19:10.84,Main,Noble1,0,0,0,,The royal family should pay \Nthe reparations!
@@ -362,14 +363,14 @@ Dialogue: 0,0:20:05.44,0:20:09.31,Main,Muller,0,0,0,,This letter was delivered \
 Dialogue: 0,0:20:09.31,0:20:11.90,Main,Muller,0,0,0,,Due to the grave \Nimportance of its contents,
 Dialogue: 0,0:20:11.90,0:20:14.69,Main,Muller,0,0,0,,I would like to take this opportunity \Nto read it to all of you.
 Dialogue: 0,0:20:16.45,0:20:20.87,Main,Muller,0,0,0,,It concerns the Kingdom \Nof Blumund's recent declaration.
-Dialogue: 0,0:20:21.49,0:20:25.87,Main,Muller,0,0,0,,It says the Kingdom \Nof Blumund will support Tempest
+Dialogue: 0,0:20:21.64,0:20:25.87,Main,Muller,0,0,0,,It says the Kingdom \Nof Blumund will support Tempest
 Dialogue: 0,0:20:25.87,0:20:28.88,Main,Muller,0,0,0,,and condemns the dispatch of troops \Nby the Kingdom of Falmuth.
-Dialogue: 0,0:20:28.88,0:20:31.34,Main,Noble1,0,0,0,,A small nation dares \Nto spout such insolence?!
-Dialogue: 0,0:20:31.34,0:20:34.13,Main,Noble2,0,0,0,,They were that delighted by our defeat?!
-Dialogue: 0,0:20:34.13,0:20:36.30,Main,Noble3,0,0,0,,It'd be one thing if it was only Blumund,
+Dialogue: 0,0:20:28.88,0:20:31.40,Main,Noble1,0,0,0,,A small nation dares \Nto spout such insolence?!
+Dialogue: 0,0:20:31.40,0:20:34.22,Main,Noble2,0,0,0,,They were that delighted by our defeat?!
+Dialogue: 0,0:20:34.22,0:20:36.30,Main,Noble3,0,0,0,,It'd be one thing if it was only Blumund,
 Dialogue: 0,0:20:36.30,0:20:39.26,Main,Noble3,0,0,0,,but we're in trouble if the \NArmed Nation of Dwargon also acts.
-Dialogue: 0,0:20:39.55,0:20:43.56,Main,Noble3,0,0,0,,Will Dwarf King Gazel \Nmaintain his neutral position?
-Dialogue: 0,0:20:43.56,0:20:47.02,Main,Noble1,0,0,0,,No, what we should worry \Nabout is his influence.
+Dialogue: 0,0:20:39.55,0:20:43.67,Main,Noble3,0,0,0,,Will Dwarf King Gazel \Nmaintain his neutral position?
+Dialogue: 0,0:20:43.67,0:20:47.02,Main,Noble1,0,0,0,,No, what we should worry \Nabout is his influence.
 Dialogue: 0,0:20:47.02,0:20:49.85,Main,Noble1,0,0,0,,We don't want to anger King Gazel.
 Dialogue: 0,0:20:49.85,0:20:52.52,Main,Noble1,0,0,0,,He is a vital trade partner to our kingdom.
 Dialogue: 0,0:20:54.03,0:20:55.65,Main,Soldier1,0,0,0,,P-Pardon me!
@@ -377,7 +378,7 @@ Dialogue: 0,0:20:55.65,0:20:58.32,Main,Soldier1,0,0,0,,I have an urgent message 
 Dialogue: 0,0:20:58.32,0:20:59.16,Main,Edmaris,0,0,0,,Speak.
 Dialogue: 0,0:20:59.36,0:21:02.70,Main,Soldier1,0,0,0,,Rimuru, the monster who rules \Nthe Great Forest of Jura,
 Dialogue: 0,0:21:02.70,0:21:04.79,Main,Soldier1,0,0,0,,has declared that he \Nwill become a Demon Lord!
-Dialogue: 0,0:21:04.95,0:21:06.00,Main,Noble1,0,0,0,,What?!
+Dialogue: 0,0:21:04.79,0:21:06.00,Main,Noble1,0,0,0,,What?!
 Dialogue: 0,0:21:06.00,0:21:07.00,Main,Noble2,0,0,0,,This is...
 Dialogue: 0,0:21:07.00,0:21:09.12,Main,Noble3,0,0,0,,No, this is perfect for us.
 Dialogue: 0,0:21:09.12,0:21:11.50,Main,Noble3,0,0,0,,The Demon Lords won't take that lying down.
@@ -397,10 +398,10 @@ Dialogue: 0,0:21:54.84,0:21:56.88,Main,Edmaris,0,0,0,,This was all my own fault
 Dialogue: 0,0:21:56.88,0:22:00.84,Main,Edmaris,0,0,0,,for being blinded by greed, \Neven if I did it for my kingdom.
 Dialogue: 0,0:22:01.09,0:22:03.22,Main,Edmaris,0,0,0,,I will abdicate the throne,
 Dialogue: 0,0:22:03.22,0:22:06.85,Main,Edmaris,0,0,0,,and I will recommend \NEdward as my successor.
-Dialogue: 0,0:22:07.02,0:22:08.14,Main,Edward,0,0,0,,Brother...
+Dialogue: 0,0:22:06.85,0:22:08.14,Main,Edward,0,0,0,,Brother...
 Dialogue: 0,0:22:08.14,0:22:09.39,Main,Noble1,0,0,0,,What?!
 Dialogue: 0,0:22:09.39,0:22:12.31,Main,Noble2,0,0,0,,Isn't it Prince Edgar \Nwho should inherit the throne?
-Dialogue: 0,0:22:12.56,0:22:15.82,Main,Edmaris,0,0,0,,Troubled times lie ahead.
+Dialogue: 0,0:22:12.31,0:22:15.82,Main,Edmaris,0,0,0,,Troubled times lie ahead.
 Dialogue: 0,0:22:15.82,0:22:18.07,Main,Edmaris,0,0,0,,Edgar is still young.
 Dialogue: 0,0:22:18.07,0:22:20.82,Main,Edmaris,0,0,0,,It would be too difficult \Nfor him to overcome.
 Dialogue: 0,0:22:22.95,0:22:27.16,Main,Muller,0,0,0,,My king, I also believe \Nthat is the best course of action.

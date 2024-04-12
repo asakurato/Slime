@@ -8,3 +8,4 @@
 *.txt
 !*_keyframes.txt
 *.png
+*.opdownload

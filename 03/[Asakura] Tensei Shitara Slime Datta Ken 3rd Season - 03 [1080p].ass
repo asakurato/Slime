@@ -15,9 +15,8 @@ ScaledBorderAndShadow: yes
 YCbCr Matrix: TV.709
 
 [Aegisub Project Garbage]
-Scroll Position: 3070
-Active Line: 3358
-Video Position: 33158
+Last Style Storage: Black Clover
+Video Position: 371
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -26,9 +25,6 @@ Style: Italics,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,
 Style: Flashback,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
 Style: Main - Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
 Style: Italics_Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
-Style: Next_Ep_Title,Times New Roman,78,&H00250C00,&H000000FF,&H00D3DFDE,&H00000000,-1,0,0,0,100,100,0,0,3,6,0,2,30,30,330,1
-Style: sign_4961_43_It_hurts,Times New Roman,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,5,30,30,0,1
-Style: sign_17935_188_Barren_Lands,Trebuchet MS,60,&H000C203A,&H000000FF,&H004993AA,&H00000000,0,0,0,0,100,100,0,0,1,6,0,2,30,30,513,1
 Style: Episode Title,Linux Biolinum,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 Style: SeriesTitle,Dimbo,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 Style: Skills,ConferenceD,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
@@ -87,23 +83,23 @@ Dialogue: 0,0:01:31.84,0:01:34.49,Main - Top,Shuna,0,0,0,,Great Rimuru! You've b
 Dialogue: 0,0:01:34.49,0:01:37.12,Main - Top,Rimuru,0,0,0,,Hey, cut it out, Shuna!
 Dialogue: 0,0:01:37.12,0:01:39.62,Main,Rimuru,0,0,0,,Wait, where's Hakuro?
 Dialogue: 0,0:01:39.62,0:01:43.82,Main,Shuna,0,0,0,,Oh, he headed back to settle affairs.
-Dialogue: 0,0:01:46.37,0:01:49.17,Italics,Rimuru,0,0,0,,Oh, I get it. He got stuck \Ncleaning up the aftermath.
-Dialogue: 0,0:01:49.63,0:01:52.55,Main,Benimaru,0,0,0,,He's working with Geld \Nto inspect Clayman's castle,
-Dialogue: 0,0:01:52.55,0:01:56.14,Main,Benimaru,0,0,0,,divide up the spoils, \Nand oversee the war prisoners.
+Dialogue: 0,0:01:46.37,0:01:49.17,Italics,Rimuru,0,0,0,\N,Oh, I get it. He got stuck \Ncleaning up the aftermath.
+Dialogue: 0,0:01:49.63,0:01:52.55,Main,Benimaru,0,0,0,\N,He's working with Geld \Nto inspect Clayman's castle,
+Dialogue: 0,0:01:52.55,0:01:56.14,Main,Benimaru,0,0,0,\N,divide up the spoils, \Nand oversee the war prisoners.
 Dialogue: 0,0:01:56.14,0:01:57.18,Main,Rimuru,0,0,0,,Gotcha.
-Dialogue: 0,0:01:57.48,0:02:01.56,Main,Rimuru,0,0,0,,But should you be back here, \NBenimaru? You're a general.
+Dialogue: 0,0:01:57.48,0:02:01.56,Main,Rimuru,0,0,0,\N,But should you be back here, \NBenimaru? You're a general.
 Dialogue: 0,0:02:02.90,0:02:04.32,Main,Benimaru,0,0,0,,Now that the war is over,
-Dialogue: 0,0:02:04.32,0:02:07.44,Main,Benimaru,0,0,0,,it wouldn't do any good for us \Nto keep sticking our noses in.
-Dialogue: 0,0:02:08.15,0:02:10.61,Main,Benimaru,0,0,0,,I've handed my authority \Nover to my trusted aide
+Dialogue: 0,0:02:04.32,0:02:07.44,Main,Benimaru,0,0,0,\N,it wouldn't do any good for us \Nto keep sticking our noses in.
+Dialogue: 0,0:02:08.15,0:02:10.61,Main,Benimaru,0,0,0,\N,I've handed my authority \Nover to my trusted aide
 Dialogue: 0,0:02:10.61,0:02:12.99,Main,Benimaru,0,0,0,,so that I could return here quickly.
-Dialogue: 0,0:02:13.45,0:02:17.16,Italics,Rimuru,0,0,0,,In other words, he left \Nthe Beastketeers to handle the rest.
-Dialogue: 0,0:02:17.66,0:02:20.66,Italics,Rimuru,0,0,0,,Brother and sister really \Ndo think alike, I guess.
-Dialogue: 0,0:02:21.29,0:02:23.79,Italics,Rimuru,0,0,0,,They should learn \Nfrom my responsible nature...
+Dialogue: 0,0:02:13.45,0:02:17.16,Italics,Rimuru,0,0,0,\N,In other words, he left \Nthe Beastketeers to handle the rest.
+Dialogue: 0,0:02:17.66,0:02:20.66,Italics,Rimuru,0,0,0,\N,Brother and sister really do think alike, I guess.
+Dialogue: 0,0:02:21.29,0:02:23.79,Italics,Rimuru,0,0,0,\N,They should learn \Nfrom my responsible nature...
 Dialogue: 0,0:02:23.79,0:02:24.58,Italics_Top,Raphael,0,0,0,,Answer.
 Dialogue: 0,0:02:23.96,0:02:25.33,Skills,Text,0,0,0,,{\fad(0,435)\blur5\fscx122\fscy131\c&HBADCE7&\pos(963.27,900.95)\bord8\3c&H00125C&\alpha&H10&\1a&HFF&\t(893,977,1,\bord4)\t(893,977,1,\3c&H060A0E&)}Answer
 Dialogue: 1,0:02:23.96,0:02:25.33,Skills,Text,0,0,0,,{\fad(0,435)\blur5\fscx122\fscy131\pos(963.27,900.95)\bord3\3c&H00125C&\c&H00125C&\alpha&H10&\1a&HFF&\4a&HFF&\t(226,768,1,\3c&H060A0E&)}Answer
 Dialogue: 2,0:02:23.96,0:02:25.33,Skills,Text,0,0,0,,{\fad(0,435)\blur0.8\fscx122\fscy131\c&HBADCE7&\pos(963.27,900.95)\bord0\4a&HFF&}Answer
-Dialogue: 0,0:02:24.58,0:02:27.42,Italics_Top,Raphael,0,0,0,,I would surmise that they learned \Nthis behavior from their master.
+Dialogue: 0,0:02:24.58,0:02:27.42,Italics_Top,Raphael,0,0,0,\N,I would surmise that they learned \Nthis behavior from their master.
 Dialogue: 0,0:02:24.91,0:02:24.95,Signs,Text,0,0,0,,{=1}{\fscy85.88\fscx85.88\blur3.77\shad0\fnWalbaum 18pt Medium\b0\pos(733.01,916.61)\bord8.49\3c&H000000&\c&H000000&\alpha&HF0&\1a&HFF&\t(210,255,\1a&H99&)}Replaying Scenes Relevant to This Conjecture
 Dialogue: 1,0:02:24.91,0:02:24.95,Signs,Text,0,0,0,,{=0}{\fscy85.98\fscx85.98\blur0.57\c&HA9CAD6&\shad0\fnWalbaum 18pt Medium\b0\pos(732.76,915.82)\bord0\alpha&HF0&\4a&HFF&}Replaying Scenes Relevant to This Conjecture
 Dialogue: 0,0:02:24.95,0:02:24.99,Signs,Text,0,0,0,,{=1}{\fscy87.11\fscx87.11\blur3.83\shad0\fnWalbaum 18pt Medium\b0\pos(728.87,921.05)\bord8.61\3c&H000000&\c&H000000&\alpha&HC0&\1a&HFF&\t(210,255,\1a&H81&)}Replaying Scenes Relevant to This Conjecture
@@ -148,7 +144,7 @@ Dialogue: 0,0:02:27.50,0:02:27.54,Signs,Text,0,0,0,,{=1}{\fscy100\fscx100\blur4\
 Dialogue: 1,0:02:27.50,0:02:27.54,Signs,Text,0,0,0,,{=0}{\fscy100\fscx100\blur0.6\c&HA9CAD6&\shad0\fnWalbaum 18pt Medium\b0\bord0\4a&HFF&\frz66.31\pos(-78.95,271.42)}Replaying Scenes Relevant to This Conjecture
 Dialogue: 0,0:02:27.42,0:02:28.75,Main,Rimuru,0,0,0,,Don't surmise that!
 Dialogue: 0,0:02:28.75,0:02:30.59,Main,Rimuru,0,0,0,,That's wrong! Definitely wrong!
-Dialogue: 0,0:02:30.59,0:02:35.51,Main,Rimuru,0,0,0,,I think your calculations have been off \Nsince you evolved from Wise One to Raphael!
+Dialogue: 0,0:02:30.59,0:02:35.51,Main,Rimuru,0,0,0,\N,I think your calculations have been off \Nsince you evolved from Wise One to Raphael!
 Dialogue: 2,0:02:35.72,0:02:36.34,Skills,Text,0,0,0,,{\blur0.8\fscx122\fscy131\c&HBEDCE5&\c&HC0DEE6&\t(42,42,\c&HC4E0E9&)\t(84,84,\c&HC4E0E9&)\t(125,125,\c&HC4E0E9&)\t(167,167,\c&HC4E0E9&)\t(209,209,\c&HBBDBE4&)\t(251,251,\c&HC1DFE7&)\t(292,292,\c&HC1DFE7&)\t(334,334,\c&HC0DEE6&)\t(376,376,\c&HC1DFE7&)\t(417,417,\c&HBCDDE5&)\t(459,459,\c&HBEDCE5&)\t(501,501,\c&HBEDCE5&)\t(543,543,\c&HBCDDE5&)\t(584,584,\c&HC5E1E8&)\pos(963.27,900.95)\bord0\4a&HFF&}Incorrect
 Dialogue: 1,0:02:35.72,0:02:36.34,Skills,Text,0,0,0,,{\blur5\fscx122\fscy131\3c&H161948&\t(42,42,\3c&H372E5E&)\t(84,84,\3c&H1C1848&)\t(125,125,\3c&H4D416D&)\t(167,167,\3c&H2C2454&)\t(209,209,\3c&H000D1A&)\t(251,251,\3c&H1C1848&)\t(292,292,\3c&H1C1848&)\t(334,334,\3c&H1C1848&)\t(376,376,\3c&H3B2B57&)\t(417,417,\3c&H180E21&)\t(459,459,\3c&H221C2F&)\t(501,501,\3c&H1D182A&)\t(543,543,\3c&H180E21&)\t(584,584,\3c&H353772&)\pos(963.27,900.95)\bord5\\c&H00125C&\1a&HFF&\4a&HFF&}Incorrect
 Dialogue: 0,0:02:35.51,0:02:36.55,Italics_Top,Raphael,0,0,0,,Incorrect.
@@ -156,71 +152,71 @@ Dialogue: 0,0:02:36.55,0:02:38.89,Italics_Top,Raphael,0,0,0,,No such phenomenon 
 Dialogue: 0,0:02:36.55,0:02:40.81,Skills,Text,0,0,0,,{\blur8\fscx130\fscy130\bord10\3c&H1C0A07&\c&H1C0A07&\pos(1129.67,730.1)}No such phenomenon has occurred.
 Dialogue: 1,0:02:36.55,0:02:40.81,Skills,Text,0,0,0,,{\blur0.8\c&HBDDEE2&\fscx130\fscy130\bord0\4a&HFF&\pos(1129.67,730.1)}No such phenomenon has occurred.
 Dialogue: 0,0:02:38.89,0:02:40.81,Main,Rimuru,0,0,0,,She straight-up denied it!
-Dialogue: 0,0:02:43.35,0:02:47.15,Main,Rimuru,0,0,0,,Anyway, I heard Gabiru went back \Nto the battlefield again.
+Dialogue: 0,0:02:43.35,0:02:47.15,Main,Rimuru,0,0,0,\N,Anyway, I heard Gabiru went back \Nto the battlefield again.
 Dialogue: 0,0:02:47.15,0:02:48.06,Main,Benimaru,0,0,0,,Yes.
-Dialogue: 0,0:02:48.06,0:02:51.90,Main,Benimaru,0,0,0,,He befriended a subordinate \Nof Lady Milim's called Middray
-Dialogue: 0,0:02:51.90,0:02:54.65,Main,Benimaru,0,0,0,,and is helping him clean up \Nthe aftermath on the battlefield.
+Dialogue: 0,0:02:48.06,0:02:51.90,Main,Benimaru,0,0,0,\N,He befriended a subordinate \Nof Lady Milim's called Middray
+Dialogue: 0,0:02:51.90,0:02:54.65,Main,Benimaru,0,0,0,\N,and is helping him clean up \Nthe aftermath on the battlefield.
 Dialogue: 0,0:02:56.94,0:02:58.16,Main,Rimuru,0,0,0,,I see.
 Dialogue: 0,0:02:58.16,0:03:00.58,Main,Rimuru,0,0,0,,War's hard work, even after you've won.
-Dialogue: 0,0:03:01.38,0:03:04.00,Main,Rimuru,0,0,0,,It'll be a challenge to round up \Nand transport the prisoners, too.
-Dialogue: 0,0:03:04.00,0:03:07.64,Main,Rimuru,0,0,0,,We don't want them rebelling on us \Nthe moment our backs are turned.
+Dialogue: 0,0:03:01.38,0:03:04.00,Main,Rimuru,0,0,0,\N,It'll be a challenge to round up \Nand transport the prisoners, too.
+Dialogue: 0,0:03:04.00,0:03:07.64,Main,Rimuru,0,0,0,\N,We don't want them rebelling on us \Nthe moment our backs are turned.
 Dialogue: 0,0:03:07.64,0:03:08.84,Main,Benimaru,0,0,0,,No need to worry.
-Dialogue: 0,0:03:09.00,0:03:11.88,Main,Benimaru,0,0,0,,I gave a simple explanation \Nright in front of them.
-Dialogue: 0,0:03:11.88,0:03:14.67,Italics,Rimuru,0,0,0,,Just what kind of \N"explanation" did you give them?
+Dialogue: 0,0:03:09.00,0:03:11.88,Main,Benimaru,0,0,0,\N,I gave a simple explanation \Nright in front of them.
+Dialogue: 0,0:03:11.88,0:03:14.67,Italics,Rimuru,0,0,0,\N,Just what kind of \N"explanation" did you give them?
 Dialogue: 0,0:03:15.17,0:03:16.76,Main,Rimuru,0,0,0,,So where is Gabiru?
 Dialogue: 0,0:03:16.76,0:03:19.89,Main,Benimaru,0,0,0,,He should return with the Beastketeers soon.
 Dialogue: 0,0:03:19.89,0:03:22.31,Main,Rimuru,0,0,0,,What? The Beastketeers are coming, too?
-Dialogue: 0,0:03:22.31,0:03:26.48,Main,Benimaru,0,0,0,,Well, Lady Milim sort of blasted \Nthe capital of Eurazania, remember?
-Dialogue: 0,0:03:27.94,0:03:33.44,Main,Benimaru,0,0,0,,So we decided to let the refugees \Nand prisoners live here in Tempest.
+Dialogue: 0,0:03:22.31,0:03:26.48,Main,Benimaru,0,0,0,\N,Well, Lady Milim sort of blasted \Nthe capital of Eurazania, remember?
+Dialogue: 0,0:03:27.94,0:03:33.44,Main,Benimaru,0,0,0,\N,So we decided to let the refugees \Nand prisoners live here in Tempest.
 Dialogue: 0,0:03:33.44,0:03:35.20,Main,Rimuru,0,0,0,,We can't take all of them, can we?
-Dialogue: 0,0:03:35.53,0:03:38.45,Main,Benimaru,0,0,0,,We decided to have them \Nstay in different locations.
-Dialogue: 0,0:03:38.93,0:03:41.70,Main,Benimaru,0,0,0,,Those who had villages to return \Nto were sent back to them.
-Dialogue: 0,0:03:41.70,0:03:46.46,Main,Benimaru,0,0,0,,The ones staying in Tempest are Lycanthropes \Nwho wish to learn our technology.
-Dialogue: 0,0:03:47.08,0:03:50.67,Main,Benimaru,0,0,0,,Lycanthropes and majin with great \Nphysical strength will answer to Geld,
-Dialogue: 0,0:03:50.67,0:03:53.17,Main,Benimaru,0,0,0,,who will lead them in developing the \Nland that was once Eurazania.
+Dialogue: 0,0:03:35.53,0:03:38.45,Main,Benimaru,0,0,0,\N,We decided to have them \Nstay in different locations.
+Dialogue: 0,0:03:38.93,0:03:41.70,Main,Benimaru,0,0,0,\N,Those who had villages to return \Nto were sent back to them.
+Dialogue: 0,0:03:41.70,0:03:46.46,Main,Benimaru,0,0,0,\N,The ones staying in Tempest are Lycanthropes \Nwho wish to learn our technology.
+Dialogue: 0,0:03:47.08,0:03:50.67,Main,Benimaru,0,0,0,\N,Lycanthropes and majin with great \Nphysical strength will answer to Geld,
+Dialogue: 0,0:03:50.67,0:03:53.17,Main,Benimaru,0,0,0,\N,who will lead them in developing the \Nland that was once Eurazania.
 Dialogue: 0,0:03:53.17,0:03:54.96,Main,Rimuru,0,0,0,,Oh, that's right.
-Dialogue: 0,0:03:55.82,0:03:59.43,Main,Rimuru,0,0,0,,I forgot Eurazania \Nwas part of Milim's territory.
-Dialogue: 0,0:03:59.97,0:04:05.73,Main,Rimuru,0,0,0,,I brought up the idea of building \Na new capital to relocate to, and...
+Dialogue: 0,0:03:55.82,0:03:59.43,Main,Rimuru,0,0,0,\N,I forgot Eurazania \Nwas part of Milim's territory.
+Dialogue: 0,0:03:59.97,0:04:05.73,Main,Rimuru,0,0,0,\N,I brought up the idea of building \Na new capital to relocate to, and...
 Dialogue: 0,0:04:05.73,0:04:07.73,Flashback,Milim,0,0,0,,A new capital?
 Dialogue: 0,0:04:07.73,0:04:09.52,Flashback,Milim,0,0,0,,We'll do it!
-Dialogue: 0,0:04:11.10,0:04:14.15,Main,Benimaru,0,0,0,,But Lycanthropes won't be \Nthe only ones coming here.
+Dialogue: 0,0:04:11.10,0:04:14.15,Main,Benimaru,0,0,0,\N,But Lycanthropes won't be \Nthe only ones coming here.
 Dialogue: 0,0:04:14.15,0:04:16.03,Main,Benimaru,0,0,0,,There are majin among the prisoners.
-Dialogue: 0,0:04:16.03,0:04:19.61,Main,Benimaru,0,0,0,,I'll make sure they're \Ncarefully guarded, just in case.
+Dialogue: 0,0:04:16.03,0:04:19.61,Main,Benimaru,0,0,0,\N,I'll make sure they're \Ncarefully guarded, just in case.
 Dialogue: 0,0:04:19.61,0:04:21.20,Main,Rigurd,0,0,0,,Indeed.
-Dialogue: 0,0:04:21.20,0:04:23.74,Main,Rigurd,0,0,0,,I will explain the \Ncircumstances to everyone.
+Dialogue: 0,0:04:21.20,0:04:23.74,Main,Rigurd,0,0,0,\N,I will explain the \Ncircumstances to everyone.
 Dialogue: 0,0:04:23.74,0:04:26.25,Main,Rimuru,0,0,0,,Good, good. You do that.
-Dialogue: 0,0:04:26.62,0:04:30.83,Italics,Rimuru,0,0,0,,They all make their own decisions \Nand act on them without my orders.
+Dialogue: 0,0:04:26.62,0:04:30.83,Italics,Rimuru,0,0,0,\N,They all make their own decisions \Nand act on them without my orders.
 Dialogue: 0,0:04:30.83,0:04:33.09,Italics,Rimuru,0,0,0,,I'm so glad I can rely on these guys.
 Dialogue: 0,0:04:33.50,0:04:34.88,Italics,Rimuru,0,0,0,,Wait a minute...
 Dialogue: 0,0:04:34.88,0:04:38.93,Italics,Rimuru,0,0,0,,Does this mean they'd be fine without me?
 Dialogue: 0,0:04:39.51,0:04:42.68,Italics,Rimuru,0,0,0,,That does make me kinda sad...
 Dialogue: 0,0:04:40.13,0:04:42.68,Main - Top,Rigurd,0,0,0,,I will take charge of guarding them.
 Dialogue: 0,0:04:42.68,0:04:44.01,Main - Top,Rigurd,0,0,0,,Leave it to me!
-Dialogue: 0,0:04:45.66,0:04:49.27,Main - Top,Diablo,0,0,0,,Great Rimuru, the negotiations \Nhave come together as planned.
-Dialogue: 0,0:04:50.35,0:04:53.65,Main,Diablo,0,0,0,,This is the document serving \Nas testament to our peace treaty,
-Dialogue: 0,0:04:54.06,0:04:58.24,Main,Diablo,0,0,0,,and 1,500 stellar gold coins as the \Nfirst payment toward the reparations.
+Dialogue: 0,0:04:45.66,0:04:49.27,Main - Top,Diablo,0,0,0,\N,Great Rimuru, the negotiations \Nhave come together as planned.
+Dialogue: 0,0:04:50.35,0:04:53.65,Main,Diablo,0,0,0,\N,This is the document serving \Nas testament to our peace treaty,
+Dialogue: 0,0:04:54.06,0:04:58.24,Main,Diablo,0,0,0,\N,and 1,500 stellar gold coins as the \Nfirst payment toward the reparations.
 Dialogue: 0,0:04:59.15,0:05:01.11,Main,Rimuru,0,0,0,,That's more than I expected.
 Dialogue: 0,0:05:01.52,0:05:03.58,Main,Rimuru,0,0,0,,But Falmuth is a major nation, after all.
 Dialogue: 0,0:05:03.58,0:05:04.90,Main,Diablo,0,0,0,,It is.
-Dialogue: 0,0:05:05.26,0:05:09.96,Main,Diablo,0,0,0,,But I believe the majority of that is \Nfrom King Edmaris's personal savings.
-Dialogue: 0,0:05:10.21,0:05:13.38,Main,Diablo,0,0,0,,Either way, now that no knights \Nare protecting the royal family,
-Dialogue: 0,0:05:13.38,0:05:15.46,Main,Diablo,0,0,0,,he guessed that stirring \Nup trouble with the
-Dialogue: 0,0:05:15.46,0:05:18.34,Main,Diablo,0,0,0,,nobility would lead them \Nto steal everything from him.
+Dialogue: 0,0:05:05.26,0:05:09.96,Main,Diablo,0,0,0,\N,But I believe the majority of that is \Nfrom King Edmaris's personal savings.
+Dialogue: 0,0:05:10.21,0:05:13.38,Main,Diablo,0,0,0,\N,Either way, now that no knights \Nare protecting the royal family,
+Dialogue: 0,0:05:13.38,0:05:15.46,Main,Diablo,0,0,0,\N,he guessed that stirring \Nup trouble with the
+Dialogue: 0,0:05:15.46,0:05:18.34,Main,Diablo,0,0,0,\N,nobility would lead them \Nto steal everything from him.
 Dialogue: 0,0:05:18.34,0:05:19.67,Main,Rimuru,0,0,0,,I get it.
-Dialogue: 0,0:05:19.67,0:05:22.84,Main,Rimuru,0,0,0,,So is it looking like war \Nwill break out, as you planned?
+Dialogue: 0,0:05:19.67,0:05:22.84,Main,Rimuru,0,0,0,\N,So is it looking like war \Nwill break out, as you planned?
 Dialogue: 0,0:05:22.84,0:05:24.85,Main,Diablo,0,0,0,,Yes, most certainly.
-Dialogue: 0,0:05:25.55,0:05:29.43,Main,Diablo,0,0,0,,They forced him to take the as-yet \Nunpaid amount in the form of a loan,
-Dialogue: 0,0:05:29.43,0:05:32.23,Main,Diablo,0,0,0,,and their new king will not be \Nable to endure that for long.
-Dialogue: 0,0:05:32.23,0:05:38.65,Main,Diablo,0,0,0,,That's why he had his brother, Edward, \Nsucceed him instead of his son, Edgar.
+Dialogue: 0,0:05:25.55,0:05:29.43,Main,Diablo,0,0,0,\N,They forced him to take the as-yet \Nunpaid amount in the form of a loan,
+Dialogue: 0,0:05:29.43,0:05:32.23,Main,Diablo,0,0,0,\N,and their new king will not be \Nable to endure that for long.
+Dialogue: 0,0:05:32.23,0:05:38.65,Main,Diablo,0,0,0,\N,That's why he had his brother, Edward, \Nsucceed him instead of his son, Edgar.
 Dialogue: 0,0:05:38.86,0:05:39.94,Italics_Top,Raphael,0,0,0,,Notice.
 Dialogue: 0,0:05:39.11,0:05:40.65,Skills,Text,0,0,0,,{\blur5\fad(0,450)\c&HBBDDE9&\pos(962.45,757.9)\bord9\3c&H01307D&\t(938,1272,1,\bord5\3c&H010F1E&)}Notice
 Dialogue: 1,0:05:39.11,0:05:40.65,Skills,Text,0,0,0,,{\blur5\fad(0,450)\3c&H010F1E&\c&H000F1D&\pos(962.45,757.9)\bord4\4a&HFF&}Notice
 Dialogue: 2,0:05:39.11,0:05:40.65,Skills,Text,0,0,0,,{\blur0.6\fad(0,450)\c&HBBDDE9&\pos(962.45,757.9)\bord0\4a&HFF&}Notice
-Dialogue: 0,0:05:39.94,0:05:43.62,Italics_Top,Raphael,0,0,0,,The powers in the kingdom who do not wish \Nto approve the remaining reparations
-Dialogue: 0,0:05:43.62,0:05:46.87,Italics_Top,Raphael,0,0,0,,will likely attempt to force \Nall responsibility on to Edmaris.
+Dialogue: 0,0:05:39.94,0:05:43.62,Italics_Top,Raphael,0,0,0,\N,The powers in the kingdom who do not wish \Nto approve the remaining reparations
+Dialogue: 0,0:05:43.62,0:05:46.87,Italics_Top,Raphael,0,0,0,\N,will likely attempt to force \Nall responsibility on to Edmaris.
 Dialogue: 0,0:05:46.87,0:05:48.08,Italics,Rimuru,0,0,0,,True.
-Dialogue: 0,0:05:49.12,0:05:51.79,Main,Diablo,0,0,0,,Now that Edmaris has abdicated \Nand become a viscount,
-Dialogue: 0,0:05:51.79,0:05:56.71,Main,Diablo,0,0,0,,it has been determined that he will move to \Na small domain near that of Count Nidol Migam.
+Dialogue: 0,0:05:49.12,0:05:51.79,Main,Diablo,0,0,0,\N,Now that Edmaris has abdicated \Nand become a viscount,
+Dialogue: 0,0:05:51.79,0:05:56.71,Main,Diablo,0,0,0,\N,it has been determined that he will move to \Na small domain near that of Count Nidol Migam.
 Dialogue: 0,0:05:53.58,0:05:53.62,Map,Text,0,0,0,,{=33}{\alpha&H00&\pos(497.87,106.77)\blur4.97\bord4.97\1a&HFF&\fscx105.46\fscy104.46\3c&HFFFFFF&\c&HFFFFFF&}Kingdom of Falmuth
 Dialogue: 0,0:05:53.62,0:05:53.66,Map,Text,0,0,0,,{=33}{\alpha&H00&\pos(497.79,106.7)\blur4.97\bord4.97\1a&HFF&\fscx105.48\fscy104.48\3c&HFBFCFC&\c&HF7F7F8&}Kingdom of Falmuth
 Dialogue: 0,0:05:53.66,0:05:53.70,Map,Text,0,0,0,,{=33}{\alpha&H00&\pos(497.71,106.64)\blur4.98\bord4.98\1a&HFF&\fscx105.5\fscy104.5\3c&HF8F9F9&\c&HEFF0F1&}Kingdom of Falmuth
@@ -2589,220 +2585,220 @@ Dialogue: 2,0:06:05.76,0:06:05.80,Map,Text,0,0,0,,{=26}{\fscx101.89\fscy101.89\a
 Dialogue: 2,0:06:05.80,0:06:05.84,Map,Text,0,0,0,,{=26}{\fscx101.91\fscy101.91\alpha&H00&\pos(1607.57,557.01)\blur0.8\bord0\4a&HFF&\1c&H353E4A&}Jura Tempest Federation
 Dialogue: 2,0:06:05.84,0:06:05.88,Map,Text,0,0,0,,{=26}{\fscx101.92\fscy101.92\alpha&H00&\pos(1607.69,557.05)\blur0.8\bord0\4a&HFF&\1c&H353E4A&}Jura Tempest Federation
 Dialogue: 2,0:06:05.88,0:06:05.92,Map,Text,0,0,0,,{=26}{\fscx101.92\fscy101.92\alpha&H00&\pos(1607.71,557.05)\blur0.8\bord0\4a&HFF&\1c&H353E4A&}Jura Tempest Federation
-Dialogue: 0,0:05:56.66,0:05:56.71,Map,Text,0,0,0,,{=28}{\fscx87.75\fscy87.75\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.41,813.82)\3c&H75858E&\1c&H70808A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:56.71,0:05:56.75,Map,Text,0,0,0,,{=28}{\fscx87.77\fscy87.77\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.43,813.91)\3c&H778891&\1c&H6C7C86&}Kingdom\N of Blumund
-Dialogue: 0,0:05:56.75,0:05:56.79,Map,Text,0,0,0,,{=28}{\fscx87.79\fscy87.79\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.44,814)\3c&H7A8A94&\1c&H697882&}Kingdom\N of Blumund
-Dialogue: 0,0:05:56.79,0:05:56.83,Map,Text,0,0,0,,{=28}{\fscx87.81\fscy87.81\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.45,814.07)\3c&H7D8D96&\1c&H65747E&}Kingdom\N of Blumund
-Dialogue: 0,0:05:56.83,0:05:56.87,Map,Text,0,0,0,,{=28}{\fscx87.83\fscy87.83\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.47,814.15)\3c&H809099&\1c&H62707A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:56.87,0:05:56.92,Map,Text,0,0,0,,{=28}{\fscx87.85\fscy87.85\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.48,814.22)\3c&H83939C&\1c&H5E6C77&}Kingdom\N of Blumund
-Dialogue: 0,0:05:56.92,0:05:56.96,Map,Text,0,0,0,,{=28}{\fscx87.87\fscy87.87\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.51,814.33)\3c&H86969F&\1c&H5B6873&}Kingdom\N of Blumund
-Dialogue: 0,0:05:56.96,0:05:57.00,Map,Text,0,0,0,,{=28}{\fscx87.88\fscy87.88\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.51,814.4)\3c&H8999A1&\1c&H57646F&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.00,0:05:57.04,Map,Text,0,0,0,,{=28}{\fscx87.9\fscy87.9\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.5,814.45)\3c&H8B9CA4&\1c&H54606B&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.04,0:05:57.08,Map,Text,0,0,0,,{=28}{\fscx87.91\fscy87.91\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.5,814.52)\3c&H8E9FA7&\1c&H505C67&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.08,0:05:57.12,Map,Text,0,0,0,,{=28}{\fscx87.93\fscy87.93\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.5,814.57)\3c&H91A2A9&\1c&H4C5863&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.12,0:05:57.17,Map,Text,0,0,0,,{=28}{\fscx87.94\fscy87.94\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.5,814.64)\3c&H94A5AC&\1c&H495460&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.17,0:05:57.21,Map,Text,0,0,0,,{=28}{\fscx87.96\fscy87.96\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.49,814.68)\3c&H97A8AF&\1c&H45505C&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.21,0:05:57.25,Map,Text,0,0,0,,{=28}{\fscx87.97\fscy87.97\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.48,814.71)\3c&H9AABB1&\1c&H424C58&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.25,0:05:57.29,Map,Text,0,0,0,,{=28}{\fscx87.98\fscy87.98\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.46,814.75)\3c&H9DADB4&\1c&H3E4854&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.29,0:05:57.33,Map,Text,0,0,0,,{=28}{\fscx88\fscy88\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.46,814.81)\3c&H9FB0B7&\1c&H3B4450&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.33,0:05:57.37,Map,Text,0,0,0,,{=28}{\fscx88.01\fscy88.01\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.46,814.86)\3c&HA2B3B9&\1c&H37414C&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.37,0:05:57.42,Map,Text,0,0,0,,{=28}{\fscx88.03\fscy88.03\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.48,814.95)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.42,0:05:57.46,Map,Text,0,0,0,,{=28}{\fscx88.05\fscy88.05\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.51,815.04)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.46,0:05:57.50,Map,Text,0,0,0,,{=28}{\fscx88.07\fscy88.07\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.52,815.12)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.50,0:05:57.54,Map,Text,0,0,0,,{=28}{\fscx88.09\fscy88.09\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.55,815.21)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.54,0:05:57.58,Map,Text,0,0,0,,{=28}{\fscx88.11\fscy88.11\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.56,815.28)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.58,0:05:57.62,Map,Text,0,0,0,,{=28}{\fscx88.12\fscy88.12\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.55,815.32)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.62,0:05:57.67,Map,Text,0,0,0,,{=28}{\fscx88.14\fscy88.14\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.56,815.4)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.67,0:05:57.71,Map,Text,0,0,0,,{=28}{\fscx88.15\fscy88.15\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.56,815.46)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.71,0:05:57.75,Map,Text,0,0,0,,{=28}{\fscx88.17\fscy88.17\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.57,815.54)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.75,0:05:57.79,Map,Text,0,0,0,,{=28}{\fscx88.19\fscy88.19\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.58,815.6)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.79,0:05:57.83,Map,Text,0,0,0,,{=28}{\fscx88.2\fscy88.2\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.57,815.65)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.83,0:05:57.87,Map,Text,0,0,0,,{=28}{\fscx88.22\fscy88.22\blur5\bord5\1a&HFF&\pos(969.59,815.74)\3c&HA4B5BB&\c&H353E4A&\alpha&H07&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.87,0:05:57.92,Map,Text,0,0,0,,{=28}{\fscx88.24\fscy88.24\blur5\bord5\1a&HFF&\pos(969.59,815.8)\3c&HA1B1BA&\c&H363E4C&\alpha&H0E&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.92,0:05:57.96,Map,Text,0,0,0,,{=28}{\fscx88.26\fscy88.26\blur5\bord5\1a&HFF&\pos(969.63,815.91)\3c&H9EADB8&\c&H373E4F&\alpha&H16&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.96,0:05:58.00,Map,Text,0,0,0,,{=28}{\fscx88.27\fscy88.27\blur5\bord5\1a&HFF&\pos(969.61,815.96)\3c&H9BA9B7&\c&H383F51&\alpha&H1D&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.00,0:05:58.04,Map,Text,0,0,0,,{=28}{\fscx88.29\fscy88.29\blur5\bord5\1a&HFF&\pos(969.62,816.03)\3c&H98A6B5&\c&H393F54&\alpha&H25&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.04,0:05:58.08,Map,Text,0,0,0,,{=28}{\fscx88.3\fscy88.3\blur5\bord5\1a&HFF&\pos(969.6,816.08)\3c&H95A2B4&\c&H394057&\alpha&H2C&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.08,0:05:58.12,Map,Text,0,0,0,,{=28}{\fscx88.32\fscy88.32\blur5\bord5\1a&HFF&\pos(969.61,816.15)\3c&H929EB2&\c&H3A4059&\alpha&H34&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.12,0:05:58.17,Map,Text,0,0,0,,{=28}{\fscx88.34\fscy88.34\blur5\bord5\1a&HFF&\pos(969.61,816.2)\3c&H8F9AB0&\c&H3B415C&\alpha&H3B&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.17,0:05:58.21,Map,Text,0,0,0,,{=28}{\fscx88.35\fscy88.35\blur5\bord5\1a&HFF&\pos(969.61,816.26)\3c&H8B96AF&\c&H3C415E&\alpha&H42&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.21,0:05:58.25,Map,Text,0,0,0,,{=28}{\fscx88.37\fscy88.37\blur5\bord5\1a&HFF&\pos(969.62,816.34)\3c&H8892AD&\c&H3D4261&\alpha&H4A&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.25,0:05:58.29,Map,Text,0,0,0,,{=28}{\fscx88.39\fscy88.39\blur5\bord5\1a&HFF&\pos(969.63,816.43)\3c&H858EAC&\c&H3E4264&\alpha&H51&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.29,0:05:58.33,Map,Text,0,0,0,,{=28}{\fscx88.41\fscy88.41\blur5\bord5\1a&HFF&\pos(969.65,816.52)\3c&H828AAA&\c&H3F4366&\alpha&H59&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.33,0:05:58.37,Map,Text,0,0,0,,{=28}{\fscx88.43\fscy88.43\blur5\bord5\1a&HFF&\pos(969.67,816.61)\3c&H7F86A9&\c&H404369&\alpha&H60&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.37,0:05:58.42,Map,Text,0,0,0,,{=28}{\fscx88.44\fscy88.44\blur5\bord5\1a&HFF&\pos(969.67,816.68)\3c&H7C83A7&\c&H41446B&\alpha&H68&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.42,0:05:58.46,Map,Text,0,0,0,,{=28}{\fscx88.46\fscy88.46\blur5\bord5\1a&HFF&\pos(969.65,816.71)\3c&H797FA5&\c&H42446E&\alpha&H6F&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.46,0:05:58.50,Map,Text,0,0,0,,{=28}{\fscx88.47\fscy88.47\blur5\bord5\1a&HFF&\pos(969.66,816.77)\3c&H767BA4&\c&H434570&\alpha&H76&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.50,0:05:58.54,Map,Text,0,0,0,,{=28}{\fscx88.48\fscy88.48\blur5\bord5\1a&HFF&\pos(969.64,816.81)\3c&H7377A2&\c&H444573&\alpha&H7E&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.54,0:05:58.58,Map,Text,0,0,0,,{=28}{\fscx88.5\fscy88.5\blur5\bord5\1a&HFF&\pos(969.65,816.89)\3c&H7073A1&\c&H454676&\alpha&H85&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.58,0:05:58.63,Map,Text,0,0,0,,{=28}{\fscx88.52\fscy88.52\blur5\bord5\1a&HFF&\pos(969.65,816.94)\3c&H6D6F9F&\c&H464678&\alpha&H8D&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.63,0:05:58.67,Map,Text,0,0,0,,{=28}{\fscx88.53\fscy88.53\blur5\bord5\1a&HFF&\pos(969.64,817)\3c&H696B9E&\c&H47477B&\alpha&H94&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.67,0:05:58.71,Map,Text,0,0,0,,{=28}{\fscx88.55\fscy88.55\blur5\bord5\1a&HFF&\pos(969.65,817.08)\3c&H66679C&\c&H48477D&\alpha&H9C&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.71,0:05:58.75,Map,Text,0,0,0,,{=28}{\fscx88.57\fscy88.57\blur5\bord5\1a&HFF&\pos(969.66,817.15)\3c&H63639A&\c&H494780&\alpha&HA3&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.75,0:05:58.79,Map,Text,0,0,0,,{=28}{\fscx88.58\fscy88.58\blur5\bord5\1a&HFF&\pos(969.65,817.19)\3c&H606099&\c&H4A4883&\alpha&HAA&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.79,0:05:58.83,Map,Text,0,0,0,,{=28}{\fscx88.6\fscy88.6\blur5\bord5\1a&HFF&\pos(969.66,817.26)\3c&H5D5C97&\c&H4B4885&\alpha&HB2&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.83,0:05:58.88,Map,Text,0,0,0,,{=28}{\fscx88.61\fscy88.61\blur5\bord5\1a&HFF&\pos(969.66,817.33)\3c&H5A5896&\c&H4C4988&\alpha&HB9&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.88,0:05:58.92,Map,Text,0,0,0,,{=28}{\fscx88.63\fscy88.63\blur5\bord5\1a&HFF&\pos(969.66,817.39)\3c&H575494&\c&H4D498A&\alpha&HC1&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.92,0:05:58.96,Map,Text,0,0,0,,{=28}{\fscx88.65\fscy88.65\blur5\bord5\1a&HFF&\pos(969.65,817.45)\3c&H545093&\c&H4E4A8D&\alpha&HC8&}Kingdom\N of Blumund
-Dialogue: 0,0:05:58.96,0:05:59.00,Map,Text,0,0,0,,{=28}{\fscx88.66\fscy88.66\alpha&HD0&\blur5\bord5\1a&HFF&\pos(969.66,817.53)\3c&H514C91&\c&H4F4A90&}Kingdom\N of Blumund
-Dialogue: 1,0:05:56.66,0:05:56.71,Map,Text,0,0,0,,{=27}{\fscx87.75\fscy87.75\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.41,813.82)\3c&H76868F&\1c&H75858E&}Kingdom\N of Blumund
-Dialogue: 1,0:05:56.71,0:05:56.75,Map,Text,0,0,0,,{=27}{\fscx87.77\fscy87.77\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.43,813.91)\3c&H7B8A94&\1c&H798891&}Kingdom\N of Blumund
-Dialogue: 1,0:05:56.75,0:05:56.79,Map,Text,0,0,0,,{=27}{\fscx87.79\fscy87.79\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.44,814)\3c&H808E98&\1c&H7D8B93&}Kingdom\N of Blumund
-Dialogue: 1,0:05:56.79,0:05:56.83,Map,Text,0,0,0,,{=27}{\fscx87.81\fscy87.81\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.45,814.07)\3c&H85939C&\1c&H818E95&}Kingdom\N of Blumund
-Dialogue: 1,0:05:56.83,0:05:56.87,Map,Text,0,0,0,,{=27}{\fscx87.83\fscy87.83\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.47,814.15)\3c&H8A97A0&\1c&H859198&}Kingdom\N of Blumund
-Dialogue: 1,0:05:56.87,0:05:56.92,Map,Text,0,0,0,,{=27}{\fscx87.85\fscy87.85\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.48,814.22)\3c&H8F9BA4&\1c&H89949A&}Kingdom\N of Blumund
-Dialogue: 1,0:05:56.92,0:05:56.96,Map,Text,0,0,0,,{=27}{\fscx87.87\fscy87.87\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.51,814.33)\3c&H94A0A8&\1c&H8D969D&}Kingdom\N of Blumund
-Dialogue: 1,0:05:56.96,0:05:57.00,Map,Text,0,0,0,,{=27}{\fscx87.88\fscy87.88\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.51,814.4)\3c&H99A4AC&\1c&H91999F&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.00,0:05:57.04,Map,Text,0,0,0,,{=27}{\fscx87.9\fscy87.9\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.5,814.45)\3c&H9EA8B0&\1c&H949CA1&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.04,0:05:57.08,Map,Text,0,0,0,,{=27}{\fscx87.91\fscy87.91\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.5,814.52)\3c&HA3ADB5&\1c&H989FA4&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.08,0:05:57.12,Map,Text,0,0,0,,{=27}{\fscx87.93\fscy87.93\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.5,814.57)\3c&HA8B1B9&\1c&H9CA2A6&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.12,0:05:57.17,Map,Text,0,0,0,,{=27}{\fscx87.94\fscy87.94\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.5,814.64)\3c&HAEB5BD&\1c&HA0A5A9&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.17,0:05:57.21,Map,Text,0,0,0,,{=27}{\fscx87.96\fscy87.96\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.49,814.68)\3c&HB3BAC1&\1c&HA4A8AB&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.21,0:05:57.25,Map,Text,0,0,0,,{=27}{\fscx87.97\fscy87.97\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.48,814.71)\3c&HB8BEC5&\1c&HA8ABAD&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.25,0:05:57.29,Map,Text,0,0,0,,{=27}{\fscx87.98\fscy87.98\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.46,814.75)\3c&HBDC3C9&\1c&HACAEB0&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.29,0:05:57.33,Map,Text,0,0,0,,{=27}{\fscx88\fscy88\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.46,814.81)\3c&HC2C7CD&\1c&HB0B1B2&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.33,0:05:57.37,Map,Text,0,0,0,,{=27}{\fscx88.01\fscy88.01\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.46,814.86)\3c&HC7CBD1&\1c&HB4B4B5&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.37,0:05:57.42,Map,Text,0,0,0,,{=27}{\fscx88.03\fscy88.03\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.48,814.95)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.42,0:05:57.46,Map,Text,0,0,0,,{=27}{\fscx88.05\fscy88.05\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.51,815.04)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.46,0:05:57.50,Map,Text,0,0,0,,{=27}{\fscx88.07\fscy88.07\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.52,815.12)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.50,0:05:57.54,Map,Text,0,0,0,,{=27}{\fscx88.09\fscy88.09\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.55,815.21)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.54,0:05:57.58,Map,Text,0,0,0,,{=27}{\fscx88.11\fscy88.11\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.56,815.28)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.58,0:05:57.62,Map,Text,0,0,0,,{=27}{\fscx88.12\fscy88.12\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.55,815.32)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.62,0:05:57.67,Map,Text,0,0,0,,{=27}{\fscx88.14\fscy88.14\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.56,815.4)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.67,0:05:57.71,Map,Text,0,0,0,,{=27}{\fscx88.15\fscy88.15\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.56,815.46)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.71,0:05:57.75,Map,Text,0,0,0,,{=27}{\fscx88.17\fscy88.17\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.57,815.54)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.75,0:05:57.79,Map,Text,0,0,0,,{=27}{\fscx88.19\fscy88.19\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.58,815.6)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.79,0:05:57.83,Map,Text,0,0,0,,{=27}{\fscx88.2\fscy88.2\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.57,815.65)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.83,0:05:57.87,Map,Text,0,0,0,,{=27}{\fscx88.22\fscy88.22\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.59,815.74)\3c&HCACED4&\c&HB6B6B6&\alpha&H07&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.87,0:05:57.92,Map,Text,0,0,0,,{=27}{\fscx88.24\fscy88.24\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.59,815.8)\3c&HC6C9D2&\c&HB2B2B5&\alpha&H0E&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.92,0:05:57.96,Map,Text,0,0,0,,{=27}{\fscx88.26\fscy88.26\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.63,815.91)\3c&HC1C4CF&\c&HAFAEB4&\alpha&H16&}Kingdom\N of Blumund
-Dialogue: 1,0:05:57.96,0:05:58.00,Map,Text,0,0,0,,{=27}{\fscx88.27\fscy88.27\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.61,815.96)\3c&HBDC0CD&\c&HABAAB2&\alpha&H1D&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.00,0:05:58.04,Map,Text,0,0,0,,{=27}{\fscx88.29\fscy88.29\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.62,816.03)\3c&HB8BBCA&\c&HA7A6B1&\alpha&H25&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.04,0:05:58.08,Map,Text,0,0,0,,{=27}{\fscx88.3\fscy88.3\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.6,816.08)\3c&HB4B6C8&\c&HA3A3AF&\alpha&H2C&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.08,0:05:58.12,Map,Text,0,0,0,,{=27}{\fscx88.32\fscy88.32\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.61,816.15)\3c&HAFB1C5&\c&HA09FAE&\alpha&H34&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.12,0:05:58.17,Map,Text,0,0,0,,{=27}{\fscx88.34\fscy88.34\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.61,816.2)\3c&HABACC3&\c&H9C9BAD&\alpha&H3B&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.17,0:05:58.21,Map,Text,0,0,0,,{=27}{\fscx88.35\fscy88.35\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.61,816.26)\3c&HA6A8C0&\c&H9897AB&\alpha&H42&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.21,0:05:58.25,Map,Text,0,0,0,,{=27}{\fscx88.37\fscy88.37\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.62,816.34)\3c&HA2A3BE&\c&H9493AA&\alpha&H4A&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.25,0:05:58.29,Map,Text,0,0,0,,{=27}{\fscx88.39\fscy88.39\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.63,816.43)\3c&H9D9EBC&\c&H918FA9&\alpha&H51&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.29,0:05:58.33,Map,Text,0,0,0,,{=27}{\fscx88.41\fscy88.41\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,816.52)\3c&H9999B9&\c&H8D8BA7&\alpha&H59&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.33,0:05:58.37,Map,Text,0,0,0,,{=27}{\fscx88.43\fscy88.43\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.67,816.61)\3c&H9494B7&\c&H8987A6&\alpha&H60&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.37,0:05:58.42,Map,Text,0,0,0,,{=27}{\fscx88.44\fscy88.44\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.67,816.68)\3c&H9090B4&\c&H8583A4&\alpha&H68&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.42,0:05:58.46,Map,Text,0,0,0,,{=27}{\fscx88.46\fscy88.46\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,816.71)\3c&H8B8BB2&\c&H827FA3&\alpha&H6F&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.46,0:05:58.50,Map,Text,0,0,0,,{=27}{\fscx88.47\fscy88.47\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.66,816.77)\3c&H8786AF&\c&H7E7BA2&\alpha&H76&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.50,0:05:58.54,Map,Text,0,0,0,,{=27}{\fscx88.48\fscy88.48\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.64,816.81)\3c&H8281AD&\c&H7A77A0&\alpha&H7E&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.54,0:05:58.58,Map,Text,0,0,0,,{=27}{\fscx88.5\fscy88.5\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,816.89)\3c&H7E7CAA&\c&H76739F&\alpha&H85&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.58,0:05:58.63,Map,Text,0,0,0,,{=27}{\fscx88.52\fscy88.52\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,816.94)\3c&H7978A8&\c&H736F9D&\alpha&H8D&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.63,0:05:58.67,Map,Text,0,0,0,,{=27}{\fscx88.53\fscy88.53\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.64,817)\3c&H7573A5&\c&H6F6B9C&\alpha&H94&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.67,0:05:58.71,Map,Text,0,0,0,,{=27}{\fscx88.55\fscy88.55\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,817.08)\3c&H716EA3&\c&H6B689B&\alpha&H9C&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.71,0:05:58.75,Map,Text,0,0,0,,{=27}{\fscx88.57\fscy88.57\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.66,817.15)\3c&H6C69A0&\c&H676499&\alpha&HA3&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.75,0:05:58.79,Map,Text,0,0,0,,{=27}{\fscx88.58\fscy88.58\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,817.19)\3c&H68649E&\c&H646098&\alpha&HAA&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.79,0:05:58.83,Map,Text,0,0,0,,{=27}{\fscx88.6\fscy88.6\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.66,817.26)\3c&H63609B&\c&H605C97&\alpha&HB2&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.83,0:05:58.88,Map,Text,0,0,0,,{=27}{\fscx88.61\fscy88.61\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.66,817.33)\3c&H5F5B99&\c&H5C5895&\alpha&HB9&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.88,0:05:58.92,Map,Text,0,0,0,,{=27}{\fscx88.63\fscy88.63\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.66,817.39)\3c&H5A5696&\c&H585494&\alpha&HC1&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.92,0:05:58.96,Map,Text,0,0,0,,{=27}{\fscx88.65\fscy88.65\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,817.45)\3c&H565194&\c&H555092&\alpha&HC8&}Kingdom\N of Blumund
-Dialogue: 1,0:05:58.96,0:05:59.00,Map,Text,0,0,0,,{=27}{\fscx88.66\fscy88.66\alpha&HD0&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.66,817.53)\3c&H514C91&\c&H514C91&}Kingdom\N of Blumund
-Dialogue: 2,0:05:56.66,0:05:56.71,Map,Text,0,0,0,,{=26}{\fscx87.75\fscy87.75\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.41,813.82)\1c&H70808A&}Kingdom\N of Blumund
-Dialogue: 2,0:05:56.71,0:05:56.75,Map,Text,0,0,0,,{=26}{\fscx87.77\fscy87.77\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.43,813.91)\1c&H6C7C85&}Kingdom\N of Blumund
-Dialogue: 2,0:05:56.75,0:05:56.79,Map,Text,0,0,0,,{=26}{\fscx87.79\fscy87.79\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.44,814)\1c&H687881&}Kingdom\N of Blumund
-Dialogue: 2,0:05:56.79,0:05:56.83,Map,Text,0,0,0,,{=26}{\fscx87.81\fscy87.81\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.45,814.07)\1c&H64747D&}Kingdom\N of Blumund
-Dialogue: 2,0:05:56.83,0:05:56.87,Map,Text,0,0,0,,{=26}{\fscx87.83\fscy87.83\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.47,814.15)\1c&H617079&}Kingdom\N of Blumund
-Dialogue: 2,0:05:56.87,0:05:56.92,Map,Text,0,0,0,,{=26}{\fscx87.85\fscy87.85\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.48,814.22)\1c&H5D6C75&}Kingdom\N of Blumund
-Dialogue: 2,0:05:56.92,0:05:56.96,Map,Text,0,0,0,,{=26}{\fscx87.87\fscy87.87\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.51,814.33)\1c&H596871&}Kingdom\N of Blumund
-Dialogue: 2,0:05:56.96,0:05:57.00,Map,Text,0,0,0,,{=26}{\fscx87.88\fscy87.88\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.51,814.4)\1c&H55646D&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.00,0:05:57.04,Map,Text,0,0,0,,{=26}{\fscx87.9\fscy87.9\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.5,814.45)\1c&H526069&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.04,0:05:57.08,Map,Text,0,0,0,,{=26}{\fscx87.91\fscy87.91\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.5,814.52)\1c&H4E5C65&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.08,0:05:57.12,Map,Text,0,0,0,,{=26}{\fscx87.93\fscy87.93\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.5,814.57)\1c&H4A5860&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.12,0:05:57.17,Map,Text,0,0,0,,{=26}{\fscx87.94\fscy87.94\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.5,814.64)\1c&H46545C&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.17,0:05:57.21,Map,Text,0,0,0,,{=26}{\fscx87.96\fscy87.96\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.49,814.68)\1c&H425058&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.21,0:05:57.25,Map,Text,0,0,0,,{=26}{\fscx87.97\fscy87.97\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.48,814.71)\1c&H3F4C54&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.25,0:05:57.29,Map,Text,0,0,0,,{=26}{\fscx87.98\fscy87.98\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.46,814.75)\1c&H3B4850&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.29,0:05:57.33,Map,Text,0,0,0,,{=26}{\fscx88\fscy88\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.46,814.81)\1c&H37444C&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.33,0:05:57.37,Map,Text,0,0,0,,{=26}{\fscx88.01\fscy88.01\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.46,814.86)\1c&H334048&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.37,0:05:57.42,Map,Text,0,0,0,,{=26}{\fscx88.03\fscy88.03\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.48,814.95)\1c&H313D45&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.42,0:05:57.46,Map,Text,0,0,0,,{=26}{\fscx88.05\fscy88.05\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.51,815.04)\1c&H313D45&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.46,0:05:57.50,Map,Text,0,0,0,,{=26}{\fscx88.07\fscy88.07\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.52,815.12)\1c&H313D45&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.50,0:05:57.54,Map,Text,0,0,0,,{=26}{\fscx88.09\fscy88.09\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.55,815.21)\1c&H313D45&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.54,0:05:57.58,Map,Text,0,0,0,,{=26}{\fscx88.11\fscy88.11\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.56,815.28)\1c&H313D45&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.58,0:05:57.62,Map,Text,0,0,0,,{=26}{\fscx88.12\fscy88.12\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.55,815.32)\1c&H313D45&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.62,0:05:57.67,Map,Text,0,0,0,,{=26}{\fscx88.14\fscy88.14\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.56,815.4)\1c&H313D45&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.67,0:05:57.71,Map,Text,0,0,0,,{=26}{\fscx88.15\fscy88.15\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.56,815.46)\1c&H313D45&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.71,0:05:57.75,Map,Text,0,0,0,,{=26}{\fscx88.17\fscy88.17\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.57,815.54)\1c&H313D45&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.75,0:05:57.79,Map,Text,0,0,0,,{=26}{\fscx88.19\fscy88.19\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.58,815.6)\1c&H313D45&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.79,0:05:57.83,Map,Text,0,0,0,,{=26}{\fscx88.2\fscy88.2\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.57,815.65)\1c&H313D45&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.83,0:05:57.87,Map,Text,0,0,0,,{=26}{\fscx88.22\fscy88.22\blur0.8\bord0\4a&HFF&\pos(969.59,815.74)\c&H313D45&\alpha&H07&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.87,0:05:57.92,Map,Text,0,0,0,,{=26}{\fscx88.24\fscy88.24\blur0.8\bord0\4a&HFF&\pos(969.59,815.8)\c&H323D48&\alpha&H0E&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.92,0:05:57.96,Map,Text,0,0,0,,{=26}{\fscx88.26\fscy88.26\blur0.8\bord0\4a&HFF&\pos(969.63,815.91)\c&H333E4A&\alpha&H16&}Kingdom\N of Blumund
-Dialogue: 2,0:05:57.96,0:05:58.00,Map,Text,0,0,0,,{=26}{\fscx88.27\fscy88.27\blur0.8\bord0\4a&HFF&\pos(969.61,815.96)\c&H343E4D&\alpha&H1D&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.00,0:05:58.04,Map,Text,0,0,0,,{=26}{\fscx88.29\fscy88.29\blur0.8\bord0\4a&HFF&\pos(969.62,816.03)\c&H353F50&\alpha&H25&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.04,0:05:58.08,Map,Text,0,0,0,,{=26}{\fscx88.3\fscy88.3\blur0.8\bord0\4a&HFF&\pos(969.6,816.08)\c&H363F53&\alpha&H2C&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.08,0:05:58.12,Map,Text,0,0,0,,{=26}{\fscx88.32\fscy88.32\blur0.8\bord0\4a&HFF&\pos(969.61,816.15)\c&H374055&\alpha&H34&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.12,0:05:58.17,Map,Text,0,0,0,,{=26}{\fscx88.34\fscy88.34\blur0.8\bord0\4a&HFF&\pos(969.61,816.2)\c&H394058&\alpha&H3B&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.17,0:05:58.21,Map,Text,0,0,0,,{=26}{\fscx88.35\fscy88.35\blur0.8\bord0\4a&HFF&\pos(969.61,816.26)\c&H3A415B&\alpha&H42&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.21,0:05:58.25,Map,Text,0,0,0,,{=26}{\fscx88.37\fscy88.37\blur0.8\bord0\4a&HFF&\pos(969.62,816.34)\c&H3B415E&\alpha&H4A&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.25,0:05:58.29,Map,Text,0,0,0,,{=26}{\fscx88.39\fscy88.39\blur0.8\bord0\4a&HFF&\pos(969.63,816.43)\c&H3C4260&\alpha&H51&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.29,0:05:58.33,Map,Text,0,0,0,,{=26}{\fscx88.41\fscy88.41\blur0.8\bord0\4a&HFF&\pos(969.65,816.52)\c&H3D4263&\alpha&H59&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.33,0:05:58.37,Map,Text,0,0,0,,{=26}{\fscx88.43\fscy88.43\blur0.8\bord0\4a&HFF&\pos(969.67,816.61)\c&H3E4366&\alpha&H60&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.37,0:05:58.42,Map,Text,0,0,0,,{=26}{\fscx88.44\fscy88.44\blur0.8\bord0\4a&HFF&\pos(969.67,816.68)\c&H3F4369&\alpha&H68&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.42,0:05:58.46,Map,Text,0,0,0,,{=26}{\fscx88.46\fscy88.46\blur0.8\bord0\4a&HFF&\pos(969.65,816.71)\c&H40446B&\alpha&H6F&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.46,0:05:58.50,Map,Text,0,0,0,,{=26}{\fscx88.47\fscy88.47\blur0.8\bord0\4a&HFF&\pos(969.66,816.77)\c&H42446E&\alpha&H76&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.50,0:05:58.54,Map,Text,0,0,0,,{=26}{\fscx88.48\fscy88.48\blur0.8\bord0\4a&HFF&\pos(969.64,816.81)\c&H434571&\alpha&H7E&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.54,0:05:58.58,Map,Text,0,0,0,,{=26}{\fscx88.5\fscy88.5\blur0.8\bord0\4a&HFF&\pos(969.65,816.89)\c&H444574&\alpha&H85&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.58,0:05:58.63,Map,Text,0,0,0,,{=26}{\fscx88.52\fscy88.52\blur0.8\bord0\4a&HFF&\pos(969.65,816.94)\c&H454677&\alpha&H8D&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.63,0:05:58.67,Map,Text,0,0,0,,{=26}{\fscx88.53\fscy88.53\blur0.8\bord0\4a&HFF&\pos(969.64,817)\c&H464679&\alpha&H94&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.67,0:05:58.71,Map,Text,0,0,0,,{=26}{\fscx88.55\fscy88.55\blur0.8\bord0\4a&HFF&\pos(969.65,817.08)\c&H47477C&\alpha&H9C&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.71,0:05:58.75,Map,Text,0,0,0,,{=26}{\fscx88.57\fscy88.57\blur0.8\bord0\4a&HFF&\pos(969.66,817.15)\c&H48477F&\alpha&HA3&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.75,0:05:58.79,Map,Text,0,0,0,,{=26}{\fscx88.58\fscy88.58\blur0.8\bord0\4a&HFF&\pos(969.65,817.19)\c&H494882&\alpha&HAA&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.79,0:05:58.83,Map,Text,0,0,0,,{=26}{\fscx88.6\fscy88.6\blur0.8\bord0\4a&HFF&\pos(969.66,817.26)\c&H4B4884&\alpha&HB2&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.83,0:05:58.88,Map,Text,0,0,0,,{=26}{\fscx88.61\fscy88.61\blur0.8\bord0\4a&HFF&\pos(969.66,817.33)\c&H4C4987&\alpha&HB9&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.88,0:05:58.92,Map,Text,0,0,0,,{=26}{\fscx88.63\fscy88.63\blur0.8\bord0\4a&HFF&\pos(969.66,817.39)\c&H4D498A&\alpha&HC1&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.92,0:05:58.96,Map,Text,0,0,0,,{=26}{\fscx88.65\fscy88.65\blur0.8\bord0\4a&HFF&\pos(969.65,817.45)\c&H4E4A8D&\alpha&HC8&}Kingdom\N of Blumund
-Dialogue: 2,0:05:58.96,0:05:59.00,Map,Text,0,0,0,,{=26}{\fscx88.66\fscy88.66\alpha&HD0&\blur0.8\bord0\4a&HFF&\pos(969.66,817.53)\c&H4F4A8F&}Kingdom\N of Blumund
-Dialogue: 0,0:05:57.34,0:06:00.51,Main,Rimuru,0,0,0,,Youm's party has their \Nheadquarters in Nidol's domain.
-Dialogue: 0,0:06:00.51,0:06:03.59,Main,Rimuru,0,0,0,,So if anything happens, \Nthey can come to his aid right away.
+Dialogue: 0,0:05:56.66,0:05:56.71,Map,Text,0,0,0,\N,{=28}{\fscx87.75\fscy87.75\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.41,813.82)\3c&H75858E&\1c&H70808A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:56.71,0:05:56.75,Map,Text,0,0,0,\N,{=28}{\fscx87.77\fscy87.77\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.43,813.91)\3c&H778891&\1c&H6C7C86&}Kingdom\N of Blumund
+Dialogue: 0,0:05:56.75,0:05:56.79,Map,Text,0,0,0,\N,{=28}{\fscx87.79\fscy87.79\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.44,814)\3c&H7A8A94&\1c&H697882&}Kingdom\N of Blumund
+Dialogue: 0,0:05:56.79,0:05:56.83,Map,Text,0,0,0,\N,{=28}{\fscx87.81\fscy87.81\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.45,814.07)\3c&H7D8D96&\1c&H65747E&}Kingdom\N of Blumund
+Dialogue: 0,0:05:56.83,0:05:56.87,Map,Text,0,0,0,\N,{=28}{\fscx87.83\fscy87.83\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.47,814.15)\3c&H809099&\1c&H62707A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:56.87,0:05:56.92,Map,Text,0,0,0,\N,{=28}{\fscx87.85\fscy87.85\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.48,814.22)\3c&H83939C&\1c&H5E6C77&}Kingdom\N of Blumund
+Dialogue: 0,0:05:56.92,0:05:56.96,Map,Text,0,0,0,\N,{=28}{\fscx87.87\fscy87.87\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.51,814.33)\3c&H86969F&\1c&H5B6873&}Kingdom\N of Blumund
+Dialogue: 0,0:05:56.96,0:05:57.00,Map,Text,0,0,0,\N,{=28}{\fscx87.88\fscy87.88\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.51,814.4)\3c&H8999A1&\1c&H57646F&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.00,0:05:57.04,Map,Text,0,0,0,\N,{=28}{\fscx87.9\fscy87.9\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.5,814.45)\3c&H8B9CA4&\1c&H54606B&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.04,0:05:57.08,Map,Text,0,0,0,\N,{=28}{\fscx87.91\fscy87.91\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.5,814.52)\3c&H8E9FA7&\1c&H505C67&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.08,0:05:57.12,Map,Text,0,0,0,\N,{=28}{\fscx87.93\fscy87.93\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.5,814.57)\3c&H91A2A9&\1c&H4C5863&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.12,0:05:57.17,Map,Text,0,0,0,\N,{=28}{\fscx87.94\fscy87.94\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.5,814.64)\3c&H94A5AC&\1c&H495460&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.17,0:05:57.21,Map,Text,0,0,0,\N,{=28}{\fscx87.96\fscy87.96\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.49,814.68)\3c&H97A8AF&\1c&H45505C&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.21,0:05:57.25,Map,Text,0,0,0,\N,{=28}{\fscx87.97\fscy87.97\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.48,814.71)\3c&H9AABB1&\1c&H424C58&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.25,0:05:57.29,Map,Text,0,0,0,\N,{=28}{\fscx87.98\fscy87.98\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.46,814.75)\3c&H9DADB4&\1c&H3E4854&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.29,0:05:57.33,Map,Text,0,0,0,\N,{=28}{\fscx88\fscy88\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.46,814.81)\3c&H9FB0B7&\1c&H3B4450&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.33,0:05:57.37,Map,Text,0,0,0,\N,{=28}{\fscx88.01\fscy88.01\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.46,814.86)\3c&HA2B3B9&\1c&H37414C&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.37,0:05:57.42,Map,Text,0,0,0,\N,{=28}{\fscx88.03\fscy88.03\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.48,814.95)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.42,0:05:57.46,Map,Text,0,0,0,\N,{=28}{\fscx88.05\fscy88.05\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.51,815.04)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.46,0:05:57.50,Map,Text,0,0,0,\N,{=28}{\fscx88.07\fscy88.07\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.52,815.12)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.50,0:05:57.54,Map,Text,0,0,0,\N,{=28}{\fscx88.09\fscy88.09\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.55,815.21)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.54,0:05:57.58,Map,Text,0,0,0,\N,{=28}{\fscx88.11\fscy88.11\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.56,815.28)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.58,0:05:57.62,Map,Text,0,0,0,\N,{=28}{\fscx88.12\fscy88.12\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.55,815.32)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.62,0:05:57.67,Map,Text,0,0,0,\N,{=28}{\fscx88.14\fscy88.14\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.56,815.4)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.67,0:05:57.71,Map,Text,0,0,0,\N,{=28}{\fscx88.15\fscy88.15\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.56,815.46)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.71,0:05:57.75,Map,Text,0,0,0,\N,{=28}{\fscx88.17\fscy88.17\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.57,815.54)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.75,0:05:57.79,Map,Text,0,0,0,\N,{=28}{\fscx88.19\fscy88.19\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.58,815.6)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.79,0:05:57.83,Map,Text,0,0,0,\N,{=28}{\fscx88.2\fscy88.2\alpha&H00&\blur5\bord5\1a&HFF&\pos(969.57,815.65)\3c&HA5B6BC&\1c&H353E4A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.83,0:05:57.87,Map,Text,0,0,0,\N,{=28}{\fscx88.22\fscy88.22\blur5\bord5\1a&HFF&\pos(969.59,815.74)\3c&HA4B5BB&\c&H353E4A&\alpha&H07&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.87,0:05:57.92,Map,Text,0,0,0,\N,{=28}{\fscx88.24\fscy88.24\blur5\bord5\1a&HFF&\pos(969.59,815.8)\3c&HA1B1BA&\c&H363E4C&\alpha&H0E&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.92,0:05:57.96,Map,Text,0,0,0,\N,{=28}{\fscx88.26\fscy88.26\blur5\bord5\1a&HFF&\pos(969.63,815.91)\3c&H9EADB8&\c&H373E4F&\alpha&H16&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.96,0:05:58.00,Map,Text,0,0,0,\N,{=28}{\fscx88.27\fscy88.27\blur5\bord5\1a&HFF&\pos(969.61,815.96)\3c&H9BA9B7&\c&H383F51&\alpha&H1D&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.00,0:05:58.04,Map,Text,0,0,0,\N,{=28}{\fscx88.29\fscy88.29\blur5\bord5\1a&HFF&\pos(969.62,816.03)\3c&H98A6B5&\c&H393F54&\alpha&H25&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.04,0:05:58.08,Map,Text,0,0,0,\N,{=28}{\fscx88.3\fscy88.3\blur5\bord5\1a&HFF&\pos(969.6,816.08)\3c&H95A2B4&\c&H394057&\alpha&H2C&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.08,0:05:58.12,Map,Text,0,0,0,\N,{=28}{\fscx88.32\fscy88.32\blur5\bord5\1a&HFF&\pos(969.61,816.15)\3c&H929EB2&\c&H3A4059&\alpha&H34&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.12,0:05:58.17,Map,Text,0,0,0,\N,{=28}{\fscx88.34\fscy88.34\blur5\bord5\1a&HFF&\pos(969.61,816.2)\3c&H8F9AB0&\c&H3B415C&\alpha&H3B&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.17,0:05:58.21,Map,Text,0,0,0,\N,{=28}{\fscx88.35\fscy88.35\blur5\bord5\1a&HFF&\pos(969.61,816.26)\3c&H8B96AF&\c&H3C415E&\alpha&H42&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.21,0:05:58.25,Map,Text,0,0,0,\N,{=28}{\fscx88.37\fscy88.37\blur5\bord5\1a&HFF&\pos(969.62,816.34)\3c&H8892AD&\c&H3D4261&\alpha&H4A&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.25,0:05:58.29,Map,Text,0,0,0,\N,{=28}{\fscx88.39\fscy88.39\blur5\bord5\1a&HFF&\pos(969.63,816.43)\3c&H858EAC&\c&H3E4264&\alpha&H51&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.29,0:05:58.33,Map,Text,0,0,0,\N,{=28}{\fscx88.41\fscy88.41\blur5\bord5\1a&HFF&\pos(969.65,816.52)\3c&H828AAA&\c&H3F4366&\alpha&H59&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.33,0:05:58.37,Map,Text,0,0,0,\N,{=28}{\fscx88.43\fscy88.43\blur5\bord5\1a&HFF&\pos(969.67,816.61)\3c&H7F86A9&\c&H404369&\alpha&H60&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.37,0:05:58.42,Map,Text,0,0,0,\N,{=28}{\fscx88.44\fscy88.44\blur5\bord5\1a&HFF&\pos(969.67,816.68)\3c&H7C83A7&\c&H41446B&\alpha&H68&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.42,0:05:58.46,Map,Text,0,0,0,\N,{=28}{\fscx88.46\fscy88.46\blur5\bord5\1a&HFF&\pos(969.65,816.71)\3c&H797FA5&\c&H42446E&\alpha&H6F&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.46,0:05:58.50,Map,Text,0,0,0,\N,{=28}{\fscx88.47\fscy88.47\blur5\bord5\1a&HFF&\pos(969.66,816.77)\3c&H767BA4&\c&H434570&\alpha&H76&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.50,0:05:58.54,Map,Text,0,0,0,\N,{=28}{\fscx88.48\fscy88.48\blur5\bord5\1a&HFF&\pos(969.64,816.81)\3c&H7377A2&\c&H444573&\alpha&H7E&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.54,0:05:58.58,Map,Text,0,0,0,\N,{=28}{\fscx88.5\fscy88.5\blur5\bord5\1a&HFF&\pos(969.65,816.89)\3c&H7073A1&\c&H454676&\alpha&H85&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.58,0:05:58.63,Map,Text,0,0,0,\N,{=28}{\fscx88.52\fscy88.52\blur5\bord5\1a&HFF&\pos(969.65,816.94)\3c&H6D6F9F&\c&H464678&\alpha&H8D&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.63,0:05:58.67,Map,Text,0,0,0,\N,{=28}{\fscx88.53\fscy88.53\blur5\bord5\1a&HFF&\pos(969.64,817)\3c&H696B9E&\c&H47477B&\alpha&H94&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.67,0:05:58.71,Map,Text,0,0,0,\N,{=28}{\fscx88.55\fscy88.55\blur5\bord5\1a&HFF&\pos(969.65,817.08)\3c&H66679C&\c&H48477D&\alpha&H9C&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.71,0:05:58.75,Map,Text,0,0,0,\N,{=28}{\fscx88.57\fscy88.57\blur5\bord5\1a&HFF&\pos(969.66,817.15)\3c&H63639A&\c&H494780&\alpha&HA3&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.75,0:05:58.79,Map,Text,0,0,0,\N,{=28}{\fscx88.58\fscy88.58\blur5\bord5\1a&HFF&\pos(969.65,817.19)\3c&H606099&\c&H4A4883&\alpha&HAA&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.79,0:05:58.83,Map,Text,0,0,0,\N,{=28}{\fscx88.6\fscy88.6\blur5\bord5\1a&HFF&\pos(969.66,817.26)\3c&H5D5C97&\c&H4B4885&\alpha&HB2&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.83,0:05:58.88,Map,Text,0,0,0,\N,{=28}{\fscx88.61\fscy88.61\blur5\bord5\1a&HFF&\pos(969.66,817.33)\3c&H5A5896&\c&H4C4988&\alpha&HB9&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.88,0:05:58.92,Map,Text,0,0,0,\N,{=28}{\fscx88.63\fscy88.63\blur5\bord5\1a&HFF&\pos(969.66,817.39)\3c&H575494&\c&H4D498A&\alpha&HC1&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.92,0:05:58.96,Map,Text,0,0,0,\N,{=28}{\fscx88.65\fscy88.65\blur5\bord5\1a&HFF&\pos(969.65,817.45)\3c&H545093&\c&H4E4A8D&\alpha&HC8&}Kingdom\N of Blumund
+Dialogue: 0,0:05:58.96,0:05:59.00,Map,Text,0,0,0,\N,{=28}{\fscx88.66\fscy88.66\alpha&HD0&\blur5\bord5\1a&HFF&\pos(969.66,817.53)\3c&H514C91&\c&H4F4A90&}Kingdom\N of Blumund
+Dialogue: 1,0:05:56.66,0:05:56.71,Map,Text,0,0,0,\N,{=27}{\fscx87.75\fscy87.75\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.41,813.82)\3c&H76868F&\1c&H75858E&}Kingdom\N of Blumund
+Dialogue: 1,0:05:56.71,0:05:56.75,Map,Text,0,0,0,\N,{=27}{\fscx87.77\fscy87.77\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.43,813.91)\3c&H7B8A94&\1c&H798891&}Kingdom\N of Blumund
+Dialogue: 1,0:05:56.75,0:05:56.79,Map,Text,0,0,0,\N,{=27}{\fscx87.79\fscy87.79\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.44,814)\3c&H808E98&\1c&H7D8B93&}Kingdom\N of Blumund
+Dialogue: 1,0:05:56.79,0:05:56.83,Map,Text,0,0,0,\N,{=27}{\fscx87.81\fscy87.81\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.45,814.07)\3c&H85939C&\1c&H818E95&}Kingdom\N of Blumund
+Dialogue: 1,0:05:56.83,0:05:56.87,Map,Text,0,0,0,\N,{=27}{\fscx87.83\fscy87.83\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.47,814.15)\3c&H8A97A0&\1c&H859198&}Kingdom\N of Blumund
+Dialogue: 1,0:05:56.87,0:05:56.92,Map,Text,0,0,0,\N,{=27}{\fscx87.85\fscy87.85\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.48,814.22)\3c&H8F9BA4&\1c&H89949A&}Kingdom\N of Blumund
+Dialogue: 1,0:05:56.92,0:05:56.96,Map,Text,0,0,0,\N,{=27}{\fscx87.87\fscy87.87\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.51,814.33)\3c&H94A0A8&\1c&H8D969D&}Kingdom\N of Blumund
+Dialogue: 1,0:05:56.96,0:05:57.00,Map,Text,0,0,0,\N,{=27}{\fscx87.88\fscy87.88\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.51,814.4)\3c&H99A4AC&\1c&H91999F&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.00,0:05:57.04,Map,Text,0,0,0,\N,{=27}{\fscx87.9\fscy87.9\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.5,814.45)\3c&H9EA8B0&\1c&H949CA1&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.04,0:05:57.08,Map,Text,0,0,0,\N,{=27}{\fscx87.91\fscy87.91\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.5,814.52)\3c&HA3ADB5&\1c&H989FA4&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.08,0:05:57.12,Map,Text,0,0,0,\N,{=27}{\fscx87.93\fscy87.93\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.5,814.57)\3c&HA8B1B9&\1c&H9CA2A6&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.12,0:05:57.17,Map,Text,0,0,0,\N,{=27}{\fscx87.94\fscy87.94\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.5,814.64)\3c&HAEB5BD&\1c&HA0A5A9&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.17,0:05:57.21,Map,Text,0,0,0,\N,{=27}{\fscx87.96\fscy87.96\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.49,814.68)\3c&HB3BAC1&\1c&HA4A8AB&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.21,0:05:57.25,Map,Text,0,0,0,\N,{=27}{\fscx87.97\fscy87.97\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.48,814.71)\3c&HB8BEC5&\1c&HA8ABAD&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.25,0:05:57.29,Map,Text,0,0,0,\N,{=27}{\fscx87.98\fscy87.98\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.46,814.75)\3c&HBDC3C9&\1c&HACAEB0&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.29,0:05:57.33,Map,Text,0,0,0,\N,{=27}{\fscx88\fscy88\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.46,814.81)\3c&HC2C7CD&\1c&HB0B1B2&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.33,0:05:57.37,Map,Text,0,0,0,\N,{=27}{\fscx88.01\fscy88.01\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.46,814.86)\3c&HC7CBD1&\1c&HB4B4B5&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.37,0:05:57.42,Map,Text,0,0,0,\N,{=27}{\fscx88.03\fscy88.03\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.48,814.95)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.42,0:05:57.46,Map,Text,0,0,0,\N,{=27}{\fscx88.05\fscy88.05\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.51,815.04)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.46,0:05:57.50,Map,Text,0,0,0,\N,{=27}{\fscx88.07\fscy88.07\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.52,815.12)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.50,0:05:57.54,Map,Text,0,0,0,\N,{=27}{\fscx88.09\fscy88.09\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.55,815.21)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.54,0:05:57.58,Map,Text,0,0,0,\N,{=27}{\fscx88.11\fscy88.11\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.56,815.28)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.58,0:05:57.62,Map,Text,0,0,0,\N,{=27}{\fscx88.12\fscy88.12\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.55,815.32)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.62,0:05:57.67,Map,Text,0,0,0,\N,{=27}{\fscx88.14\fscy88.14\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.56,815.4)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.67,0:05:57.71,Map,Text,0,0,0,\N,{=27}{\fscx88.15\fscy88.15\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.56,815.46)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.71,0:05:57.75,Map,Text,0,0,0,\N,{=27}{\fscx88.17\fscy88.17\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.57,815.54)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.75,0:05:57.79,Map,Text,0,0,0,\N,{=27}{\fscx88.19\fscy88.19\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.58,815.6)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.79,0:05:57.83,Map,Text,0,0,0,\N,{=27}{\fscx88.2\fscy88.2\alpha&H00&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.57,815.65)\3c&HCBCFD5&\1c&HB7B7B7&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.83,0:05:57.87,Map,Text,0,0,0,\N,{=27}{\fscx88.22\fscy88.22\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.59,815.74)\3c&HCACED4&\c&HB6B6B6&\alpha&H07&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.87,0:05:57.92,Map,Text,0,0,0,\N,{=27}{\fscx88.24\fscy88.24\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.59,815.8)\3c&HC6C9D2&\c&HB2B2B5&\alpha&H0E&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.92,0:05:57.96,Map,Text,0,0,0,\N,{=27}{\fscx88.26\fscy88.26\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.63,815.91)\3c&HC1C4CF&\c&HAFAEB4&\alpha&H16&}Kingdom\N of Blumund
+Dialogue: 1,0:05:57.96,0:05:58.00,Map,Text,0,0,0,\N,{=27}{\fscx88.27\fscy88.27\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.61,815.96)\3c&HBDC0CD&\c&HABAAB2&\alpha&H1D&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.00,0:05:58.04,Map,Text,0,0,0,\N,{=27}{\fscx88.29\fscy88.29\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.62,816.03)\3c&HB8BBCA&\c&HA7A6B1&\alpha&H25&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.04,0:05:58.08,Map,Text,0,0,0,\N,{=27}{\fscx88.3\fscy88.3\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.6,816.08)\3c&HB4B6C8&\c&HA3A3AF&\alpha&H2C&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.08,0:05:58.12,Map,Text,0,0,0,\N,{=27}{\fscx88.32\fscy88.32\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.61,816.15)\3c&HAFB1C5&\c&HA09FAE&\alpha&H34&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.12,0:05:58.17,Map,Text,0,0,0,\N,{=27}{\fscx88.34\fscy88.34\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.61,816.2)\3c&HABACC3&\c&H9C9BAD&\alpha&H3B&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.17,0:05:58.21,Map,Text,0,0,0,\N,{=27}{\fscx88.35\fscy88.35\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.61,816.26)\3c&HA6A8C0&\c&H9897AB&\alpha&H42&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.21,0:05:58.25,Map,Text,0,0,0,\N,{=27}{\fscx88.37\fscy88.37\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.62,816.34)\3c&HA2A3BE&\c&H9493AA&\alpha&H4A&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.25,0:05:58.29,Map,Text,0,0,0,\N,{=27}{\fscx88.39\fscy88.39\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.63,816.43)\3c&H9D9EBC&\c&H918FA9&\alpha&H51&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.29,0:05:58.33,Map,Text,0,0,0,\N,{=27}{\fscx88.41\fscy88.41\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,816.52)\3c&H9999B9&\c&H8D8BA7&\alpha&H59&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.33,0:05:58.37,Map,Text,0,0,0,\N,{=27}{\fscx88.43\fscy88.43\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.67,816.61)\3c&H9494B7&\c&H8987A6&\alpha&H60&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.37,0:05:58.42,Map,Text,0,0,0,\N,{=27}{\fscx88.44\fscy88.44\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.67,816.68)\3c&H9090B4&\c&H8583A4&\alpha&H68&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.42,0:05:58.46,Map,Text,0,0,0,\N,{=27}{\fscx88.46\fscy88.46\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,816.71)\3c&H8B8BB2&\c&H827FA3&\alpha&H6F&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.46,0:05:58.50,Map,Text,0,0,0,\N,{=27}{\fscx88.47\fscy88.47\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.66,816.77)\3c&H8786AF&\c&H7E7BA2&\alpha&H76&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.50,0:05:58.54,Map,Text,0,0,0,\N,{=27}{\fscx88.48\fscy88.48\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.64,816.81)\3c&H8281AD&\c&H7A77A0&\alpha&H7E&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.54,0:05:58.58,Map,Text,0,0,0,\N,{=27}{\fscx88.5\fscy88.5\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,816.89)\3c&H7E7CAA&\c&H76739F&\alpha&H85&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.58,0:05:58.63,Map,Text,0,0,0,\N,{=27}{\fscx88.52\fscy88.52\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,816.94)\3c&H7978A8&\c&H736F9D&\alpha&H8D&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.63,0:05:58.67,Map,Text,0,0,0,\N,{=27}{\fscx88.53\fscy88.53\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.64,817)\3c&H7573A5&\c&H6F6B9C&\alpha&H94&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.67,0:05:58.71,Map,Text,0,0,0,\N,{=27}{\fscx88.55\fscy88.55\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,817.08)\3c&H716EA3&\c&H6B689B&\alpha&H9C&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.71,0:05:58.75,Map,Text,0,0,0,\N,{=27}{\fscx88.57\fscy88.57\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.66,817.15)\3c&H6C69A0&\c&H676499&\alpha&HA3&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.75,0:05:58.79,Map,Text,0,0,0,\N,{=27}{\fscx88.58\fscy88.58\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,817.19)\3c&H68649E&\c&H646098&\alpha&HAA&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.79,0:05:58.83,Map,Text,0,0,0,\N,{=27}{\fscx88.6\fscy88.6\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.66,817.26)\3c&H63609B&\c&H605C97&\alpha&HB2&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.83,0:05:58.88,Map,Text,0,0,0,\N,{=27}{\fscx88.61\fscy88.61\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.66,817.33)\3c&H5F5B99&\c&H5C5895&\alpha&HB9&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.88,0:05:58.92,Map,Text,0,0,0,\N,{=27}{\fscx88.63\fscy88.63\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.66,817.39)\3c&H5A5696&\c&H585494&\alpha&HC1&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.92,0:05:58.96,Map,Text,0,0,0,\N,{=27}{\fscx88.65\fscy88.65\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.65,817.45)\3c&H565194&\c&H555092&\alpha&HC8&}Kingdom\N of Blumund
+Dialogue: 1,0:05:58.96,0:05:59.00,Map,Text,0,0,0,\N,{=27}{\fscx88.66\fscy88.66\alpha&HD0&\blur0.6\bord2\4a&HFF&\1a&HFF&\pos(969.66,817.53)\3c&H514C91&\c&H514C91&}Kingdom\N of Blumund
+Dialogue: 2,0:05:56.66,0:05:56.71,Map,Text,0,0,0,\N,{=26}{\fscx87.75\fscy87.75\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.41,813.82)\1c&H70808A&}Kingdom\N of Blumund
+Dialogue: 2,0:05:56.71,0:05:56.75,Map,Text,0,0,0,\N,{=26}{\fscx87.77\fscy87.77\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.43,813.91)\1c&H6C7C85&}Kingdom\N of Blumund
+Dialogue: 2,0:05:56.75,0:05:56.79,Map,Text,0,0,0,\N,{=26}{\fscx87.79\fscy87.79\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.44,814)\1c&H687881&}Kingdom\N of Blumund
+Dialogue: 2,0:05:56.79,0:05:56.83,Map,Text,0,0,0,\N,{=26}{\fscx87.81\fscy87.81\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.45,814.07)\1c&H64747D&}Kingdom\N of Blumund
+Dialogue: 2,0:05:56.83,0:05:56.87,Map,Text,0,0,0,\N,{=26}{\fscx87.83\fscy87.83\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.47,814.15)\1c&H617079&}Kingdom\N of Blumund
+Dialogue: 2,0:05:56.87,0:05:56.92,Map,Text,0,0,0,\N,{=26}{\fscx87.85\fscy87.85\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.48,814.22)\1c&H5D6C75&}Kingdom\N of Blumund
+Dialogue: 2,0:05:56.92,0:05:56.96,Map,Text,0,0,0,\N,{=26}{\fscx87.87\fscy87.87\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.51,814.33)\1c&H596871&}Kingdom\N of Blumund
+Dialogue: 2,0:05:56.96,0:05:57.00,Map,Text,0,0,0,\N,{=26}{\fscx87.88\fscy87.88\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.51,814.4)\1c&H55646D&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.00,0:05:57.04,Map,Text,0,0,0,\N,{=26}{\fscx87.9\fscy87.9\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.5,814.45)\1c&H526069&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.04,0:05:57.08,Map,Text,0,0,0,\N,{=26}{\fscx87.91\fscy87.91\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.5,814.52)\1c&H4E5C65&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.08,0:05:57.12,Map,Text,0,0,0,\N,{=26}{\fscx87.93\fscy87.93\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.5,814.57)\1c&H4A5860&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.12,0:05:57.17,Map,Text,0,0,0,\N,{=26}{\fscx87.94\fscy87.94\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.5,814.64)\1c&H46545C&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.17,0:05:57.21,Map,Text,0,0,0,\N,{=26}{\fscx87.96\fscy87.96\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.49,814.68)\1c&H425058&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.21,0:05:57.25,Map,Text,0,0,0,\N,{=26}{\fscx87.97\fscy87.97\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.48,814.71)\1c&H3F4C54&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.25,0:05:57.29,Map,Text,0,0,0,\N,{=26}{\fscx87.98\fscy87.98\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.46,814.75)\1c&H3B4850&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.29,0:05:57.33,Map,Text,0,0,0,\N,{=26}{\fscx88\fscy88\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.46,814.81)\1c&H37444C&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.33,0:05:57.37,Map,Text,0,0,0,\N,{=26}{\fscx88.01\fscy88.01\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.46,814.86)\1c&H334048&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.37,0:05:57.42,Map,Text,0,0,0,\N,{=26}{\fscx88.03\fscy88.03\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.48,814.95)\1c&H313D45&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.42,0:05:57.46,Map,Text,0,0,0,\N,{=26}{\fscx88.05\fscy88.05\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.51,815.04)\1c&H313D45&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.46,0:05:57.50,Map,Text,0,0,0,\N,{=26}{\fscx88.07\fscy88.07\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.52,815.12)\1c&H313D45&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.50,0:05:57.54,Map,Text,0,0,0,\N,{=26}{\fscx88.09\fscy88.09\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.55,815.21)\1c&H313D45&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.54,0:05:57.58,Map,Text,0,0,0,\N,{=26}{\fscx88.11\fscy88.11\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.56,815.28)\1c&H313D45&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.58,0:05:57.62,Map,Text,0,0,0,\N,{=26}{\fscx88.12\fscy88.12\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.55,815.32)\1c&H313D45&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.62,0:05:57.67,Map,Text,0,0,0,\N,{=26}{\fscx88.14\fscy88.14\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.56,815.4)\1c&H313D45&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.67,0:05:57.71,Map,Text,0,0,0,\N,{=26}{\fscx88.15\fscy88.15\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.56,815.46)\1c&H313D45&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.71,0:05:57.75,Map,Text,0,0,0,\N,{=26}{\fscx88.17\fscy88.17\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.57,815.54)\1c&H313D45&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.75,0:05:57.79,Map,Text,0,0,0,\N,{=26}{\fscx88.19\fscy88.19\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.58,815.6)\1c&H313D45&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.79,0:05:57.83,Map,Text,0,0,0,\N,{=26}{\fscx88.2\fscy88.2\alpha&H00&\blur0.8\bord0\4a&HFF&\pos(969.57,815.65)\1c&H313D45&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.83,0:05:57.87,Map,Text,0,0,0,\N,{=26}{\fscx88.22\fscy88.22\blur0.8\bord0\4a&HFF&\pos(969.59,815.74)\c&H313D45&\alpha&H07&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.87,0:05:57.92,Map,Text,0,0,0,\N,{=26}{\fscx88.24\fscy88.24\blur0.8\bord0\4a&HFF&\pos(969.59,815.8)\c&H323D48&\alpha&H0E&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.92,0:05:57.96,Map,Text,0,0,0,\N,{=26}{\fscx88.26\fscy88.26\blur0.8\bord0\4a&HFF&\pos(969.63,815.91)\c&H333E4A&\alpha&H16&}Kingdom\N of Blumund
+Dialogue: 2,0:05:57.96,0:05:58.00,Map,Text,0,0,0,\N,{=26}{\fscx88.27\fscy88.27\blur0.8\bord0\4a&HFF&\pos(969.61,815.96)\c&H343E4D&\alpha&H1D&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.00,0:05:58.04,Map,Text,0,0,0,\N,{=26}{\fscx88.29\fscy88.29\blur0.8\bord0\4a&HFF&\pos(969.62,816.03)\c&H353F50&\alpha&H25&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.04,0:05:58.08,Map,Text,0,0,0,\N,{=26}{\fscx88.3\fscy88.3\blur0.8\bord0\4a&HFF&\pos(969.6,816.08)\c&H363F53&\alpha&H2C&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.08,0:05:58.12,Map,Text,0,0,0,\N,{=26}{\fscx88.32\fscy88.32\blur0.8\bord0\4a&HFF&\pos(969.61,816.15)\c&H374055&\alpha&H34&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.12,0:05:58.17,Map,Text,0,0,0,\N,{=26}{\fscx88.34\fscy88.34\blur0.8\bord0\4a&HFF&\pos(969.61,816.2)\c&H394058&\alpha&H3B&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.17,0:05:58.21,Map,Text,0,0,0,\N,{=26}{\fscx88.35\fscy88.35\blur0.8\bord0\4a&HFF&\pos(969.61,816.26)\c&H3A415B&\alpha&H42&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.21,0:05:58.25,Map,Text,0,0,0,\N,{=26}{\fscx88.37\fscy88.37\blur0.8\bord0\4a&HFF&\pos(969.62,816.34)\c&H3B415E&\alpha&H4A&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.25,0:05:58.29,Map,Text,0,0,0,\N,{=26}{\fscx88.39\fscy88.39\blur0.8\bord0\4a&HFF&\pos(969.63,816.43)\c&H3C4260&\alpha&H51&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.29,0:05:58.33,Map,Text,0,0,0,\N,{=26}{\fscx88.41\fscy88.41\blur0.8\bord0\4a&HFF&\pos(969.65,816.52)\c&H3D4263&\alpha&H59&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.33,0:05:58.37,Map,Text,0,0,0,\N,{=26}{\fscx88.43\fscy88.43\blur0.8\bord0\4a&HFF&\pos(969.67,816.61)\c&H3E4366&\alpha&H60&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.37,0:05:58.42,Map,Text,0,0,0,\N,{=26}{\fscx88.44\fscy88.44\blur0.8\bord0\4a&HFF&\pos(969.67,816.68)\c&H3F4369&\alpha&H68&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.42,0:05:58.46,Map,Text,0,0,0,\N,{=26}{\fscx88.46\fscy88.46\blur0.8\bord0\4a&HFF&\pos(969.65,816.71)\c&H40446B&\alpha&H6F&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.46,0:05:58.50,Map,Text,0,0,0,\N,{=26}{\fscx88.47\fscy88.47\blur0.8\bord0\4a&HFF&\pos(969.66,816.77)\c&H42446E&\alpha&H76&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.50,0:05:58.54,Map,Text,0,0,0,\N,{=26}{\fscx88.48\fscy88.48\blur0.8\bord0\4a&HFF&\pos(969.64,816.81)\c&H434571&\alpha&H7E&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.54,0:05:58.58,Map,Text,0,0,0,\N,{=26}{\fscx88.5\fscy88.5\blur0.8\bord0\4a&HFF&\pos(969.65,816.89)\c&H444574&\alpha&H85&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.58,0:05:58.63,Map,Text,0,0,0,\N,{=26}{\fscx88.52\fscy88.52\blur0.8\bord0\4a&HFF&\pos(969.65,816.94)\c&H454677&\alpha&H8D&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.63,0:05:58.67,Map,Text,0,0,0,\N,{=26}{\fscx88.53\fscy88.53\blur0.8\bord0\4a&HFF&\pos(969.64,817)\c&H464679&\alpha&H94&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.67,0:05:58.71,Map,Text,0,0,0,\N,{=26}{\fscx88.55\fscy88.55\blur0.8\bord0\4a&HFF&\pos(969.65,817.08)\c&H47477C&\alpha&H9C&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.71,0:05:58.75,Map,Text,0,0,0,\N,{=26}{\fscx88.57\fscy88.57\blur0.8\bord0\4a&HFF&\pos(969.66,817.15)\c&H48477F&\alpha&HA3&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.75,0:05:58.79,Map,Text,0,0,0,\N,{=26}{\fscx88.58\fscy88.58\blur0.8\bord0\4a&HFF&\pos(969.65,817.19)\c&H494882&\alpha&HAA&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.79,0:05:58.83,Map,Text,0,0,0,\N,{=26}{\fscx88.6\fscy88.6\blur0.8\bord0\4a&HFF&\pos(969.66,817.26)\c&H4B4884&\alpha&HB2&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.83,0:05:58.88,Map,Text,0,0,0,\N,{=26}{\fscx88.61\fscy88.61\blur0.8\bord0\4a&HFF&\pos(969.66,817.33)\c&H4C4987&\alpha&HB9&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.88,0:05:58.92,Map,Text,0,0,0,\N,{=26}{\fscx88.63\fscy88.63\blur0.8\bord0\4a&HFF&\pos(969.66,817.39)\c&H4D498A&\alpha&HC1&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.92,0:05:58.96,Map,Text,0,0,0,\N,{=26}{\fscx88.65\fscy88.65\blur0.8\bord0\4a&HFF&\pos(969.65,817.45)\c&H4E4A8D&\alpha&HC8&}Kingdom\N of Blumund
+Dialogue: 2,0:05:58.96,0:05:59.00,Map,Text,0,0,0,\N,{=26}{\fscx88.66\fscy88.66\alpha&HD0&\blur0.8\bord0\4a&HFF&\pos(969.66,817.53)\c&H4F4A8F&}Kingdom\N of Blumund
+Dialogue: 0,0:05:57.34,0:06:00.51,Main,Rimuru,0,0,0,\N,Youm's party has their \Nheadquarters in Nidol's domain.
+Dialogue: 0,0:06:00.51,0:06:03.59,Main,Rimuru,0,0,0,\N,So if anything happens, \Nthey can come to his aid right away.
 Dialogue: 0,0:06:03.59,0:06:05.55,Main,Diablo,0,0,0,,Yes, precisely.
-Dialogue: 0,0:06:05.93,0:06:10.98,Main,Rimuru,0,0,0,,Even if the new king tries to \Nabandon Edmaris, Youm won't let him.
-Dialogue: 0,0:06:10.98,0:06:15.15,Main,Diablo,0,0,0,,Not only that, but if he were to call \Nout the new king on his dishonesty,
+Dialogue: 0,0:06:05.93,0:06:10.98,Main,Rimuru,0,0,0,\N,Even if the new king tries to \Nabandon Edmaris, Youm won't let him.
+Dialogue: 0,0:06:10.98,0:06:15.15,Main,Diablo,0,0,0,\N,Not only that, but if he were to call \Nout the new king on his dishonesty,
 Dialogue: 0,0:06:15.15,0:06:16.69,Main,Diablo,0,0,0,,it would lead to a revolt.
 Dialogue: 0,0:06:17.36,0:06:20.15,Italics,Rimuru,0,0,0,,So he's guiding them toward natural conflict
 Dialogue: 0,0:06:20.15,0:06:23.40,Italics,Rimuru,0,0,0,,by having Youm look out for Edmaris.
 Dialogue: 0,0:06:23.40,0:06:24.78,Italics,Rimuru,0,0,0,,Perfect plan.
 Dialogue: 0,0:06:25.45,0:06:27.33,Main,Rimuru,0,0,0,,Don't lower your guard.
-Dialogue: 0,0:06:27.33,0:06:29.95,Main,Rimuru,0,0,0,,And make sure ordinary citizens \Nsuffer as little as possible.
+Dialogue: 0,0:06:27.33,0:06:29.95,Main,Rimuru,0,0,0,\N,And make sure ordinary citizens \Nsuffer as little as possible.
 Dialogue: 0,0:06:30.58,0:06:32.21,Main,Diablo,0,0,0,,You can count on me.
 Dialogue: 0,0:06:32.21,0:06:33.25,Main,Rimuru,0,0,0,,Thanks.
-Dialogue: 0,0:06:33.25,0:06:37.21,Main,Rimuru,0,0,0,,If you run low on funds, \Nyou can use these stellar gold coins.
+Dialogue: 0,0:06:33.25,0:06:37.21,Main,Rimuru,0,0,0,\N,If you run low on funds, \Nyou can use these stellar gold coins.
 Dialogue: 0,0:06:37.21,0:06:40.46,Main,Diablo,0,0,0,,I am most grateful for your consideration,
 Dialogue: 0,0:06:40.46,0:06:42.34,Main,Diablo,0,0,0,,but that will not be necessary.
-Dialogue: 0,0:06:42.34,0:06:44.51,Main,Diablo,0,0,0,,I {\i1}would{\i0} like your permission \Nto fight, if possible...
+Dialogue: 0,0:06:42.34,0:06:44.51,Main,Diablo,0,0,0,\N,I {\i1}would{\i0} like your permission to fight, if possible...
 Dialogue: 0,0:06:44.51,0:06:46.68,Main,Rimuru,0,0,0,,Nope, I can't let you do that.
 Dialogue: 0,0:06:46.68,0:06:48.47,Main,Rimuru,0,0,0,,I'll arrange a combat force for you.
 Dialogue: 0,0:06:48.47,0:06:50.72,Main,Rimuru,0,0,0,,Try to avoid drawing attention to yourself.
 Dialogue: 0,0:06:51.14,0:06:52.60,Main,Diablo,0,0,0,,Understood.
-Dialogue: 0,0:06:52.94,0:06:55.69,Main,Diablo,0,0,0,,I shall remain behind the scenes \Nto avoid standing out.
+Dialogue: 0,0:06:52.94,0:06:55.69,Main,Diablo,0,0,0,\N,I shall remain behind the scenes \Nto avoid standing out.
 Dialogue: 0,0:06:55.69,0:06:56.48,Main,Rimuru,0,0,0,,Good.
-Dialogue: 0,0:06:56.48,0:06:58.76,Main,Rimuru,0,0,0,,Shion, you could learn a thing \Nor two from Diablo.
+Dialogue: 0,0:06:56.48,0:06:58.76,Main,Rimuru,0,0,0,\N,Shion, you could learn a thing \Nor two from Diablo.
 Dialogue: 0,0:06:58.76,0:07:00.19,Main,Shion,0,0,0,,Please!
-Dialogue: 0,0:07:00.19,0:07:03.65,Main,Shion,0,0,0,,I have done nothing but carry \Nout your orders, Great Rimuru!
+Dialogue: 0,0:07:00.19,0:07:03.65,Main,Shion,0,0,0,\N,I have done nothing but carry \Nout your orders, Great Rimuru!
 Dialogue: 0,0:07:04.68,0:07:05.82,Main,Diablo,0,0,0,,Incidentally,
-Dialogue: 0,0:07:05.82,0:07:09.66,Main,Diablo,0,0,0,,it seems the Western Holy Church devised \Na plan to make contact with Reyhiem.
+Dialogue: 0,0:07:05.82,0:07:09.66,Main,Diablo,0,0,0,\N,it seems the Western Holy Church devised \Na plan to make contact with Reyhiem.
 Dialogue: 0,0:07:09.66,0:07:11.16,Main,Rimuru,0,0,0,,Reyhiem?
 Dialogue: 0,0:07:11.45,0:07:14.54,Main,Rimuru,0,0,0,,Oh, that old archbishop guy?
-Dialogue: 0,0:07:15.16,0:07:19.34,Main,Diablo,0,0,0,,They want to know more about the \Nbattle against the Kingdom of Falmuth,
+Dialogue: 0,0:07:15.16,0:07:19.34,Main,Diablo,0,0,0,\N,They want to know more about the \Nbattle against the Kingdom of Falmuth,
 Dialogue: 0,0:07:19.34,0:07:22.17,Main,Diablo,0,0,0,,so they sent him a summons.
 Dialogue: 0,0:07:22.56,0:07:24.09,Main,Diablo,0,0,0,,What shall we do?
 Dialogue: 0,0:07:24.09,0:07:25.55,Main,Rimuru,0,0,0,,Hmm...
-Dialogue: 0,0:07:25.93,0:07:28.97,Main,Rimuru,0,0,0,,It'll probably turn into \Na big mess if we do nothing.
+Dialogue: 0,0:07:25.93,0:07:28.97,Main,Rimuru,0,0,0,\N,It'll probably turn into \Na big mess if we do nothing.
 Dialogue: 0,0:07:28.97,0:07:29.93,Main,Diablo,0,0,0,,Indeed.
-Dialogue: 0,0:07:29.93,0:07:32.22,Main,Diablo,0,0,0,,Considering the approach \Nthat the Church has made,
-Dialogue: 0,0:07:32.22,0:07:34.85,Main,Diablo,0,0,0,,it may be best to send him \Nout to explain things.
+Dialogue: 0,0:07:29.93,0:07:32.22,Main,Diablo,0,0,0,\N,Considering the approach \Nthat the Church has made,
+Dialogue: 0,0:07:32.22,0:07:34.85,Main,Diablo,0,0,0,\N,it may be best to send him \Nout to explain things.
 Dialogue: 0,0:07:35.64,0:07:36.98,Main,Rimuru,0,0,0,,Maybe...
 Dialogue: 0,0:07:37.65,0:07:40.36,Main,Rimuru,0,0,0,,The three of them were the only survivors.
-Dialogue: 0,0:07:40.36,0:07:42.90,Main,Rimuru,0,0,0,,It's only natural they'd \Nwant more information.
-Dialogue: 0,0:07:43.85,0:07:47.36,Main,Rimuru,0,0,0,,And it seems like the Western \NHoly Church was monitoring Veldora,
+Dialogue: 0,0:07:40.36,0:07:42.90,Main,Rimuru,0,0,0,\N,It's only natural they'd want more information.
+Dialogue: 0,0:07:43.85,0:07:47.36,Main,Rimuru,0,0,0,\N,And it seems like the Western \NHoly Church was monitoring Veldora,
 Dialogue: 0,0:07:47.36,0:07:49.70,Main,Rimuru,0,0,0,,so they'd probably know if we lied to them.
 Dialogue: 0,0:07:49.70,0:07:52.70,Main,Diablo,0,0,0,,Shall we have him tell the truth, then?
 Dialogue: 0,0:07:55.49,0:07:57.53,Main,Rimuru,0,0,0,,Let's put a message in this.
-Dialogue: 0,0:07:57.96,0:08:01.92,Main,Rimuru,0,0,0,,Then we'll have Reyhiem hold it \Nand watch the Church's reaction.
+Dialogue: 0,0:07:57.96,0:08:01.92,Main,Rimuru,0,0,0,\N,Then we'll have Reyhiem hold it \Nand watch the Church's reaction.
 Dialogue: 0,0:08:01.92,0:08:03.38,Main,Diablo,0,0,0,,Understood.
 Dialogue: 0,0:08:04.23,0:08:05.38,Main,Gobta,0,0,0,,Great Rimuru!
 Dialogue: 0,0:08:05.38,0:08:06.42,Main,Rimuru,0,0,0,,What is it?
@@ -2810,16 +2806,16 @@ Dialogue: 0,0:08:06.77,0:08:09.59,Main,Gobta,0,0,0,,The refugees and prisoners h
 Dialogue: 0,0:08:15.93,0:08:18.14,Main,Rimuru,0,0,0,,They got here sooner than I expected.
 Dialogue: 0,0:08:18.14,0:08:19.48,Main,Albis,0,0,0,,Great Rimuru.
 Dialogue: 0,0:08:19.48,0:08:21.44,Main,Rimuru,0,0,0,,Albis, Suphia.
-Dialogue: 0,0:08:21.44,0:08:25.44,Main,Albis,0,0,0,,Thank you for allowing \Nour people to come here.
+Dialogue: 0,0:08:21.44,0:08:25.44,Main,Albis,0,0,0,\N,Thank you for allowing our people to come here.
 Dialogue: 0,0:08:25.44,0:08:26.99,Main,Rimuru,0,0,0,,Oh, it's cool.
 Dialogue: 0,0:08:26.99,0:08:29.57,Main,Rimuru,0,0,0,,Wait, Phobio isn't with you?
-Dialogue: 0,0:08:29.57,0:08:33.03,Main,Suphia,0,0,0,,Phobio's keeping an eye \Non the prisoners who haven't left.
-Dialogue: 0,0:08:33.03,0:08:37.33,Main,Albis,0,0,0,,He's using his authority to prevent \Nthe majin from rebelling.
-Dialogue: 0,0:08:37.71,0:08:40.83,Italics,Rimuru,0,0,0,,In other words, they stuck him \Nwith the scut work.
+Dialogue: 0,0:08:29.57,0:08:33.03,Main,Suphia,0,0,0,\N,Phobio's keeping an eye \Non the prisoners who haven't left.
+Dialogue: 0,0:08:33.03,0:08:37.33,Main,Albis,0,0,0,\N,He's using his authority to prevent \Nthe majin from rebelling.
+Dialogue: 0,0:08:37.71,0:08:40.83,Italics,Rimuru,0,0,0,\N,In other words, they stuck him \Nwith the scut work.
 Dialogue: 0,0:08:40.83,0:08:43.34,Italics,Rimuru,0,0,0,,My condolences, Phobio-kun.
 Dialogue: 0,0:08:43.59,0:08:45.96,Main,Rimuru,0,0,0,,We're all ready here.
-Dialogue: 0,0:08:45.96,0:08:48.97,Main,Rimuru,0,0,0,,Inspections of the temporary \Nhousing are complete,
-Dialogue: 0,0:08:48.97,0:08:52.30,Main,Rimuru,0,0,0,,and we're working out how \Nto distribute jobs among them.
+Dialogue: 0,0:08:45.96,0:08:48.97,Main,Rimuru,0,0,0,\N,Inspections of the temporary \Nhousing are complete,
+Dialogue: 0,0:08:48.97,0:08:52.30,Main,Rimuru,0,0,0,\N,and we're working out how \Nto distribute jobs among them.
 Dialogue: 0,0:08:52.97,0:08:54.97,Main,Rimuru,0,0,0,,I'll give you more details later.
 Dialogue: 0,0:08:54.97,0:08:55.56,Main,Suphia,0,0,0,,Sure.
 Dialogue: 0,0:08:55.56,0:08:57.64,Main,Albis,0,0,0,,If you'll excuse us, then.
@@ -2831,52 +2827,52 @@ Dialogue: 0,0:09:08.82,0:09:11.91,Main,Gabiru,0,0,0,,Oh, no! I did very little, 
 Dialogue: 0,0:09:12.20,0:09:15.33,Main,Gabiru,0,0,0,,Middray beat me to a pulp.
 Dialogue: 0,0:09:15.33,0:09:17.41,Main,Rimuru,0,0,0,,Oh, yeah. Benimaru told me.
 Dialogue: 0,0:09:17.41,0:09:20.83,Main,Rimuru,0,0,0,,He's a crazy strong Dragonewt, after all.
-Dialogue: 0,0:09:21.42,0:09:24.42,Main,Rimuru,0,0,0,,But they're the sort of \Npeople who worship Milim.
+Dialogue: 0,0:09:21.42,0:09:24.42,Main,Rimuru,0,0,0,\N,But they're the sort of people who worship Milim.
 Dialogue: 0,0:09:24.42,0:09:26.67,Main,Rimuru,0,0,0,,I guess they just like to fight.
-Dialogue: 0,0:09:26.67,0:09:29.92,Main,Rimuru,0,0,0,,And it's not like you're weak. \NYou'll get there one day.
+Dialogue: 0,0:09:26.67,0:09:29.92,Main,Rimuru,0,0,0,\N,And it's not like you're weak. \NYou'll get there one day.
 Dialogue: 0,0:09:29.92,0:09:30.63,Main,Gabiru,0,0,0,,Yes!
-Dialogue: 0,0:09:30.63,0:09:35.18,Main,Gabiru,0,0,0,,I, Gabiru, will do my best \Nto live up to your expectations!
+Dialogue: 0,0:09:30.63,0:09:35.18,Main,Gabiru,0,0,0,\N,I, Gabiru, will do my best \Nto live up to your expectations!
 Dialogue: 0,0:09:35.60,0:09:36.76,Main,Gabiru,0,0,0,,By the way...
 Dialogue: 0,0:09:36.76,0:09:37.93,Main,Rimuru,0,0,0,,What's that?
-Dialogue: 0,0:09:37.93,0:09:41.23,Main,Gabiru,0,0,0,,Lady Milim instructed me \Nto deliver this to you.
+Dialogue: 0,0:09:37.93,0:09:41.23,Main,Gabiru,0,0,0,\N,Lady Milim instructed me to deliver this to you.
 Dialogue: 0,0:09:41.23,0:09:42.94,Main,Rimuru,0,0,0,,It's from Milim?
 Dialogue: 0,0:09:44.44,0:09:45.86,Main,Milim,0,0,0,,Milim here!
 Dialogue: 0,0:09:45.86,0:09:47.44,Main,Milim,0,0,0,,Next time I come to visit you,
-Dialogue: 0,0:09:47.44,0:09:50.53,Main,Milim,0,0,0,,I'm bringing some people \Nwho want to look after me!
-Dialogue: 0,0:09:50.53,0:09:54.99,Main,Milim,0,0,0,,I want you to teach them \Nwhat cooking is all about!
+Dialogue: 0,0:09:47.44,0:09:50.53,Main,Milim,0,0,0,\N,I'm bringing some people \Nwho want to look after me!
+Dialogue: 0,0:09:50.53,0:09:54.99,Main,Milim,0,0,0,\N,I want you to teach them \Nwhat cooking is all about!
 Dialogue: 0,0:09:54.99,0:09:56.95,Main,Milim,0,0,0,,I'm making an earnest request here!
 Dialogue: 0,0:09:56.95,0:09:59.54,Main,Milim,0,0,0,,As my bestie, I want you to take care of it!
 Dialogue: 0,0:09:59.54,0:10:02.08,Main,Milim,0,0,0,,Please, please, pretty please!
 Dialogue: 0,0:10:03.25,0:10:06.25,Main,Rimuru,0,0,0,,Did she tell you what this is about?
 Dialogue: 0,0:10:06.25,0:10:09.01,Main,Gabiru,0,0,0,,Yes, just a bit.
-Dialogue: 0,0:10:09.01,0:10:13.05,Main,Gabiru,0,0,0,,I became acquainted with Hermes, \None of the Dragon Faithful.
-Dialogue: 0,0:10:13.05,0:10:17.68,Main,Gabiru,0,0,0,,He is a free spirit who has visited the \NDwarven Kingdom and the Western Nations,
+Dialogue: 0,0:10:09.01,0:10:13.05,Main,Gabiru,0,0,0,\N,I became acquainted with Hermes, \None of the Dragon Faithful.
+Dialogue: 0,0:10:13.05,0:10:17.68,Main,Gabiru,0,0,0,\N,He is a free spirit who has visited the \NDwarven Kingdom and the Western Nations,
 Dialogue: 0,0:10:17.68,0:10:20.02,Main,Gabiru,0,0,0,,and he is very understanding.
 Dialogue: 0,0:10:20.02,0:10:22.10,Main,Gabiru,0,0,0,,And according to Hermes,
 Dialogue: 0,0:10:22.51,0:10:25.65,Main,Gabiru,0,0,0,,the Dragon Faithful live very modest lives.
-Dialogue: 0,0:10:25.65,0:10:29.86,Main,Gabiru,0,0,0,,The food they serve to Lady Milim \Nis not cooked or prepared in any way.
+Dialogue: 0,0:10:25.65,0:10:29.86,Main,Gabiru,0,0,0,\N,The food they serve to Lady Milim \Nis not cooked or prepared in any way.
 Dialogue: 0,0:10:29.86,0:10:31.11,Main,Rimuru,0,0,0,,I see.
-Dialogue: 0,0:10:31.32,0:10:37.12,Main,Gabiru,0,0,0,,Perhaps they see a man like me, \Nwho eats fish raw, as a supreme being!
+Dialogue: 0,0:10:31.32,0:10:37.12,Main,Gabiru,0,0,0,\N,Perhaps they see a man like me, \Nwho eats fish raw, as a supreme being!
 Dialogue: 0,0:10:37.41,0:10:39.87,Main,Rimuru,0,0,0,,I don't think that's quite right...
 Dialogue: 0,0:10:39.87,0:10:40.91,Main,Gabiru,0,0,0,,Huh?
-Dialogue: 0,0:10:40.91,0:10:44.08,Main,Rimuru,0,0,0,,Dragonewts have the same sense \Nof taste as humans, right?
+Dialogue: 0,0:10:40.91,0:10:44.08,Main,Rimuru,0,0,0,\N,Dragonewts have the same sense \Nof taste as humans, right?
 Dialogue: 0,0:10:44.08,0:10:45.17,Main,Gabiru,0,0,0,,Yes!
-Dialogue: 0,0:10:45.17,0:10:48.71,Main,Gabiru,0,0,0,,Evolving gave me access \Nto a rich sense of taste!
-Dialogue: 0,0:10:48.71,0:10:53.63,Main,Gabiru,0,0,0,,The bland food I used to eat \Nis a source of pleasure now!
+Dialogue: 0,0:10:45.17,0:10:48.71,Main,Gabiru,0,0,0,\N,Evolving gave me access \Nto a rich sense of taste!
+Dialogue: 0,0:10:48.71,0:10:53.63,Main,Gabiru,0,0,0,\N,The bland food I used to eat \Nis a source of pleasure now!
 Dialogue: 0,0:10:53.63,0:10:54.68,Main,Rimuru,0,0,0,,Right?
-Dialogue: 0,0:10:54.68,0:11:00.39,Main,Rimuru,0,0,0,,So if you eat something tasty, \Nyou want to eat more food like it, right?
+Dialogue: 0,0:10:54.68,0:11:00.39,Main,Rimuru,0,0,0,\N,So if you eat something tasty, \Nyou want to eat more food like it, right?
 Dialogue: 0,0:11:00.39,0:11:02.14,Main,Gabiru,0,0,0,,Of course!
 Dialogue: 0,0:11:02.14,0:11:05.40,Main,Gabiru,0,0,0,,So that's what Hermes was talking about!
-Dialogue: 0,0:11:05.40,0:11:10.15,Main,Shion,0,0,0,,But couldn't Lady Milim \Nsimply order them to cook?
+Dialogue: 0,0:11:05.40,0:11:10.15,Main,Shion,0,0,0,\N,But couldn't Lady Milim \Nsimply order them to cook?
 Dialogue: 0,0:11:10.15,0:11:13.57,Main,Rimuru,0,0,0,,She's more sympathetic than she seems.
 Dialogue: 0,0:11:14.03,0:11:14.74,Main,Rimuru,0,0,0,,Okay.
-Dialogue: 0,0:11:14.74,0:11:17.91,Main,Rimuru,0,0,0,,If that's what she wants, \Nwe'll show them our finest hospitality.
+Dialogue: 0,0:11:14.74,0:11:17.91,Main,Rimuru,0,0,0,\N,If that's what she wants, \Nwe'll show them our finest hospitality.
 Dialogue: 0,0:11:17.91,0:11:18.83,Main,Gabiru,0,0,0,,Yes!
 Dialogue: 0,0:11:18.83,0:11:20.66,Main,Gabiru,0,0,0,,I think that is the best thing to do!
 Dialogue: 0,0:11:20.66,0:11:22.95,Main,Gabiru,0,0,0,,I shall be on my way now! Hup!
-Dialogue: 0,0:11:41.22,0:11:44.18,Main,Gobta,0,0,0,,There's so much excitement \Nin town right now.
+Dialogue: 0,0:11:41.22,0:11:44.18,Main,Gobta,0,0,0,\N,There's so much excitement \Nin town right now.
 Dialogue: 0,0:11:44.18,0:11:46.10,Main,Rimuru,0,0,0,,It's been a month since Walpurgis.
-Dialogue: 0,0:11:46.10,0:11:50.44,Main,Rimuru,0,0,0,,Looks like the guests who've come here \Nsince then have gotten used to things.
+Dialogue: 0,0:11:46.10,0:11:50.44,Main,Rimuru,0,0,0,\N,Looks like the guests who've come here \Nsince then have gotten used to things.
 Dialogue: 0,0:11:50.98,0:11:52.53,Main,Gobta,0,0,0,,Great Rimuru...
 Dialogue: 0,0:11:52.53,0:11:53.82,Main,Gobta,0,0,0,,What's that?
 Dialogue: 0,0:11:57.57,0:11:58.78,Main,Rimuru,0,0,0,,Geld-san?!
@@ -2884,17 +2880,17 @@ Dialogue: 0,0:11:58.78,0:12:00.53,Main,Geld,0,0,0,,Ah, Great Rimuru.
 Dialogue: 0,0:12:00.53,0:12:02.33,Main,Gobta,0,0,0,,He looks wiped out.
 Dialogue: 0,0:12:02.33,0:12:04.12,Main,Rimuru,0,0,0,,He sure does.
 Dialogue: 0,0:12:06.92,0:12:10.04,Main,Rimuru,0,0,0,,So... what happened, exactly?
-Dialogue: 0,0:12:11.00,0:12:15.84,Main,Geld,0,0,0,,I, Geld, am once again reminded \Nof just how great you are.
+Dialogue: 0,0:12:11.00,0:12:15.84,Main,Geld,0,0,0,\N,I, Geld, am once again reminded \Nof just how great you are.
 Dialogue: 0,0:12:15.84,0:12:17.68,Main,Rimuru,0,0,0,,What brought that on?!
 Dialogue: 0,0:12:18.30,0:12:20.05,Main,Geld,0,0,0,,Well, the truth is...
-Dialogue: 0,0:12:20.89,0:12:24.10,Main,Geld,0,0,0,,I organized the prisoners \Nand assigned them to various units,
-Dialogue: 0,0:12:24.10,0:12:27.14,Main,Geld,0,0,0,,and we were doing some surveying \Nand clearing of the land,
+Dialogue: 0,0:12:20.89,0:12:24.10,Main,Geld,0,0,0,\N,I organized the prisoners \Nand assigned them to various units,
+Dialogue: 0,0:12:24.10,0:12:27.14,Main,Geld,0,0,0,\N,and we were doing some surveying \Nand clearing of the land,
 Dialogue: 0,0:12:27.14,0:12:30.90,Main,Geld,0,0,0,,but all sorts of problems sprang up.
 Dialogue: 0,0:12:31.94,0:12:34.40,Main,Geld,0,0,0,,It's simple for High Orcs to communicate
-Dialogue: 0,0:12:34.40,0:12:36.86,Main,Geld,0,0,0,,with each other through \NThought Communication,
-Dialogue: 0,0:12:36.86,0:12:40.11,Main,Geld,0,0,0,,but that doesn't work \Nfor Lycanthropes and majin.
-Dialogue: 0,0:12:41.57,0:12:46.20,Main,Geld,0,0,0,,There were some among the majin \Nwho were not happy with following orders,
-Dialogue: 0,0:12:46.20,0:12:49.75,Main,Geld,0,0,0,,and even those who wanted to \Nwork hard weren't very productive.
+Dialogue: 0,0:12:34.40,0:12:36.86,Main,Geld,0,0,0,\N,with each other through \NThought Communication,
+Dialogue: 0,0:12:36.86,0:12:40.11,Main,Geld,0,0,0,\N,but that doesn't work \Nfor Lycanthropes and majin.
+Dialogue: 0,0:12:41.57,0:12:46.20,Main,Geld,0,0,0,\N,There were some among the majin \Nwho were not happy with following orders,
+Dialogue: 0,0:12:46.20,0:12:49.75,Main,Geld,0,0,0,\N,and even those who wanted to \Nwork hard weren't very productive.
 Dialogue: 0,0:12:49.75,0:12:51.67,Main,Rimuru,0,0,0,,I get it.
 Dialogue: 0,0:12:51.67,0:12:55.82,Main,Rimuru,0,0,0,,Utilizing and educating people isn't easy.
 Dialogue: 0,0:12:57.72,0:13:00.37,Main,Rimuru,0,0,0,,Reminds me of when I was a salaryman.
@@ -2902,189 +2898,188 @@ Dialogue: 0,0:13:00.85,0:13:03.05,Main,Rimuru,0,0,0,,At times like these... you 
 Dialogue: 0,0:13:03.47,0:13:05.27,Main,Rimuru,0,0,0,,Let's drink tonight, Geld!
 Dialogue: 0,0:13:06.89,0:13:09.19,Main,Geld,0,0,0,,Thank you, Great Rimuru!
 Dialogue: 0,0:13:11.79,0:13:13.40,Main,Treyni,0,0,0,,That sounds difficult.
-Dialogue: 0,0:13:14.18,0:13:17.32,Main,Geld,0,0,0,,Just having more people \Ndoesn't make everything better.
-Dialogue: 0,0:13:17.32,0:13:22.49,Main,Geld,0,0,0,,That said, you can't force them all \Nto mature in the same way, either.
-Dialogue: 0,0:13:23.28,0:13:26.49,Main,Treyni,0,0,0,,I can't help thinking it would be \Nfaster to do the work yourself,
-Dialogue: 0,0:13:26.49,0:13:29.08,Main,Treyni,0,0,0,,but those beneath you \Nwould never grow that way.
-Dialogue: 0,0:13:30.28,0:13:33.17,Main,Geld,0,0,0,,I can't even be useful \Nto Great Rimuru like this...
+Dialogue: 0,0:13:14.18,0:13:17.32,Main,Geld,0,0,0,\N,Just having more people \Ndoesn't make everything better.
+Dialogue: 0,0:13:17.32,0:13:22.49,Main,Geld,0,0,0,\N,That said, you can't force them all \Nto mature in the same way, either.
+Dialogue: 0,0:13:23.28,0:13:26.49,Main,Treyni,0,0,0,\N,I can't help thinking it would be \Nfaster to do the work yourself,
+Dialogue: 0,0:13:26.49,0:13:29.08,Main,Treyni,0,0,0,\N,but those beneath you \Nwould never grow that way.
+Dialogue: 0,0:13:30.28,0:13:33.17,Main,Geld,0,0,0,\N,I can't even be useful \Nto Great Rimuru like this...
 Dialogue: 0,0:13:34.75,0:13:37.46,Main,Rimuru,0,0,0,,Hey, don't worry about it so much.
 Dialogue: 0,0:13:37.84,0:13:39.76,Italics,Rimuru,0,0,0,,Brings back memories...
 Dialogue: 0,0:13:40.20,0:13:42.39,Italics,Rimuru,0,0,0,,Of workers who wouldn't follow orders,
-Dialogue: 0,0:13:42.76,0:13:45.76,Italics,Rimuru,0,0,0,,juniors who'd try \Nto cover up their mistakes,
-Dialogue: 0,0:13:46.01,0:13:49.56,Italics,Rimuru,0,0,0,,superiors who'd try to force \Nthe blame onto others...
+Dialogue: 0,0:13:42.76,0:13:45.76,Italics,Rimuru,0,0,0,\N,juniors who'd try \Nto cover up their mistakes,
+Dialogue: 0,0:13:46.01,0:13:49.56,Italics,Rimuru,0,0,0,\N,superiors who'd try to force \Nthe blame onto others...
 Dialogue: 0,0:13:50.06,0:13:51.94,Italics,Rimuru,0,0,0,,I have a lot of good memories,
-Dialogue: 0,0:13:51.94,0:13:54.44,Italics,Rimuru,0,0,0,,but get me talking about the bad ones, \Nand I might never stop.
+Dialogue: 0,0:13:51.94,0:13:54.44,Italics,Rimuru,0,0,0,\N,but get me talking about the bad ones, \Nand I might never stop.
 Dialogue: 0,0:13:54.90,0:13:57.48,Main,Rimuru,0,0,0,,Treyni-san, refill me! The strong stuff!
 Dialogue: 0,0:13:57.48,0:13:58.28,Main,Treyni,0,0,0,,Of course.
 Dialogue: 0,0:13:59.94,0:14:02.16,Main,Shion,0,0,0,,That's where Geld was all night?
-Dialogue: 0,0:14:02.16,0:14:06.28,Main,Rimuru,0,0,0,,Yeah, but thanks to Poison Nullification, \Nhe can't get drunk.
-Dialogue: 0,0:14:06.28,0:14:09.50,Main,Rimuru,0,0,0,,Nice to know he'll never have \Na hangover, though.
+Dialogue: 0,0:14:02.16,0:14:06.28,Main,Rimuru,0,0,0,\N,Yeah, but thanks to Poison Nullification, \Nhe can't get drunk.
+Dialogue: 0,0:14:06.28,0:14:09.50,Main,Rimuru,0,0,0,\N,Nice to know he'll never have \Na hangover, though.
 Dialogue: 0,0:14:09.50,0:14:10.62,Main,Rigurd,0,0,0,,Great Rimuru!
 Dialogue: 0,0:14:11.58,0:14:13.04,Main,Rimuru,0,0,0,,Hey, what's up?
 Dialogue: 0,0:14:13.04,0:14:15.54,Main,Rigurd,0,0,0,,The merchants have begun to return.
 Dialogue: 0,0:14:15.54,0:14:19.01,Main,Rigurd,0,0,0,,Since you assured us that Fuze is safe,
 Dialogue: 0,0:14:19.01,0:14:22.30,Main,Rigurd,0,0,0,,more of them are passing through than ever.
 Dialogue: 0,0:14:22.30,0:14:24.51,Main,Rimuru,0,0,0,,Really? Glad to hear it.
-Dialogue: 0,0:14:24.76,0:14:29.72,Main,Rigurd,0,0,0,,No other nations have taken any actions of \Nnote since you became a Demon Lord.
+Dialogue: 0,0:14:24.76,0:14:29.72,Main,Rigurd,0,0,0,\N,No other nations have taken any actions of \Nnote since you became a Demon Lord.
 Dialogue: 0,0:14:29.72,0:14:32.39,Main,Rimuru,0,0,0,,I'm sure they're on their guard, though.
 Dialogue: 0,0:14:32.39,0:14:33.27,Main,Rigurd,0,0,0,,Yes.
-Dialogue: 0,0:14:33.65,0:14:38.15,Main,Rigurd,0,0,0,,The Empress of the Sorcerous Dynasty \Nof Thalion, Elmesia El Ru Thalion,
-Dialogue: 0,0:14:38.15,0:14:41.82,Main,Rigurd,0,0,0,,has declared that she will establish \Ndiplomatic relations with Tempest.
-Dialogue: 0,0:14:41.82,0:14:44.74,Main,Rimuru,0,0,0,,A hint to get that road \Nbuilt as soon as possible, eh?
-Dialogue: 0,0:14:44.74,0:14:51.08,Main,Rigurd,0,0,0,,Fuze has said that many nations \Nare concerned about that.
-Dialogue: 0,0:14:51.58,0:14:54.33,Main,Rigurd,0,0,0,,But everyone here has such a \Nstrong sense of duty!
-Dialogue: 0,0:14:54.33,0:14:57.92,Main,Rigurd,0,0,0,,They're vigorously doing everything \Nthey can in various nations!
+Dialogue: 0,0:14:33.65,0:14:38.15,Main,Rigurd,0,0,0,\N,The Empress of the Sorcerous Dynasty \Nof Thalion, Elmesia El Ru Thalion,
+Dialogue: 0,0:14:38.15,0:14:41.82,Main,Rigurd,0,0,0,\N,has declared that she will establish \Ndiplomatic relations with Tempest.
+Dialogue: 0,0:14:41.82,0:14:44.74,Main,Rimuru,0,0,0,\N,A hint to get that road \Nbuilt as soon as possible, eh?
+Dialogue: 0,0:14:44.74,0:14:51.08,Main,Rigurd,0,0,0,\N,Fuze has said that many nations \Nare concerned about that.
+Dialogue: 0,0:14:51.58,0:14:54.33,Main,Rigurd,0,0,0,\N,But everyone here has such a \Nstrong sense of duty!
+Dialogue: 0,0:14:54.33,0:14:57.92,Main,Rigurd,0,0,0,\N,They're vigorously doing everything \Nthey can in various nations!
 Dialogue: 0,0:14:57.92,0:14:58.92,Main,Rimuru,0,0,0,,I see.
-Dialogue: 0,0:14:59.13,0:15:03.55,Main,Rimuru,0,0,0,,Hmm... I believe the advance \Ninspection of the road was...
-Dialogue: 0,0:15:04.80,0:15:07.30,Main,Soei,0,0,0,,No hostile monsters \Nwere detected along the route
+Dialogue: 0,0:14:59.13,0:15:03.55,Main,Rimuru,0,0,0,\N,Hmm... I believe the advance \Ninspection of the road was...
+Dialogue: 0,0:15:04.80,0:15:07.30,Main,Soei,0,0,0,\N,No hostile monsters \Nwere detected along the route
 Dialogue: 0,0:15:07.64,0:15:11.06,Main,Soei,0,0,0,,that we are planning to build the road on.
-Dialogue: 0,0:15:11.35,0:15:14.02,Main,Soei,0,0,0,,After we explained your plans \Nto those in the area,
+Dialogue: 0,0:15:11.35,0:15:14.02,Main,Soei,0,0,0,\N,After we explained your plans \Nto those in the area,
 Dialogue: 0,0:15:14.02,0:15:16.69,Main,Soei,0,0,0,,they all generously consented.
 Dialogue: 0,0:15:16.69,0:15:18.31,Main,Rimuru,0,0,0,,Glad to hear that.
-Dialogue: 0,0:15:18.31,0:15:23.53,Main,Rimuru,0,0,0,,Okay, until Geld is free, try to finish \Nthe surveying and other inspections.
+Dialogue: 0,0:15:18.31,0:15:23.53,Main,Rimuru,0,0,0,\N,Okay, until Geld is free, try to finish \Nthe surveying and other inspections.
 Dialogue: 0,0:15:23.53,0:15:26.36,Main,Soei,0,0,0,,Actually, there is one problem.
 Dialogue: 0,0:15:26.36,0:15:27.57,Main,Rimuru,0,0,0,,What's that?
-Dialogue: 0,0:15:27.57,0:15:30.99,Main,Soei,0,0,0,,The Great Forest of Jura \Nis under your jurisdiction,
+Dialogue: 0,0:15:27.57,0:15:30.99,Main,Soei,0,0,0,\N,The Great Forest of Jura is under your jurisdiction,
 Dialogue: 0,0:15:30.99,0:15:34.08,Main,Soei,0,0,0,,but it borders the Kusha Mountains.
 Dialogue: 0,0:15:34.75,0:15:37.25,Main,Soei,0,0,0,,It has many steep valleys and rocky crags,
-Dialogue: 0,0:15:37.25,0:15:41.30,Main,Soei,0,0,0,,and it is said that the Tengu reside \Nin a hidden village at its peak.
+Dialogue: 0,0:15:37.25,0:15:41.30,Main,Soei,0,0,0,\N,and it is said that the Tengu reside \Nin a hidden village at its peak.
 Dialogue: 0,0:15:42.13,0:15:44.38,Main,Soei,0,0,0,,This information came from local residents,
 Dialogue: 0,0:15:44.38,0:15:46.01,Main,Soei,0,0,0,,so it would be unwise to ignore it.
 Dialogue: 0,0:15:46.34,0:15:49.10,Main,Rimuru,0,0,0,,What do you mean, "unwise to ignore it"?
 Dialogue: 0,0:15:49.85,0:15:52.52,Main,Soei,0,0,0,,Tengu are mild-mannered,
-Dialogue: 0,0:15:52.52,0:15:55.02,Main,Soei,0,0,0,,but by their nature, \Nthey are a warlike people.
-Dialogue: 0,0:15:55.02,0:16:00.02,Main,Soei,0,0,0,,Even Frey has avoided stirring \Nup direct conflict with them.
-Dialogue: 0,0:16:00.02,0:16:02.28,Main,Soei,0,0,0,,I believe it would be best \Nto reach out to them.
+Dialogue: 0,0:15:52.52,0:15:55.02,Main,Soei,0,0,0,\N,but by their nature, \Nthey are a warlike people.
+Dialogue: 0,0:15:55.02,0:16:00.02,Main,Soei,0,0,0,\N,Even Frey has avoided stirring \Nup direct conflict with them.
+Dialogue: 0,0:16:00.02,0:16:02.28,Main,Soei,0,0,0,\N,I believe it would be best \Nto reach out to them.
 Dialogue: 0,0:16:02.78,0:16:03.61,Main,Rimuru,0,0,0,,Okay, I'll—
 Dialogue: 0,0:16:03.61,0:16:04.69,Main,Benimaru,0,0,0,,Wait.
 Dialogue: 0,0:16:05.24,0:16:06.57,Main,Benimaru,0,0,0,,I'll go.
-Dialogue: 0,0:16:06.57,0:16:11.08,Main,Benimaru,0,0,0,,A Demon Lord strolling off by himself \Nwould make them even more suspicious.
+Dialogue: 0,0:16:06.57,0:16:11.08,Main,Benimaru,0,0,0,\N,A Demon Lord strolling off by himself \Nwould make them even more suspicious.
 Dialogue: 0,0:16:11.08,0:16:12.74,Main,Rimuru,0,0,0,,I get it.
 Dialogue: 0,0:16:12.74,0:16:14.16,Main,Rimuru,0,0,0,,Okay, do it.
-Dialogue: 0,0:16:14.16,0:16:18.67,Main,Shuna,0,0,0,,Brother, you seem quite \Nclose to Albis of late.
-Dialogue: 0,0:16:18.67,0:16:20.84,Main,Shuna,0,0,0,,You're not just trying to meet \Nwith her, are you?
+Dialogue: 0,0:16:14.16,0:16:18.67,Main,Shuna,0,0,0,\N,Brother, you seem quite \Nclose to Albis of late.
+Dialogue: 0,0:16:18.67,0:16:20.84,Main,Shuna,0,0,0,\N,You're not just trying to meet \Nwith her, are you?
 Dialogue: 0,0:16:20.84,0:16:21.42,Main,Benimaru,0,0,0,,Wha—
 Dialogue: 0,0:16:21.42,0:16:23.76,Main,Rimuru,0,0,0,,What?! Benimaru and Albis?
 Dialogue: 0,0:16:23.76,0:16:25.92,Main,Rimuru,0,0,0,,What's this all about, Benimaru-kun?
 Dialogue: 0,0:16:25.92,0:16:27.97,Main,Benimaru,0,0,0,,It's a misunderstanding, Great Rimuru!
 Dialogue: 0,0:16:27.97,0:16:30.55,Main,Benimaru,0,0,0,,Shuna, don't be dumb!
 Dialogue: 0,0:16:31.47,0:16:33.18,Main,Shion,0,0,0,,Worry not, Great Rimuru.
-Dialogue: 0,0:16:33.18,0:16:36.60,Main,Shion,0,0,0,,Even if Benimaru is gone, \Nyou'll still have me.
+Dialogue: 0,0:16:33.18,0:16:36.60,Main,Shion,0,0,0,\N,Even if Benimaru is gone, \Nyou'll still have me.
 Dialogue: 0,0:16:36.60,0:16:39.40,Main,Benimaru,0,0,0,,Huh?! What are you talking about?!
-Dialogue: 0,0:16:40.02,0:16:43.73,Main,Shion,0,0,0,,You're going to fall for Albis's scheme \Nand leave this country, aren't you?
-Dialogue: 0,0:16:43.73,0:16:47.61,Main,Benimaru,0,0,0,,Come on, Shion! How do you \Neven come to that conclusion?!
+Dialogue: 0,0:16:40.02,0:16:43.73,Main,Shion,0,0,0,\N,You're going to fall for Albis's scheme \Nand leave this country, aren't you?
+Dialogue: 0,0:16:43.73,0:16:47.61,Main,Benimaru,0,0,0,\N,Come on, Shion! How do you \Neven come to that conclusion?!
 Dialogue: 0,0:16:47.61,0:16:49.74,Main,Rimuru,0,0,0,,There's no way he'll ever do that.
 Dialogue: 0,0:16:50.49,0:16:52.12,Main,Benimaru,0,0,0,,That's right, Shion.
-Dialogue: 0,0:16:52.45,0:16:55.52,Main,Benimaru,0,0,0,,You have faith in me, \Ndon't you, Great Rimuru?
-Dialogue: 0,0:16:55.87,0:16:58.50,Main,Rimuru,0,0,0,,You're my right-hand man, \Nand I depend on you.
+Dialogue: 0,0:16:52.45,0:16:55.52,Main,Benimaru,0,0,0,\N,You have faith in me, \Ndon't you, Great Rimuru?
+Dialogue: 0,0:16:55.87,0:16:58.50,Main,Rimuru,0,0,0,\N,You're my right-hand man, \Nand I depend on you.
 Dialogue: 0,0:16:58.50,0:17:00.67,Main,Rimuru,0,0,0,,Trust isn't even in question.
 Dialogue: 0,0:17:01.13,0:17:02.38,Main,Rimuru,0,0,0,,Okay, that's enough.
-Dialogue: 0,0:17:02.38,0:17:06.34,Main,Rimuru,0,0,0,,If we keep talking about this, \NShion will just get weird ideas.
+Dialogue: 0,0:17:02.38,0:17:06.34,Main,Rimuru,0,0,0,\N,If we keep talking about this, \NShion will just get weird ideas.
 Dialogue: 0,0:17:06.34,0:17:08.22,Main,Rimuru,0,0,0,,I'll leave this matter to you, Benimaru.
 Dialogue: 0,0:17:08.22,0:17:09.30,Main,Benimaru,0,0,0,,Understood.
-Dialogue: 0,0:17:16.31,0:17:19.73,Main,Rimuru,0,0,0,,I guess there are quite a few \Nproblems all over the place...
-Dialogue: 0,0:17:21.56,0:17:25.15,Main,Rimuru,0,0,0,,Maybe I'll get everyone together \Nfor a meeting tomorrow.
-Dialogue: 0,0:17:26.84,0:17:28.90,Main,Rimuru,0,0,0,,Sorry to bring you here \Non such short notice.
+Dialogue: 0,0:17:16.31,0:17:19.73,Main,Rimuru,0,0,0,\N,I guess there are quite a few \Nproblems all over the place...
+Dialogue: 0,0:17:21.56,0:17:25.15,Main,Rimuru,0,0,0,\N,Maybe I'll get everyone together \Nfor a meeting tomorrow.
+Dialogue: 0,0:17:26.84,0:17:28.90,Main,Rimuru,0,0,0,\N,Sorry to bring you here on such short notice.
 Dialogue: 0,0:17:29.31,0:17:32.82,Main,Hakuro,0,0,0,,Oh, no. It is of no concern at all.
 Dialogue: 0,0:17:32.82,0:17:36.41,Main,Hakuro,0,0,0,,The one truly in need of help is Geld.
-Dialogue: 0,0:17:36.41,0:17:39.96,Main,Hakuro,0,0,0,,I was able to hand off \Nthe rest of my work last night,
+Dialogue: 0,0:17:36.41,0:17:39.96,Main,Hakuro,0,0,0,\N,I was able to hand off \Nthe rest of my work last night,
 Dialogue: 0,0:17:39.96,0:17:42.79,Main,Hakuro,0,0,0,,so there's no need for me to return, but...
 Dialogue: 0,0:17:42.79,0:17:45.00,Main,Rimuru,0,0,0,,He seems to really be struggling, huh?
-Dialogue: 0,0:17:45.63,0:17:48.97,Main,Rimuru,0,0,0,,It may well be easier \Nto simply stop thinking about it,
+Dialogue: 0,0:17:45.63,0:17:48.97,Main,Rimuru,0,0,0,\N,It may well be easier \Nto simply stop thinking about it,
 Dialogue: 0,0:17:48.97,0:17:51.43,Main,Rimuru,0,0,0,,but Geld is the serious type.
-Dialogue: 0,0:17:53.64,0:17:57.43,Main,Hakuro,0,0,0,,That aside, Great Rimuru, \NI have one matter to report to you.
+Dialogue: 0,0:17:53.64,0:17:57.43,Main,Hakuro,0,0,0,\N,That aside, Great Rimuru, \NI have one matter to report to you.
 Dialogue: 0,0:17:57.43,0:17:58.52,Main,Rimuru,0,0,0,,What's that?
-Dialogue: 0,0:17:58.81,0:18:02.77,Main,Hakuro,0,0,0,,It concerns the Puppet Nation of Distave, \Nwhich was under Clayman's rule.
-Dialogue: 0,0:18:02.77,0:18:07.69,Main,Hakuro,0,0,0,,Its citizens consist only of the \NDark Elves who maintain the castle,
-Dialogue: 0,0:18:07.69,0:18:10.57,Main,Hakuro,0,0,0,,and they have all sworn \Ntheir loyalty to him.
+Dialogue: 0,0:17:58.81,0:18:02.77,Main,Hakuro,0,0,0,\N,It concerns the Puppet Nation of Distave, \Nwhich was under Clayman's rule.
+Dialogue: 0,0:18:02.77,0:18:07.69,Main,Hakuro,0,0,0,\N,Its citizens consist only of the \NDark Elves who maintain the castle,
+Dialogue: 0,0:18:07.69,0:18:10.57,Main,Hakuro,0,0,0,\N,and they have all sworn \Ntheir loyalty to him.
 Dialogue: 0,0:18:10.57,0:18:11.95,Main,Rimuru,0,0,0,,Uh-huh. And?
-Dialogue: 0,0:18:13.57,0:18:19.95,Main,Hakuro,0,0,0,,They have said that an Elven kingdom once \Nexisted on the land that is now Distave,
-Dialogue: 0,0:18:19.95,0:18:23.58,Main,Hakuro,0,0,0,,and the ruins can be \Nfound there to this day.
+Dialogue: 0,0:18:13.57,0:18:19.95,Main,Hakuro,0,0,0,\N,They have said that an Elven kingdom once \Nexisted on the land that is now Distave,
+Dialogue: 0,0:18:19.95,0:18:23.58,Main,Hakuro,0,0,0,\N,and the ruins can be \Nfound there to this day.
 Dialogue: 0,0:18:23.58,0:18:27.00,Main,Hakuro,0,0,0,,They called themselves "gravekeepers."
 Dialogue: 0,0:18:27.00,0:18:27.75,Main,Rimuru,0,0,0,,What?
-Dialogue: 0,0:18:27.75,0:18:32.09,Main,Rimuru,0,0,0,,So in short, there are ruins \Nfrom an ancient kingdom there?
+Dialogue: 0,0:18:27.75,0:18:32.09,Main,Rimuru,0,0,0,\N,So in short, there are ruins \Nfrom an ancient kingdom there?
 Dialogue: 0,0:18:32.09,0:18:33.47,Main,Rimuru,0,0,0,,I see.
-Dialogue: 0,0:18:33.47,0:18:38.06,Main,Rimuru,0,0,0,,So Clayman's wealth might have originated \Nwith artifacts he dug up there.
+Dialogue: 0,0:18:33.47,0:18:38.06,Main,Rimuru,0,0,0,\N,So Clayman's wealth might have originated \Nwith artifacts he dug up there.
 Dialogue: 0,0:18:38.06,0:18:40.85,Main,Hakuro,0,0,0,,Ancient ruins are found all over this world.
-Dialogue: 0,0:18:40.85,0:18:44.85,Main,Hakuro,0,0,0,,People who hunt treasure \Nfor a living explore them every day.
-Dialogue: 0,0:18:45.24,0:18:50.82,Main,Hakuro,0,0,0,,However, the number of ruins \Nthat have actually been found is quite small.
+Dialogue: 0,0:18:40.85,0:18:44.85,Main,Hakuro,0,0,0,\N,People who hunt treasure \Nfor a living explore them every day.
+Dialogue: 0,0:18:45.24,0:18:50.82,Main,Hakuro,0,0,0,\N,However, the number of ruins \Nthat have actually been found is quite small.
 Dialogue: 0,0:18:51.44,0:18:54.57,Main,Rimuru,0,0,0,,Hakuro, keep this a secret.
-Dialogue: 0,0:18:54.57,0:18:57.53,Main,Rimuru,0,0,0,,I want to see this place for myself \Nand then make a decision.
+Dialogue: 0,0:18:54.57,0:18:57.53,Main,Rimuru,0,0,0,\N,I want to see this place for myself \Nand then make a decision.
 Dialogue: 0,0:18:57.53,0:18:58.62,Main,Hakuro,0,0,0,,Understood.
-Dialogue: 0,0:19:01.16,0:19:05.88,Main,Rimuru,0,0,0,,Okay, everyone, as I'm sure \Na lot of you already know,
+Dialogue: 0,0:19:01.16,0:19:05.88,Main,Rimuru,0,0,0,\N,Okay, everyone, as I'm sure \Na lot of you already know,
 Dialogue: 0,0:19:05.88,0:19:09.13,Main,Rimuru,0,0,0,,I have assumed a new job as Demon Lord.
 Dialogue: 0,0:19:09.13,0:19:11.46,Main,All,0,0,0,,Congratulations!
 Dialogue: 0,0:19:13.64,0:19:15.18,Main,Rigurd,0,0,0,,At last!
 Dialogue: 0,0:19:15.18,0:19:17.85,Main,Rigur,0,0,0,,Truly amazing! I'm overcome with awe!
 Dialogue: 0,0:19:18.05,0:19:20.52,Main,Shion,0,0,0,,It's the dawn of the age of Great Rimuru!
 Dialogue: 0,0:19:20.52,0:19:22.81,Main,Rimuru,0,0,0,,Oh, right. I didn't mention this,
-Dialogue: 0,0:19:22.81,0:19:27.02,Main,Rimuru,0,0,0,,but it's been decided that my domain \Nwill be the entire Great Forest of Jura.
-Dialogue: 0,0:19:27.98,0:19:31.90,Main,Rimuru,0,0,0,,I'm already known as its leader, \Nso that's no problem, right?
+Dialogue: 0,0:19:22.81,0:19:27.02,Main,Rimuru,0,0,0,\N,but it's been decided that my domain \Nwill be the entire Great Forest of Jura.
+Dialogue: 0,0:19:27.98,0:19:31.90,Main,Rimuru,0,0,0,\N,I'm already known as its leader, \Nso that's no problem, right?
 Dialogue: 0,0:19:32.99,0:19:36.49,Main,Rimuru,0,0,0,,Wait, what? Did I say something bad?
 Dialogue: 0,0:19:36.64,0:19:40.99,Main,Rigurd,0,0,0,,Um... The entire forest? Truly?
 Dialogue: 0,0:19:40.99,0:19:42.41,Main,Rimuru,0,0,0,,Y-Yeah...
 Dialogue: 0,0:19:42.41,0:19:44.50,Main,Benimaru,0,0,0,,Wait, seriously?
-Dialogue: 0,0:19:44.50,0:19:48.13,Main,Benimaru,0,0,0,,"The entire forest" means \Nthe part across the river, too, right?
+Dialogue: 0,0:19:44.50,0:19:48.13,Main,Benimaru,0,0,0,\N,"The entire forest" means \Nthe part across the river, too, right?
 Dialogue: 0,0:19:48.13,0:19:49.25,Main,Rimuru,0,0,0,,I guess...
 Dialogue: 0,0:19:49.25,0:19:51.46,Main,Rimuru,0,0,0,,Is that a problem?
 Dialogue: 0,0:19:51.80,0:19:54.80,Main,Benimaru,0,0,0,,I wouldn't call it a problem, exactly,
-Dialogue: 0,0:19:54.80,0:19:59.26,Main,Benimaru,0,0,0,,but as I recall, the area across the river \Nis not under the Dryads' influence.
-Dialogue: 0,0:19:59.68,0:20:02.31,Main,Benimaru,0,0,0,,The part of the forest \Nthat recognized you as its leader
-Dialogue: 0,0:20:02.31,0:20:05.35,Main,Benimaru,0,0,0,,was only the part that \Nhad been built by the Dryads.
+Dialogue: 0,0:19:54.80,0:19:59.26,Main,Benimaru,0,0,0,\N,but as I recall, the area across the river \Nis not under the Dryads' influence.
+Dialogue: 0,0:19:59.68,0:20:02.31,Main,Benimaru,0,0,0,\N,The part of the forest \Nthat recognized you as its leader
+Dialogue: 0,0:20:02.31,0:20:05.35,Main,Benimaru,0,0,0,\N,was only the part that \Nhad been built by the Dryads.
 Dialogue: 0,0:20:05.85,0:20:07.85,Main,Benimaru,0,0,0,,To those who live across the river,
-Dialogue: 0,0:20:07.85,0:20:11.77,Main,Benimaru,0,0,0,,the emergence of a new \NDemon Lord must be very troubling.
+Dialogue: 0,0:20:07.85,0:20:11.77,Main,Benimaru,0,0,0,\N,the emergence of a new \NDemon Lord must be very troubling.
 Dialogue: 0,0:20:11.77,0:20:16.24,Main,Kaijin,0,0,0,,Oh, boy. This is gonna be a big to-do.
-Dialogue: 0,0:20:16.24,0:20:20.12,Main,Kaijin,0,0,0,,That means the Demon Lords have \Naccepted that the rights to all resources
-Dialogue: 0,0:20:20.12,0:20:24.95,Main,Kaijin,0,0,0,,gathered in the forest belong \Nto Rimuru, right?
-Dialogue: 0,0:20:24.95,0:20:30.38,Main,Rigurd,0,0,0,,Gathering resources there \Nhas always been carried out implicitly...
-Dialogue: 0,0:20:30.38,0:20:36.34,Main,Kaijin,0,0,0,,But now, they'll need Rimuru's \Npermission just to live in the forest.
+Dialogue: 0,0:20:16.24,0:20:20.12,Main,Kaijin,0,0,0,\N,That means the Demon Lords have \Naccepted that the rights to all resources
+Dialogue: 0,0:20:20.12,0:20:24.95,Main,Kaijin,0,0,0,\N,gathered in the forest belong \Nto Rimuru, right?
+Dialogue: 0,0:20:24.95,0:20:30.38,Main,Rigurd,0,0,0,\N,Gathering resources there \Nhas always been carried out implicitly...
+Dialogue: 0,0:20:30.38,0:20:36.34,Main,Kaijin,0,0,0,\N,But now, they'll need Rimuru's \Npermission just to live in the forest.
 Dialogue: 0,0:20:36.34,0:20:39.84,Main,Gabiru,0,0,0,,And there are many already living there.
-Dialogue: 0,0:20:39.84,0:20:45.02,Main,Rimuru,0,0,0,,So you mean they're all gonna \Nstart coming to me for permission?
+Dialogue: 0,0:20:39.84,0:20:45.02,Main,Rimuru,0,0,0,\N,So you mean they're all gonna \Nstart coming to me for permission?
 Dialogue: 0,0:20:45.02,0:20:46.64,Main,Shun,0,0,0,,That is likely.
-Dialogue: 0,0:20:46.64,0:20:49.52,Main,Shuna,0,0,0,,Now that you've officially \Nbecome a Demon Lord,
-Dialogue: 0,0:20:49.52,0:20:52.61,Main,Shuna,0,0,0,,any who don't come to greet \Nyou will be seen as rebellious.
+Dialogue: 0,0:20:46.64,0:20:49.52,Main,Shuna,0,0,0,\N,Now that you've officially \Nbecome a Demon Lord,
+Dialogue: 0,0:20:49.52,0:20:52.61,Main,Shuna,0,0,0,\N,any who don't come to greet \Nyou will be seen as rebellious.
 Dialogue: 0,0:20:52.94,0:20:54.86,Main,Rimuru,0,0,0,,After all this time, though?
 Dialogue: 0,0:20:54.86,0:20:56.11,Main,Rigurd,0,0,0,,No, no!
-Dialogue: 0,0:20:56.11,0:21:00.03,Main,Rigurd,0,0,0,,That is just how much power \Na Demon Lord holds!
-Dialogue: 0,0:21:00.03,0:21:05.75,Main,Gabiru,0,0,0,,Even Lizardmen would give anything \Nto have a Demon Lord's protection!
-Dialogue: 0,0:21:05.75,0:21:08.41,Main,Gabiru,0,0,0,,It never even occurred to us \Nto consider them enemies.
-Dialogue: 0,0:21:08.41,0:21:11.29,Main,Gabiru,0,0,0,,To ignore a Demon Lord is simply \Nthe pinnacle of foolishness!
+Dialogue: 0,0:20:56.11,0:21:00.03,Main,Rigurd,0,0,0,\N,That is just how much power \Na Demon Lord holds!
+Dialogue: 0,0:21:00.03,0:21:05.75,Main,Gabiru,0,0,0,\N,Even Lizardmen would give anything \Nto have a Demon Lord's protection!
+Dialogue: 0,0:21:05.75,0:21:08.41,Main,Gabiru,0,0,0,\N,It never even occurred to us \Nto consider them enemies.
+Dialogue: 0,0:21:08.41,0:21:11.29,Main,Gabiru,0,0,0,\N,To ignore a Demon Lord is simply \Nthe pinnacle of foolishness!
 Dialogue: 0,0:21:11.58,0:21:14.59,Main,Rimuru,0,0,0,,None of that really matters to me, though...
-Dialogue: 0,0:21:15.07,0:21:18.55,Main,Gabiru,0,0,0,,The Lizardmen will be coming \Nto greet you, at least.
-Dialogue: 0,0:21:18.55,0:21:22.89,Main,Gabiru,0,0,0,,I have informed my father \Nthat you are a Demon Lord now!
+Dialogue: 0,0:21:15.07,0:21:18.55,Main,Gabiru,0,0,0,\N,The Lizardmen will be coming \Nto greet you, at least.
+Dialogue: 0,0:21:18.55,0:21:22.89,Main,Gabiru,0,0,0,\N,I have informed my father \Nthat you are a Demon Lord now!
 Dialogue: 0,0:21:23.25,0:21:24.64,Main,Rimuru,0,0,0,,Abiru-san's coming here?
 Dialogue: 0,0:21:24.64,0:21:27.48,Main,Gabiru,0,0,0,,Yes! I did inform Shion, as well...
 Dialogue: 0,0:21:27.48,0:21:27.93,Main,Rimuru,0,0,0,,Oh?
-Dialogue: 0,0:21:27.93,0:21:32.40,Main,Gabiru,0,0,0,,But Father has said that he \Nwants to greet you in person!
-Dialogue: 0,0:21:33.57,0:21:35.73,Main,Shion,0,0,0,,Of course. Anyone would want to \Ndo that for Great Rimuru.
-Dialogue: 0,0:21:35.73,0:21:37.78,Main,Rimuru,0,0,0,,Uh, no, you didn't tell me \Nabout this, Shion!
-Dialogue: 0,0:21:38.53,0:21:42.66,Italics,Rimuru,0,0,0,,But if the Lizardmen are coming all \Nthe way out here to see me,
-Dialogue: 0,0:21:42.66,0:21:46.29,Italics,Rimuru,0,0,0,,I bet a lot of people from even \Nsmaller races will be coming, too.
+Dialogue: 0,0:21:27.93,0:21:32.40,Main,Gabiru,0,0,0,\N,But Father has said that he \Nwants to greet you in person!
+Dialogue: 0,0:21:33.57,0:21:35.73,Main,Shion,0,0,0,\N,Of course. Anyone would want to \Ndo that for Great Rimuru.
+Dialogue: 0,0:21:35.73,0:21:37.78,Main,Rimuru,0,0,0,\N,Uh, no, you didn't tell me \Nabout this, Shion!
+Dialogue: 0,0:21:38.53,0:21:42.66,Italics,Rimuru,0,0,0,\N,But if the Lizardmen are coming all \Nthe way out here to see me,
+Dialogue: 0,0:21:42.66,0:21:46.29,Italics,Rimuru,0,0,0,\N,I bet a lot of people from even \Nsmaller races will be coming, too.
 Dialogue: 0,0:21:47.00,0:21:48.83,Italics,Rimuru,0,0,0,,Which means...
 Dialogue: 0,0:21:48.83,0:21:51.71,Italics,Rimuru,0,0,0,,Hey, yeah. I might as well...
 Dialogue: 0,0:21:52.80,0:21:54.54,Main,Rimuru,0,0,0,,You know, I was thinking...
-Dialogue: 0,0:21:54.54,0:21:57.34,Main,Rimuru,0,0,0,,Maybe we might as well just \Nput out a big announcement
-Dialogue: 0,0:21:57.34,0:22:00.30,Main,Rimuru,0,0,0,,and use this as a way \Nto introduce our city to the world?
+Dialogue: 0,0:21:54.54,0:21:57.34,Main,Rimuru,0,0,0,\N,Maybe we might as well just \Nput out a big announcement
+Dialogue: 0,0:21:57.34,0:22:00.30,Main,Rimuru,0,0,0,\N,and use this as a way \Nto introduce our city to the world?
 Dialogue: 0,0:22:00.63,0:22:02.58,Main,Rimuru,0,0,0,,Having everyone come at once would be easier
 Dialogue: 0,0:22:02.58,0:22:04.80,Main,Rimuru,0,0,0,,than having them all come separately, right?
 Dialogue: 0,0:22:05.46,0:22:07.31,Main,Rigurd,0,0,0,,By which you mean...
-Dialogue: 0,0:22:07.31,0:22:11.06,Main,Rimuru,0,0,0,,We still have room for a bit \Nof a boost to our population.
+Dialogue: 0,0:22:07.31,0:22:11.06,Main,Rimuru,0,0,0,\N,We still have room for a bit \Nof a boost to our population.
 Dialogue: 0,0:22:11.06,0:22:13.69,Main,Rimuru,0,0,0,,In fact, we could use more laborers.
-Dialogue: 0,0:22:14.48,0:22:18.48,Main,Rimuru,0,0,0,,We'll introduce our city now \Nin hopes of gaining new citizens.
+Dialogue: 0,0:22:14.48,0:22:18.48,Main,Rimuru,0,0,0,\N,We'll introduce our city now \Nin hopes of gaining new citizens.
 Dialogue: 0,0:22:18.86,0:22:20.82,Main,Rimuru,0,0,0,,If they're coming to see me anyway,
 Dialogue: 0,0:22:20.82,0:22:23.16,Main,Rimuru,0,0,0,,we should have them get to know our city.
-Dialogue: 0,0:22:23.16,0:22:27.16,Main,Rimuru,0,0,0,,And then some monsters might think \Nabout relocating here.
+Dialogue: 0,0:22:23.16,0:22:27.16,Main,Rimuru,0,0,0,\N,And then some monsters might think \Nabout relocating here.
 Dialogue: 0,0:22:27.66,0:22:30.83,Main,Rimuru,0,0,0,,I have to entertain Milim, too...
-Dialogue: 0,0:22:31.08,0:22:35.25,Main,Rimuru,0,0,0,,Besides, every day has been \Nso tense around here lately.
+Dialogue: 0,0:22:31.08,0:22:35.25,Main,Rimuru,0,0,0,\N,Besides, every day has been \Nso tense around here lately.
 Dialogue: 0,0:22:35.25,0:22:37.59,Main,Rimuru,0,0,0,,We could use a break now and then, right?
-Dialogue: 0,0:22:37.59,0:22:41.34,Main,Rimuru,0,0,0,,So let's all throw a party! \NThat's what I'm saying!
+Dialogue: 0,0:22:37.59,0:22:41.34,Main,Rimuru,0,0,0,\N,So let's all throw a party! \NThat's what I'm saying!
 Dialogue: 0,0:22:41.34,0:22:42.84,Main,Benimaru,0,0,0,,A party?
 Dialogue: 0,0:22:42.84,0:22:45.35,Main,Rigurd,0,0,0,,Let's do it! By all means!
 Dialogue: 0,0:22:45.87,0:22:48.60,Main,Rimuru,0,0,0,,If I have to make my debut anyway,
 Dialogue: 0,0:22:48.60,0:22:51.85,Main,Rimuru,0,0,0,,we might as well go big or go home!
 Dialogue: 0,0:22:52.23,0:22:53.60,Main,All,0,0,0,,Yes!
 Dialogue: 0,0:24:25.45,0:24:28.41,Italics_Top,Raphael,0,0,0,,Next time, "Everyone Has a Part to Play."
-Comment: 0,0:24:25.99,0:24:29.99,Next_Ep_Title,Title,0,0,0,,{\fad(975,0)\c&H202E70&\3c&HC9E4E7&}Everyone Has{\bord0\c&HC4DDE8&} a {\u1}Part to Play
 Dialogue: 9,0:24:26.03,0:24:26.07,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H04144E&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(796.1,709.63)\clip(521.88,608.8,686.11,737.28)}Everyone Has
 Dialogue: 9,0:24:26.07,0:24:26.11,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H04144E&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(796.1,709.63)\clip(522.24,608.8,806.9,725.96)}Everyone Has
 Dialogue: 9,0:24:26.11,0:24:26.15,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H04144E&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(796.1,709.63)\clip(519.32,599.68,887.56,752.97)}Everyone Has

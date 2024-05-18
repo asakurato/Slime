@@ -20,10 +20,10 @@ Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 07 [1080p].mkv
 Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 07 [1080p].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.625000
-Scroll Position: 837
-Active Line: 845
-Video Position: 34863
+Video Zoom Percent: 0.750000
+Scroll Position: 366
+Active Line: 375
+Video Position: 22554
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -325,8 +325,8 @@ Dialogue: 0,0:10:13.72,0:10:16.18,Main,Arnaud,0,0,0,,It's clear he puts far more
 Dialogue: 0,0:10:16.18,0:10:17.35,Main,Arnaud,0,0,0,,than most useless lords, too.
 Dialogue: 0,0:10:17.35,0:10:21.31,Main,Arnaud,0,0,0,,He's not so much a Demon Lord \Nas a good ruler, plain and simple.
 Dialogue: 0,0:10:21.31,0:10:22.89,Main,Bacchus,0,0,0,,I agree with Arnaud.
-Dialogue: 0,0:10:22.89,0:10:24.90,Main,Bacchus,0,0,0,,There is much we could learn from him.
-Dialogue: 0,0:10:25.23,0:10:27.52,Main,Bacchus,0,0,0,,Much we could make use of in Lubelius, even.
+Dialogue: 0,0:10:22.89,0:10:25.08,Main,Bacchus,0,0,0,,There is much we could learn from him.
+Dialogue: 0,0:10:25.08,0:10:27.52,Main,Bacchus,0,0,0,,Much we could make use of in Lubelius, even.
 Dialogue: 0,0:10:27.96,0:10:30.78,Main,Ritus,0,0,0,,We were right not to \Ndesignate him an enemy of God.
 Dialogue: 0,0:10:30.78,0:10:36.45,Main,Fritz,0,0,0,,Now we just have to hope Demon Lord \NRimuru accepts Lady Hinata's apology.
 Dialogue: 0,0:10:36.82,0:10:40.04,Main,Hinata,0,0,0,,All I can do is express my utmost sincerity.
@@ -418,8 +418,8 @@ Dialogue: 0,0:15:25.11,0:15:27.87,Main,Garde,0,0,0,,Lady Hinata didn't sell us o
 Dialogue: 0,0:15:27.87,0:15:29.83,Main,Renard,0,0,0,,All troops, engage!
 Dialogue: 0,0:15:30.20,0:15:33.83,Main,Soei,0,0,0,,Great Rimuru, it seems the \Ndetached force is making a move.
 Dialogue: 0,0:15:34.79,0:15:37.83,Main,Soei,0,0,0,,They attempted to disperse in all \Nfour directions around this city,
-Dialogue: 0,0:15:37.83,0:15:39.75,Main,Soei,0,0,0,,but Shion stopped them.
-Dialogue: 0,0:15:40.04,0:15:42.34,Main,Soei,0,0,0,,Combat is currently underway.
+Dialogue: 0,0:15:37.83,0:15:39.64,Main,Soei,0,0,0,,but Shion stopped them.
+Dialogue: 0,0:15:40.17,0:15:42.34,Main,Soei,0,0,0,,Combat is currently underway.
 Dialogue: 0,0:15:42.34,0:15:43.21,Main,Rimuru,0,0,0,,What?!
 Dialogue: 0,0:15:43.63,0:15:47.22,Italics,Rimuru,0,0,0,,I see... Hinata chose to fight, huh?
 Dialogue: 0,0:15:52.72,0:15:54.81,Italics,Nicolaus,0,0,0,,Lady Hinata, can you hear me?

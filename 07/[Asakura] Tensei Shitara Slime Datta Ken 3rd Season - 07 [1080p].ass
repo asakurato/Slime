@@ -15,23 +15,24 @@ ScaledBorderAndShadow: yes
 YCbCr Matrix: TV.709
 
 [Aegisub Project Garbage]
+Last Style Storage: Slime
 Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 07 [1080p].mkv
 Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 07 [1080p].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Scroll Position: 357
-Active Line: 369
-Video Position: 31836
+Video Zoom Percent: 0.625000
+Scroll Position: 356
+Active Line: 378
+Video Position: 35197
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Main,Roboto Medium,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.9,0,2,60,60,69,1
-Style: Italics,Roboto Medium,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,3.9,0,2,60,60,69,1
-Style: Flashback,Roboto Medium,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.9,0,2,60,60,69,1
-Style: Flashback_Italics,Roboto Medium,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,3.9,0,2,60,60,69,1
-Style: Main - Top,Roboto Medium,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.9,0,8,60,60,69,1
-Style: Italics_Top,Roboto Medium,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,3.9,0,8,60,60,69,1
+Style: Main,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
+Style: Italics,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
+Style: Flashback,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
+Style: Flashback_Italics,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
+Style: Main - Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
+Style: Italics_Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
 Style: Show_Title,Arial,60,&H00CD9612,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,3,6,0,8,30,30,30,1
 Style: Ep_Title,Times New Roman,54,&H00FFFFFF,&H000000FF,&H8C000000,&H8C000000,-1,0,0,0,100,100,0,0,1,3,0,3,30,120,150,1
 Style: Next_Ep_Title,Times New Roman,78,&H00250C00,&H000000FF,&H00D3DFDE,&H00000000,-1,0,0,0,100,100,0,0,3,6,0,2,30,30,330,1
@@ -45,35 +46,35 @@ Dialogue: 0,0:00:09.70,0:00:11.37,Flashback,Hinata,0,0,0,,Then I will introduce 
 Dialogue: 0,0:00:11.37,0:00:15.91,Flashback,Hinata,0,0,0,,I serve as the right hand of God \Nin the Holy Empire of Lubelius,
 Dialogue: 0,0:00:16.25,0:00:20.79,Flashback,Hinata,0,0,0,,as Chief Knight of the Imperial Guard \Nand Captain of the Holy Knights.
 Dialogue: 0,0:00:20.79,0:00:22.46,Flashback,Hinata,0,0,0,,My name is Hinata Sakaguchi.
-Dialogue: 0,0:00:22.46,0:00:25.51,Flashback,Hinata,0,0,0,,Though our relationship will be brief, \NI pray it will be meaningful.
-Dialogue: 0,0:00:25.51,0:00:27.72,Flashback,Hinata,0,0,0,,I have no interest in the words of a monster.
+Dialogue: 0,0:00:22.46,0:00:25.30,Flashback,Hinata,0,0,0,,Though our relationship will be brief, \NI pray it will be meaningful.
+Dialogue: 0,0:00:25.30,0:00:27.72,Flashback,Hinata,0,0,0,,I have no interest in the words of a monster.
 Dialogue: 0,0:00:30.76,0:00:33.43,Flashback,Hinata,0,0,0,,There's no doubt you're the \Nmonster that killed Shizu-sensei.
-Dialogue: 0,0:00:33.43,0:00:35.52,Flashback,Hinata,0,0,0,,And now I'm going to avenge her.
-Dialogue: 0,0:00:35.68,0:00:37.35,Flashback,Hinata,0,0,0,,Put an end to all!
-Dialogue: 0,0:00:37.35,0:00:39.19,Flashback,Hinata,0,0,0,,Disintegration!
-Dialogue: 0,0:00:45.82,0:00:46.90,Italics,Rimuru,0,0,0,,Hinata, huh?
+Dialogue: 0,0:00:33.43,0:00:35.56,Flashback,Hinata,0,0,0,,And now I'm going to avenge her.
+Dialogue: 0,0:00:35.56,0:00:37.10,Flashback,Hinata,0,0,0,,Put an end to all!
+Dialogue: 0,0:00:37.42,0:00:39.14,Flashback,Hinata,0,0,0,,Disintegration!
+Dialogue: 0,0:00:45.82,0:00:46.99,Italics,Rimuru,0,0,0,,Hinata, huh?
 Dialogue: 0,0:00:48.65,0:00:49.45,Italics,Rimuru,0,0,0,,So...
 Dialogue: 0,0:00:50.28,0:00:51.87,Italics,Rimuru,0,0,0,,What's her move going to be?
-Dialogue: 0,0:01:14.68,0:01:16.01,Main,Arnaud,0,0,0,,Lady Hinata!
-Dialogue: 0,0:01:16.18,0:01:17.47,Main,Arnaud,0,0,0,,Lady Hinata!
-Dialogue: 0,0:01:20.23,0:01:21.60,Main,Hinata,0,0,0,,Everyone...
-Dialogue: 0,0:01:21.90,0:01:23.10,Main,Hinata,0,0,0,,What are you doing here?
+Dialogue: 0,0:01:14.68,0:01:15.97,Main,Arnaud,0,0,0,,Lady Hinata!
+Dialogue: 0,0:01:16.30,0:01:17.47,Main,Arnaud,0,0,0,,Lady Hinata!
+Dialogue: 0,0:01:20.23,0:01:21.73,Main,Hinata,0,0,0,,Everyone...
+Dialogue: 0,0:01:22.02,0:01:23.10,Main,Hinata,0,0,0,,What are you doing here?
 Dialogue: 0,0:01:23.10,0:01:26.40,Main,Arnaud,0,0,0,,That's what I want to ask you. \NTrying to get the jump on us?
 Dialogue: 0,0:01:26.40,0:01:27.61,Main,Hinata,0,0,0,,Are you daft?
 Dialogue: 0,0:01:27.61,0:01:30.24,Main,Hinata,0,0,0,,There's no "getting \Nthe jump on" a conversation.
 Dialogue: 0,0:01:30.24,0:01:31.74,Main,Arnaud,0,0,0,,Oh, please.
 Dialogue: 0,0:01:31.74,0:01:34.41,Main,Arnaud,0,0,0,,Why are you dressed \Nfor a final battle, then?
 Dialogue: 0,0:01:34.41,0:01:36.16,Main,Arnaud,0,0,0,,You're not fooling anyone.
-Dialogue: 0,0:01:37.04,0:01:41.12,Main,Ritus,0,0,0,,We have no desire to stand \Ntall upon your sacrifice.
+Dialogue: 0,0:01:37.08,0:01:41.12,Main,Ritus,0,0,0,,We have no desire to stand \Ntall upon your sacrifice.
 Dialogue: 0,0:01:41.12,0:01:45.34,Main,Fritz,0,0,0,,And it's not as if Demon Lord \NRimuru told you to come alone.
 Dialogue: 0,0:01:45.92,0:01:49.26,Main,Hinata,0,0,0,,You do realize he's a Demon Lord, right?
-Dialogue: 0,0:01:49.26,0:01:52.72,Main,Hinata,0,0,0,,And I angered him, \Nwhich makes this my problem.
-Dialogue: 0,0:01:53.09,0:01:55.09,Main,Hinata,0,0,0,,Return to our nation at once.
+Dialogue: 0,0:01:49.26,0:01:52.84,Main,Hinata,0,0,0,,And I angered him, \Nwhich makes this my problem.
+Dialogue: 0,0:01:53.20,0:01:55.09,Main,Hinata,0,0,0,,Return to our nation at once.
 Dialogue: 0,0:01:55.85,0:01:58.60,Main,Arnaud,0,0,0,,All the others wanted to come along, too.
-Dialogue: 0,0:01:58.60,0:02:02.77,Main,Arnaud,0,0,0,,But it would definitely cause problems \Nif all of us slipped out after you.
-Dialogue: 0,0:02:07.23,0:02:09.53,Main,Arnaud,0,0,0,,As vice captain, \NRenard obviously had to stay.
-Dialogue: 0,0:02:09.53,0:02:12.32,Main,Arnaud,0,0,0,,The rest of us drew straws, \Nand Garde lost, so he stayed behind.
-Dialogue: 0,0:02:12.32,0:02:15.20,Main,Bacchus,0,0,0,,Garde's face when he drew \Nthat straw was a sight to behold.
+Dialogue: 0,0:01:58.88,0:02:02.94,Main,Arnaud,0,0,0,,But it would definitely cause problems \Nif all of us slipped out after you.
+Dialogue: 0,0:02:07.25,0:02:09.53,Main,Arnaud,0,0,0,,As vice captain, \NRenard obviously had to stay.
+Dialogue: 0,0:02:09.53,0:02:12.28,Main,Arnaud,0,0,0,,The rest of us drew straws, \Nand Garde lost, so he stayed behind.
+Dialogue: 0,0:02:12.28,0:02:15.20,Main,Bacchus,0,0,0,,Garde's face when he drew \Nthat straw was a sight to behold.
 Dialogue: 0,0:02:15.20,0:02:16.03,Main,Fritz,0,0,0,,Sure was.
 Dialogue: 0,0:02:16.37,0:02:18.24,Main,Fritz,0,0,0,,Wish you could've seen it, Captain!
 Dialogue: 0,0:02:21.20,0:02:22.75,Main,Hinata,0,0,0,,Have it your way.
@@ -81,11 +82,11 @@ Dialogue: 0,0:02:48.44,0:02:51.48,Show_Title,Title,0,0,0,,{\fad(1500,1)}That {\c
 Dialogue: 0,0:04:04.02,0:04:06.68,sign_27703_419_____Absolute_Sev,Text,0,0,0,,{\fad(600,0)\pos(930,870)\fs60\shad3\bord1.5\4a&H60&}Kingdom of Blumund
 Dialogue: 0,0:04:07.02,0:04:11.19,Ep_Title,Title,0,0,0,,{\fad(1475,500)}Episode 55: {\fscx70}Saint and Demon Clash
 Dialogue: 0,0:04:10.56,0:04:14.48,Main - Top,Arnaud,0,0,0,,The Kingdom of Blumund sure \Nhas come a long way.
-Dialogue: 0,0:04:18.07,0:04:19.45,Main,Ritus,0,0,0,,Those clothes...
+Dialogue: 0,0:04:17.95,0:04:19.45,Main,Ritus,0,0,0,,Those clothes...
 Dialogue: 0,0:04:19.45,0:04:22.66,Main,Ritus,0,0,0,,I've only seen the likes of them \Nin the Kingdom of Engrassia.
-Dialogue: 0,0:04:23.54,0:04:25.91,Main,Bacchus,0,0,0,,This is made of materials from monsters?
+Dialogue: 0,0:04:23.54,0:04:26.04,Main,Bacchus,0,0,0,,This is made of materials from monsters?
 Dialogue: 0,0:04:26.29,0:04:29.54,Main,Bacchus,0,0,0,,It's almost a waste to see \Nit so far out in the country.
-Dialogue: 0,0:04:29.71,0:04:32.42,Main,Fritz,0,0,0,,Tempest's influence, you think?
+Dialogue: 0,0:04:29.84,0:04:32.42,Main,Fritz,0,0,0,,Tempest's influence, you think?
 Dialogue: 0,0:04:32.42,0:04:34.09,Main,Hinata,0,0,0,,There could be no other reason.
 Dialogue: 0,0:04:34.38,0:04:37.22,Main,Ritus,0,0,0,,Advancing as a civilization \Nthrough trade with a Demon Lord...
 Dialogue: 0,0:04:37.22,0:04:38.34,Main,Hinata,0,0,0,,Let's go.
@@ -102,20 +103,20 @@ Dialogue: 0,0:05:04.62,0:05:07.41,sign_4961_43_It_hurts,Text,0,0,0,,{\c&H2F7086&
 Dialogue: 0,0:05:06.79,0:05:08.58,Main,Ritus,0,0,0,,I wonder what it says.
 Dialogue: 0,0:05:08.58,0:05:09.46,Main,Hinata,0,0,0,,We're going in.
 Dialogue: 0,0:05:12.00,0:05:13.59,Main,Girl,0,0,0,,Thank you for waiting!
-Dialogue: 0,0:05:13.75,0:05:15.96,Main,Girl,0,0,0,,Here's your tonkotsu ramen!
-Dialogue: 0,0:05:17.13,0:05:18.34,Italics,Hinata,0,0,0,,This is...
-Dialogue: 0,0:05:18.84,0:05:22.30,Italics,Hinata,0,0,0,,the real deal. It's actually ramen!
-Dialogue: 0,0:05:23.43,0:05:26.89,Main,Arnaud,0,0,0,,Um, what kind of food is this, exactly?
-Dialogue: 0,0:05:27.93,0:05:29.77,Italics,Hinata,0,0,0,,They even have chopsticks.
+Dialogue: 0,0:05:13.59,0:05:16.13,Main,Girl,0,0,0,,Here's your tonkotsu ramen!
+Dialogue: 0,0:05:17.13,0:05:18.63,Italics,Hinata,0,0,0,,This is...
+Dialogue: 0,0:05:18.63,0:05:22.30,Italics,Hinata,0,0,0,,the real deal. It's actually ramen!
+Dialogue: 0,0:05:23.39,0:05:26.89,Main,Arnaud,0,0,0,,Um, what kind of food is this, exactly?
+Dialogue: 0,0:05:27.81,0:05:29.82,Italics,Hinata,0,0,0,,They even have chopsticks.
 Dialogue: 0,0:05:34.86,0:05:36.61,Italics,Hinata,0,0,0,,The pork broth is so rich!
 Dialogue: 0,0:05:36.61,0:05:39.90,Italics,Hinata,0,0,0,,How in the world did people \Nof this world make this?
 Dialogue: 0,0:05:42.95,0:05:45.45,Italics,Hinata,0,0,0,,The springiness, the flavor...
 Dialogue: 0,0:05:45.45,0:05:47.37,Italics,Hinata,0,0,0,,They hold the soup so well.
-Dialogue: 0,0:05:47.99,0:05:49.87,Main,Arnaud,0,0,0,,Guess we should try it, too.
-Dialogue: 0,0:05:49.87,0:05:53.79,Main,Ritus,0,0,0,,Yes... though I'm not quite \Nsure how to use these...
+Dialogue: 0,0:05:47.92,0:05:49.87,Main,Arnaud,0,0,0,,Guess we should try it, too.
+Dialogue: 0,0:05:49.87,0:05:53.88,Main,Ritus,0,0,0,,Yes... though I'm not quite \Nsure how to use these...
 Dialogue: 0,0:05:58.84,0:06:01.30,Main,Bacchus,0,0,0,,This is incredible!
 Dialogue: 0,0:05:59.59,0:06:01.30,Main,Arnaud,0,0,0,,Wh-What the heck is this?!
-Dialogue: 0,0:06:01.42,0:06:03.64,Main,Rimuru,0,0,0,,Even the soup is shockingly delicious!
+Dialogue: 0,0:06:01.30,0:06:03.64,Main,Rimuru,0,0,0,,Even the soup is shockingly delicious!
 Dialogue: 0,0:06:03.64,0:06:05.55,Main,Fritz,0,0,0,,I never knew food like this existed!
 Dialogue: 0,0:06:07.14,0:06:09.60,Italics,Hinata,0,0,0,,Rimuru definitely had a hand in this.
 Dialogue: 0,0:06:10.14,0:06:14.10,Italics,Hinata,0,0,0,,How did he so perfectly recreate \Nthe flavors of our old world?
@@ -146,18 +147,18 @@ Dialogue: 0,0:07:11.04,0:07:14.87,Main,Fritz,0,0,0,,F-Forgive me. \NIt was just 
 Dialogue: 0,0:07:14.87,0:07:17.54,Main,Hinata,0,0,0,,If that wasn't enough for you, \Norder another plate.
 Dialogue: 0,0:07:17.54,0:07:19.04,Main,Four,0,0,0,,Another order of gyoza!
 Dialogue: 0,0:07:19.04,0:07:21.46,Main,Girl,0,0,0,,I'm so sorry. We just ran out.
-Dialogue: 0,0:07:21.46,0:07:22.55,Main,Four,0,0,0,,D'oh!
-Dialogue: 0,0:07:22.55,0:07:27.76,Main,Girl,0,0,0,,That's actually a new product sold to us \Nwholesale by Demon Lord Rimuru himself.
+Dialogue: 0,0:07:21.46,0:07:22.30,Main,Four,0,0,0,,D'oh!
+Dialogue: 0,0:07:22.30,0:07:27.76,Main,Girl,0,0,0,,That's actually a new product sold to us \Nwholesale by Demon Lord Rimuru himself.
 Dialogue: 0,0:07:27.76,0:07:30.43,Main,Girl,0,0,0,,So we don't have very much of it just yet.
 Dialogue: 0,0:07:30.43,0:07:31.81,Main,Fritz,0,0,0,,Ah, I see...
 Dialogue: 0,0:07:31.81,0:07:35.89,Italics,Hinata,0,0,0,,I get it. He told her to tell people that.
 Dialogue: 0,0:07:32.14,0:07:33.31,Main - Top,Arnaud,0,0,0,,It came straight from him?
 Dialogue: 0,0:07:33.31,0:07:34.18,Main - Top,Bacchus,0,0,0,,Well, damn...
-Dialogue: 0,0:07:34.18,0:07:35.81,Main - Top,Ritus,0,0,0,,Even the food?
+Dialogue: 0,0:07:34.18,0:07:35.89,Main - Top,Ritus,0,0,0,,Even the food?
 Dialogue: 0,0:07:35.89,0:07:36.94,Main,Fritz,0,0,0,,Last one...
 Dialogue: 0,0:07:37.48,0:07:38.56,Main,Hinata,0,0,0,,Thank you.
 Dialogue: 0,0:07:39.15,0:07:40.65,Main,Hinata,0,0,0,,It was truly delicious.
-Dialogue: 0,0:07:40.65,0:07:42.15,Main,Girl,0,0,0,,Thank you for your business!
+Dialogue: 0,0:07:40.65,0:07:42.40,Main,Girl,0,0,0,,Thank you for your business!
 Dialogue: 0,0:07:42.90,0:07:44.74,Main,Hinata,0,0,0,,Just so you all know...
 Dialogue: 0,0:07:45.15,0:07:47.41,Main,Hinata,0,0,0,,You'll gain weight \Nif you drink all the soup.
 Dialogue: 0,0:07:47.41,0:07:49.70,Main,Ritus,0,0,0,,Huh? But you drank it, too...
@@ -178,28 +179,28 @@ Dialogue: 0,0:08:23.98,0:08:26.57,Main,Arnaud,0,0,0,,That makes traveling immeas
 Dialogue: 0,0:08:26.57,0:08:31.62,Main,Bacchus,0,0,0,,That'd be why so many merchants \Npass through Blumund now, too.
 Dialogue: 0,0:08:34.54,0:08:35.70,Main,Arnaud,0,0,0,,They know we're here.
 Dialogue: 0,0:08:35.70,0:08:39.04,Main,Hinata,0,0,0,,Hold up, Arnaud. It doesn't seem that way.
-Dialogue: 0,0:08:39.21,0:08:41.92,Main,GoblinA,0,0,0,,Hey! Never seen you guys before.
-Dialogue: 0,0:08:42.13,0:08:43.80,Main,GoblinA,0,0,0,,You don't look like merchants.
+Dialogue: 0,0:08:39.04,0:08:41.89,Main,GoblinA,0,0,0,,Hey! Never seen you guys before.
+Dialogue: 0,0:08:42.26,0:08:43.80,Main,GoblinA,0,0,0,,You don't look like merchants.
 Dialogue: 0,0:08:43.80,0:08:45.17,Main,GoblinA,0,0,0,,Adventurers, perhaps?
 Dialogue: 0,0:08:45.17,0:08:47.09,Main,Hinata,0,0,0,,Yes, something like that.
 Dialogue: 0,0:08:47.09,0:08:48.47,Main,GoblinA,0,0,0,,Okay, gotcha.
-Dialogue: 0,0:08:48.80,0:08:51.93,Main,GoblinA,0,0,0,,I'm sure you'll be fine, \Nbut we'll give you a heads-up anyway.
+Dialogue: 0,0:08:48.68,0:08:51.93,Main,GoblinA,0,0,0,,I'm sure you'll be fine, \Nbut we'll give you a heads-up anyway.
 Dialogue: 0,0:08:52.22,0:08:55.10,Main,GoblinB,0,0,0,,No littering, and no fighting.
 Dialogue: 0,0:08:55.10,0:08:59.44,Main,GoblinB,0,0,0,,If you camp out, use the watering \Nholes located ten kilos apart.
 Dialogue: 0,0:08:59.44,0:09:00.69,Main,Arnaud,0,0,0,,What are "kilos"?
 Dialogue: 0,0:09:00.69,0:09:01.48,Main,Bacchus,0,0,0,,Dunno...
 Dialogue: 0,0:09:01.48,0:09:02.94,Main,Hinata,0,0,0,,Just shut up and listen.
-Dialogue: 0,0:09:03.15,0:09:05.48,Main,GoblinB,0,0,0,,There are police stations \Nevery twenty kilos,
+Dialogue: 0,0:09:03.25,0:09:05.48,Main,GoblinB,0,0,0,,There are police stations \Nevery twenty kilos,
 Dialogue: 0,0:09:05.48,0:09:07.19,Main,GoblinB,0,0,0,,so it's safer to stick by them.
 Dialogue: 0,0:09:07.19,0:09:11.61,Main,GoblinB,0,0,0,,If you've got money, you might want to use \Nthe lodgings set up every forty kilos.
 Dialogue: 0,0:09:11.61,0:09:14.49,Main,GoblinA,0,0,0,,You'll see a glowing stone \Nat every ten-kilo marker,
 Dialogue: 0,0:09:14.49,0:09:16.29,Main,GoblinA,0,0,0,,but make sure you don't touch them.
-Dialogue: 0,0:09:16.45,0:09:19.00,Main,GoblinA,0,0,0,,They maintain the barrier over the road.
+Dialogue: 0,0:09:16.58,0:09:19.00,Main,GoblinA,0,0,0,,They maintain the barrier over the road.
 Dialogue: 0,0:09:19.00,0:09:22.42,Main,GoblinA,0,0,0,,If you break one, \Nyou'll be hit with a heavy penalty.
 Dialogue: 0,0:09:22.42,0:09:23.46,Main,GoblinA,0,0,0,,Got all that?
 Dialogue: 0,0:09:23.75,0:09:27.05,Main,Hinata,0,0,0,,Yes, understood. \NThank you for the kind warning.
 Dialogue: 0,0:09:27.05,0:09:28.05,Main,GoblinA,0,0,0,,Hey, no prob.
-Dialogue: 0,0:09:28.17,0:09:31.55,Main,GoblinA,0,0,0,,If you run into any trouble, \Njust let us guards know.
+Dialogue: 0,0:09:28.05,0:09:31.55,Main,GoblinA,0,0,0,,If you run into any trouble, \Njust let us guards know.
 Dialogue: 0,0:09:34.68,0:09:36.97,Main,Ritus,0,0,0,,There really is a watering hole.
 Dialogue: 0,0:09:36.97,0:09:38.56,Main,Fritz,0,0,0,,And it's free?
 Dialogue: 0,0:09:39.39,0:09:41.56,Italics,Hinata,0,0,0,,It's practically a campground.
@@ -219,7 +220,7 @@ Dialogue: 0,0:10:17.35,0:10:21.31,Main,Arnaud,0,0,0,,He's not so much a Demon Lo
 Dialogue: 0,0:10:21.31,0:10:22.89,Main,Bacchus,0,0,0,,I agree with Arnaud.
 Dialogue: 0,0:10:22.89,0:10:24.90,Main,Bacchus,0,0,0,,There is much we could learn from him.
 Dialogue: 0,0:10:25.23,0:10:27.52,Main,Bacchus,0,0,0,,Much we could make use of in Lubelius, even.
-Dialogue: 0,0:10:27.82,0:10:30.78,Main,Ritus,0,0,0,,We were right not to \Ndesignate him an enemy of God.
+Dialogue: 0,0:10:27.96,0:10:30.78,Main,Ritus,0,0,0,,We were right not to \Ndesignate him an enemy of God.
 Dialogue: 0,0:10:30.78,0:10:36.45,Main,Fritz,0,0,0,,Now we just have to hope Demon Lord \NRimuru accepts Lady Hinata's apology.
 Dialogue: 0,0:10:36.82,0:10:40.04,Main,Hinata,0,0,0,,All I can do is express my utmost sincerity.
 Dialogue: 0,0:10:40.50,0:10:43.12,Main,Hinata,0,0,0,,And if it doesn't work, \NI'll just have to take him on.
@@ -230,8 +231,8 @@ Dialogue: 0,0:10:52.30,0:10:56.26,Italics,Hinata,0,0,0,,Rimuru genuinely wishes 
 Dialogue: 0,0:10:56.76,0:10:59.35,Italics,Hinata,0,0,0,,But if that's true, then why?
 Dialogue: 0,0:11:00.39,0:11:02.56,Italics,Hinata,0,0,0,,Why suggest a one-on-one fight now?
 Dialogue: 0,0:11:06.48,0:11:12.24,Main,Soei,0,0,0,,Hinata's group should reach Tempest \Nby this evening, as projected.
-Dialogue: 0,0:11:12.49,0:11:14.07,Main,Rimuru,0,0,0,,Nice job, Soei.
-Dialogue: 0,0:11:14.07,0:11:15.66,Main,Soei,0,0,0,,Really, this is nothing.
+Dialogue: 0,0:11:12.64,0:11:14.07,Main,Rimuru,0,0,0,,Nice job, Soei.
+Dialogue: 0,0:11:14.07,0:11:15.86,Main,Soei,0,0,0,,Really, this is nothing.
 Dialogue: 0,0:11:16.11,0:11:20.29,Main,Soei,0,0,0,,That aside, are you sure we shouldn't \Nhave killed Hinata by poisoning her?
 Dialogue: 0,0:11:20.29,0:11:21.37,Main,Rimuru,0,0,0,,Are you nuts?!
 Dialogue: 0,0:11:21.70,0:11:23.37,Main,Benimaru,0,0,0,,They got here in two weeks,
@@ -243,9 +244,9 @@ Dialogue: 0,0:11:34.88,0:11:39.39,Main,Benimaru,0,0,0,,Offering herself as bait 
 Dialogue: 0,0:11:40.10,0:11:42.27,Main,Rimuru,0,0,0,,That's possible, too.
 Dialogue: 0,0:11:42.27,0:11:44.31,Main,Rimuru,0,0,0,,It's Hinata we're talking about, after all.
 Dialogue: 0,0:11:44.64,0:11:46.39,Main,Rimuru,0,0,0,,What's the detached force doing?
-Dialogue: 0,0:11:46.39,0:11:47.02,Main,Soei,0,0,0,,Well...
-Dialogue: 0,0:11:47.48,0:11:50.44,Main,Soei,0,0,0,,They're using the old road \Nto make a stealthy approach.
-Dialogue: 0,0:11:50.82,0:11:52.61,Main,Soei,0,0,0,,Had we not caught them \Nwhen this all started,
+Dialogue: 0,0:11:46.39,0:11:47.15,Main,Soei,0,0,0,,Well...
+Dialogue: 0,0:11:47.53,0:11:50.44,Main,Soei,0,0,0,,They're using the old road \Nto make a stealthy approach.
+Dialogue: 0,0:11:50.94,0:11:52.61,Main,Soei,0,0,0,,Had we not caught them \Nwhen this all started,
 Dialogue: 0,0:11:52.61,0:11:55.53,Main,Soei,0,0,0,,we might not have noticed \Nthey were there at all.
 Dialogue: 0,0:11:55.53,0:11:58.28,Main,Rimuru,0,0,0,,So their side's taking \Nall-out military action.
 Dialogue: 0,0:11:58.28,0:11:59.62,Main,Benimaru,0,0,0,,This isn't good.
@@ -255,29 +256,29 @@ Dialogue: 0,0:12:12.55,0:12:15.67,Main,Garde,0,0,0,,The magicule density \Nis lo
 Dialogue: 0,0:12:15.67,0:12:16.51,Main,Renard,0,0,0,,Yeah.
 Dialogue: 0,0:12:18.22,0:12:21.97,Italics,Renard,0,0,0,,Maybe the story of Veldora's \Nreturn really was a ruse?
 Dialogue: 0,0:12:22.43,0:12:24.81,Italics,Renard,0,0,0,,If so, then Lady Hinata...
-Dialogue: 0,0:12:26.89,0:12:28.27,Flashback,Dena,0,0,0,,Renard.
+Dialogue: 0,0:12:26.89,0:12:28.48,Flashback,Dena,0,0,0,,Renard.
 Dialogue: 0,0:12:29.73,0:12:30.69,Flashback,Renard,0,0,0,,Well, if it isn't...
 Dialogue: 0,0:12:31.23,0:12:32.86,Flashback,Renard,0,0,0,,the Seven Days Clergy.
-Dialogue: 0,0:12:33.53,0:12:36.65,Flashback,Dena,0,0,0,,There is something of which \Nwe must inform you alone.
-Dialogue: 0,0:12:36.95,0:12:37.57,Flashback,Renard,0,0,0,,Of course.
-Dialogue: 0,0:12:38.40,0:12:39.74,Flashback,Dena,0,0,0,,You see,
+Dialogue: 0,0:12:33.53,0:12:36.78,Flashback,Dena,0,0,0,,There is something of which \Nwe must inform you alone.
+Dialogue: 0,0:12:36.78,0:12:37.57,Flashback,Renard,0,0,0,,Of course.
+Dialogue: 0,0:12:38.40,0:12:39.91,Flashback,Dena,0,0,0,,You see,
 Dialogue: 0,0:12:40.53,0:12:44.24,Flashback,Dena,0,0,0,,Hinata and Demon Lord \NValentine were connected.
 Dialogue: 0,0:12:45.54,0:12:48.50,Flashback,Arze,0,0,0,,When Demon Lord Valentine was killed,
-Dialogue: 0,0:12:48.50,0:12:52.17,Flashback,Arze,0,0,0,,he let that information slip \Nwhile pleading for his life.
-Dialogue: 0,0:12:52.17,0:12:55.46,Flashback,Renard,0,0,0,,Lady Hinata and... Demon Lord Valentine?
-Dialogue: 0,0:12:55.67,0:12:58.38,Flashback,Vena,0,0,0,,That is not the end of the story.
+Dialogue: 0,0:12:48.50,0:12:52.00,Flashback,Arze,0,0,0,,he let that information slip \Nwhile pleading for his life.
+Dialogue: 0,0:12:52.00,0:12:55.51,Flashback,Renard,0,0,0,,Lady Hinata and... Demon Lord Valentine?
+Dialogue: 0,0:12:55.78,0:12:58.38,Flashback,Vena,0,0,0,,That is not the end of the story.
 Dialogue: 0,0:12:58.38,0:13:03.43,Flashback,Dena,0,0,0,,Though it is hard to believe, she is now \Ntrying to connect with Demon Lord Rimuru.
 Dialogue: 0,0:13:03.43,0:13:04.51,Flashback,Renard,0,0,0,,B-But...
-Dialogue: 0,0:13:04.68,0:13:08.56,Flashback,Renard,0,0,0,,Lady Hinata is the most devoted \NLuminist follower there is.
+Dialogue: 0,0:13:04.51,0:13:08.56,Flashback,Renard,0,0,0,,Lady Hinata is the most devoted \NLuminist follower there is.
 Dialogue: 0,0:13:08.56,0:13:10.14,Flashback,Renard,0,0,0,,She would never betray God or us.
 Dialogue: 0,0:13:10.77,0:13:14.15,Flashback,Dena,0,0,0,,We have our doubts concerning that, as well.
 Dialogue: 0,0:13:14.15,0:13:17.78,Flashback,Vena,0,0,0,,There is one way to make certain, but...
 Dialogue: 0,0:13:17.78,0:13:20.07,Flashback,Renard,0,0,0,,Wh-What is it?
 Dialogue: 0,0:13:22.24,0:13:25.54,Flashback,Dena,0,0,0,,Once you have been told, \Nthere will be no going back.
 Dialogue: 0,0:13:26.83,0:13:27.91,Flashback,Renard,0,0,0,,That's fine.
-Dialogue: 0,0:13:29.91,0:13:31.29,Flashback,Dena,0,0,0,,You must
+Dialogue: 0,0:13:29.91,0:13:31.46,Flashback,Dena,0,0,0,,You must
 Dialogue: 0,0:13:31.83,0:13:33.96,Flashback,Dena,0,0,0,,kill Demon Lord Rimuru.
-Dialogue: 0,0:13:35.17,0:13:37.59,Flashback,Arze,0,0,0,,Do this, and you will find the answer.
+Dialogue: 0,0:13:35.21,0:13:37.59,Flashback,Arze,0,0,0,,Do this, and you will find the answer.
 Dialogue: 0,0:13:37.59,0:13:40.68,Flashback,Vena,0,0,0,,If Hinata is truly connected \Nto the Demon Lord,
 Dialogue: 0,0:13:40.68,0:13:43.85,Flashback,Vena,0,0,0,,she will risk life and limb to stop you.
 Dialogue: 0,0:13:43.85,0:13:47.06,Flashback,Renard,0,0,0,,B-But he has the \NEvil Dragon Veldora on his side...
@@ -285,9 +286,9 @@ Dialogue: 0,0:13:47.06,0:13:48.35,Flashback,Dena,0,0,0,,Do not falter.
 Dialogue: 0,0:13:48.35,0:13:50.64,Flashback,Arze,0,0,0,,Remain calm and think.
 Dialogue: 0,0:13:50.64,0:13:53.94,Flashback,Vena,0,0,0,,Has the Evil Dragon truly returned?
 Dialogue: 0,0:13:53.94,0:13:57.61,Flashback,Vena,0,0,0,,Has it not occurred to you \Nthat it was, perhaps, all a ruse?
-Dialogue: 0,0:13:57.98,0:13:59.53,Flashback_Italics,Renard,0,0,0,,Come to think of it,
+Dialogue: 0,0:13:58.12,0:13:59.53,Flashback_Italics,Renard,0,0,0,,Come to think of it,
 Dialogue: 0,0:13:59.53,0:14:03.49,Flashback_Italics,Renard,0,0,0,,only the emperor and Lady Hinata \Nhave confirmed Veldora's return...
-Dialogue: 0,0:14:04.03,0:14:07.16,Flashback,Renard,0,0,0,,So you are saying Veldora is not truly back?
+Dialogue: 0,0:14:03.88,0:14:07.16,Flashback,Renard,0,0,0,,So you are saying Veldora is not truly back?
 Dialogue: 0,0:14:07.16,0:14:09.20,Flashback,Dena,0,0,0,,That is highly likely.
 Dialogue: 0,0:14:09.20,0:14:12.79,Flashback,Arze,0,0,0,,Reyhiem claimed that he \Nnever saw Veldora, either.
 Dialogue: 0,0:14:12.79,0:14:17.80,Flashback,Vena,0,0,0,,It may be that Hinata is merely \Ninstigating the cloistered emperor.
@@ -298,16 +299,16 @@ Dialogue: 0,0:14:33.14,0:14:34.15,Flashback_Italics,Renard,0,0,0,,That's right.
 Dialogue: 0,0:14:34.48,0:14:36.86,Flashback_Italics,Renard,0,0,0,,There's no way Lady Hinata would betray us.
 Dialogue: 0,0:14:37.52,0:14:40.78,Flashback_Italics,Renard,0,0,0,,I'm the only one who can save her.
 Dialogue: 0,0:14:43.20,0:14:47.20,Flashback,Renard,0,0,0,,I strove to become a Holy Knight \Nto follow in her footsteps.
-Dialogue: 0,0:14:47.91,0:14:52.04,Flashback,Renard,0,0,0,,I, Renard, will prove \NLady Hinata's innocence.
+Dialogue: 0,0:14:48.09,0:14:52.04,Flashback,Renard,0,0,0,,I, Renard, will prove \NLady Hinata's innocence.
 Dialogue: 0,0:14:53.08,0:14:57.38,Flashback,Dena,0,0,0,,Good. We have borne witness to your resolve.
 Dialogue: 0,0:14:57.38,0:14:58.84,Flashback,Arze,0,0,0,,Renard...
 Dialogue: 0,0:14:58.84,0:14:59.55,Flashback,Renard,0,0,0,,Yes.
-Dialogue: 0,0:14:59.92,0:15:01.55,Flashback,Arze,0,0,0,,We are counting on you.
+Dialogue: 0,0:14:59.97,0:15:01.55,Flashback,Arze,0,0,0,,We are counting on you.
 Dialogue: 0,0:15:04.05,0:15:06.93,Main,Renard,0,0,0,,We will now initiate a siege.
-Dialogue: 0,0:15:07.64,0:15:10.43,Main,Renard,0,0,0,,Each unit will henceforth \Ndeploy to its assigned post.
+Dialogue: 0,0:15:07.68,0:15:10.43,Main,Renard,0,0,0,,Each unit will henceforth \Ndeploy to its assigned post.
 Dialogue: 0,0:15:20.69,0:15:21.61,Main,Renard,0,0,0,,An ambush?!
 Dialogue: 0,0:15:25.11,0:15:27.87,Main,Garde,0,0,0,,Lady Hinata didn't sell us out, did she?
-Dialogue: 0,0:15:28.07,0:15:29.83,Main,Renard,0,0,0,,All troops, engage!
+Dialogue: 0,0:15:27.87,0:15:29.83,Main,Renard,0,0,0,,All troops, engage!
 Dialogue: 0,0:15:30.20,0:15:33.83,Main,Soei,0,0,0,,Great Rimuru, it seems the \Ndetached force is making a move.
 Dialogue: 0,0:15:34.79,0:15:37.83,Main,Soei,0,0,0,,They attempted to disperse in all \Nfour directions around this city,
 Dialogue: 0,0:15:37.83,0:15:39.75,Main,Soei,0,0,0,,but Shion stopped them.
@@ -319,18 +320,18 @@ Dialogue: 0,0:15:54.81,0:15:57.77,Italics,Hinata,0,0,0,,Yes. Has something happe
 Dialogue: 0,0:15:58.31,0:16:00.11,Italics,Nicolaus,0,0,0,,Please remain calm and listen.
 Dialogue: 0,0:16:00.11,0:16:04.40,Italics,Nicolaus,0,0,0,,The Three Battlesages have secretly joined \Nthe civil war in the Kingdom of Falmuth.
 Dialogue: 0,0:16:04.40,0:16:05.65,Italics,Hinata,0,0,0,,The Three Battlesages?
-Dialogue: 0,0:16:06.15,0:16:08.74,Italics,Hinata,0,0,0,,Did the cloistered \Nemperor send them himself?
-Dialogue: 0,0:16:08.74,0:16:10.58,Italics,Nicolaus,0,0,0,,The details are unclear,
-Dialogue: 0,0:16:10.58,0:16:13.62,Italics,Nicolaus,0,0,0,,but I believe it... to diso... your orders.
+Dialogue: 0,0:16:05.86,0:16:08.45,Italics,Hinata,0,0,0,,Did the cloistered \Nemperor send them himself?
+Dialogue: 0,0:16:08.91,0:16:10.53,Italics,Nicolaus,0,0,0,,The details are unclear,
+Dialogue: 0,0:16:10.53,0:16:13.62,Italics,Nicolaus,0,0,0,,but I believe it... to diso... your orders.
 Dialogue: 0,0:16:13.62,0:16:15.08,Italics,Hinata,0,0,0,,Huh? What'd you say?
 Dialogue: 0,0:16:15.08,0:16:17.79,Italics,Nicolaus,0,0,0,,Please be... of the... Seven Days...
 Dialogue: 0,0:16:19.17,0:16:20.29,Main,Hinata,0,0,0,,Nicolaus?
 Dialogue: 0,0:16:21.84,0:16:24.21,Main,Arnaud,0,0,0,,Lady Hinata, is something wrong?
 Dialogue: 0,0:16:24.21,0:16:26.26,Main,Hinata,0,0,0,,My magic communication was cut off.
 Dialogue: 0,0:16:26.26,0:16:28.30,Main,Hinata,0,0,0,,As if someone caused interference.
-Dialogue: 0,0:16:29.22,0:16:31.43,Italics,Hinata,0,0,0,,What was that last thing he tried to say?
+Dialogue: 0,0:16:29.05,0:16:31.43,Italics,Hinata,0,0,0,,What was that last thing he tried to say?
 Dialogue: 0,0:16:32.31,0:16:34.64,Italics,Hinata,0,0,0,,I think I heard "Seven Days"...
-Dialogue: 0,0:16:38.77,0:16:39.94,Main,Arnaud,0,0,0,,This presence...
+Dialogue: 0,0:16:38.60,0:16:39.94,Main,Arnaud,0,0,0,,This presence...
 Dialogue: 0,0:16:40.36,0:16:41.40,Main,Arnaud,0,0,0,,Renard?!
 Dialogue: 0,0:16:42.44,0:16:43.40,Main,Hinata,0,0,0,,Let's go!
 Dialogue: 0,0:16:46.19,0:16:49.28,Main,Rimuru,0,0,0,,Well, I went ahead and interfered \Nwith her magic communication,
@@ -338,14 +339,14 @@ Dialogue: 0,0:16:49.28,0:16:51.95,Main,Rimuru,0,0,0,,but who was Hinata trying t
 Dialogue: 0,0:16:51.95,0:16:55.04,Main,Soei,0,0,0,,Her group headed toward the battlefield \Nat full speed immediately afterward.
 Dialogue: 0,0:16:56.29,0:16:59.33,Main,Rimuru,0,0,0,,No use thinking about it. \NWe proceed as planned.
 Dialogue: 0,0:16:59.71,0:17:02.96,Main,Rimuru,0,0,0,,Hinata and I are going to \Nsettle this ourselves.
-Dialogue: 0,0:17:03.13,0:17:05.76,Main,Benimaru,0,0,0,,Got it. We won't butt in.
+Dialogue: 0,0:17:03.29,0:17:05.76,Main,Benimaru,0,0,0,,Got it. We won't butt in.
 Dialogue: 0,0:17:05.76,0:17:06.71,Main,Rimuru,0,0,0,,Thanks!
 Dialogue: 0,0:17:06.71,0:17:10.09,Main,Albis,0,0,0,,Thank you for giving us this \Nchance to repay our debt.
 Dialogue: 0,0:17:10.76,0:17:12.10,Main,Suphia,0,0,0,,I've been waiting for this!
 Dialogue: 0,0:17:12.10,0:17:13.47,Main,Rimuru,0,0,0,,I'm counting on you to slow them down!
 Dialogue: 0,0:17:14.47,0:17:16.35,Italics,Rimuru,0,0,0,,Shion seemed raring to go,
-Dialogue: 0,0:17:16.35,0:17:19.73,Italics,Rimuru,0,0,0,,but the Crusaders might be too \Nmuch for Yomigaeri to handle.
-Dialogue: 0,0:17:22.11,0:17:22.81,Main,Rimuru,0,0,0,,Okay.
+Dialogue: 0,0:17:16.35,0:17:19.69,Italics,Rimuru,0,0,0,,but the Crusaders might be too \Nmuch for Yomigaeri to handle.
+Dialogue: 0,0:17:22.11,0:17:22.73,Main,Rimuru,0,0,0,,Okay.
 Dialogue: 0,0:17:23.06,0:17:23.86,Main,Rimuru,0,0,0,,Let's go!
 Dialogue: 0,0:17:23.86,0:17:24.61,Main,All,0,0,0,,Yes, sir!
 Dialogue: 0,0:17:24.61,0:17:25.65,Main,Shuna,0,0,0,,Best of luck!
@@ -361,8 +362,8 @@ Dialogue: 0,0:18:53.15,0:18:54.74,Main,Rimuru,0,0,0,,Damn, they're too good.
 Dialogue: 0,0:18:55.57,0:18:57.37,Main,Shion,0,0,0,,Gobwa, Gobzo.
 Dialogue: 0,0:18:57.37,0:18:59.54,Main,Shion,0,0,0,,Join the battle at once.
 Dialogue: 0,0:19:00.29,0:19:03.08,Main,Gobwa,0,0,0,,Um, but in the strategy meeting,
-Dialogue: 0,0:19:03.08,0:19:05.71,Main,Gobwa,0,0,0,,it was decided that we \Nwould remain on standby...
-Dialogue: 0,0:19:05.71,0:19:07.21,Main,Shion,0,0,0,,Are you two idiots?!
+Dialogue: 0,0:19:03.08,0:19:05.58,Main,Gobwa,0,0,0,,it was decided that we \Nwould remain on standby...
+Dialogue: 0,0:19:05.58,0:19:07.21,Main,Shion,0,0,0,,Are you two idiots?!
 Dialogue: 0,0:19:07.21,0:19:10.88,Main,Shion,0,0,0,,Victory is right before our eyes! \NHow can you not see that?
 Dialogue: 0,0:19:10.88,0:19:13.01,Main,Shion,0,0,0,,It's by challenging \Nstronger foes and winning
 Dialogue: 0,0:19:13.01,0:19:14.88,Main,Shion,0,0,0,,that you become able to overcome any wall!
@@ -377,28 +378,28 @@ Dialogue: 0,0:19:38.70,0:19:41.79,Main,Gobzo,0,0,0,,I-I'm going!
 Dialogue: 0,0:19:42.66,0:19:44.12,Main,Rimuru,0,0,0,,Was that really wise, Benimaru?
 Dialogue: 0,0:19:44.50,0:19:48.59,Main,Benimaru,0,0,0,,Not really, but adapting \Nto the needs of the moment isn't wrong.
 Dialogue: 0,0:19:48.59,0:19:51.38,Main,Benimaru,0,0,0,,I'm sure she gave that order \Nbecause she's certain they'll win.
-Dialogue: 0,0:19:51.38,0:19:52.55,Main,Rimuru,0,0,0,,That's true.
-Dialogue: 0,0:19:52.88,0:19:55.38,Main,Rimuru,0,0,0,,If they can render the enemy \Npowerless without getting hurt,
-Dialogue: 0,0:19:55.38,0:19:57.26,Main,Rimuru,0,0,0,,I guess there's no reason to hold back.
+Dialogue: 0,0:19:51.38,0:19:52.67,Main,Rimuru,0,0,0,,That's true.
+Dialogue: 0,0:19:52.67,0:19:55.34,Main,Rimuru,0,0,0,,If they can render the enemy \Npowerless without getting hurt,
+Dialogue: 0,0:19:55.34,0:19:57.26,Main,Rimuru,0,0,0,,I guess there's no reason to hold back.
 Dialogue: 0,0:20:19.78,0:20:22.58,Main,Albis,0,0,0,,What incredible combat skills.
 Dialogue: 0,0:20:22.58,0:20:25.79,Main,Albis,0,0,0,,I didn't realize this country still \N had such strong people.
 Dialogue: 0,0:20:25.79,0:20:28.04,Main,Suphia,0,0,0,,Yeah, they're trouble, all right.
-Dialogue: 0,0:20:28.04,0:20:29.79,Main,Suphia,0,0,0,,Even I'd struggle with them.
+Dialogue: 0,0:20:28.04,0:20:29.88,Main,Suphia,0,0,0,,Even I'd struggle with them.
 Dialogue: 0,0:20:30.25,0:20:31.29,Main,Soei,0,0,0,,Great Rimuru.
 Dialogue: 0,0:20:31.71,0:20:34.38,Main,Soei,0,0,0,,If things continue at this pace, we may win.
 Dialogue: 0,0:20:34.84,0:20:37.38,Main,Rimuru,0,0,0,,Even though this wasn't really the plan...
 Dialogue: 0,0:20:57.32,0:20:58.66,Main,Arnaud,0,0,0,,This is...
-Dialogue: 0,0:20:59.16,0:21:02.49,Main,Bacchus,0,0,0,,Our Crusaders are \Nactually being pushed back?
+Dialogue: 0,0:20:59.20,0:21:02.49,Main,Bacchus,0,0,0,,Our Crusaders are \Nactually being pushed back?
 Dialogue: 0,0:21:04.49,0:21:08.21,Italics,Hinata,0,0,0,,More importantly, \Nwhy are Renard and Garde here?
-Dialogue: 0,0:21:09.21,0:21:11.92,Italics,Hinata,0,0,0,,Now that hostilities have begun,
+Dialogue: 0,0:21:09.12,0:21:11.92,Italics,Hinata,0,0,0,,Now that hostilities have begun,
 Dialogue: 0,0:21:11.92,0:21:14.09,Italics,Hinata,0,0,0,,I doubt negotiations alone will end it.
-Dialogue: 0,0:21:15.59,0:21:16.51,Italics,Hinata,0,0,0,,Rimuru!
+Dialogue: 0,0:21:15.46,0:21:16.76,Italics,Hinata,0,0,0,,Rimuru!
 Dialogue: 0,0:21:16.97,0:21:19.26,Main,Arnaud,0,0,0,,The Three Beastketeers?! And...
 Dialogue: 0,0:21:19.68,0:21:22.43,Main,Arnaud,0,0,0,,Ogres... no, Kijin?!
-Dialogue: 0,0:21:22.89,0:21:25.93,Main,Hinata,0,0,0,,No. Those are Oni.
+Dialogue: 0,0:21:22.76,0:21:25.93,Main,Hinata,0,0,0,,No. Those are Oni.
 Dialogue: 0,0:21:26.39,0:21:28.02,Main,Ritus,0,0,0,,I've heard of them.
 Dialogue: 0,0:21:28.02,0:21:31.23,Main,Ritus,0,0,0,,They're said to wield supernatural \Npowers on the level of local deities!
-Dialogue: 0,0:21:31.40,0:21:34.69,Main,Hinata,0,0,0,,They're apparently one of the species \Nthe Ogres can evolve into,
+Dialogue: 0,0:21:31.23,0:21:34.69,Main,Hinata,0,0,0,,They're apparently one of the species \Nthe Ogres can evolve into,
 Dialogue: 0,0:21:34.69,0:21:37.24,Main,Hinata,0,0,0,,but very few actually achieve that level.
 Dialogue: 0,0:21:37.53,0:21:39.95,Main,Hinata,0,0,0,,Consider their danger level \Nto be Special A class.
 Dialogue: 0,0:21:40.82,0:21:43.12,Main,Fritz,0,0,0,,This is a Demon Lord's domain,
@@ -407,7 +408,7 @@ Dialogue: 0,0:21:47.04,0:21:48.79,Italics,Hinata,0,0,0,,I have four subordinates
 Dialogue: 0,0:21:48.79,0:21:50.08,Italics,Hinata,0,0,0,,It's no coincidence.
 Dialogue: 0,0:21:50.37,0:21:52.83,Italics,Hinata,0,0,0,,I should assume Rimuru chose \Na number to match mine.
 Dialogue: 0,0:21:53.71,0:21:57.92,Flashback,Rimuru,0,0,0,,I'll take you on. You and me, one-on-one.
-Dialogue: 0,0:21:58.13,0:21:59.38,Italics,Hinata,0,0,0,,That's right.
+Dialogue: 0,0:21:57.92,0:21:59.38,Italics,Hinata,0,0,0,,That's right.
 Dialogue: 0,0:21:59.38,0:22:02.76,Italics,Hinata,0,0,0,,You wanted a one-on-one battle with me.
 Dialogue: 0,0:22:03.30,0:22:06.39,Italics,Hinata,0,0,0,,Does this mean you don't want \Nanyone getting in the way?
 Dialogue: 0,0:22:07.81,0:22:10.14,Main,Shion,0,0,0,,Second unit, chase the enemy into the forest!

@@ -21,8 +21,10 @@ Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 08 [1080p].mkv
 Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 08 [1080p].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.750000
-Video Position: 35124
+Video Zoom Percent: 0.500000
+Scroll Position: 111
+Active Line: 136
+Video Position: 10878
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -177,7 +179,7 @@ Dialogue: 0,0:07:21.30,0:07:23.59,Italics,Renard,0,0,0,,An Oni would be, at \Nth
 Dialogue: 0,0:07:23.59,0:07:26.63,Italics,Renard,0,0,0,,no, closer to a local deity.
 Dialogue: 0,0:07:26.63,0:07:28.80,Italics,Renard,0,0,0,,One that could even become a Demon Lord.
 Dialogue: 0,0:07:28.80,0:07:32.56,Main,Shion,0,0,0,,You're close, but not quite.
-Dialogue: 0,0:07:33.68,0:07:37.35,Main - Top,Shion,0,0,0,,Benimaru and the others who \Nare fighting your buddies are Oni,
+Dialogue: 0,0:07:33.68,0:07:37.35,Main,Shion,0,0,0,,Benimaru and the others who \Nare fighting your buddies are Oni,
 Dialogue: 0,0:07:37.90,0:07:41.44,Main,Shion,0,0,0,,but I evolved in a slightly \Ndifferent direction.
 Dialogue: 0,0:07:43.44,0:07:45.74,Main,Shion,0,0,0,,I am an {\i1}Wicked Oni{\i0}.
 Dialogue: 0,0:07:46.03,0:07:48.82,Main,Shion,0,0,0,,So however nice you might think I am...

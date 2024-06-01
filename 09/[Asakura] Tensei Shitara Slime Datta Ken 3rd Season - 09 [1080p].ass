@@ -20,10 +20,10 @@ Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 09 [1080p].mkv
 Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 09 [1080p].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Scroll Position: 198
-Active Line: 204
-Video Position: 19446
+Video Zoom Percent: 0.750000
+Scroll Position: 325
+Active Line: 341
+Video Position: 35206
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -42,18 +42,18 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.48,0:00:04.32,Main - Top,Damrada,0,0,0,,There's little doubt this land will \Nbe the eye of the storm.
 Dialogue: 0,0:00:01.40,0:00:06.78,sign_18533_289_Pain_Nullificati,Text,0,0,0,,{\fad(500,500)\pos(1038,750)\c&H596962&}Kingdom of Falmuth\N{\fs36}Count Nidol Migam's Domain
 Dialogue: 0,0:00:05.03,0:00:07.49,Main - Top,Damrada,0,0,0,,"Champion Youm and former king Edmaris
-Dialogue: 0,0:00:07.74,0:00:10.74,Main,Damrada,0,0,0,,embezzled the reparations \Nto Demon Lord Rimuru."
+Dialogue: 0,0:00:07.83,0:00:10.74,Main,Damrada,0,0,0,,embezzled the reparations \Nto Demon Lord Rimuru."
 Dialogue: 0,0:00:11.28,0:00:14.74,Main,Damrada,0,0,0,,This announcement enraged \Nthe upper echelons of Falmuth society.
-Dialogue: 0,0:00:15.50,0:00:18.16,Main,Damrada,0,0,0,,The people cried out \Nthat Edmaris should be killed,
+Dialogue: 0,0:00:15.56,0:00:18.16,Main,Damrada,0,0,0,,The people cried out \Nthat Edmaris should be killed,
 Dialogue: 0,0:00:18.46,0:00:21.42,Main,Damrada,0,0,0,,so the new king, Edward, raised an army.
 Dialogue: 0,0:00:23.13,0:00:29.01,Main,Damrada,0,0,0,,But Youm and Edmaris would never \Naccept that false announcement as truth.
 Dialogue: 0,0:00:29.76,0:00:30.89,Main,Damrada,0,0,0,,What's more,
 Dialogue: 0,0:00:30.89,0:00:34.60,Main,Damrada,0,0,0,,reinforcements sent by Demon Lord \NRimuru have reached Youm and Edmaris.
 Dialogue: 0,0:00:35.31,0:00:38.81,Main,Damrada,0,0,0,,It was inevitable that \Nwar would break out here.
-Dialogue: 0,0:00:40.10,0:00:44.52,Main,Damrada,0,0,0,,I guess Demon Lord Rimuru didn't \Nabandon Youm the champion after all.
+Dialogue: 0,0:00:40.17,0:00:44.52,Main,Damrada,0,0,0,,I guess Demon Lord Rimuru didn't \Nabandon Youm the champion after all.
 Dialogue: 0,0:00:44.52,0:00:46.65,Main,Damrada,0,0,0,,That notion was naïve. Too naïve.
 Dialogue: 0,0:00:47.24,0:00:49.86,Main,Damrada,0,0,0,,There's a good chance \Nthe lie has been exposed.
-Dialogue: 0,0:00:50.70,0:00:53.53,Main,Damrada,0,0,0,,I would have liked \Nto get rid of Hinata here,
+Dialogue: 0,0:00:50.72,0:00:53.53,Main,Damrada,0,0,0,,I would have liked \Nto get rid of Hinata here,
 Dialogue: 0,0:00:53.53,0:00:55.74,Main,Damrada,0,0,0,,but it might be time to call it over now.
 Dialogue: 0,0:00:56.20,0:00:59.91,Main,Damrada,0,0,0,,It's not as if we failed \Nto carry out our orders.
 Dialogue: 0,0:00:59.91,0:01:01.42,Main,Damrada,0,0,0,,Very well.
@@ -61,41 +61,41 @@ Dialogue: 0,0:01:02.29,0:01:04.71,Main,Damrada,0,0,0,,The only issue now \Nis wh
 Dialogue: 0,0:01:05.13,0:01:08.92,Main,Subordinate,0,0,0,,You mean the subjugation of the \Ndemon who killed Archbishop Reyhiem?
 Dialogue: 0,0:01:08.92,0:01:10.80,Main,Subordinate,0,0,0,,The Five Great Elders ask too much.
 Dialogue: 0,0:01:12.22,0:01:13.22,Main,Subordinate,0,0,0,,Sir Damrada?
-Dialogue: 0,0:01:13.51,0:01:15.60,Main,Damrada,0,0,0,,I've received a curious bit of information.
-Dialogue: 0,0:01:15.93,0:01:19.77,Main,Damrada,0,0,0,,It claims the majin Razen \Nis loyal to said demon.
+Dialogue: 0,0:01:13.55,0:01:15.60,Main,Damrada,0,0,0,,I've received a curious bit of information.
+Dialogue: 0,0:01:15.98,0:01:19.77,Main,Damrada,0,0,0,,It claims the majin Razen \Nis loyal to said demon.
 Dialogue: 0,0:01:20.98,0:01:24.02,Main,Damrada,0,0,0,,If this demon was powerful \Nenough to defeat Razen,
 Dialogue: 0,0:01:24.02,0:01:26.40,Main,Damrada,0,0,0,,he's far beyond an Archdemon.
 Dialogue: 0,0:01:26.98,0:01:31.07,Main,Damrada,0,0,0,,Has an even more ancient demon, \None of the Calamity-class, been revived?
-Dialogue: 0,0:01:31.82,0:01:33.03,Main,Damrada,0,0,0,,We have no choice.
+Dialogue: 0,0:01:31.85,0:01:33.03,Main,Damrada,0,0,0,,We have no choice.
 Dialogue: 0,0:01:33.03,0:01:36.16,Main,Damrada,0,0,0,,We will leave an observer behind \Nand leave Falmuth.
 Dialogue: 0,0:01:36.16,0:01:36.91,Main,Subordinate,0,0,0,,Yes, sir.
 Dialogue: 0,0:01:37.20,0:01:41.04,Main,Subordinate,0,0,0,,And what shall we do about \Nthe demon hunters our country sent?
 Dialogue: 0,0:01:41.37,0:01:43.92,Main,Damrada,0,0,0,,Leave them as gifts for the new king.
-Dialogue: 0,0:01:44.08,0:01:47.67,Main,Subordinate,0,0,0,,In other words, we leave \Nthe handling of the demon to Edward?
+Dialogue: 0,0:01:44.22,0:01:47.67,Main,Subordinate,0,0,0,,In other words, we leave \Nthe handling of the demon to Edward?
 Dialogue: 0,0:01:48.00,0:01:49.30,Main,Subordinate,0,0,0,,Understood.
 Dialogue: 0,0:01:56.76,0:02:01.77,Main,Damrada,0,0,0,,I suppose I'll arrange one \Nother gift for the new king.
 Dialogue: 0,0:02:18.41,0:02:21.45,Show_Title,Title,0,0,0,,{\fad(1500,1)}That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a {\c&H7E4F0A&}Slime
 Dialogue: 0,0:03:33.74,0:03:37.49,sign_18533_289_Pain_Nullificati,Sign,0,0,0,,{\fad(500,1)\pos(1038,750)\c&H596962&}Kingdom of Falmuth\N{\fs36}Viscount Edmaris's Domain
 Dialogue: 0,0:03:37.78,0:03:42.58,Ep_Title,Title,0,0,0,,{\fad(1500,500)}Episode 57: {\fscx70}The Scheming of the Seven Days
 Dialogue: 0,0:03:37.95,0:03:42.99,Italics_Top,Edward,0,0,0,,I wondered what would happen \Nafter Demon Lord Rimuru sided with Youm.
-Dialogue: 0,0:03:43.08,0:03:46.29,Italics,Edward,0,0,0,,With the Three Battlesages \Nof the Master Rooks from Lubelius,
+Dialogue: 0,0:03:42.99,0:03:46.29,Italics,Edward,0,0,0,,With the Three Battlesages \Nof the Master Rooks from Lubelius,
 Dialogue: 0,0:03:46.29,0:03:50.50,Italics,Edward,0,0,0,,those great heroes, second only \Nto Hinata the Saint, on our side...
 Dialogue: 0,0:03:50.50,0:03:54.67,Italics,Edward,0,0,0,,And I also hear that Hinata \Nhas set out to slay Demon Lord Rimuru.
 Dialogue: 0,0:03:54.67,0:03:57.51,Italics,Edward,0,0,0,,It would seem Heaven has not forsaken me!
 Dialogue: 0,0:03:58.05,0:04:02.31,Italics,Edward,0,0,0,,The only remaining issue was our \Njustification for invading the Nidol domain,
-Dialogue: 0,0:04:02.85,0:04:06.10,Italics,Edward,0,0,0,,but with this request \Nfor reinforcements from
-Dialogue: 0,0:04:06.10,0:04:09.65,Italics,Edward,0,0,0,,Count Nidol that the Eastern \Nmerchants brought me...
-Dialogue: 0,0:04:09.65,0:04:16.19,Italics,Edward,0,0,0,,What's more, he has put together a team \Nthat specializes in fighting demons for me!
+Dialogue: 0,0:04:02.76,0:04:06.31,Italics,Edward,0,0,0,,but with this request \Nfor reinforcements from
+Dialogue: 0,0:04:06.31,0:04:09.65,Italics,Edward,0,0,0,,Count Nidol that the Eastern \Nmerchants brought me...
+Dialogue: 0,0:04:09.65,0:04:16.28,Italics,Edward,0,0,0,,What's more, he has put together a team \Nthat specializes in fighting demons for me!
 Dialogue: 0,0:04:16.82,0:04:19.66,Main,Edward,0,0,0,,All of my worries have been taken care of!
 Dialogue: 0,0:04:20.49,0:04:23.41,Main,Edward,0,0,0,,We will hereby launch a \Npreemptive strike against the enemy!
 Dialogue: 0,0:04:23.41,0:04:26.70,Main,Edward,0,0,0,,Our target: the traitor Youm \Nin the Nidol domain!
-Dialogue: 0,0:04:27.25,0:04:28.16,Main,Edward,0,0,0,,Gaston!
-Dialogue: 0,0:04:28.33,0:04:29.12,Main,Gaston,0,0,0,,Yes, sire?
+Dialogue: 0,0:04:27.16,0:04:28.16,Main,Edward,0,0,0,,Gaston!
+Dialogue: 0,0:04:28.16,0:04:29.12,Main,Gaston,0,0,0,,Yes, sire?
 Dialogue: 0,0:04:29.12,0:04:33.80,Main,Edward,0,0,0,,You will lead an advance party of 5,000 \Nin a strike on the town Youm is holed up in!
 Dialogue: 0,0:04:33.80,0:04:35.30,Main,Gaston,0,0,0,,Y-Yes, sire!
 Dialogue: 0,0:04:35.63,0:04:38.93,Main,Saare,0,0,0,,I will send my right-hand man, \NGrigori, with him.
-Dialogue: 0,0:04:38.93,0:04:43.39,Main,Saare,0,0,0,,The Kingdom of Falmuth lost many men \Nin the battle against Demon Lord Rimuru.
-Dialogue: 0,0:04:43.60,0:04:46.10,Main,Saare,0,0,0,,I'm certain he will be \Nof use to your forces.
+Dialogue: 0,0:04:38.93,0:04:43.50,Main,Saare,0,0,0,,The Kingdom of Falmuth lost many men \Nin the battle against Demon Lord Rimuru.
+Dialogue: 0,0:04:43.50,0:04:46.10,Main,Saare,0,0,0,,I'm certain he will be \Nof use to your forces.
 Dialogue: 0,0:04:46.10,0:04:48.73,Main,Edward,0,0,0,,Ah, that is very reassuring!
 Dialogue: 0,0:04:48.73,0:04:51.65,Main,Edward,0,0,0,,You have my thanks, Sir Saare!
 Dialogue: 0,0:04:53.52,0:04:57.57,Main,Grigori,0,0,0,,Hey, Saare. You want me \Nto babysit these half-wits?
@@ -104,10 +104,10 @@ Dialogue: 0,0:04:59.45,0:05:02.41,Main,Saare,0,0,0,,Your prey is the demon that 
 Dialogue: 0,0:05:02.41,0:05:03.12,Main,Grigori,0,0,0,,What?
 Dialogue: 0,0:05:03.32,0:05:06.58,Main,Saare,0,0,0,,Rumor has it he's with Youm \Nas part of his reinforcements.
 Dialogue: 0,0:05:06.87,0:05:08.58,Main,Saare,0,0,0,,You'll go there and lure him out.
-Dialogue: 0,0:05:08.91,0:05:11.62,Main,Saare,0,0,0,,But if it turns out we're wrong, \Ncome straight back.
+Dialogue: 0,0:05:08.99,0:05:11.62,Main,Saare,0,0,0,,But if it turns out we're wrong, \Ncome straight back.
 Dialogue: 0,0:05:12.67,0:05:14.75,Main,Grigori,0,0,0,,I get it! Will do!
-Dialogue: 0,0:05:28.60,0:05:31.14,Italics,Glenda,0,0,0,,So Damrada ran away, huh?
-Dialogue: 0,0:05:32.15,0:05:35.11,Italics,Glenda,0,0,0,,And these demon hunters were paid for?
+Dialogue: 0,0:05:28.60,0:05:31.22,Italics,Glenda,0,0,0,,So Damrada ran away, huh?
+Dialogue: 0,0:05:32.20,0:05:35.19,Italics,Glenda,0,0,0,,And these demon hunters were paid for?
 Dialogue: 0,0:05:35.65,0:05:38.86,Italics,Glenda,0,0,0,,Well, I guess they'll make \Ngood sacrificial pawns.
 Dialogue: 0,0:05:45.87,0:05:51.21,Main,Diablo,0,0,0,,I will make you regret humiliating \Nme before Great Rimuru.
 Dialogue: 0,0:05:51.21,0:05:54.38,Main,Diablo,0,0,0,,If any work were to be taken from me,
@@ -115,27 +115,27 @@ Dialogue: 0,0:05:54.38,0:05:57.67,Main,Diablo,0,0,0,,and Great Rimuru told me, \
 Dialogue: 0,0:05:58.17,0:06:00.42,Main,Diablo,0,0,0,,Just thinking about it makes me shudder.
 Dialogue: 0,0:06:01.55,0:06:06.68,Main,Diablo,0,0,0,,I will see that you pay dearly \Nfor inflicting such terror upon me.
 Dialogue: 0,0:06:10.89,0:06:14.15,Main,Diablo,0,0,0,,There they are. The new king Edward and...
-Dialogue: 0,0:06:14.15,0:06:17.82,Main,Diablo,0,0,0,,Hm, those are some conspicuous \Ncharacters he's with.
+Dialogue: 0,0:06:14.15,0:06:17.90,Main,Diablo,0,0,0,,Hm, those are some conspicuous \Ncharacters he's with.
 Dialogue: 0,0:06:19.78,0:06:22.07,Main,Diablo,0,0,0,,The "Ten Great Saints," was it?
 Dialogue: 0,0:06:23.28,0:06:24.41,Italics,Diablo,0,0,0,,Hakuro.
-Dialogue: 0,0:06:24.57,0:06:28.37,Italics,Diablo,0,0,0,,One rather conspicuous character \Nis heading your way.
+Dialogue: 0,0:06:24.64,0:06:28.37,Italics,Diablo,0,0,0,,One rather conspicuous character \Nis heading your way.
 Dialogue: 0,0:06:28.37,0:06:31.41,Italics,Diablo,0,0,0,,This one should be perfect \Nto help Ranga stave off boredom.
 Dialogue: 0,0:06:31.70,0:06:34.87,Italics,Hakuro,0,0,0,,Got it. I shouldn't kill them, then?
 Dialogue: 0,0:06:34.87,0:06:35.79,Italics,Diablo,0,0,0,,Correct.
 Dialogue: 0,0:06:36.04,0:06:39.30,Italics,Diablo,0,0,0,,I suspect he is involved with Lubelius, \Nthe source of the rumors.
 Dialogue: 0,0:06:39.30,0:06:42.22,Italics,Diablo,0,0,0,,I believe we should capture him \Nand use him as a bargaining chip.
-Dialogue: 0,0:06:42.51,0:06:44.88,Italics,Hakuro,0,0,0,,Understood. I will pass that along.
+Dialogue: 0,0:06:42.60,0:06:44.88,Italics,Hakuro,0,0,0,,Understood. I will pass that along.
 Dialogue: 0,0:06:45.22,0:06:49.26,Italics,Diablo,0,0,0,,Also, he is leading a force of about 5,000.
-Dialogue: 0,0:06:49.26,0:06:52.81,Italics,Hakuro,0,0,0,,Perfect. I'll send Gobta \Nand Gabiru after them.
+Dialogue: 0,0:06:49.26,0:06:53.06,Italics,Hakuro,0,0,0,,Perfect. I'll send Gobta \Nand Gabiru after them.
 Dialogue: 0,0:06:53.64,0:06:57.48,Italics,Hakuro,0,0,0,,I am prepared, so you \Nare welcome to do as you see fit.
 Dialogue: 0,0:06:57.86,0:06:59.94,Italics,Hakuro,0,0,0,,Just try not to go overboard.
 Dialogue: 0,0:07:00.40,0:07:01.90,Italics,Diablo,0,0,0,,Of course.
 Dialogue: 0,0:07:10.66,0:07:12.66,Main,Diablo,0,0,0,,A pleasure to meet you all.
 Dialogue: 0,0:07:12.66,0:07:15.16,Main,Diablo,0,0,0,,My name is Diablo.
 Dialogue: 0,0:07:15.16,0:07:19.09,Main,Diablo,0,0,0,,King Edward, we have not met \Nsince the peace treaty, have we?
-Dialogue: 0,0:07:19.21,0:07:20.55,Main,KnightA,0,0,0,,Alert condition!
+Dialogue: 0,0:07:19.39,0:07:20.55,Main,KnightA,0,0,0,,Alert condition!
 Dialogue: 0,0:07:20.55,0:07:22.21,Main,KnightB,0,0,0,,Protect King Edward!
-Dialogue: 0,0:07:22.42,0:07:23.76,Main,ReporterA,0,0,0,,Hey, isn't that...
+Dialogue: 0,0:07:22.53,0:07:23.76,Main,ReporterA,0,0,0,,Hey, isn't that...
 Dialogue: 0,0:07:23.76,0:07:24.84,Main,ReporterB,0,0,0,,An enemy attack?!
 Dialogue: 0,0:07:26.22,0:07:29.51,Main,Diablo,0,0,0,,Ah, reporters from other nations, eh?
 Dialogue: 0,0:07:30.97,0:07:34.06,Main,Diablo,0,0,0,,I have no desire to harm any of you.
@@ -146,7 +146,7 @@ Dialogue: 0,0:07:40.61,0:07:43.94,Main,Edward,0,0,0,,Well, if it isn't \NDemon L
 Dialogue: 0,0:07:43.94,0:07:46.74,Main,Edward,0,0,0,,What business brings you here today?
 Dialogue: 0,0:07:48.32,0:07:50.41,Main,Diablo,0,0,0,,Oh, only to deliver a warning.
 Dialogue: 0,0:07:50.41,0:07:54.16,Main,Diablo,0,0,0,,Withdraw your troops at once \Nand reconcile with Youm.
-Dialogue: 0,0:07:54.66,0:07:59.21,Main,Diablo,0,0,0,,Do so and you will be spared \Nfrom unnecessary terror.
+Dialogue: 0,0:07:54.50,0:07:59.50,Main,Diablo,0,0,0,,Do so and you will be spared \Nfrom unnecessary terror.
 Dialogue: 0,0:08:01.09,0:08:03.34,Main,Edward,0,0,0,,What a funny thing to say!
 Dialogue: 0,0:08:03.34,0:08:08.51,Main,Edward,0,0,0,,This is my kingdom's problem. \NA demon has no business interfering.
 Dialogue: 0,0:08:08.51,0:08:11.01,Main,Edward,0,0,0,,Hmph. I have been deceived.
@@ -166,7 +166,7 @@ Dialogue: 0,0:08:51.93,0:08:54.85,Italics,Reyhiem,0,0,0,,Please... Please forgiv
 Dialogue: 0,0:08:56.56,0:08:59.64,Main,Diablo,0,0,0,,And what exactly does that prove?
 Dialogue: 0,0:08:59.98,0:09:01.48,Main,Edward,0,0,0,,You don't get it?
 Dialogue: 0,0:09:01.48,0:09:05.61,Main,Edward,0,0,0,,That lady there, Glenda, brought me this.
-Dialogue: 0,0:09:06.03,0:09:10.78,Main,Edward,0,0,0,,You people snuck into Lubelius \Nand killed Reyhiem, didn't you?
+Dialogue: 0,0:09:06.14,0:09:10.78,Main,Edward,0,0,0,,You people snuck into Lubelius \Nand killed Reyhiem, didn't you?
 Dialogue: 0,0:09:10.78,0:09:13.58,Main,Edward,0,0,0,,I bet you felt so relieved \Nafter threatening him,
 Dialogue: 0,0:09:13.58,0:09:17.95,Main,Edward,0,0,0,,but his faith far outweighed \Nany fear you instilled in him!
 Dialogue: 0,0:09:20.46,0:09:22.33,Main,Diablo,0,0,0,,Well, isn't that lovely?
@@ -178,12 +178,12 @@ Dialogue: 0,0:09:32.43,0:09:33.09,Main,Edward,0,0,0,,You can't get out of—
 Dialogue: 0,0:09:33.22,0:09:35.35,Main,Diablo,0,0,0,,Enough. Be quiet.
 Dialogue: 0,0:09:36.06,0:09:37.60,Main,Diablo,0,0,0,,I'm done with this farce.
 Dialogue: 0,0:09:37.60,0:09:41.48,Main,Diablo,0,0,0,,There's no pleasure in a battle of wits \Nwith one so lacking in them as you.
-Dialogue: 0,0:09:42.56,0:09:46.73,Main,Diablo,0,0,0,,Very well. I shall give you a test.
-Dialogue: 0,0:09:46.73,0:09:51.03,Main,Diablo,0,0,0,,Let us see whether a human truly \Ncan conquer their fear of me.
-Dialogue: 0,0:09:51.32,0:09:53.53,Main,Edward,0,0,0,,Wh-What are you talking about?!
+Dialogue: 0,0:09:42.65,0:09:46.73,Main,Diablo,0,0,0,,Very well. I shall give you a test.
+Dialogue: 0,0:09:46.73,0:09:51.24,Main,Diablo,0,0,0,,Let us see whether a human truly \Ncan conquer their fear of me.
+Dialogue: 0,0:09:51.24,0:09:53.53,Main,Edward,0,0,0,,Wh-What are you talking about?!
 Dialogue: 0,0:09:53.53,0:09:58.33,Main,Diablo,0,0,0,,If even one person here is able to \Novercome their fear of me,
 Dialogue: 0,0:09:58.33,0:10:00.46,Main,Diablo,0,0,0,,I will admit defeat.
-Dialogue: 0,0:10:01.29,0:10:03.75,Main,Diablo,0,0,0,,But I will give you this one warning:
+Dialogue: 0,0:10:01.12,0:10:03.75,Main,Diablo,0,0,0,,But I will give you this one warning:
 Dialogue: 0,0:10:03.75,0:10:07.75,Main,Diablo,0,0,0,,I have never once experienced \Ndefeat in my entire existence.
 Dialogue: 0,0:10:08.09,0:10:12.22,Main,Diablo,0,0,0,,Be prepared to face the consequences \Nof insulting Great Rimuru.
 Dialogue: 0,0:10:13.89,0:10:17.39,Main,Edward,0,0,0,,Do it! Kill him, demon hunters!
@@ -193,7 +193,7 @@ Dialogue: 0,0:10:26.98,0:10:30.61,Main,HunterC,0,0,0,,Anti-demon combat has been
 Dialogue: 0,0:10:30.61,0:10:32.45,Main,HunterC,0,0,0,,Don't underestimate humans!
 Dialogue: 0,0:10:32.82,0:10:34.70,Main,Diablo,0,0,0,,Have you finished your preparations?
 Dialogue: 0,0:10:35.28,0:10:39.08,Main,Diablo,0,0,0,,Then please give me a signal \Nwhen you are ready to begin.
-Dialogue: 0,0:10:39.24,0:10:40.08,Main,HunterA,0,0,0,,What?
+Dialogue: 0,0:10:39.08,0:10:40.08,Main,HunterA,0,0,0,,What?
 Dialogue: 0,0:10:40.08,0:10:42.46,Main,HunterA,0,0,0,,Are you saying you let us capture \Nyou without bothering to resist?
 Dialogue: 0,0:10:42.71,0:10:44.67,Main,Diablo,0,0,0,,Yes, of course I did.
 Dialogue: 0,0:10:45.04,0:10:47.96,Main,Diablo,0,0,0,,You're going to so much effort, after all.
@@ -201,16 +201,16 @@ Dialogue: 0,0:10:47.96,0:10:49.17,Main,HunterA,0,0,0,,Damn demon!
 Dialogue: 0,0:10:49.17,0:10:52.26,Main,HunterA,0,0,0,,Spend your time in the other \Nrealm regretting your pride!
 Dialogue: 0,0:10:52.26,0:10:53.22,Main,HunterA,0,0,0,,Die!
 Dialogue: 0,0:10:53.22,0:10:55.26,Main,Hunters,0,0,0,,Thunderbolt!
-Dialogue: 0,0:11:00.27,0:11:04.69,Main,HunterA,0,0,0,,How does it feel to taste natural \Nlightning, free of magicules?!
+Dialogue: 0,0:11:00.22,0:11:04.69,Main,HunterA,0,0,0,,How does it feel to taste natural \Nlightning, free of magicules?!
 Dialogue: 0,0:11:04.69,0:11:08.73,Main,HunterB,0,0,0,,Once we destroy your physical body, \Nyou will be powerless!
 Dialogue: 0,0:11:08.73,0:11:12.90,Main,Edward,0,0,0,,Fantastic! Leave it \Nto the heroes from the East!
 Dialogue: 0,0:11:12.90,0:11:16.24,Main,Edward,0,0,0,,I'll have to see that those \Nmerchants are rewarded.
 Dialogue: 0,0:11:16.66,0:11:19.16,Main,Saare,0,0,0,,He'll be powerless, eh?
-Dialogue: 0,0:11:19.16,0:11:21.16,Main,Glenda,0,0,0,,Will he really, though?
+Dialogue: 0,0:11:19.16,0:11:21.24,Main,Glenda,0,0,0,,Will he really, though?
 Dialogue: 0,0:11:23.54,0:11:26.58,Main,Diablo,0,0,0,,Weak! Simply too weak!
-Dialogue: 0,0:11:29.29,0:11:31.59,Main,HunterA,0,0,0,,But we landed a direct hit!
+Dialogue: 0,0:11:29.29,0:11:31.75,Main,HunterA,0,0,0,,But we landed a direct hit!
 Dialogue: 0,0:11:34.92,0:11:36.55,Main,Diablo,0,0,0,,What a letdown.
-Dialogue: 0,0:11:37.34,0:11:39.89,Main,HunterA,0,0,0,,Why didn't the lightning work on you?!
+Dialogue: 0,0:11:37.26,0:11:39.89,Main,HunterA,0,0,0,,Why didn't the lightning work on you?!
 Dialogue: 0,0:11:40.47,0:11:42.27,Main,Diablo,0,0,0,,Because it's too weak.
 Dialogue: 0,0:11:42.27,0:11:46.64,Main,Diablo,0,0,0,,I have a strong resistance \Nto natural influences.
 Dialogue: 0,0:11:46.64,0:11:48.81,Main,HunterA,0,0,0,,Y-You fiend!
@@ -223,14 +223,14 @@ Dialogue: 0,0:12:09.46,0:12:12.71,Main,HunterA,0,0,0,,D-Damn it! What is this in
 Dialogue: 0,0:12:12.71,0:12:14.01,Main,Diablo,0,0,0,,Oh, dear.
 Dialogue: 0,0:12:14.01,0:12:17.34,Main,Diablo,0,0,0,,Only three of you passed the test?
 Dialogue: 0,0:12:17.55,0:12:18.34,Main,HunterA,0,0,0,,What?!
-Dialogue: 0,0:12:18.84,0:12:22.81,Main,HunterA,0,0,0,,That's the Battlesages for you! \NWith these two here...
-Dialogue: 0,0:12:23.22,0:12:25.64,Main,Diablo,0,0,0,,For what it is worth, I commend you.
+Dialogue: 0,0:12:18.84,0:12:23.06,Main,HunterA,0,0,0,,That's the Battlesages for you! \NWith these two here...
+Dialogue: 0,0:12:23.06,0:12:25.64,Main,Diablo,0,0,0,,For what it is worth, I commend you.
 Dialogue: 0,0:12:25.98,0:12:30.31,Main,Diablo,0,0,0,,You withstood my Demon Lord Presence, \Neven if I was holding back.
 Dialogue: 0,0:12:31.31,0:12:33.82,Main,HunterA,0,0,0,,Bluffs won't work on us, demon!
 Dialogue: 0,0:12:34.28,0:12:35.99,Main,Diablo,0,0,0,,A bluff, you say?
 Dialogue: 0,0:12:35.99,0:12:40.07,Main,HunterA,0,0,0,,Only those who have become a Demon Lord \NFactor can use Demon Lord Presence!
 Dialogue: 0,0:12:40.07,0:12:42.83,Main,HunterA,0,0,0,,Since a demon's highest \Nevolution is only Archdemon,
-Dialogue: 0,0:12:42.83,0:12:45.16,Main,HunterA,0,0,0,,they can't reach the \Nlevel of Demon Lord Factor!
+Dialogue: 0,0:12:42.83,0:12:45.33,Main,HunterA,0,0,0,,they can't reach the \Nlevel of Demon Lord Factor!
 Dialogue: 0,0:12:45.83,0:12:51.21,Main,Diablo,0,0,0,,It is true that we demons possess \Nonly a limited energy capacity.
 Dialogue: 0,0:12:51.88,0:12:55.59,Main,Diablo,0,0,0,,But it is possible \Nfor us to evolve higher...
 Dialogue: 0,0:12:56.34,0:12:58.84,Main,Diablo,0,0,0,,by fulfilling certain conditions.
@@ -242,16 +242,16 @@ Dialogue: 0,0:13:12.40,0:13:14.61,Main,Diablo,0,0,0,,One need only amass their \
 Dialogue: 0,0:13:14.61,0:13:17.99,Main,Diablo,0,0,0,,and then live more than 2,000 years.
 Dialogue: 0,0:13:17.99,0:13:20.24,Main,Diablo,0,0,0,,It requires no hard work at all.
 Dialogue: 0,0:13:21.11,0:13:26.37,Main,Diablo,0,0,0,,Perhaps, where you come from, \Nthe one called Blanc is more well-known?
-Dialogue: 0,0:13:26.62,0:13:30.87,Main,Diablo,0,0,0,,I just witnessed her Demon \NLord Presence quite recently.
-Dialogue: 0,0:13:31.04,0:13:33.63,Main,HunterA,0,0,0,,Are you talking about the \NLake Shore Dyed Scarlet Incident?!
+Dialogue: 0,0:13:26.68,0:13:30.87,Main,Diablo,0,0,0,,I just witnessed her Demon \NLord Presence quite recently.
+Dialogue: 0,0:13:31.15,0:13:33.63,Main,HunterA,0,0,0,,Are you talking about the \NLake Shore Dyed Scarlet Incident?!
 Dialogue: 0,0:13:35.92,0:13:38.17,Main,HunterA,0,0,0,,U-Unbelievable!
 Dialogue: 0,0:13:38.17,0:13:43.05,Main,HunterA,0,0,0,,A lower-ranked demon would never \Nrefer to such high-ranking demons
-Dialogue: 0,0:13:43.05,0:13:44.93,Main,HunterA,0,0,0,,as simply "Rouge" and "Blanc"!
+Dialogue: 0,0:13:43.05,0:13:45.00,Main,HunterA,0,0,0,,as simply "Rouge" and "Blanc"!
 Dialogue: 0,0:13:45.56,0:13:49.02,Main,HunterA,0,0,0,,That must mean he's...
 Dialogue: 0,0:13:49.35,0:13:52.35,Italics,HunterA,0,0,0,,No! It can't... It can't! It can't be!
 Dialogue: 0,0:13:52.35,0:13:54.98,Italics,HunterA,0,0,0,,This simply can't be possible!
 Dialogue: 0,0:13:54.98,0:13:58.40,Italics,HunterA,0,0,0,,I can't win!
-Dialogue: 0,0:13:59.65,0:14:02.78,Main,HunterA,0,0,0,,Please spare my life! I beg of you!
+Dialogue: 0,0:13:59.57,0:14:02.78,Main,HunterA,0,0,0,,Please spare my life! I beg of you!
 Dialogue: 0,0:14:03.57,0:14:06.91,Main,Diablo,0,0,0,,Oh, but you managed to pass the test.
 Dialogue: 0,0:14:06.91,0:14:08.66,Main,Diablo,0,0,0,,You should be enjoying this.
 Dialogue: 0,0:14:08.66,0:14:12.29,Main,HunterA,0,0,0,,P-Please spare me! I was only a hired hand!
@@ -259,14 +259,14 @@ Dialogue: 0,0:14:12.29,0:14:14.13,Main,HunterA,0,0,0,,Just don't kill me! Please
 Dialogue: 0,0:14:14.63,0:14:16.71,Main,Diablo,0,0,0,,You can stand down, then.
 Dialogue: 0,0:14:16.71,0:14:18.50,Main,Diablo,0,0,0,,Get rid of these nuisances.
 Dialogue: 0,0:14:18.50,0:14:19.92,Main,HunterA,0,0,0,,R-Right away!
-Dialogue: 0,0:14:20.80,0:14:23.72,Main,Saare,0,0,0,,Huh... You're pretty good.
+Dialogue: 0,0:14:20.80,0:14:23.78,Main,Saare,0,0,0,,Huh... You're pretty good.
 Dialogue: 0,0:14:32.81,0:14:36.94,Main,Saare,0,0,0,,I wouldn't have thought you were \Nonly a Calamity-class Archdemon.
-Dialogue: 0,0:14:37.61,0:14:39.86,Main,Diablo,0,0,0,,You aren't running away?
+Dialogue: 0,0:14:37.74,0:14:39.86,Main,Diablo,0,0,0,,You aren't running away?
 Dialogue: 0,0:14:39.86,0:14:42.49,Main,Saare,0,0,0,,Run away? You're hilarious.
 Dialogue: 0,0:14:45.74,0:14:47.58,Main,Saare,0,0,0,,My name is Saare.
 Dialogue: 0,0:14:47.58,0:14:49.66,Main,Saare,0,0,0,,I'm one of Lubelius's Master Rooks,
 Dialogue: 0,0:14:49.66,0:14:52.54,Main,Saare,0,0,0,,the Ten Great Saints, \Nand one of the Battlesages.
-Dialogue: 0,0:14:52.75,0:14:53.79,Main,Diablo,0,0,0,,Oh?
+Dialogue: 0,0:14:52.83,0:14:53.79,Main,Diablo,0,0,0,,Oh?
 Dialogue: 0,0:14:54.08,0:14:57.34,Main,Saare,0,0,0,,So, just who are you, anyway?
 Dialogue: 0,0:14:57.34,0:14:59.21,Main,Diablo,0,0,0,,My name is Diablo.
 Dialogue: 0,0:14:59.21,0:15:03.38,Main,Diablo,0,0,0,,I am my king Great Rimuru's loyal butler.
@@ -274,7 +274,7 @@ Dialogue: 0,0:15:03.38,0:15:06.34,Main,Saare,0,0,0,,Still refusing to reveal \Nw
 Dialogue: 0,0:15:07.64,0:15:10.47,Main,Saare,0,0,0,,I'll make you regret taking me so lightly!
 Dialogue: 0,0:15:11.22,0:15:13.85,Main,Saare,0,0,0,,Don't assume I'm the \Nsame as those civilians!
 Dialogue: 0,0:15:13.85,0:15:17.44,Main,Saare,0,0,0,,We who have been entrusted with \Nthe god Luminus's protection are different!
-Dialogue: 0,0:15:20.94,0:15:24.95,Main,Saare,0,0,0,,Why should we be scared when you're only \Nspouting names like Rouge and Blanc?!
+Dialogue: 0,0:15:20.90,0:15:24.95,Main,Saare,0,0,0,,Why should we be scared when you're only \Nspouting names like Rouge and Blanc?!
 Dialogue: 0,0:15:25.45,0:15:29.41,Main,Saare,0,0,0,,If you won't tell me who you are, \NI'll expose your identity with raw skill!
 Dialogue: 0,0:15:37.58,0:15:39.50,Main,Diablo,0,0,0,,My identity, you say?
 Dialogue: 0,0:15:39.50,0:15:44.42,Main,Diablo,0,0,0,,It is true that I am not \Nthe Archdemon you said I was.
@@ -291,7 +291,7 @@ Dialogue: 0,0:16:15.96,0:16:17.42,Main,Glenda,0,0,0,,We have to finish him, Saar
 Dialogue: 0,0:16:17.42,0:16:19.38,Main,Saare,0,0,0,,Wait, Glenda! He's actually a—
 Dialogue: 0,0:16:21.38,0:16:23.46,Main,Glenda,0,0,0,,Hah! You're all talk!
 Dialogue: 0,0:16:25.59,0:16:29.05,Main,Diablo,0,0,0,,Oh, yes. I forgot to mention this.
-Dialogue: 0,0:16:29.05,0:16:31.93,Main,Diablo,0,0,0,,Physical attacks have no effect on me.
+Dialogue: 0,0:16:29.05,0:16:32.14,Main,Diablo,0,0,0,,Physical attacks have no effect on me.
 Dialogue: 0,0:16:34.18,0:16:35.48,Italics,Saare,0,0,0,,I have no choice now!
 Dialogue: 0,0:16:47.53,0:16:50.70,Main,Saare,0,0,0,,Damn it! That's my unique \Nweapon, the Demon Slayer!
 Dialogue: 0,0:16:50.70,0:16:52.37,Main,Saare,0,0,0,,Glenda, buy me some time!
@@ -306,7 +306,7 @@ Dialogue: 0,0:17:09.26,0:17:11.51,sign_18533_289_Pain_Nullificati - Copy,Sign,0,
 Dialogue: 0,0:17:25.94,0:17:27.57,Main,Gaston,0,0,0,,Wh-What is this?!
 Dialogue: 0,0:17:27.57,0:17:29.78,Main,Gaston,0,0,0,,Sir Grigori, what shall we do?!
 Dialogue: 0,0:17:30.20,0:17:34.49,Main,Grigori,0,0,0,,Looks like we don't have time to \Nthink about demon-slaying anymore.
-Dialogue: 0,0:17:40.00,0:17:41.92,Main,Gaston,0,0,0,,A-A wolf is flying?!
+Dialogue: 0,0:17:39.96,0:17:41.92,Main,Gaston,0,0,0,,A-A wolf is flying?!
 Dialogue: 0,0:17:41.92,0:17:44.46,Main,Gaston,0,0,0,,S-Sir Grigori, what shall we do?!
 Dialogue: 0,0:17:44.46,0:17:45.63,Main,Grigori,0,0,0,,Like I know!
 Dialogue: 0,0:17:45.63,0:17:46.30,Main,Gaston,0,0,0,,Huh?
@@ -315,7 +315,7 @@ Dialogue: 0,0:17:50.72,0:17:53.05,Main,Grigori,0,0,0,,You can see them coming th
 Dialogue: 0,0:17:53.85,0:17:55.56,Main,Gaston,0,0,0,,U-Understood!
 Dialogue: 0,0:17:55.56,0:17:57.77,Main,Gaston,0,0,0,,What will you do, Sir Grigori?
 Dialogue: 0,0:18:00.06,0:18:02.27,Main,Grigori,0,0,0,,I'm gonna take on that one!
-Dialogue: 0,0:18:02.40,0:18:06.02,Main,Grigori,0,0,0,,Python, Garcia, protect the general!
+Dialogue: 0,0:18:02.51,0:18:06.02,Main,Grigori,0,0,0,,Python, Garcia, protect the general!
 Dialogue: 0,0:18:08.36,0:18:09.36,Main,Grigori,0,0,0,,Damn it!
 Dialogue: 0,0:18:18.62,0:18:20.41,Main,Grigori,0,0,0,,You damned dog!
 Dialogue: 0,0:18:22.58,0:18:26.34,Main,Gaston,0,0,0,,He's coming! \NS-Sir Grigori, what shall we do?!
@@ -334,7 +334,7 @@ Dialogue: 0,0:19:08.13,0:19:11.71,Italics,Ranga,0,0,0,,Hm? But doesn't he want t
 Dialogue: 0,0:19:11.71,0:19:14.18,Main,Gobta,0,0,0,,Uh, no, no, no, no! No chance of that!
 Dialogue: 0,0:19:14.18,0:19:15.51,Main,Gabiru,0,0,0,,That's right!
 Dialogue: 0,0:19:15.51,0:19:18.64,Main,Gabiru,0,0,0,,You'd better stop, \Nor Great Rimuru will be furious!
-Dialogue: 0,0:19:19.35,0:19:20.89,Italics,Ranga,0,0,0,,That would be bad...
+Dialogue: 0,0:19:19.18,0:19:20.89,Italics,Ranga,0,0,0,,That would be bad...
 Dialogue: 0,0:19:23.02,0:19:25.69,Main,Soka,0,0,0,,If you withdraw your \Ntroops now, we won't pursue.
 Dialogue: 0,0:19:25.69,0:19:26.65,Main,Soka,0,0,0,,What'll it be?
 Dialogue: 0,0:19:28.36,0:19:30.98,Main,Gaston,0,0,0,,Retreat! We're retreating!
@@ -346,8 +346,8 @@ Dialogue: 0,0:19:56.55,0:19:57.51,Main,Saare,0,0,0,,Damn it!
 Dialogue: 0,0:20:00.68,0:20:03.68,Main,Diablo,0,0,0,,A finishing slash that \Nadds magic of your enemy's
 Dialogue: 0,0:20:03.68,0:20:06.52,Main,Diablo,0,0,0,,weakest element \Nto your own fighting spirit...
 Dialogue: 0,0:20:12.61,0:20:18.74,Italics,Diablo,0,0,0,,But if I read and dismantle its composition \Nbefore you can even activate the spell...
-Dialogue: 0,0:20:26.29,0:20:28.33,Main,Diablo,0,0,0,,No miracle will happen.
-Dialogue: 0,0:20:29.50,0:20:30.63,Main,Saare,0,0,0,,Enough nonsense!
+Dialogue: 0,0:20:26.04,0:20:28.54,Main,Diablo,0,0,0,,No miracle will happen.
+Dialogue: 0,0:20:29.59,0:20:30.63,Main,Saare,0,0,0,,Enough nonsense!
 Dialogue: 0,0:20:37.34,0:20:39.01,Italics,Saare,0,0,0,,I get it, okay?
 Dialogue: 0,0:20:39.01,0:20:42.68,Italics,Saare,0,0,0,,He could kill me at any time.
 Dialogue: 0,0:20:42.68,0:20:44.72,Italics,Saare,0,0,0,,That fact that he isn't means he \Nhas no intention of doing it.
@@ -359,18 +359,18 @@ Dialogue: 0,0:20:59.70,0:21:02.83,Italics,Saare,0,0,0,,and the Archbishop was ki
 Dialogue: 0,0:21:02.83,0:21:04.12,Italics,Saare,0,0,0,,Which means...
 Dialogue: 0,0:21:05.79,0:21:08.00,Italics,Saare,0,0,0,,Reyhiem's killer was...
 Dialogue: 0,0:21:08.00,0:21:11.00,Main,Melis,0,0,0,,Saare. We've come to cheer you on.
-Dialogue: 0,0:21:11.13,0:21:14.88,Main,Thalun,0,0,0,,Be grateful. Let us destroy \Nthis demon together.
+Dialogue: 0,0:21:11.00,0:21:14.88,Main,Thalun,0,0,0,,Be grateful. Let us destroy \Nthis demon together.
 Dialogue: 0,0:21:16.71,0:21:19.22,Main,Saare,0,0,0,,Th-The Seven Days Clergy!
 Dialogue: 0,0:21:20.05,0:21:22.14,Main,Diablo,0,0,0,,Oh? So those are...
-Dialogue: 0,0:21:22.51,0:21:26.72,Main,Zaus,0,0,0,,Hold him there. \NWe will finish him with our magic.
+Dialogue: 0,0:21:22.51,0:21:26.89,Main,Zaus,0,0,0,,Hold him there. \NWe will finish him with our magic.
 Dialogue: 0,0:21:27.85,0:21:28.85,Main,Reporters,0,0,0,,What the...
 Dialogue: 0,0:21:28.85,0:21:31.35,Main,Diablo,0,0,0,,Burying all evidence, are we?
-Dialogue: 0,0:21:34.11,0:21:37.03,Main,Saare,0,0,0,,Shit! Run away!
+Dialogue: 0,0:21:34.11,0:21:37.19,Main,Saare,0,0,0,,Shit! Run away!
 Dialogue: 0,0:21:52.08,0:21:53.67,Main,Rimuru,0,0,0,,Hey! Are you okay?!
 Dialogue: 0,0:22:05.18,0:22:07.14,Main,Rimuru,0,0,0,,The full potion isn't working!
-Dialogue: 0,0:22:07.52,0:22:08.27,Italics_Top,Raphael,0,0,0,,Answer.
+Dialogue: 0,0:22:07.39,0:22:08.27,Italics_Top,Raphael,0,0,0,,Answer.
 Dialogue: 0,0:22:08.27,0:22:10.14,Italics_Top,Raphael,0,0,0,,The individual called Hinata Sakaguchi
-Dialogue: 0,0:22:10.14,0:22:13.02,Italics_Top,Raphael,0,0,0,,appears to have a high resistance to magic.
+Dialogue: 0,0:22:10.14,0:22:13.27,Italics_Top,Raphael,0,0,0,,appears to have a high resistance to magic.
 Dialogue: 0,0:22:13.27,0:22:16.77,Italics_Top,Raphael,0,0,0,,She is automatically dismantling \Nmagicules to negate its effects.
 Dialogue: 0,0:22:16.98,0:22:20.95,Main,Arnaud,0,0,0,,O-Only holy magic works on Lady Hinata!
 Dialogue: 0,0:22:20.95,0:22:23.20,Main,Rimuru,0,0,0,,What?! Then don't just stand there!
@@ -379,6 +379,6 @@ Dialogue: 0,0:22:25.20,0:22:26.78,Main,Arnaud,0,0,0,,Ritus! Healing magic!
 Dialogue: 0,0:22:26.78,0:22:27.99,Main,Ritus,0,0,0,,R-Right!
 Dialogue: 0,0:22:34.13,0:22:38.09,Main,Dena,0,0,0,,Demon Lord Rimuru. \NA pleasure to make your acquaintance.
 Dialogue: 0,0:22:38.46,0:22:41.88,Main,Dena,0,0,0,,We are known as the Seven Days Clergy.
-Dialogue: 0,0:22:44.72,0:22:51.77,Main,Vena,0,0,0,,We have come to eliminate Hinata \NSakaguchi due to her violation of orders.
+Dialogue: 0,0:22:44.68,0:22:51.77,Main,Vena,0,0,0,,We have come to eliminate Hinata \NSakaguchi due to her violation of orders.
 Dialogue: 0,0:24:25.45,0:24:27.82,Italics_Top,Raphael,0,0,0,,Next time, "God and Demon Lord."
 Dialogue: 0,0:24:26.03,0:24:29.99,Next_Ep_Title,Title,0,0,0,,{\fad(925,0)\c&H051758&\3c&HC4E2E6&}God and{\bord0} {\c&HC4E2E6&\u1}Demon Lord

@@ -21,10 +21,10 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 10 [1080p].mkv
 Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 10 [1080p]_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.750000
-Scroll Position: 550
-Active Line: 559
-Video Position: 32734
+Video Zoom Percent: 0.625000
+Scroll Position: 42
+Active Line: 43
+Video Position: 3680
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -90,7 +90,6 @@ Dialogue: 0,0:02:04.56,0:02:07.94,Italics,Rimuru,0,0,0,,Can you get me proof \Nt
 Dialogue: 0,0:02:07.94,0:02:11.53,Italics,Diablo,0,0,0,,There are reporters here from several \Ncountries who can bear witness.
 Dialogue: 0,0:02:12.82,0:02:15.20,Italics,Rimuru,0,0,0,,Get rid of them. You have my blessing.
 Dialogue: 0,0:02:15.91,0:02:16.91,Italics,Diablo,0,0,0,,With pleasure.
-Dialogue: 0,0:02:33.47,0:02:36.47,Show_Title,Title,0,0,0,,{\fad(1500,1)}That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a {\c&H7E4F0A&}Slime
 Dialogue: 4,0:02:33.47,0:02:36.47,SeriesTitle,,0,0,0,,{\fad(1232,0)\pos(954,1074)\fscx128\fscy133\c&HCC8700&\blur0.6}That Time I {\c&H4A230D&}Got {\c&H854E0A&\alpha&HFF&}Reincarnated {\c&H4B200A&\alpha&H00&}as a {\c&HCE8B04&}Slime
 Dialogue: 2,0:02:33.47,0:02:36.47,SeriesTitle,,0,0,0,,{\fad(1232,0)\pos(954,1074)\fscx128\fscy133\c&H4C210C&\alpha&HFF&\blur0.6\clip(776,1001,1155,1003)}That Time I Got {\alpha&H00&\c&H4C210C&}Reincarnated {\alpha&HFF&\c&H4C210C&}as a Slime
 Dialogue: 2,0:02:33.47,0:02:36.47,SeriesTitle,,0,0,0,,{\fad(1232,0)\pos(954,1074)\fscx128\fscy133\c&H50240C&\alpha&HFF&\blur0.6\clip(776,1003,1155,1005)}That Time I Got {\alpha&H00&\c&H50240C&}Reincarnated {\alpha&HFF&\c&H50240C&}as a Slime

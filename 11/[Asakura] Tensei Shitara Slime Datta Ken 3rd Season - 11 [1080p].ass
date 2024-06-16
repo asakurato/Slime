@@ -22,10 +22,8 @@ Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 11 [1080p].mkv
 Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 11 [1080p].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.625000
-Scroll Position: 834
-Active Line: 849
-Video Position: 33363
+Video Zoom Percent: 0.750000
+Video Position: 35126
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -48,7 +46,6 @@ Style: EDS3,Itim,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:14:57.00,0:14:57.04,Main,chptr,0,0,0,,{Part B}
 Dialogue: 0,0:00:02.15,0:00:04.78,Main,Damrada,0,0,0,,You are quite nasty, you know that?
 Dialogue: 0,0:00:05.24,0:00:08.15,Main,Damrada,0,0,0,,You nearly got me killed, as well.
 Dialogue: 0,0:00:08.41,0:00:09.63,Main,Granville,0,0,0,,Oh, please.
@@ -430,8 +427,8 @@ Dialogue: 1,0:18:15.78,0:18:15.83,Skills,Text,0,0,0,,{\an4\c&H00A2E7&\fs72\blur0
 Dialogue: 0,0:18:15.83,0:18:16.99,Skills,Text,0,0,0,,{\fad(0,477)\an4\3c&H000000&\c&H000000&\fs72\blur7\bord7\pos(807,910.5)\t(391,433,1,\alpha&HFF&)\t(433,475,1,\alpha&H00&)}Reactivating.
 Dialogue: 1,0:18:15.83,0:18:16.99,Skills,Text,0,0,0,,{\fad(0,477)\an4\c&H01A3EB&\fs72\blur0.6\bord0\c&H01A3EB&\t(42,42,\c&H01A3EB&)\t(84,84,\c&H01A3EB&)\t(125,125,\c&H01A3EB&)\t(167,167,\c&H00A2EA&)\t(209,209,\c&H00A2EA&)\t(250,250,\c&H00A2EA&)\t(292,292,\c&H00A2EA&)\t(334,334,\c&H00A2EA&)\t(376,376,\c&H137676&)\t(417,417,\c&H541A00&)\t(459,459,\c&H258283&)\t(501,501,\c&H01A3EB&)\t(542,542,\c&H01A1E7&)\t(584,584,\c&H019EE2&)\t(626,626,\c&H009BD9&)\t(667,667,\c&H0297CF&)\t(709,709,\c&H0394C0&)\t(751,751,\c&H0C8DA9&)\t(793,793,\c&H178694&)\t(834,834,\c&H238086&)\t(876,876,\c&H307670&)\t(918,918,\c&H3B7054&)\t(959,959,\c&H426132&)\t(1001,1001,\c&H484C14&)\pos(807,910.5)\4a&HFF&\t(391,433,1,\alpha&HFF&)\t(433,475,1,\alpha&H00&)}Reactivating.
 Dialogue: 0,0:18:16.41,0:18:21.29,Italics_Top,Raphael,0,0,0,,Also, requests to meddle with this resistance \Nwill not be honored again for some time.
-Dialogue: 0,0:18:16.53,0:18:21.29,Skills,Text,0,0,0,,{\blur7\3c&H000000&\c&H000000&\fs66\pos(966.84,280.28)\bord7\1a&HFF&\t(25,108,1,\alpha&HFF&)\t(108,233,1,\alpha&H00&)}Caution 
-Dialogue: 1,0:18:16.53,0:18:21.29,Skills,Text,0,0,0,,{\blur0.6\c&H001CB4&\fs66\pos(966.84,280.28)\bord0\4a&HFF&\t(25,108,1,\alpha&HFF&)\t(108,233,1,\alpha&H00&)}Caution 
+Dialogue: 0,0:18:16.53,0:18:21.29,Skills,Text,0,0,0,,{\blur7\3c&H000000&\c&H000000&\fs66\pos(966.84,280.28)\bord7\1a&HFF&\t(25,108,1,\alpha&HFF&)\t(108,233,1,\alpha&H00&)}Caution
+Dialogue: 1,0:18:16.53,0:18:21.29,Skills,Text,0,0,0,,{\blur0.6\c&H001CB4&\fs66\pos(966.84,280.28)\bord0\4a&HFF&\t(25,108,1,\alpha&HFF&)\t(108,233,1,\alpha&H00&)}Caution
 Comment: 0,0:18:16.70,0:18:18.08,Skills,Text,0,0,0,,{\an4\3c&H000000&\c&H000000&\fs76\blur7\bord10\pos(364.57,484.58)}Also, requests to meddle with this resistance
 Dialogue: 0,0:18:16.70,0:18:16.74,Skills,Text,0,0,0,,{\an4\3c&H000000&\c&H000000&\fs76\blur7\bord10\pos(364.57,484.58)}Ab{\alpha&HFF&}so, requests to meddle with this resistance
 Dialogue: 0,0:18:16.74,0:18:16.78,Skills,Text,0,0,0,,{\an4\3c&H000000&\c&H000000&\fs76\blur7\bord10\pos(364.57,484.58)}Alw{\alpha&HFF&}o, requests to meddle with this resistance
@@ -500,7 +497,7 @@ Dialogue: 1,0:18:17.95,0:18:17.99,Skills,Text,0,0,0,,{\an4\c&HC9DDE0&\fs76\blur0
 Dialogue: 1,0:18:17.99,0:18:18.04,Skills,Text,0,0,0,,{\an4\c&HC9DDE0&\fs76\blur0.6\bord0\4a&HFF&\pos(364.57,484.58)}Also, requests to meddle with this resistan{\alpha&HF0&}j{\alpha&HFF&}e
 Dialogue: 0,0:18:18.04,0:18:21.29,Skills,Text,0,0,0,,{\an4\3c&H000000&\c&H000000&\fs76\blur7\bord10\pos(364.57,484.58)}Also, requests to meddle with this resistance
 Dialogue: 1,0:18:18.04,0:18:21.29,Skills,Text,0,0,0,,{\an4\c&HC9DDE0&\fs76\blur0.6\bord0\4a&HFF&\pos(364.57,484.58)}Also, requests to meddle with this resistance
-Dialogue: 0,0:18:19.29,0:18:21.29,Skills,Text,0,0,0,,{\3c&H000000&\c&H000000&\fs106\blur7\bord15\1a&HFF&\pos(938.67,792.67)\t(18,101,1,\alpha&HFF&)\t(101,226,1,\alpha&H00&)}will not be honored 
+Dialogue: 0,0:18:19.29,0:18:21.29,Skills,Text,0,0,0,,{\3c&H000000&\c&H000000&\fs106\blur7\bord15\1a&HFF&\pos(938.67,792.67)\t(18,101,1,\alpha&HFF&)\t(101,226,1,\alpha&H00&)}will not be honored
 Dialogue: 1,0:18:19.29,0:18:21.29,Skills,Text,0,0,0,,{\c&H001DB6&\fs106\blur0.6\bord0\4a&HFF&\pos(938.67,792.67)\t(18,101,1,\alpha&HFF&)\t(101,226,1,\alpha&H00&)}will not be honored
 Dialogue: 0,0:18:20.00,0:18:21.29,Skills,Text,0,0,0,,{\3c&H000000&\c&H000000&\fs106\blur7\bord15\1a&HFF&\pos(938.67,1040)\t(17,100,1,\alpha&HFF&)\t(100,225,1,\alpha&H00&)}again for some time.
 Dialogue: 1,0:18:20.00,0:18:21.29,Skills,Text,0,0,0,,{\c&H001DB6&\fs106\blur0.6\bord0\4a&HFF&\pos(938.67,1040)\t(17,100,1,\alpha&HFF&)\t(100,225,1,\alpha&H00&)}again for some time.

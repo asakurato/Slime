@@ -22,7 +22,9 @@ Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 12 [1080p]
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Video Position: 32
+Scroll Position: 360
+Active Line: 379
+Video Position: 26850
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -161,7 +163,7 @@ Dialogue: 0,0:05:26.43,0:05:27.66,Italics,Mjöllmile,0,0,0,,Elves?!
 Dialogue: 0,0:05:27.66,0:05:31.06,Italics,Mjöllmile,0,0,0,,It's not even possible to enslave \Nelves who've earned citizenship!
 Dialogue: 0,0:05:31.52,0:05:34.69,Italics,Mjöllmile,0,0,0,,Which means he's taken elves \Nwho were living secretly in the forest...
 Dialogue: 0,0:05:34.69,0:05:38.86,Italics,Mjöllmile,0,0,0,,There's obviously an actual criminal \Norganization involved in this!
-Dialogue: 0,0:05:38.99,0:05:41.24,Main,Kazak,0,0,0,,What say you? A good deal, is it not?
+Dialogue: 0,0:05:38.86,0:05:41.24,Main,Kazak,0,0,0,,What say you? A good deal, is it not?
 Dialogue: 0,0:05:42.11,0:05:43.53,Main,Mjöllmile,0,0,0,,Well, of course!
 Dialogue: 0,0:05:43.53,0:05:45.16,Italics,Mjöllmile,0,0,0,,I can't get mixed up in this.
 Dialogue: 0,0:05:45.16,0:05:47.24,Italics,Mjöllmile,0,0,0,,I need an excuse to turn him down...
@@ -422,7 +424,7 @@ Dialogue: 0,0:18:28.30,0:18:29.88,Italics,Rimuru,0,0,0,,Nope, hadn't thought of 
 Dialogue: 0,0:18:29.88,0:18:31.47,Main,Mjöllmile,0,0,0,,Ah, I see!
 Dialogue: 0,0:18:32.34,0:18:36.68,Main,Mjöllmile,0,0,0,,You are Rimuru, after all! \NOf course you had thought of that already!
 Dialogue: 0,0:18:36.68,0:18:38.89,Main,Mjöllmile,0,0,0,,I'd better try harder to keep up!
-Dialogue: 0,0:18:39.10,0:18:42.89,Main,Rimuru,0,0,0,,We could also sell weapons and \Narmor made in Tempest to adventurers!
+Dialogue: 0,0:18:38.89,0:18:42.89,Main,Rimuru,0,0,0,,We could also sell weapons and \Narmor made in Tempest to adventurers!
 Dialogue: 0,0:18:42.89,0:18:45.77,Main,Mjöllmile,0,0,0,,How about the administration \Nof gambling as a national initiative?
 Dialogue: 0,0:18:45.77,0:18:49.48,Main,Rimuru,0,0,0,,Or we could rent out the arena for rookies \Nto train in on days when there are no events!
 Dialogue: 0,0:18:49.78,0:18:52.70,Main,Mjöllmile,0,0,0,,Might as well add instructors \Nand make money off of it!

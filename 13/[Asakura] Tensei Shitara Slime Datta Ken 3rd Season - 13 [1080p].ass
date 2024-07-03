@@ -21,8 +21,10 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 13 [1080p].mkv
 Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 13 [1080p]_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.750000
-Video Position: 120
+Video Zoom Percent: 0.500000
+Scroll Position: 171
+Active Line: 191
+Video Position: 14369
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -231,8 +233,8 @@ Dialogue: 0,0:09:45.94,0:09:46.82,Main,Erald,0,0,0,,Huh?
 Dialogue: 0,0:09:47.23,0:09:49.97,Main,Erald,0,0,0,,What... do you mean?
 Dialogue: 0,0:09:49.97,0:09:52.66,Main,Elmesia,0,0,0,,Ah, trying to get out of it, eh?
 Dialogue: 0,0:09:53.24,0:09:54.66,Main,Elmesia,0,0,0,,Incidentally, my dear Erald,
-Dialogue: 0,0:09:55.07,0:09:58.08,Main,Elmesia,0,0,0,,regarding the sweets I ordered \Nfrom Mr. Yoshida's shop...
-Dialogue: 0,0:09:58.29,0:10:01.75,Main,Elmesia,0,0,0,,Their quality has drastically \Nimproved as of late.
+Dialogue: 0,0:09:55.07,0:09:58.19,Main,Elmesia,0,0,0,,regarding the sweets I ordered \Nfrom Mr. Yoshida's shop...
+Dialogue: 0,0:09:58.19,0:10:01.75,Main,Elmesia,0,0,0,,Their quality has drastically \Nimproved as of late.
 Dialogue: 0,0:10:02.25,0:10:03.96,Main,Elmesia,0,0,0,,Do you know why?
 Dialogue: 0,0:10:04.58,0:10:05.96,Main,Erald,0,0,0,,Mr. Yoshida...
 Dialogue: 0,0:10:06.34,0:10:11.51,Main,Erald,0,0,0,,Are you referring to the confectionery \Nmaker who opened a shop in Engrassia?

@@ -16,15 +16,15 @@ YCbCr Matrix: TV.709
 
 [Aegisub Project Garbage]
 Last Style Storage: Slime
-Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 13 [1080p].mkv
-Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 13 [1080p].mkv
+Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 13 [1080p] [ECC5B374].mkv
+Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 13 [1080p] [ECC5B374].mkv
 Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 13 [1080p]_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
 Scroll Position: 171
-Active Line: 191
-Video Position: 14369
+Active Line: 172
+Video Position: 12624
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -214,7 +214,7 @@ Dialogue: 0,0:08:36.50,0:08:40.58,Flashback,Elmesia,0,0,0,,Well, good for you. Y
 Dialogue: 0,0:08:40.90,0:08:41.58,Flashback,Erald,0,0,0,,Ah...
 Dialogue: 0,0:08:41.90,0:08:44.30,Flashback,Elmesia,0,0,0,,You even introduced yourself as my envoy
 Dialogue: 0,0:08:44.30,0:08:46.51,Flashback,Elmesia,0,0,0,,and established diplomatic \Nrelations with them.
-Dialogue: 0,0:08:46.51,0:08:51.34,Flashback,Elmesia,0,0,0,,I would have like to be present for \Nproceedings of such importance myself.
+Dialogue: 0,0:08:46.51,0:08:51.34,Flashback,Elmesia,0,0,0,,I would have liked to be present for \Nproceedings of such importance myself.
 Dialogue: 0,0:08:51.34,0:08:55.47,Flashback,Erald,0,0,0,,B-But Your Majesty, it is \Nundeniably a nation of monsters!
 Dialogue: 0,0:08:55.47,0:08:59.10,Flashback,Erald,0,0,0,,I could not take you to such a place without \Nknowing for certain that you'd be safe!
 Dialogue: 0,0:08:59.39,0:09:01.86,Flashback,Elmesia,0,0,0,,If such fascinating creatures truly exist,

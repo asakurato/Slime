@@ -16,9 +16,9 @@ Video File: ../12/[Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 12 [1080
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.750000
-Scroll Position: 48
-Active Line: 51
-Video Position: 34470
+Scroll Position: 27
+Active Line: 35
+Video Position: 33690
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -61,12 +61,12 @@ Dialogue: 0,0:23:15.12,0:23:20.10,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(9
 Dialogue: 1,0:23:15.12,0:23:20.10,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Spice of farewell, sugar of encounter, everything
 Dialogue: 0,0:23:20.10,0:23:24.00,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}In the mind, hold them tight
 Dialogue: 1,0:23:20.10,0:23:24.00,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}In the mind, hold them tight
-Dialogue: 0,0:23:25.13,0:23:28.30,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}I turn around and you are still there
-Dialogue: 1,0:23:25.13,0:23:28.30,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}I turn around and you are still there
-Dialogue: 0,0:23:28.30,0:23:30.02,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Watch over me
-Dialogue: 1,0:23:28.30,0:23:30.02,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Watch over me
-Dialogue: 0,0:23:30.02,0:23:34.19,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}We embrace the past and move forward
-Dialogue: 1,0:23:30.02,0:23:34.19,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}We embrace the past and move forward
+Dialogue: 0,0:23:25.13,0:23:28.30,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,40)\c&HD38CF2&}I turn around and you are still there
+Dialogue: 1,0:23:25.13,0:23:28.30,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,40)\shad3\4a&HFF&}I turn around and you are still there
+Dialogue: 0,0:23:28.30,0:23:30.02,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,40)\c&HD38CF2&}Watch over me
+Dialogue: 1,0:23:28.30,0:23:30.02,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,40)\shad3\4a&HFF&}Watch over me
+Dialogue: 0,0:23:30.02,0:23:34.19,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,40)\c&HD38CF2&}We embrace the past and move forward
+Dialogue: 1,0:23:30.02,0:23:34.19,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,40)\shad3\4a&HFF&}We embrace the past and move forward
 Dialogue: 0,0:23:34.19,0:23:37.61,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Let's add happiness
 Dialogue: 1,0:23:34.19,0:23:37.61,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Let's add happiness
 Dialogue: 0,0:23:37.61,0:23:42.10,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}In our sparkling world

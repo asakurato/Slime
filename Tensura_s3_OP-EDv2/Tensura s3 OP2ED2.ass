@@ -10,83 +10,20 @@ PlayResX: 1920
 PlayResY: 1080
 
 [Aegisub Project Garbage]
-Last Style Storage: Default
+Last Style Storage: Slime
 Audio File: [SubsPlease] Tensei Shitara Slime Datta Ken - 60 (1080p) [624BD889].mkv
 Video File: [SubsPlease] Tensei Shitara Slime Datta Ken - 60 (1080p) [624BD889].mkv
 Keyframes File: [SubsPlease] Tensei Shitara Slime Datta Ken - 60 (1080p) [624BD889]_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.750000
-Scroll Position: 42
-Active Line: 51
+Scroll Position: 141
+Active Line: 161
 Video Position: 4503
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sighosen,Roboto,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
-Style: Main TK,Gandhi Sans,72,&H00FFFFFF,&H000000FF,&H00593435,&H64593435,-1,0,0,0,100,100,0,0,1,3,1.5,2,30,30,60,0
-Style: OP2rom,OptimaLTStd-Bold,75,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,60,60,60,1
-Style: OP2eng,OptimaLTStd-Bold,75,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,60,60,60,1
-Style: More Main,Gandhi Sans,70,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,3,1.5,2,60,60,70,1
 Style: OP2S3,LT Crafted,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,15,15,30,1
-Style: Flashback,PT Sans Tight,72,&H00FFFFFF,&H000000FF,&H001E3167,&HC0124189,-1,0,0,0,100,100,0.7,0,1,3.2,1.5,2,60,60,60,1
-Style: Main,Cabin,75,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,3,1.5,2,60,60,65,0
-Style: neo shadow OR,Bogart Trial Medium,80,&H00FFFFFF,&H000000FF,&H00000000,&H8B000000,0,0,0,0,100,100,1,0,1,0,0,8,25,25,25,0
-Style: neo shadow OR2,Bogart Trial Medium,80,&H00000000,&H000000FF,&H00FFFFFF,&H004D00E3,0,0,0,0,100,100,1,0,1,0,0,8,25,25,25,0
-Style: neo shadow OR3,Bogart Trial Medium,80,&H00000000,&H000000FF,&H00FFFFFF,&H004D00E3,0,0,0,0,100,100,1,0,1,0,0,8,25,25,25,0
-Style: neo shadow OR4,Bogart Trial Medium,80,&H00000000,&H000000FF,&H00FFFFFF,&H004D00E3,0,0,0,0,100,100,1,0,1,0,0,8,25,25,25,0
-Style: neo shadow OR5,Bogart Trial Medium,80,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H004D00E3,0,0,0,0,100,100,1,0,1,0,0,8,25,25,25,0
-Style: neo shadow OE,Bogart Trial Medium,80,&H00FFFFFF,&H000000FF,&H00000000,&H8B000000,0,0,0,0,100,100,1,0,1,0,0,2,25,25,25,0
-Style: neo shadow ER,Indie Flower,90,&H00000000,&H00000000,&H00FFFFFF,&H8B000000,0,0,0,0,100,100,0,0,1,0,0,8,38,38,60,0
-Style: neo shadow ER2,Indie Flower,90,&H00FD96C0,&H00000000,&H00AF3265,&H8B000000,0,0,0,0,100,100,0,0,1,0,0,8,38,38,60,0
-Style: neo shadow ER3,Indie Flower,90,&H00AF3265,&H00000000,&H00B9B090,&H8B000000,0,0,0,0,100,100,0,0,1,0,0,8,38,38,60,0
-Style: neo shadow EE,Indie Flower,90,&H00000000,&H00000000,&H00FFFFFF,&H8B000000,0,0,0,0,100,100,0,0,1,0,0,2,38,38,60,0
-Style: neo shadow EE3,Indie Flower,90,&H009F9571,&H00000000,&H00B9B090,&H8B000000,0,0,0,0,100,100,0,0,1,0,0,2,38,38,60,0
-Style: Kakkou ED2-Rom,Necros,65,&H00FFFFFF,&H000000FF,&H00000000,&H00E2E2E2,-1,0,0,0,100,100,0,0,1,2,2,8,50,50,20,1
-Style: Kakkou ED2-Eng,Necros,65,&H00FFFFFF,&H000000FF,&H00000000,&H00E2E2E2,-1,0,0,0,100,100,0,0,1,2,2,2,50,50,20,1
-Style: Kakkou OP2-Rom,Fontastique,70,&H00FFFFFF,&H000000FF,&H00000000,&H004A63E0,0,0,0,0,100,100,0,0,1,3,0,9,30,30,15,1
-Style: Kakkou OP2-Eng,Fontastique,70,&H00FFFFFF,&H000000FF,&H00000000,&H004A63E0,0,0,0,0,100,100,0,0,1,3,0,1,30,30,15,1
-Style: Kakkou ED1-Rom,HandVetica,90,&H00CC3A03,&H000000FF,&H00000000,&H00000000,0,0,0,0,103,82,0,0,1,2,0,8,10,10,10,1
-Style: Kakkou ED1-Eng,HandVetica,90,&H00CC3A03,&H000000FF,&H00000000,&H00000000,0,0,0,0,103,82,0,0,1,2,0,2,10,10,10,1
-Style: Kakkou OP1-Rom,Mixage Bk BT,58,&H00FFFFFF,&H000000FF,&H00000000,&H004A63E0,0,0,0,0,100,100,0,0,1,0,3,8,30,30,35,1
-Style: Kakkou OP1-Eng,Mixage Bk BT,58,&H00FFFFFF,&H000000FF,&H00000000,&H004A63E0,0,0,0,0,100,100,0,0,1,0,3,2,30,30,35,1
-Style: ED Romaji,Gemelli,54,&H00F5F2F0,&H00EAFFFE,&H002E2E2E,&H8160D3F9,0,0,0,0,100,100,0,0,1,1.3,0,8,50,50,35,1
-Style: ED English,Gemelli,54,&H00F5F2F0,&H00EAFFFE,&H002E2E2E,&H8160D3F9,0,0,0,0,100,100,0,0,1,1.2,0,2,50,50,40,1
-Style: Default Foreign,Rosario,75,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,2.5,2,2,10,10,60,1
-Style: OP KoiWa - Rom,VAGRounded BT,70,&H0009CDFB,&H000000FF,&H00932623,&H00932623,0,0,0,0,100,100,1,0,1,4,4,8,60,60,25,0
-Style: OP KoiWa - Eng,VAGRounded BT,70,&H0009CDFB,&H000000FF,&H00932623,&H00932623,0,0,0,0,100,100,1,0,1,4,4,2,60,60,25,0
-Style: ED KoiWa - Rom,Candela Bold,80,&H00FFFFFF,&H000000FF,&H00676768,&H00F9B9FC,0,0,0,0,100,100,0,0,1,2,2,8,60,60,35,0
-Style: ED KoiWa - Eng,Candela Bold,80,&H00FFFFFF,&H000000FF,&H00676768,&H00F9B9FC,0,0,0,0,100,100,0,0,1,2,2,2,60,60,35,0
-Style: SHSigns,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
-Style: Anime Logo (Asakura),Verdana,108,&H00CD08F1,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,645,645,54,0
-Style: TK_ED - ROM,FOT-HummingStdEn-B,75,&H00FFFFFF,&H000000FF,&H003D3D3E,&H00A069FC,-1,0,0,0,95,103,1,0,1,0,0,8,10,10,40,1
-Style: TK_ED - ENG,FOT-HummingStdEn-B,73,&H00FFFFFF,&H000000FF,&H003D3D3E,&H00A069FC,-1,0,0,0,95,100,1,0,1,0,0,2,10,10,40,1
-Style: TitleEp1,FOT-PopHappiness Std EB,74,&H00FFFFFF,&H00FFFFFF,&H00EDB048,&H00000000,0,0,0,0,100,100,0,0,1,5.5,0,8,0,820,240,1
-Style: TitleEp2,FOT-PopHappiness Std EB,74,&H00FFFFFF,&H00FFFFFF,&H00EBB8FF,&H00000000,0,0,0,0,100,100,0,0,1,5.5,0,2,870,0,170,1
-Style: OP Lyrics - Romaji,Eight-Bit Madness,45,&H00FFFFFF,&H000000FF,&H00000000,&H641F206B,0,0,0,0,90,100,0,0,1,3,0,8,20,20,40,1
-Style: OP Lyrics - English,Eight-Bit Madness,45,&H00FFFFFF,&H000000FF,&H00000000,&H641F206B,0,0,0,0,90,100,0,0,1,3,0,2,20,20,40,1
-Style: EDS2 - Rom,Quaky,60,&H00E3E3E9,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.6,0,8,15,15,50,1
-Style: EDS2 - Eng,Quaky,60,&H00E3E3E9,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.6,0,2,15,15,50,1
-Style: Shadow-OP-JP,Bogart Trial Medium,80,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,8,25,25,25,0
-Style: Shadow-OP-ENG,Bogart Trial Medium,80,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,2,25,25,25,0
-Style: Shadow-PetalsED-JP,Architects Daughter,72,&H00FFFAFF,&H000000FF,&H00D67D8C,&H78000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,30,0
-Style: Shadow-PetalsED-ENG,Architects Daughter,72,&H00FFFAFF,&H000000FF,&H00D67D8C,&H78000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,30,0
-Style: Shadow-PetalsED-JP - Side,Architects Daughter,65,&H00FFFAFF,&H000000FF,&H00D67D8C,&H78000000,-1,0,0,0,100,100,0,0,1,2.5,0,8,10,10,100,0
-Style: Shadow-PetalsED-ENG - Side,Architects Daughter,65,&H00FFFAFF,&H000000FF,&H00D67D8C,&H78000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,10,10,100,0
-Style: Shadow-PetalsED-JxP,Architects Daughter,72,&H00FFFAFF,&H000000FF,&H00D67D8C,&H78000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,30,0
-Style: Shadow-TetrisED-JP,Architects Daughter,72,&H00FFFAFF,&H000000FF,&H00D67D8C,&H78000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,30,0
-Style: Shadow-TetrisED-ENG,Architects Daughter,72,&H00FFFAFF,&H000000FF,&H00D67D8C,&H78000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,30,0
-Style: Shadow-TetrisED-JP - Side,Architects Daughter,65,&H00FFFAFF,&H000000FF,&H00D67D8C,&H78000000,-1,0,0,0,100,100,0,0,1,2.5,0,8,10,10,100,0
-Style: Shadow-TetrisED-ENG - Side,Architects Daughter,65,&H00FFFAFF,&H000000FF,&H00D67D8C,&H78000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,10,10,100,0
-Style: INS07-ENG,A Hundred Miles,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,30,30,80,1
-Style: INS07-JP,A Hundred Miles,45,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,30,30,30,1
-Style: INS07-ENG-right,A Hundred Miles,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,9,30,30,80,1
-Style: INS07-JP-right,A Hundred Miles,45,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,9,30,30,30,1
-Style: COTE-S3ED Rom,Marko One,70,&H00FFDCF0,&H000000FF,&H00BC5F5E,&H00BC5F5E,0,0,0,0,100,100,0,0,1,1,2,8,50,50,30,1
-Style: COTE-S3ED Eng,Marko One,70,&H00FFDCF0,&H000000FF,&H00BC5F5E,&H00BC5F5E,0,0,0,0,100,100,0,0,1,1,2,2,50,50,30,1
-Style: COTE-S3OP Rom,Belgrano,70,&H000B0B06,&H000000FF,&H00000000,&H003A17A4,0,0,0,0,90,100,0,0,1,0,2,7,50,50,30,1
-Style: COTE-S3OP Eng,Belgrano,70,&H000B0B06,&H000000FF,&H00000000,&H003A17A4,0,0,0,0,90,100,0,0,1,0,2,1,50,50,30,1
-Style: OP/ED,Quadraat-Bold,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,120,120,38,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -193,3 +130,62 @@ Dialogue: 1,0:02:57.11,0:03:03.33,OP2S3,bottom,0,0,0,,{\an5\fs60\pos(970,110)\bo
 Dialogue: 1,0:03:03.33,0:03:06.72,OP2S3,bottom,0,0,0,,{\an5\fs60\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(719.6,78,721.6,142)\t(0,300,1,\clip(719.6,78,1220.3,142))}I want to be transparent
 Dialogue: 1,0:03:06.72,0:03:10.88,OP2S3,bottom,0,0,0,,{\an5\fs60\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(721.2,78,723.2,142)\t(0,300,1,\clip(721.2,78,1218.7,142))}I want to keep promises
 Dialogue: 1,0:03:10.88,0:03:13.31,OP2S3,bottom,0,0,0,,{\an5\fs60\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(771,78,773,142)\t(0,300,1,\clip(771,78,1169,142))}I want to be myself
+Comment: 0,0:22:54.94,0:22:54.94,ED2S3,,0,0,0,,{ED Starts}
+Dialogue: 0,0:23:04.86,0:23:09.90,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}toketeku no soup mitai ni
+Dialogue: 1,0:23:04.86,0:23:09.90,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}toketeku no soup mitai ni
+Dialogue: 0,0:23:09.90,0:23:13.90,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}Time will tell maru de mahou ne
+Dialogue: 1,0:23:09.90,0:23:13.90,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}Time will tell maru de mahou ne
+Dialogue: 0,0:23:15.12,0:23:20.10,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}wakare no spice deai no sugar subete
+Dialogue: 1,0:23:15.12,0:23:20.10,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}wakare no spice deai no sugar subete
+Dialogue: 0,0:23:20.10,0:23:24.00,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}In the mind dakishimete
+Dialogue: 1,0:23:20.10,0:23:24.00,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}In the mind dakishimete
+Dialogue: 0,0:23:34.19,0:23:37.61,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}shiawase wo tasou yo
+Dialogue: 1,0:23:34.19,0:23:37.61,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}shiawase wo tasou yo
+Dialogue: 0,0:23:37.61,0:23:42.10,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}kirakira kirameku bokura no sekai ni
+Dialogue: 1,0:23:37.61,0:23:42.10,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}kirakira kirameku bokura no sekai ni
+Dialogue: 0,0:23:42.10,0:23:47.09,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}meguru meguru mirai wo menu ni kizamou
+Dialogue: 1,0:23:42.10,0:23:47.09,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}meguru meguru mirai wo menu ni kizamou
+Dialogue: 0,0:23:47.62,0:23:52.30,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}dokidoki tokimeku owaranai bouken sa
+Dialogue: 1,0:23:47.62,0:23:52.30,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}dokidoki tokimeku owaranai bouken sa
+Dialogue: 0,0:23:52.30,0:23:57.67,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}namida no aji sae mo spoon de sukuitai na
+Dialogue: 1,0:23:52.30,0:23:57.67,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}namida no aji sae mo spoon de sukuitai na
+Dialogue: 0,0:23:57.67,0:24:02.70,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}minna onaji tu ru ru tu ru
+Dialogue: 1,0:23:57.67,0:24:02.70,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}minna onaji tu ru ru tu ru
+Dialogue: 0,0:24:02.70,0:24:07.89,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}iro janakute ii tu ru ru tu
+Dialogue: 1,0:24:02.70,0:24:07.89,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}iro janakute ii tu ru ru tu
+Dialogue: 0,0:24:07.89,0:24:12.70,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}taisetsu na mono tu ru ru tu ru
+Dialogue: 1,0:24:07.89,0:24:12.70,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}taisetsu na mono tu ru ru tu ru
+Dialogue: 0,0:24:12.70,0:24:17.56,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}Full course de tu ru ru tu
+Dialogue: 1,0:24:12.70,0:24:17.56,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}Full course de tu ru ru tu
+Dialogue: 0,0:23:04.86,0:23:09.90,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Melting away like soup
+Dialogue: 1,0:23:04.86,0:23:09.90,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Melting away like soup
+Dialogue: 0,0:23:09.90,0:23:13.90,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Time will tell, it's just like magic
+Dialogue: 1,0:23:09.90,0:23:13.90,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Time will tell, it's just like magic
+Dialogue: 0,0:23:15.12,0:23:20.10,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Spice of farewell, sugar of encounter, everything
+Dialogue: 1,0:23:15.12,0:23:20.10,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Spice of farewell, sugar of encounter, everything
+Dialogue: 0,0:23:20.10,0:23:24.00,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}In the mind, hold them tight
+Dialogue: 1,0:23:20.10,0:23:24.00,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}In the mind, hold them tight
+Dialogue: 0,0:23:25.13,0:23:28.30,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,40)\c&HD38CF2&}I turn around and you are still there
+Dialogue: 1,0:23:25.13,0:23:28.30,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,40)\shad3\4a&HFF&}I turn around and you are still there
+Dialogue: 0,0:23:28.30,0:23:30.02,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,40)\c&HD38CF2&}Watch over me
+Dialogue: 1,0:23:28.30,0:23:30.02,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,40)\shad3\4a&HFF&}Watch over me
+Dialogue: 0,0:23:30.02,0:23:34.19,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,40)\c&HD38CF2&}We embrace the past and move forward
+Dialogue: 1,0:23:30.02,0:23:34.19,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,40)\shad3\4a&HFF&}We embrace the past and move forward
+Dialogue: 0,0:23:34.19,0:23:37.61,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Let's add happiness
+Dialogue: 1,0:23:34.19,0:23:37.61,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Let's add happiness
+Dialogue: 0,0:23:37.61,0:23:42.10,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}In our sparkling world
+Dialogue: 1,0:23:37.61,0:23:42.10,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}In our sparkling world
+Dialogue: 0,0:23:42.10,0:23:47.09,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Let's carve out the revolving future on the menu
+Dialogue: 1,0:23:42.10,0:23:47.09,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Let's carve out the revolving future on the menu
+Dialogue: 0,0:23:47.62,0:23:52.30,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Heart-pounding, thrilling, endless adventure
+Dialogue: 1,0:23:47.62,0:23:52.30,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Heart-pounding, thrilling, endless adventure
+Dialogue: 0,0:23:52.30,0:23:57.67,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}I want to scoop up even the taste of tears with a spoon
+Dialogue: 1,0:23:52.30,0:23:57.67,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}I want to scoop up even the taste of tears with a spoon
+Dialogue: 0,0:23:57.67,0:24:02.70,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Everyone's the same, tu ru ru tu ru
+Dialogue: 1,0:23:57.67,0:24:02.70,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Everyone's the same, tu ru ru tu ru
+Dialogue: 0,0:24:02.70,0:24:07.89,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}It's okay not to have the same hue, tu ru ru tu
+Dialogue: 1,0:24:02.70,0:24:07.89,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}It's okay not to have the same hue, tu ru ru tu
+Dialogue: 0,0:24:07.89,0:24:12.70,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Important things, tu ru ru tu ru
+Dialogue: 1,0:24:07.89,0:24:12.70,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Important things, tu ru ru tu ru
+Dialogue: 0,0:24:12.70,0:24:17.56,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Full course, tu ru ru tu
+Dialogue: 1,0:24:12.70,0:24:17.56,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Full course, tu ru ru tu

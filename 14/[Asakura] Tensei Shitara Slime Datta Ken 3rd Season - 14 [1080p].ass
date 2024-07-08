@@ -21,9 +21,7 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 14 [1080p].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.750000
-Scroll Position: 647
-Active Line: 653
-Video Position: 34832
+Video Position: 35126
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -41,7 +39,6 @@ Style: ED2S3,Seagull Md BT,66,&H00FFFFFF,&H000000FF,&H00D38CF2,&H00BA79D6,0,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:12:17.05,0:12:19.05,Main,chptr,0,0,0,,{Part B}
 Dialogue: 0,0:00:03.98,0:00:06.90,Main,Rimuru,0,0,0,,An arena above ground, \Nand a dungeon underground.
 Dialogue: 0,0:00:06.90,0:00:09.41,Main,Rimuru,0,0,0,,I'd like to get them in place \Nbefore the festival.
 Dialogue: 0,0:00:09.41,0:00:12.66,Main,Gobkyu,0,0,0,,That's gonna be pretty tough, Great Rimuru.

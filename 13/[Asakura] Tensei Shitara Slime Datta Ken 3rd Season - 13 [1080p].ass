@@ -21,10 +21,10 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 13 [1080p] [EC
 Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 13 [1080p]_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Scroll Position: 171
-Active Line: 172
-Video Position: 12624
+Video Zoom Percent: 0.625000
+Scroll Position: 1063
+Active Line: 1085
+Video Position: 35176
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -958,8 +958,6 @@ Dialogue: 9,0:15:10.60,0:15:13.85,Main,Elmesia,0,0,0,,But now, the vast Demon \N
 Dialogue: 9,0:15:13.85,0:15:16.35,Main,Elmesia,0,0,0,,falls under Demon Lord Milim's dominion.
 Dialogue: 9,0:15:16.77,0:15:20.36,Main,Elmesia,0,0,0,,Backed by overwhelming military might, \Nit will be most prosperous.
 Dialogue: 9,0:15:20.90,0:15:23.57,Main,Elmesia,0,0,0,,And in the west, the Western Provinces...
-Comment: 2,0:15:23.19,0:15:26.70,Signs,Text,0,0,0,Eastern,{\fad(575,0)\fs54\b1\pos(1681.998,600)}Eastern Plains
-Comment: 2,0:15:23.19,0:15:26.70,Signs,Text,0,0,0,Eastern,{\fad(575,0)\pos(1746,495.999)\c&H09152B&}Eastern Empire
 Dialogue: 0,0:15:23.57,0:15:26.03,Main,Elmesia,0,0,0,,In the north, the Armed Nation of Dwargon...
 Dialogue: 0,0:15:26.66,0:15:29.45,Main,Elmesia,0,0,0,,The nation that will link them all
 Dialogue: 0,0:15:29.45,0:15:32.87,Main,Elmesia,0,0,0,,is the newly-founded nation \Nof Tempest, is it not?

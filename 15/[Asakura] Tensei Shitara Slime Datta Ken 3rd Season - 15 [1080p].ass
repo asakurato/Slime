@@ -16,14 +16,15 @@ YCbCr Matrix: TV.709
 
 [Aegisub Project Garbage]
 Last Style Storage: Slime
-Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 15 [1080p].mkv
-Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 15 [1080p].mkv
+Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 15 [1080p] [051F3B51].mkv
+Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 15 [1080p] [051F3B51].mkv
+Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 15 [1080p]_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.625000
-Scroll Position: 692
-Active Line: 694
-Video Position: 33315
+Video Zoom Percent: 0.500000
+Scroll Position: 531
+Active Line: 538
+Video Position: 32780
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -577,7 +578,7 @@ Dialogue: 0,0:22:30.66,0:22:31.75,Main,Diablo,0,0,0,,Great Rimuru!
 Dialogue: 0,0:22:32.12,0:22:34.50,Main,Diablo,0,0,0,,As always, you present \Nyourself with such dignity!
 Dialogue: 0,0:22:34.50,0:22:39.51,Main,Diablo,0,0,0,,I am so overjoyed to see you again, \NI feel my chest is about to burst!
 Dialogue: 0,0:22:39.51,0:22:42.80,Main,Rimuru,0,0,0,,I wanted to get your report \Non what's going on in Falmuth...
-Dialogue: 0,0:22:43.22,0:22:46.76,Main,Rimuru,0,0,0,,But it looks like today's \Naudience might be the toughest.
+Dialogue: 0,0:22:43.22,0:22:46.80,Main,Rimuru,0,0,0,,{\fad(0,517)}But it looks like today's \Naudience might be the toughest.
 Dialogue: 0,0:22:47.18,0:22:50.52,Main,Rimuru,0,0,0,,I mean, it's with...
 Dialogue: 0,0:22:51.43,0:22:53.14,Main,Rimuru,0,0,0,,the Tengu clan.
 Dialogue: 0,0:24:25.28,0:24:27.81,Italics_Top,Raphael,0,0,0,,Next time, "Benimaru's Ordeal."

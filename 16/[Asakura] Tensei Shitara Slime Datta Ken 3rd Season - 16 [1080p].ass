@@ -21,9 +21,9 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 16 [1080p].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 4631
-Active Line: 4640
-Video Position: 35149
+Scroll Position: 234
+Active Line: 257
+Video Position: 9739
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -190,8 +190,8 @@ Dialogue: 0,0:00:26.05,0:00:29.13,Italics_Top,Raphael,0,0,0,,Notice. Strictly sp
 Dialogue: 0,0:00:29.39,0:00:32.89,Italics_Top,Raphael,0,0,0,,An individual angel incarnated \Nin a population of individuals,
 Dialogue: 0,0:00:32.89,0:00:35.14,Italics_Top,Raphael,0,0,0,,much like the individual known as Ranga.
 Dialogue: 0,0:00:35.56,0:00:38.94,Italics,Rimuru,0,0,0,,The one in front of me now is \Nthe daughter of the Tengu elder,
-Dialogue: 0,0:00:38.94,0:00:41.27,Italics,Rimuru,0,0,0,,who's revered as the God of the Mountain.
-Dialogue: 0,0:00:41.60,0:00:44.00,Main - Top,Momiji,0,0,0,,Greetings, Demon Lord Rimuru.
+Dialogue: 0,0:00:38.94,0:00:41.46,Italics,Rimuru,0,0,0,,who's revered as the God of the Mountain.
+Dialogue: 0,0:00:41.46,0:00:44.00,Main - Top,Momiji,0,0,0,,Greetings, Demon Lord Rimuru.
 Dialogue: 0,0:00:44.00,0:00:46.69,Main - Top,Momiji,0,0,0,,I have come in the Tengu leader's stead.
 Dialogue: 0,0:00:46.69,0:00:48.07,Main - Top,Momiji,0,0,0,,My name is Momiji.
 Dialogue: 0,0:00:48.49,0:00:50.53,Main,Momiji,0,0,0,,It is a pleasure to meet you.
@@ -302,7 +302,7 @@ Dialogue: 0,0:06:35.83,0:06:37.38,Flashback,Benimaru,0,0,0,,We only wanted to pa
 Dialogue: 0,0:06:38.92,0:06:40.76,Flashback,Kaede,0,0,0,,Worry not, young man.
 Dialogue: 0,0:06:41.21,0:06:44.38,Flashback,Kaede,0,0,0,,That aside, your swordsmanship \Nwas quite impressive.
 Dialogue: 0,0:06:44.80,0:06:45.89,Flashback,Kaede,0,0,0,,Haze style?
-Dialogue: 0,0:06:46.18,0:06:46.97,Flashback,Benimaru,0,0,0,,How do you...
+Dialogue: 0,0:06:46.21,0:06:47.10,Flashback,Benimaru,0,0,0,,How do you...
 Dialogue: 0,0:06:47.64,0:06:49.64,Flashback,Benimaru,0,0,0,,No, I suspected as much.
 Dialogue: 0,0:06:50.01,0:06:53.14,Flashback,Benimaru,0,0,0,,Miss Momiji's dance resembled \Nthe movements of my style.
 Dialogue: 0,0:06:53.60,0:06:54.39,Flashback,Benimaru,0,0,0,,Was that...

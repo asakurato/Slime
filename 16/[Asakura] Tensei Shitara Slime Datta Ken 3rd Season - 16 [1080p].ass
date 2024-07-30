@@ -20,10 +20,10 @@ Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 16 [1080p].mkv
 Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 16 [1080p].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.750000
-Scroll Position: 4789
-Active Line: 4795
-Video Position: 33304
+Video Zoom Percent: 0.500000
+Scroll Position: 4631
+Active Line: 4640
+Video Position: 35149
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -34,7 +34,6 @@ Style: Flashback_Italics,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000
 Style: Main - Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
 Style: Italics_Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
 Style: Flashback - Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
-Style: Next_Ep_Title,Times New Roman,78,&H00250C00,&H000000FF,&H00D3DFDE,&H00000000,-1,0,0,0,100,100,0,0,3,6,0,2,30,30,330,1
 Style: Episode Title,Linux Biolinum,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 Style: SeriesTitle,Dimbo,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 Style: Signs,Gandhi Sans,70,&H00FFFFFF,&H000000FF,&H00362205,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,42,1
@@ -4686,7 +4685,6 @@ Dialogue: 0,0:22:45.05,0:22:47.56,Italics,Rimuru,0,0,0,,a bizarre new custom \Nw
 Dialogue: 0,0:22:47.56,0:22:49.85,Italics,Rimuru,0,0,0,,to make the one they love look their way.
 Dialogue: 0,0:22:49.85,0:22:53.02,Italics,Rimuru,0,0,0,,It became known as "Love and Battle."
 Dialogue: 0,0:24:25.24,0:24:27.80,Italics_Top,Raphael,0,0,0,,Next time, "The Lightspeed Hero."
-Comment: 0,0:24:25.90,0:24:29.99,Next_Ep_Title,Title,0,0,0,,{\c&H091758&\3c&HC2E5E5&\fad(1000,0)}The Lightspeed{\bord0} {\u1\c&HC2E5E5&}Hero
 Dialogue: 9,0:24:25.99,0:24:26.03,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H051440&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(762.24,709.63)\clip(442.58,592.33,889.84,731.5)}T{*\c&H051444&}h{*\c&H051549&}e {*\c&H061752&}L{*\c&H071857&}i{*\c&H07195C&}g{*\c&H081A60&}h{*\c&H081B65&}t{\c&H091C6A&}s{*\c&H081B66&}p{*\c&H071A62&}e{*\c&H06195E&}e{*\c&H05185A&}d{\c&H041757&}
 Dialogue: 9,0:24:26.03,0:24:26.07,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H051440&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(762.24,709.63)\clip(442.58,592.33,943.49,733.32)}T{*\c&H051444&}h{*\c&H051549&}e {*\c&H061752&}L{*\c&H071857&}i{*\c&H07195C&}g{*\c&H081A60&}h{*\c&H081B65&}t{\c&H091C6A&}s{*\c&H081B66&}p{*\c&H071A62&}e{*\c&H06195E&}e{*\c&H05185A&}d{\c&H041757&}
 Dialogue: 9,0:24:26.07,0:24:26.11,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H051440&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(762.24,709.63)\clip(442.58,592.33,976.33,731.14)}T{*\c&H051444&}h{*\c&H051549&}e {*\c&H061752&}L{*\c&H071857&}i{*\c&H07195C&}g{*\c&H081A60&}h{*\c&H081B65&}t{\c&H091C6A&}s{*\c&H081B66&}p{*\c&H071A62&}e{*\c&H06195E&}e{*\c&H05185A&}d{\c&H041757&}
@@ -4899,7 +4897,6 @@ Dialogue: 0,0:24:07.93,0:24:12.72,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(9
 Dialogue: 1,0:24:07.93,0:24:12.72,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Important things, tu ru ru tu ru
 Dialogue: 0,0:24:12.72,0:24:17.60,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Full course, tu ru ru tu
 Dialogue: 1,0:24:12.72,0:24:17.60,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Full course, tu ru ru tu
-Dialogue: 0,0:24:27.45,0:24:29.45,Next_Ep_Title,,0,0,0,,
 
 [Aegisub Extradata]
 Data: 0,a-mo,e{"uuid"#3A"391eecb2-a4c1-43e7-8f58-6509251734a7"#2C"originalText"#3A"{\\blur0.6\\fnDK Cinnabar Brush\\fscx267\\fscy268\\pos(949.43#2C166)\\bord0\\4a&HFF&}Ten{\\alpha&HFF&}gu"}

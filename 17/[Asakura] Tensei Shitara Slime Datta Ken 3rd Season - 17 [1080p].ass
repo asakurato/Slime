@@ -18,10 +18,13 @@ YCbCr Matrix: TV.709
 Last Style Storage: Slime
 Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 17 [1080p].mkv
 Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 17 [1080p].mkv
+Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 17 [1080p]_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Video Position: 22
+Video Zoom Percent: 0.625000
+Scroll Position: 384
+Active Line: 406
+Video Position: 35242
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -43,9 +46,9 @@ Style: sign_31616_375_Charybdis,Times New Roman,84,&H00FFFFFF,&H000000FF,&H50000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.90,0:00:02.57,Main,Rimuru,0,0,0,,Is everyone here?
-Dialogue: 0,0:00:03.19,0:00:05.19,Main,Rimuru,0,0,0,,It's been a while since all \Nour top officers were here,
-Dialogue: 0,0:00:05.19,0:00:08.78,Main,Rimuru,0,0,0,,so before the festival, I think we should \Nhave a debriefing on what's been going on.
+Dialogue: 0,0:00:00.90,0:00:02.94,Main,Rimuru,0,0,0,,Is everyone here?
+Dialogue: 0,0:00:03.21,0:00:05.29,Main,Rimuru,0,0,0,,It's been a while since all \Nour top officers were here,
+Dialogue: 0,0:00:05.29,0:00:08.78,Main,Rimuru,0,0,0,,so before the festival, I think we should \Nhave a debriefing on what's been going on.
 Dialogue: 0,0:00:08.78,0:00:10.95,Main,Rimuru,0,0,0,,I have some introductions to make, too.
 Dialogue: 0,0:00:10.95,0:00:11.66,Main,All,0,0,0,,Right.
 Dialogue: 0,0:00:12.28,0:00:13.99,Main,Ramiris,0,0,0,,Hey, where's Milim?
@@ -55,17 +58,17 @@ Dialogue: 0,0:00:16.91,0:00:21.25,Main,Rimuru,0,0,0,,If she stayed in Tempest an
 Dialogue: 0,0:00:21.25,0:00:22.50,Main,Ramiris,0,0,0,,Ah, right.
 Dialogue: 0,0:00:23.80,0:00:25.80,Main,Rimuru,0,0,0,,Okay, first, let me introduce this guy.
 Dialogue: 0,0:00:26.17,0:00:27.55,Main,Rimuru,0,0,0,,This is Mjöllmile-kun.
-Dialogue: 0,0:00:29.80,0:00:31.72,Main,Rimuru,0,0,0,,I know some of you are \Nseeing him for the first time,
-Dialogue: 0,0:00:31.72,0:00:33.51,Main,Rimuru,0,0,0,,but he's a capable man.
-Dialogue: 0,0:00:33.68,0:00:35.31,Main,Rimuru,0,0,0,,If the festival's a success,
-Dialogue: 0,0:00:35.31,0:00:38.64,Main,Rimuru,0,0,0,,I'm thinking of putting him in \Ncharge of our country's finances.
-Dialogue: 0,0:00:40.23,0:00:42.52,Main,Mjöllmile,0,0,0,,My name is Gard Mjöllmile.
+Dialogue: 0,0:00:29.80,0:00:31.82,Main,Rimuru,0,0,0,,I know some of you are \Nseeing him for the first time,
+Dialogue: 0,0:00:31.82,0:00:33.51,Main,Rimuru,0,0,0,,but he's a capable man.
+Dialogue: 0,0:00:33.51,0:00:35.31,Main,Rimuru,0,0,0,,If the festival's a success,
+Dialogue: 0,0:00:35.31,0:00:38.80,Main,Rimuru,0,0,0,,I'm thinking of putting him in \Ncharge of our country's finances.
+Dialogue: 0,0:00:40.29,0:00:42.52,Main,Mjöllmile,0,0,0,,My name is Gard Mjöllmile.
 Dialogue: 0,0:00:42.52,0:00:45.11,Main,Mjöllmile,0,0,0,,Now that Great Rimuru \Nhas given me this grand task,
 Dialogue: 0,0:00:45.11,0:00:47.19,Main,Mjöllmile,0,0,0,,I intend to tackle it with due seriousness.
 Dialogue: 0,0:00:47.19,0:00:49.03,Main,Mjöllmile,0,0,0,,I hope you'll all be good to me.
 Dialogue: 0,0:00:49.78,0:00:51.66,Main,Rimuru,0,0,0,,Well, now that they know who you are...
-Dialogue: 0,0:00:51.66,0:00:53.87,Main,Rimuru,0,0,0,,I'll leave the rest to you, Mjöllmile-kun.
-Dialogue: 0,0:00:54.37,0:00:56.70,Main,Mjöllmile,0,0,0,,Right. Well, then, if I may...
+Dialogue: 0,0:00:51.66,0:00:54.01,Main,Rimuru,0,0,0,,I'll leave the rest to you, Mjöllmile-kun.
+Dialogue: 0,0:00:54.39,0:00:56.70,Main,Mjöllmile,0,0,0,,Right. Well, then, if I may...
 Dialogue: 0,0:00:57.12,0:01:01.96,Main - Top,Mjöllmile,0,0,0,,I, the humble Mjöllmile, \Nwill now give a full run-down
 Dialogue: 0,0:01:01.21,0:01:04.96,sign_27703_419_____Absolute_Sev,Text,0,0,0,,{\q2\bord1.5\shad1.5\3c&H282828&\4c&H282828&\pos(1005,870)\fs60}Nation's Opening Festival Schedule
 Dialogue: 0,0:01:01.96,0:01:04.46,Main - Top,Mjöllmile,0,0,0,,on the festival to celebrate \Nthis nation's opening.
@@ -76,50 +79,50 @@ Dialogue: 0,0:02:38.64,0:02:41.35,Main - Top,Mjöllmile,0,0,0,,we will hold a na
 Dialogue: 0,0:02:42.39,0:02:45.27,Main,Mjöllmile,0,0,0,,Throughout the festival, \Nwe will host not only invited guests,
 Dialogue: 0,0:02:45.27,0:02:50.44,Main,Mjöllmile,0,0,0,,but merchants passing through Tempest \Nand the adventurers escorting them,
 Dialogue: 0,0:02:50.44,0:02:53.74,Main,Mjöllmile,0,0,0,,as well as provide them with food \Nand drink, all free of charge.
-Dialogue: 0,0:02:53.95,0:02:56.49,Main,Benimaru,0,0,0,,Wow, that'll be one lavish feast.
+Dialogue: 0,0:02:53.74,0:02:56.49,Main,Benimaru,0,0,0,,Wow, that'll be one lavish feast.
 Dialogue: 0,0:02:57.32,0:02:58.24,Main,Mjöllmile,0,0,0,,And...
-Dialogue: 0,0:02:58.45,0:03:03.37,Main,Mjöllmile,0,0,0,,We will hold a palace banquet in the \Nreception hall for royalty and nobility.
+Dialogue: 0,0:02:58.52,0:03:03.37,Main,Mjöllmile,0,0,0,,We will hold a palace banquet in the \Nreception hall for royalty and nobility.
 Dialogue: 0,0:03:03.75,0:03:09.13,Main - Top,Mjöllmile,0,0,0,,Princess Shuna and Mr. Yoshida will \Nwork together to prepare the feast.
 Dialogue: 0,0:03:09.13,0:03:10.88,Main,Rimuru,0,0,0,,I hear there'll be new dishes on the menu?
-Dialogue: 0,0:03:11.09,0:03:13.63,Main,Shuna,0,0,0,,Yes. Do look forward to it.
+Dialogue: 0,0:03:11.17,0:03:13.63,Main,Shuna,0,0,0,,Yes. Do look forward to it.
 Dialogue: 0,0:03:13.63,0:03:14.22,Main,Rimuru,0,0,0,,So excited!
 Dialogue: 0,0:03:14.22,0:03:16.93,Main,Mjöllmile,0,0,0,,And day one of the main event, \Nthe Opening Festival,
 Dialogue: 0,0:03:16.93,0:03:20.01,Main,Mjöllmile,0,0,0,,will be kicked off with a speech \Nfrom Great Rimuru himself!
 Dialogue: 0,0:03:20.01,0:03:21.31,Main,Rimuru,0,0,0,,Again?
 Dialogue: 0,0:03:21.60,0:03:23.81,Main,Rimuru,0,0,0,,Everyone already knows I'm a Demon Lord now.
 Dialogue: 0,0:03:23.81,0:03:25.27,Main,Rimuru,0,0,0,,Do I really have to?
-Dialogue: 0,0:03:25.48,0:03:26.77,Main,All,0,0,0,,You do!
+Dialogue: 0,0:03:25.27,0:03:26.77,Main,All,0,0,0,,You do!
 Dialogue: 0,0:03:27.90,0:03:30.52,Main,Rimuru,0,0,0,,Okay, fine.
-Dialogue: 0,0:03:30.94,0:03:31.77,Main,Rimuru,0,0,0,,And then?
-Dialogue: 0,0:03:32.23,0:03:34.36,Main,Mjöllmile,0,0,0,,After the speech, Great Rimuru will enjoy
+Dialogue: 0,0:03:30.94,0:03:31.92,Main,Rimuru,0,0,0,,And then?
+Dialogue: 0,0:03:32.25,0:03:34.36,Main,Mjöllmile,0,0,0,,After the speech, Great Rimuru will enjoy
 Dialogue: 0,0:03:34.36,0:03:39.87,Main,Mjöllmile,0,0,0,,the inaugural performance at \Nthe newly opened Tempest Opera.
-Dialogue: 0,0:03:40.16,0:03:41.83,Main,Veldora,0,0,0,,Oh? Opera?
+Dialogue: 0,0:03:40.20,0:03:41.83,Main,Veldora,0,0,0,,Oh? Opera?
 Dialogue: 0,0:03:41.83,0:03:42.83,Main,Diablo,0,0,0,,I see.
 Dialogue: 0,0:03:43.62,0:03:46.37,Main,Diablo,0,0,0,,The goal is to show all nations and lands
 Dialogue: 0,0:03:46.37,0:03:48.37,Main,Diablo,0,0,0,,that Great Rimuru is a marvelous Demon Lord
-Dialogue: 0,0:03:48.37,0:03:51.96,Main,Diablo,0,0,0,,who is well-versed in culture \Nand the arts, yes?
-Dialogue: 0,0:03:52.17,0:03:53.67,Main,Mjöllmile,0,0,0,,Right on the money.
+Dialogue: 0,0:03:48.37,0:03:52.07,Main,Diablo,0,0,0,,who is well-versed in culture \Nand the arts, yes?
+Dialogue: 0,0:03:52.07,0:03:53.67,Main,Mjöllmile,0,0,0,,Right on the money.
 Dialogue: 0,0:03:53.67,0:03:55.67,Main,Rimuru,0,0,0,,What kind of performance will it be?
 Dialogue: 0,0:03:55.67,0:03:58.13,Main,Mjöllmile,0,0,0,,You'll find out when the day comes.
 Dialogue: 0,0:04:00.47,0:04:01.64,Italics,Rimuru,0,0,0,,They wouldn't...
 Dialogue: 0,0:04:02.26,0:04:05.52,Main,Mjöllmile,0,0,0,,Then, after lunch will be a \Npresentation of the nation's technology.
 Dialogue: 0,0:04:05.52,0:04:09.73,Main,Mjöllmile,0,0,0,,Gabiru and Vesta will explain \Nthe history of their healing potions,
 Dialogue: 0,0:04:09.73,0:04:14.78,Main,Mjöllmile,0,0,0,,and Kurobe and Garm will display some \Nof the equipment they've made.
-Dialogue: 0,0:04:15.03,0:04:16.32,Main,Mjöllmile,0,0,0,,And on day two,
+Dialogue: 0,0:04:15.10,0:04:16.32,Main,Mjöllmile,0,0,0,,And on day two,
 Dialogue: 0,0:04:16.32,0:04:19.78,Main,Mjöllmile,0,0,0,,the martial arts tournament \Nwill begin at the colosseum.
-Dialogue: 0,0:04:19.95,0:04:25.16,Main,Mjöllmile,0,0,0,,After midday, our guests will \Nbe free to roam about as they please.
+Dialogue: 0,0:04:19.78,0:04:25.16,Main,Mjöllmile,0,0,0,,After midday, our guests will \Nbe free to roam about as they please.
 Dialogue: 0,0:04:25.54,0:04:29.08,Main,Mjöllmile,0,0,0,,They can enjoy the hot springs \Nthat our nation is so proud of,
 Dialogue: 0,0:04:29.08,0:04:32.04,Main,Mjöllmile,0,0,0,,or stay and watch the \Nmartial arts tournament,
 Dialogue: 0,0:04:32.04,0:04:34.92,Main,Mjöllmile,0,0,0,,or enjoy the various stalls \Nset up throughout the festival.
 Dialogue: 0,0:04:37.09,0:04:40.93,Main,Veldora,0,0,0,,Look forward to the best-tasting \Ngrilled dishes you've ever seen!
 Dialogue: 0,0:04:41.30,0:04:42.89,Main,Rimuru,0,0,0,,And, um, what about me?
 Dialogue: 0,0:04:42.89,0:04:45.93,Main,Mjöllmile,0,0,0,,You will be in the VIP seating at the arena.
-Dialogue: 0,0:04:45.93,0:04:49.89,Main,Mjöllmile,0,0,0,,I was thinking we would allow people \Nwho wanted an audience with you
-Dialogue: 0,0:04:49.89,0:04:52.19,Main,Mjöllmile,0,0,0,,to come in and meet you there.
-Dialogue: 0,0:04:53.27,0:04:56.69,Main,Rimuru,0,0,0,,Okay, so I can just enjoy \Nthe martial arts tournament.
-Dialogue: 0,0:04:56.94,0:04:58.49,Main,Rimuru,0,0,0,,Sounds like we're all ready.
-Dialogue: 0,0:04:58.49,0:05:00.32,Main,Mjöllmile,0,0,0,,Yes! And on day two,
-Dialogue: 0,0:05:00.57,0:05:04.12,Main,Mjöllmile,0,0,0,,we will, at long last, \Nreveal our new dungeon!
+Dialogue: 0,0:04:45.93,0:04:50.00,Main,Mjöllmile,0,0,0,,I was thinking we would allow people \Nwho wanted an audience with you
+Dialogue: 0,0:04:50.00,0:04:52.19,Main,Mjöllmile,0,0,0,,to come in and meet you there.
+Dialogue: 0,0:04:53.27,0:04:56.83,Main,Rimuru,0,0,0,,Okay, so I can just enjoy \Nthe martial arts tournament.
+Dialogue: 0,0:04:56.83,0:04:58.49,Main,Rimuru,0,0,0,,Sounds like we're all ready.
+Dialogue: 0,0:04:58.49,0:05:00.46,Main,Mjöllmile,0,0,0,,Yes! And on day two,
+Dialogue: 0,0:05:00.46,0:05:04.12,Main,Mjöllmile,0,0,0,,we will, at long last, \Nreveal our new dungeon!
 Dialogue: 0,0:05:04.78,0:05:05.99,Main,Geld,0,0,0,,Even without me here,
 Dialogue: 0,0:05:06.37,0:05:09.37,Main,Geld,0,0,0,,it seems you've built a fine colosseum.
 Dialogue: 0,0:05:09.54,0:05:13.25,Main,Rimuru,0,0,0,,Yeah, all thanks to the hard \Nwork you and Gobkyu put in.
@@ -137,20 +140,20 @@ Dialogue: 0,0:05:41.36,0:05:42.74,Main,Rimuru,0,0,0,,It overtook them?!
 Dialogue: 0,0:05:43.28,0:05:45.45,Main,Veldora,0,0,0,,There are no monsters \Nsuitable to serve as bosses.
 Dialogue: 0,0:05:45.45,0:05:46.08,Main,Rimuru,0,0,0,,Huh?
 Dialogue: 0,0:05:46.83,0:05:50.96,Main,Veldora,0,0,0,,The encroaching trees have consumed \Nmore magicules than expected,
-Dialogue: 0,0:05:50.96,0:05:54.21,Main,Veldora,0,0,0,,and no monsters fit to be \Nbosses have been generated.
-Dialogue: 0,0:05:54.33,0:05:59.21,Main,Ramiris,0,0,0,,Yeah, so I want to make \Nanother Elemental Colossus.
+Dialogue: 0,0:05:50.96,0:05:54.25,Main,Veldora,0,0,0,,and no monsters fit to be \Nbosses have been generated.
+Dialogue: 0,0:05:54.25,0:05:59.21,Main,Ramiris,0,0,0,,Yeah, so I want to make \Nanother Elemental Colossus.
 Dialogue: 0,0:05:59.21,0:06:02.22,Main,Ramiris,0,0,0,,So I want you to get me \Nthe materials I need!
 Dialogue: 0,0:06:02.22,0:06:04.68,Main,Veldora,0,0,0,,And I desire someone worthy of being a boss!
 Dialogue: 0,0:06:04.68,0:06:07.18,Main,Veldora,0,0,0,,And for someone to clean my virgin forest!
 Dialogue: 0,0:06:07.81,0:06:11.10,Main,Rimuru,0,0,0,,Uh, can't you guys do something \Nabout that yourselves?
 Dialogue: 0,0:06:11.10,0:06:12.19,Main,Ranga,0,0,0,,Master!
-Dialogue: 0,0:06:12.81,0:06:14.56,Main,Ranga,0,0,0,,I know someone worthy.
+Dialogue: 0,0:06:12.69,0:06:14.56,Main,Ranga,0,0,0,,I know someone worthy.
 Dialogue: 0,0:06:14.56,0:06:16.06,Main,Rimuru,0,0,0,,You do?
-Dialogue: 0,0:06:16.06,0:06:18.82,Main,Ranga,0,0,0,,The mystic fox I've been caring \Nfor has awakened.
+Dialogue: 0,0:06:16.06,0:06:19.07,Main,Ranga,0,0,0,,The mystic fox I've been caring \Nfor has awakened.
 Dialogue: 0,0:06:20.32,0:06:22.07,Main,Rimuru,0,0,0,,I-It's so cute!
 Dialogue: 0,0:06:22.49,0:06:26.07,Main,Nine Head,0,0,0,,Developing forests is what I do best!
 Dialogue: 0,0:06:26.07,0:06:28.08,Main,Ranga,0,0,0,,I thought it might be \Namusing to let her do it.
-Dialogue: 0,0:06:29.37,0:06:32.29,Main,Rimuru,0,0,0,,Right. You want to give it a try?
+Dialogue: 0,0:06:29.37,0:06:32.41,Main,Rimuru,0,0,0,,Right. You want to give it a try?
 Dialogue: 0,0:06:33.58,0:06:35.54,Main,Nine Head,0,0,0,,I very much do!
 Dialogue: 0,0:06:35.54,0:06:37.09,Main,Rimuru,0,0,0,,Okay, then...
 Dialogue: 0,0:06:37.09,0:06:40.05,Main,Rimuru,0,0,0,,Oh! I should give you a name.
@@ -169,8 +172,8 @@ Dialogue: 0,0:07:05.41,0:07:08.45,Italics,Rimuru,0,0,0,,Really? Her looks sure f
 Dialogue: 0,0:07:13.96,0:07:15.71,Main,Kumara,0,0,0,,Thank you kindly!
 Dialogue: 0,0:07:15.71,0:07:17.67,Main,Rimuru,0,0,0,,I'll be counting on you, Kumara.
 Dialogue: 0,0:07:17.67,0:07:19.17,Main,Kumara,0,0,0,,I will do my very best!
-Dialogue: 0,0:07:19.17,0:07:19.67,Main,Rimuru,0,0,0,,Good.
-Dialogue: 0,0:07:19.84,0:07:20.92,Main,Shuna/Treyni,0,0,0,,Great Rimuru.
+Dialogue: 0,0:07:19.17,0:07:19.76,Main,Rimuru,0,0,0,,Good.
+Dialogue: 0,0:07:19.76,0:07:20.92,Main,Shuna/Treyni,0,0,0,,Great Rimuru.
 Dialogue: 0,0:07:21.67,0:07:24.17,Main,Shuna,0,0,0,,We have a recommendation, as well.
 Dialogue: 0,0:07:24.47,0:07:27.43,Main,Treyni,0,0,0,,We know someone who would \Nmake the perfect boss.
 Dialogue: 0,0:07:29.51,0:07:30.64,Main,Rimuru,0,0,0,,I see.
@@ -182,20 +185,20 @@ Dialogue: 0,0:07:42.82,0:07:47.24,Main,Rimuru,0,0,0,,Next, let's hear the \Nrepo
 Dialogue: 0,0:07:47.24,0:07:47.82,Main,Soei,0,0,0,,Right.
 Dialogue: 0,0:07:48.24,0:07:52.20,Main,Soei,0,0,0,,First of all, Viscount Kazak of the \NKingdom of Blumund has been arrested.
 Dialogue: 0,0:07:52.87,0:07:55.96,Main,Soei,0,0,0,,It seems the viscount was \Na leading officer in Orthrus.
-Dialogue: 0,0:07:56.12,0:07:57.83,Main,Mjöllmile,0,0,0,,Wh-What?!
+Dialogue: 0,0:07:55.96,0:07:57.83,Main,Mjöllmile,0,0,0,,Wh-What?!
 Dialogue: 0,0:07:57.83,0:07:59.08,Main,Rimuru,0,0,0,,Orthrus?
 Dialogue: 0,0:07:59.33,0:08:01.25,Main,Mjöllmile,0,0,0,,A bunch of savage,
 Dialogue: 0,0:08:01.25,0:08:04.46,Main,Mjöllmile,0,0,0,,heinous slave traders who disgrace \Nthe name of merchants everywhere.
-Dialogue: 0,0:08:04.67,0:08:05.72,Main,Rimuru,0,0,0,,Slave traders?!
+Dialogue: 0,0:08:04.46,0:08:05.72,Main,Rimuru,0,0,0,,Slave traders?!
 Dialogue: 0,0:08:05.92,0:08:07.97,Main,Soei,0,0,0,,They're a militant group \Nthat includes war slaves,
 Dialogue: 0,0:08:07.97,0:08:10.14,Main,Soei,0,0,0,,magical beasts, and several majin,
 Dialogue: 0,0:08:10.14,0:08:13.43,Main,Soei,0,0,0,,and they possess greater military \Nmight than a small nation...
 Dialogue: 0,0:08:13.93,0:08:15.23,Main,Soei,0,0,0,,or they did.
-Dialogue: 0,0:08:15.23,0:08:17.85,Main,Rimuru,0,0,0,,"Did"? Why the past tense?
-Dialogue: 0,0:08:18.14,0:08:19.98,Main,Soei,0,0,0,,Apparently, they were wiped out...
+Dialogue: 0,0:08:15.23,0:08:18.01,Main,Rimuru,0,0,0,,"Did"? Why the past tense?
+Dialogue: 0,0:08:18.01,0:08:19.98,Main,Soei,0,0,0,,Apparently, they were wiped out...
 Dialogue: 0,0:08:20.44,0:08:22.48,Main,Soei,0,0,0,,by the Lightspeed Hero.
 Dialogue: 0,0:08:24.69,0:08:27.40,Main,Rimuru,0,0,0,,The Lightspeed... Hero?
-Dialogue: 0,0:08:29.16,0:08:30.99,Italics,Yuuki,0,0,0,,Okay, I'll see you there.
+Dialogue: 0,0:08:28.99,0:08:30.99,Italics,Yuuki,0,0,0,,Okay, I'll see you there.
 Dialogue: 0,0:08:37.08,0:08:39.42,Main,Bernie,0,0,0,,Yuuki-san worries too much, doesn't he?
 Dialogue: 0,0:08:39.42,0:08:44.25,Main - Top,Jiwu,0,0,0,,Yeah. When Master Masayuki gets serious, \Nhe has no reason to fear a Demon Lord.
 Dialogue: 0,0:08:44.25,0:08:46.09,Main - Top,Jinrai,0,0,0,,You said it.
@@ -236,7 +239,7 @@ Dialogue: 0,0:10:16.26,0:10:17.39,Flashback,Masayuki,0,0,0,,Ow...
 Dialogue: 0,0:10:18.89,0:10:20.35,Flashback,MobA,0,0,0,,I don't believe it!
 Dialogue: 0,0:10:20.35,0:10:23.44,Flashback,MobA,0,0,0,,He knocked out Jinrai the Mad Wolf \Nwithout even using his hands!
 Dialogue: 0,0:10:27.90,0:10:29.65,Flashback,MobB,0,0,0,,He dodged his fist by just a hair,
-Dialogue: 0,0:10:29.03,0:10:30.36,Flashback,Kacha,0,0,0,,Hey, not bad!
+Dialogue: 0,0:10:29.03,0:10:30.36,Flashback - Top,Kacha,0,0,0,,Hey, not bad!
 Dialogue: 0,0:10:29.65,0:10:31.99,Flashback,MobB,0,0,0,,ducked in close, and headbutted him!
 Dialogue: 0,0:10:32.40,0:10:33.53,Flashback,MobB,0,0,0,,He's a master!
 Dialogue: 0,0:10:34.07,0:10:41.25,Signs_Basic,Text,0,0,0,,{\fad(200,0)\pos(960,135)\fnTimes New Roman\c&H14455B&\3c&H699FBD&\shad0\bord3\b1}Heroic Compensation
@@ -246,7 +249,7 @@ Dialogue: 0,0:10:39.24,0:10:41.25,Flashback_Italics,Words of the World,0,0,0,,be
 Dialogue: 0,0:10:41.62,0:10:44.00,Flashback,Jinrai,0,0,0,,I-I underestimated you.
 Dialogue: 0,0:10:44.83,0:10:46.46,Flashback,Jinrai,0,0,0,,My name's Jinrai.
 Dialogue: 0,0:10:46.46,0:10:51.01,Flashback,Jinrai,0,0,0,,I was an adventurer known by folks \Naround here as the Mad Wolf...
-Dialogue: 0,0:10:51.21,0:10:53.80,Flashback,Jinrai,0,0,0,,but now I realize I was just full of myself.
+Dialogue: 0,0:10:51.31,0:10:53.80,Flashback,Jinrai,0,0,0,,but now I realize I was just full of myself.
 Dialogue: 0,0:10:54.68,0:10:58.60,Flashback,Jinrai,0,0,0,,Would you please take me \Nas your subordinate?
 Dialogue: 0,0:10:59.43,0:11:02.06,Italics,Masayuki,0,0,0,,So, even though I hadn't done anything,
 Dialogue: 0,0:11:02.06,0:11:04.94,Italics,Masayuki,0,0,0,,Jinrai the Mad Wolf became my companion.
@@ -261,8 +264,8 @@ Dialogue: 0,0:11:34.55,0:11:38.68,Flashback_Italics,Words of the World,0,0,0,,He
 Dialogue: 0,0:11:38.68,0:11:42.56,Flashback_Italics,Words of the World,0,0,0,,and begin to believe in the Hero \Nand want to walk in his footsteps.
 Dialogue: 0,0:11:43.02,0:11:48.27,Italics,Masayuki,0,0,0,,So another Otherworlder like me, \NBernie the Wizard, joined us...
 Dialogue: 0,0:11:48.65,0:11:52.28,sign_31616_375_Charybdis,Text,0,0,0,,{\fad(500,0)\q2\fs60\pos(960,750)\3a&H00&\4a*H00&\be3}Kingdom of Engrassia\NMartial Arts Tournament Arena
-Dialogue: 0,0:11:49.52,0:11:52.28,Flashback,Jiwu,0,0,0,,You're the one called Masayuki, right?
-Dialogue: 0,0:11:52.65,0:11:54.86,Flashback,Jiwu,0,0,0,,You're just a scoundrel \Ncalling yourself a Hero!
+Dialogue: 0,0:11:49.52,0:11:52.28,Flashback - Top,Jiwu,0,0,0,,You're the one called Masayuki, right?
+Dialogue: 0,0:11:52.65,0:11:55.15,Flashback,Jiwu,0,0,0,,You're just a scoundrel \Ncalling yourself a Hero!
 Dialogue: 0,0:12:02.54,0:12:04.08,Flashback_Italics,Words of the World,0,0,0,,Heroic Action.
 Dialogue: 0,0:12:04.08,0:12:08.42,Flashback_Italics,Words of the World,0,0,0,,The Hero's actions set an example \Nfor his friends and earn him praise.
 Dialogue: 0,0:12:08.58,0:12:11.92,Flashback,Jiwu,0,0,0,,You are, without a doubt, a true Hero!
@@ -272,7 +275,7 @@ Dialogue: 0,0:12:18.84,0:12:21.97,Italics,Masayuki,0,0,0,,and we became a party 
 Dialogue: 0,0:12:27.14,0:12:33.44,Italics,Masayuki,0,0,0,,It seems like the unique skill I gained, \N"Chosen One," is pretty rare.
 Dialogue: 0,0:12:33.44,0:12:36.07,Italics,Masayuki,0,0,0,,It was Yuuki-san who told me that.
 Dialogue: 0,0:12:36.40,0:12:39.11,Flashback,Yuuki,0,0,0,,You were the fastest \Nin history to reach rank A.
-Dialogue: 0,0:12:39.53,0:12:41.37,Flashback,Yuuki,0,0,0,,Your sword swings, like flashes of light,
+Dialogue: 0,0:12:39.56,0:12:41.37,Flashback,Yuuki,0,0,0,,Your sword swings, like flashes of light,
 Dialogue: 0,0:12:41.37,0:12:43.45,Flashback,Yuuki,0,0,0,,kept you undefeated \Nin the martial arts tournament.
 Dialogue: 0,0:12:44.08,0:12:47.21,Flashback,Yuuki,0,0,0,,You became a Hero in less than a year.
 Dialogue: 0,0:12:47.54,0:12:51.42,Flashback,Yuuki,0,0,0,,Your accomplishments are remarkable, \N"Lightspeed Hero" Masayuki!
@@ -280,7 +283,7 @@ Dialogue: 0,0:12:51.42,0:12:56.63,Flashback,Masayuki,0,0,0,,Come on, Yuuki-san, 
 Dialogue: 0,0:12:56.63,0:12:59.05,Flashback,Masayuki,0,0,0,,I haven't done a single thing myself.
 Dialogue: 0,0:12:59.05,0:13:02.64,Flashback,Yuuki,0,0,0,,All of your words and \Nactions make those around you
 Dialogue: 0,0:13:02.64,0:13:06.06,Flashback,Yuuki,0,0,0,,identify you as a Hero all on their own, eh?
-Dialogue: 0,0:13:06.18,0:13:08.52,Flashback,Yuuki,0,0,0,,That's one incredible power!
+Dialogue: 0,0:13:06.06,0:13:08.52,Flashback,Yuuki,0,0,0,,That's one incredible power!
 Dialogue: 0,0:13:09.52,0:13:14.82,Flashback,Yuuki,0,0,0,,So I have a favor to ask of the Hero—\Nrather, of Team Lightspeed.
 Dialogue: 0,0:13:17.03,0:13:20.07,Flashback,Masayuki,0,0,0,,The Slave Company... Orthrus?
 Dialogue: 0,0:13:20.32,0:13:20.78,Flashback,Yuuki,0,0,0,,Yeah.
@@ -288,7 +291,7 @@ Dialogue: 0,0:13:21.16,0:13:23.62,Flashback,Yuuki,0,0,0,,It's a criminal organiz
 Dialogue: 0,0:13:23.95,0:13:27.75,Flashback,Bernie,0,0,0,,They're a notorious group \Nthat deals in slaves,
 Dialogue: 0,0:13:27.75,0:13:30.08,Flashback,Bernie,0,0,0,,drugs, and even dangerous magical beasts.
 Dialogue: 0,0:13:30.29,0:13:34.59,Flashback,Yuuki,0,0,0,,And the giant market \Nwhere they do their slave trading
-Dialogue: 0,0:13:34.88,0:13:37.38,Flashback,Yuuki,0,0,0,,has been confirmed to be here, \Nin the Kingdom of Ballachia.
+Dialogue: 0,0:13:34.95,0:13:37.59,Flashback,Yuuki,0,0,0,,has been confirmed to be here, \Nin the Kingdom of Ballachia.
 Dialogue: 0,0:13:38.17,0:13:40.47,Flashback,Bernie,0,0,0,,I'm impressed you managed to pin them down.
 Dialogue: 0,0:13:41.01,0:13:43.76,Flashback,Yuuki,0,0,0,,We took in a slave who \Nwas lucky enough to escape.
 Dialogue: 0,0:13:44.51,0:13:48.14,Flashback,Yuuki,0,0,0,,So I decided to send people \Nto investigate Ballachia.
@@ -304,13 +307,13 @@ Dialogue: 0,0:14:14.04,0:14:16.79,Flashback,Yuuki,0,0,0,,while the investigators
 Dialogue: 0,0:14:18.84,0:14:20.17,Flashback,Masayuki,0,0,0,,So we're decoys?
 Dialogue: 0,0:14:20.72,0:14:23.43,Flashback,Yuuki,0,0,0,,I wanted to refuse their request,
 Dialogue: 0,0:14:23.43,0:14:26.01,Flashback,Yuuki,0,0,0,,but I can't go against \Nthe will of our sponsors.
-Dialogue: 0,0:14:26.22,0:14:29.89,Flashback,Jinrai,0,0,0,,Masayuki, let's help them out!
+Dialogue: 0,0:14:26.01,0:14:29.89,Flashback,Jinrai,0,0,0,,Masayuki, let's help them out!
 Dialogue: 0,0:14:29.89,0:14:33.10,Flashback,Jinrai,0,0,0,,And hey, if it leads to war,
 Dialogue: 0,0:14:33.10,0:14:35.48,Flashback,Jinrai,0,0,0,,we can beat a small nation \Nlike that on our own!
 Dialogue: 0,0:14:35.48,0:14:36.52,Flashback,Bernie,0,0,0,,I agree.
 Dialogue: 0,0:14:36.52,0:14:39.28,Flashback,Bernie,0,0,0,,Slavery shouldn't be \Nallowed in this day and age.
 Dialogue: 0,0:14:39.28,0:14:43.45,Flashback,Bernie,0,0,0,,I'm sure Masayuki-kun's power will \Nconvert them to the side of justice.
-Dialogue: 0,0:14:43.45,0:14:44.53,Flashback,Jiwu,0,0,0,,Master Masayuki.
+Dialogue: 0,0:14:43.45,0:14:44.69,Flashback,Jiwu,0,0,0,,Master Masayuki.
 Dialogue: 0,0:14:45.49,0:14:48.54,Flashback,Jiwu,0,0,0,,I will abide by your decision.
 Dialogue: 0,0:14:51.83,0:14:54.50,Flashback,Masayuki,0,0,0,,All right. We'll go.
 Dialogue: 0,0:14:55.54,0:14:57.67,Flashback,Yuuki,0,0,0,,I had a feeling you'd say that!
@@ -320,8 +323,8 @@ Dialogue: 0,0:15:02.84,0:15:04.88,Italics_Top,Masayuki,0,0,0,,There was no way I
 Dialogue: 0,0:15:07.30,0:15:09.35,Italics_Top,Masayuki,0,0,0,,Then we arrived in the Kingdom of Ballachia.
 Dialogue: 0,0:15:09.81,0:15:14.14,Italics_Top,Masayuki,0,0,0,,Even there, I was constantly \Nat the whim of Chosen One.
 Dialogue: 0,0:15:15.10,0:15:17.31,Flashback,King,0,0,0,,Well, well!
-Dialogue: 0,0:15:17.61,0:15:22.57,Flashback,King,0,0,0,,What an honor to meet the Lightspeed Hero, \Nwhose name is known around the world!
-Dialogue: 0,0:15:22.78,0:15:25.45,Flashback,King,0,0,0,,Please, enjoy your stay here.
+Dialogue: 0,0:15:17.65,0:15:22.57,Flashback,King,0,0,0,,What an honor to meet the Lightspeed Hero, \Nwhose name is known around the world!
+Dialogue: 0,0:15:22.57,0:15:25.45,Flashback,King,0,0,0,,Please, enjoy your stay here.
 Dialogue: 0,0:15:25.45,0:15:28.12,Flashback,Masayuki,0,0,0,,Ah... I will. Thank you.
 Dialogue: 0,0:15:28.12,0:15:32.12,Flashback,Gosel,0,0,0,,Do try to refrain from offending \Nthe Hero, Count Braver.
 Dialogue: 0,0:15:32.12,0:15:35.87,Flashback,Braver,0,0,0,,Of course, Duke Gosel. \NI will keep that in mind.
@@ -333,10 +336,10 @@ Dialogue: 0,0:15:56.48,0:16:01.02,Flashback,Gosel,0,0,0,,Well, well. If it isn't
 Dialogue: 0,0:16:01.02,0:16:04.40,Flashback,Braver,0,0,0,,To think you would show up at the \Nvery moment we were signing...
 Dialogue: 0,0:16:04.40,0:16:06.65,Flashback,Braver,0,0,0,,a slave trade contract!
 Dialogue: 0,0:16:06.65,0:16:09.62,Flashback,Masayuki,0,0,0,,The bathroom... Wait, slaves?!
-Dialogue: 0,0:16:09.78,0:16:13.62,Flashback,Gosel,0,0,0,,I had a very strong soldier stand \Noutside to prevent interruption...
-Dialogue: 0,0:16:13.87,0:16:16.33,Flashback,Gosel,0,0,0,,I suppose I should have \Nexpected no less of the Hero.
+Dialogue: 0,0:16:09.62,0:16:13.62,Flashback,Gosel,0,0,0,,I had a very strong soldier stand \Noutside to prevent interruption...
+Dialogue: 0,0:16:13.92,0:16:16.33,Flashback,Gosel,0,0,0,,I suppose I should have \Nexpected no less of the Hero.
 Dialogue: 0,0:16:16.33,0:16:19.04,Flashback,Masayuki,0,0,0,,Wait... I didn't see anyone like that!
-Dialogue: 0,0:16:19.25,0:16:21.96,Flashback,Gosel,0,0,0,,Now that you've seen us, \Nwe are left with no choice.
+Dialogue: 0,0:16:19.04,0:16:21.96,Flashback,Gosel,0,0,0,,Now that you've seen us, \Nwe are left with no choice.
 Dialogue: 0,0:16:35.18,0:16:37.94,Flashback,Gosel,0,0,0,,Oh, no! The Hero has gone mad!
 Dialogue: 0,0:16:37.94,0:16:38.31,Flashback,Masayuki,0,0,0,,Huh?!
 Dialogue: 0,0:16:38.31,0:16:40.06,Flashback,Gosel,0,0,0,,We cannot let this stand!
@@ -386,7 +389,7 @@ Dialogue: 0,0:19:32.32,0:19:34.24,Flashback,King,0,0,0,,Hero Masayuki...
 Dialogue: 0,0:19:34.24,0:19:37.49,Flashback,King,0,0,0,,Please! Please lend me your strength!
 Dialogue: 0,0:19:37.49,0:19:39.74,Flashback,Masayuki,0,0,0,,You're asking me?!
 Dialogue: 0,0:19:40.03,0:19:43.29,Flashback,Masayuki,0,0,0,,What do you expect me to do \Nwith all the elves you've taken in?
-Dialogue: 0,0:19:43.50,0:19:47.75,Flashback,King,0,0,0,,They wish to return to their home \Nin the Great Forest of Jura,
+Dialogue: 0,0:19:43.29,0:19:47.75,Flashback,King,0,0,0,,They wish to return to their home \Nin the Great Forest of Jura,
 Dialogue: 0,0:19:47.75,0:19:50.80,Flashback,King,0,0,0,,but I cannot just set \Nthem free in that forest.
 Dialogue: 0,0:19:51.09,0:19:52.13,Flashback,Masayuki,0,0,0,,Why not?
 Dialogue: 0,0:19:52.38,0:19:57.76,Flashback,Bernie,0,0,0,,Because the Great Forest of Jura \Nis Demon Lord Rimuru's territory now.
@@ -394,7 +397,7 @@ Dialogue: 0,0:19:58.18,0:20:01.72,Flashback,Jiwu,0,0,0,,If the elves complained 
 Dialogue: 0,0:20:01.72,0:20:04.39,Flashback,Jinrai,0,0,0,,He might come looking for revenge, huh?
 Dialogue: 0,0:20:04.39,0:20:05.89,Flashback,King,0,0,0,,Correct.
 Dialogue: 0,0:20:05.89,0:20:11.52,Flashback,King,0,0,0,,But Ballachia cannot walk \Nthe same path Falmuth did!
-Dialogue: 0,0:20:11.94,0:20:14.53,Flashback,King,0,0,0,,So please... please...
+Dialogue: 0,0:20:11.77,0:20:14.53,Flashback,King,0,0,0,,So please... please...
 Dialogue: 0,0:20:14.53,0:20:16.24,Flashback,Masayuki,0,0,0,,Okay, okay!
 Dialogue: 0,0:20:16.24,0:20:20.74,Flashback,Masayuki,0,0,0,,We'll take the elves to \Nthe Great Forest of Jura.
 Dialogue: 0,0:20:21.66,0:20:24.91,Flashback,King,0,0,0,,Y-You have my gratitude, Hero Masayuki!
@@ -413,7 +416,7 @@ Dialogue: 0,0:20:58.95,0:21:03.03,Main,Masayuki,0,0,0,,I'm not even going there 
 Dialogue: 0,0:21:03.49,0:21:06.12,Main,Masayuki,0,0,0,,And it's not like Hinata-san lost to him.
 Dialogue: 0,0:21:06.12,0:21:07.21,Main,Bernie,0,0,0,,Well...
 Dialogue: 0,0:21:07.21,0:21:11.46,Main,Bernie,0,0,0,,There are probably some people who \Nfind it more convenient to say she lost.
-Dialogue: 0,0:21:11.79,0:21:15.88,Main,Bernie,0,0,0,,That said, the fact that he and \NHinata the Saint ended up in a draw...
+Dialogue: 0,0:21:11.89,0:21:15.88,Main,Bernie,0,0,0,,That said, the fact that he and \NHinata the Saint ended up in a draw...
 Dialogue: 0,0:21:16.38,0:21:17.97,Main,Bernie,0,0,0,,Demon Lord Rimuru...
 Dialogue: 0,0:21:18.34,0:21:20.43,Main,Bernie,0,0,0,,We should probably keep \Nour guard up with him.
 Dialogue: 0,0:21:20.43,0:21:24.51,Main,Jiwu,0,0,0,,When Master Masayuki gets serious, \Nhe has no reason to fear a Demon Lord!
@@ -425,8 +428,8 @@ Dialogue: 0,0:21:37.11,0:21:39.82,Main,Jiwu,0,0,0,,I will abide by your decision
 Dialogue: 0,0:21:39.82,0:21:41.61,Main,Jinrai,0,0,0,,So will I!
 Dialogue: 0,0:21:39.82,0:21:41.61,Main,Jiwu,0,0,0,,Master Masayuki!
 Dialogue: 0,0:21:41.61,0:21:43.66,Italics,Masayuki,0,0,0,,Well, I'm sure it'll all work out.
-Dialogue: 0,0:21:45.12,0:21:47.58,Italics,Masayuki,0,0,0,,I can't stop Chosen One.
-Dialogue: 0,0:21:47.87,0:21:50.08,Italics,Masayuki,0,0,0,,I wouldn't even know how to.
+Dialogue: 0,0:21:45.12,0:21:47.74,Italics,Masayuki,0,0,0,,I can't stop Chosen One.
+Dialogue: 0,0:21:47.74,0:21:50.08,Italics,Masayuki,0,0,0,,I wouldn't even know how to.
 Dialogue: 0,0:21:52.67,0:21:56.21,Main,Rimuru,0,0,0,,The Lightspeed Hero Masayuki, eh?
 Dialogue: 0,0:21:57.71,0:21:59.30,Main,Soei,0,0,0,,What shall we do?
 Dialogue: 0,0:21:59.30,0:22:02.80,Main,Soei,0,0,0,,I'm willing to get rid of him \Nbefore he can cause trouble.
@@ -448,6 +451,6 @@ Dialogue: 0,0:22:40.30,0:22:41.26,Main,Shion,0,0,0,,What?!
 Dialogue: 0,0:22:41.26,0:22:42.26,Main,Rimuru,0,0,0,,Got it?!
 Dialogue: 0,0:22:42.26,0:22:43.72,Main,All,0,0,0,,Yes, sir!
 Dialogue: 0,0:22:48.14,0:22:50.64,Italics,Rimuru,0,0,0,,The festival starts in three days,
-Dialogue: 0,0:22:50.64,0:22:52.77,Italics,Rimuru,0,0,0,,and now even more trouble is coming...
+Dialogue: 0,0:22:50.64,0:22:52.89,Italics,Rimuru,0,0,0,,and now even more trouble is coming...
 Dialogue: 0,0:24:25.24,0:24:28.82,Italics_Top,Raphael,0,0,0,,Next time, "Digression: Luminus Memories."
 Dialogue: 0,0:24:25.99,0:24:29.95,Next_Ep_Title,Title,0,0,0,,{\fad(925,0)\c&H0A0B2E&\3c&HB4D1D9&}Digression{\bord0\c&HB4D1D9&} :{\u1}Luminus Memories

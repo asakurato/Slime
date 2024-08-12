@@ -21,8 +21,10 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 17 [1080p].mkv
 Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 17 [1080p]_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.875000
-Video Position: 22
+Video Zoom Percent: 0.625000
+Scroll Position: 899
+Active Line: 920
+Video Position: 19444
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -155,7 +157,7 @@ Dialogue: 0,0:04:45.93,0:04:50.00,Main,Mjöllmile,0,0,0,,I was thinking we would
 Dialogue: 0,0:04:50.00,0:04:52.19,Main,Mjöllmile,0,0,0,,to come in and meet you there.
 Dialogue: 0,0:04:53.27,0:04:56.83,Main,Rimuru,0,0,0,,Okay, so I can just enjoy \Nthe martial arts tournament.
 Dialogue: 0,0:04:56.83,0:04:58.49,Main,Rimuru,0,0,0,,Sounds like we're all ready.
-Dialogue: 0,0:04:58.49,0:05:00.46,Main,Mjöllmile,0,0,0,,Yes! And on day two,
+Dialogue: 0,0:04:58.49,0:05:00.46,Main,Mjöllmile,0,0,0,,Yes! And on day three,
 Dialogue: 0,0:05:00.46,0:05:04.12,Main,Mjöllmile,0,0,0,,we will, at long last, \Nreveal our new dungeon!
 Dialogue: 0,0:05:04.78,0:05:05.99,Main,Geld,0,0,0,,Even without me here,
 Dialogue: 0,0:05:06.37,0:05:09.37,Main,Geld,0,0,0,,it seems you've built a fine colosseum.
@@ -573,7 +575,7 @@ Dialogue: 0,0:09:12.87,0:09:16.79,Italics,Masayuki,0,0,0,,Before I had any idea 
 Dialogue: 0,0:09:15.12,0:09:16.41,Flashback - Top,Kacha,0,0,0,,Help me!
 Dialogue: 0,0:09:20.16,0:09:26.30,Flashback - Top,Jinrai,0,0,0,,Hey there, bro. You're not tryin' \Nto get in my way, are ya?
 Dialogue: 0,0:09:21.12,0:09:23.96,Italics,Masayuki,0,0,0,,"That's it. This is the end for me."
-Dialogue: 0,0:09:24.17,0:09:26.30,Italics,Masayuki,0,0,0,,That was what I thought...
+Dialogue: 0,0:09:24.37,0:09:26.30,Italics,Masayuki,0,0,0,,That was what I thought...
 Dialogue: 0,0:09:27.46,0:09:30.88,Flashback_Italics - Top,Words of the World,0,0,0,,Heroic, courageous action confirmed.
 Comment: 0,0:09:31.59,0:09:32.26,Skills,Text,0,0,0,,{\an4\fscx45\fscy45\c&HDAE1E3&\pos(1028.37,544.22)}Unique Skill
 Dialogue: 0,0:09:31.59,0:09:31.63,Skills,Text,0,0,0,,{\an4\fscx45\fscy45\c&HDAE1E3&\pos(1028.37,544.22)\blur0.6}{\alpha&HD0&}Q{\alpha&HFF&}nique Skill
@@ -964,10 +966,10 @@ Dialogue: 0,0:13:06.06,0:13:08.52,Flashback,Yuuki,0,0,0,,That's one incredible p
 Dialogue: 0,0:13:09.52,0:13:14.82,Flashback,Yuuki,0,0,0,,So I have a favor to ask of the Hero—\Nrather, of Team Lightspeed.
 Dialogue: 0,0:13:17.03,0:13:20.07,Flashback,Masayuki,0,0,0,,The Slave Company... Orthrus?
 Dialogue: 0,0:13:20.32,0:13:20.78,Flashback,Yuuki,0,0,0,,Yeah.
-Dialogue: 0,0:13:21.16,0:13:23.62,Flashback,Yuuki,0,0,0,,It's a criminal organization \Nworking across multiple countries.
-Dialogue: 0,0:13:23.95,0:13:27.75,Flashback,Bernie,0,0,0,,They're a notorious group \Nthat deals in slaves,
-Dialogue: 0,0:13:27.75,0:13:30.08,Flashback,Bernie,0,0,0,,drugs, and even dangerous magical beasts.
-Dialogue: 0,0:13:30.29,0:13:34.59,Flashback,Yuuki,0,0,0,,And the giant market \Nwhere they do their slave trading
+Dialogue: 0,0:13:21.23,0:13:23.62,Flashback,Yuuki,0,0,0,,It's a criminal organization \Nworking across multiple countries.
+Dialogue: 0,0:13:24.00,0:13:27.75,Flashback,Bernie,0,0,0,,They're a notorious group \Nthat deals in slaves,
+Dialogue: 0,0:13:27.75,0:13:30.04,Flashback,Bernie,0,0,0,,drugs, and even dangerous magical beasts.
+Dialogue: 0,0:13:30.35,0:13:34.59,Flashback,Yuuki,0,0,0,,And the giant market \Nwhere they do their slave trading
 Dialogue: 0,0:13:34.95,0:13:37.59,Flashback,Yuuki,0,0,0,,has been confirmed to be here, \Nin the Kingdom of Ballachia.
 Dialogue: 0,0:13:38.17,0:13:40.47,Flashback,Bernie,0,0,0,,I'm impressed you managed to pin them down.
 Dialogue: 0,0:13:41.01,0:13:43.76,Flashback,Yuuki,0,0,0,,We took in a slave who \Nwas lucky enough to escape.

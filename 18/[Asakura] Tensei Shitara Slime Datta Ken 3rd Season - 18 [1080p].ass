@@ -21,9 +21,9 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 18 [1080p] [F2
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 1605
-Active Line: 1616
-Video Position: 35214
+Scroll Position: 1777
+Active Line: 1788
+Video Position: 34831
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -1829,7 +1829,6 @@ Dialogue: 0,0:24:07.93,0:24:12.72,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(9
 Dialogue: 1,0:24:07.93,0:24:12.72,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Important things, tu ru ru tu ru
 Dialogue: 0,0:24:12.72,0:24:17.60,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Full course, tu ru ru tu
 Dialogue: 1,0:24:12.72,0:24:17.60,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Full course, tu ru ru tu
-Dialogue: 0,0:24:29.99,0:24:31.99,FormalF,,0,0,0,,
 
 [Aegisub Extradata]
 Data: 20,a-mo,e{"uuid"#3A"9035b761-d558-4a9a-ae3d-0c762c10ca9d"#2C"originalText"#3A"{\\blur0.6\\c&H112644&\\b1\\frz18.16\\pos(1257.999#2C632.001)\\bord0\\4a&HFF&\\fscx90\\fscy90\\t(7570#2C8362#2C1#2C\\c&H051020&)}Jura Tempest Federation"}

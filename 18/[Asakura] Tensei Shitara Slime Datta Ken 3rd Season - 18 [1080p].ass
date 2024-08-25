@@ -16,15 +16,14 @@ YCbCr Matrix: TV.709
 
 [Aegisub Project Garbage]
 Last Style Storage: Slime
-Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 18 [1080p].mkv
-Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 18 [1080p].mkv
-Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 18 [1080p]_keyframes.txt
+Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 18 [1080p] [F28C14C1].mkv
+Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 18 [1080p] [F28C14C1].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.750000
-Scroll Position: 1718
-Active Line: 1730
-Video Position: 33205
+Video Zoom Percent: 0.500000
+Scroll Position: 1605
+Active Line: 1616
+Video Position: 35214
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -1567,7 +1566,7 @@ Dialogue: 0,0:17:52.47,0:17:56.68,Main,Rimuru,0,0,0,,With that, you can get all 
 Dialogue: 0,0:17:56.68,0:17:59.64,Main,Rimuru,0,0,0,,and it'll get you into all \Nthe event venues.
 Dialogue: 0,0:17:59.64,0:18:03.48,Main,Rimuru,0,0,0,,But it's only good \Nfor a hundred silver coins' worth.
 Dialogue: 0,0:18:03.48,0:18:06.15,Main,Rimuru,0,0,0,,Once you hit that limit, it's game over.
-Dialogue: 0,0:18:06.57,0:18:10.28,Main,Rimuru,0,0,0,,You have to return your room \Nand do homework as punishment.
+Dialogue: 0,0:18:06.57,0:18:10.28,Main,Rimuru,0,0,0,,You have to return to your room \Nand do homework as punishment.
 Dialogue: 0,0:18:10.61,0:18:12.16,Main,Rimuru,0,0,0,,Well? You in?
 Dialogue: 0,0:18:12.16,0:18:13.20,Main,Alice,0,0,0,,I'm in!
 Dialogue: 0,0:18:13.20,0:18:15.20,Main,Ryota,0,0,0,,I bet there's all kinds of unusual stuff!
@@ -1657,6 +1656,7 @@ Dialogue: 0,0:22:35.84,0:22:37.80,Main,Rimuru,0,0,0,,Well, whatever happens, hap
 Dialogue: 0,0:22:38.09,0:22:42.38,Main,Rimuru,0,0,0,,I'll just say having the Hero \Nparticipate in our tournament
 Dialogue: 0,0:22:42.38,0:22:45.30,Main,Rimuru,0,0,0,,gives it even more prestige.
 Dialogue: 0,0:22:46.72,0:22:51.31,Italics,Rimuru,0,0,0,,And that's how the Hero's \Nlast-minute entry was decided.
+Dialogue: 0,0:24:25.24,0:24:27.28,Italics_Top,Raphael,0,0,0,,Next time, "Festival Eve."
 Comment: 9,0:24:26.36,0:24:26.95,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC4DFE4&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(744.62,673.19)}Festival Eve
 Dialogue: 9,0:24:26.36,0:24:26.40,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC4DFE4&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\pos(744.62,673.19)\alpha&H90&\4a&HFF&\2a&HFF&}E{\alpha&HFF&}estival Eve
 Dialogue: 9,0:24:26.40,0:24:26.45,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC4DFE4&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\pos(744.62,673.19)\alpha&H60&\4a&HFF&\2a&HFF&}Fb{\alpha&HFF&}stival Eve

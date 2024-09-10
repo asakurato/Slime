@@ -21,9 +21,8 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 21 [1080p].mkv
 Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 21 [1080p]_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Scroll Position: 333
-Video Position: 37
+Video Zoom Percent: 0.750000
+Video Position: 19325
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -40,6 +39,7 @@ Style: Next_Ep_Title,Times New Roman,78,&H000D165E,&H000000FF,&H00C6E2E4,&H00000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:13:25.99,0:13:26.04,Main,chptr,0,0,0,,{Part B}
 Dialogue: 0,0:00:01.52,0:00:02.65,Main,Soka,0,0,0,,The Elite Four.
 Dialogue: 0,0:00:03.15,0:00:06.74,Main,Soka,0,0,0,,This is what we call the four \Nstrongest warriors in Tempest
 Dialogue: 0,0:00:06.74,0:00:09.95,Main,Soka,0,0,0,,who have been chosen \Nto protect Demon Lord Rimuru!
@@ -49,7 +49,7 @@ Dialogue: 0,0:00:24.50,0:00:27.76,Main,Soka,0,0,0,,the fighters who have made \N
 Dialogue: 0,0:00:28.17,0:00:29.47,Main,Soka,0,0,0,,However!
 Dialogue: 0,0:00:29.47,0:00:33.51,Main,Soka,0,0,0,,Among them are those who joined this \Ntournament to defeat Demon Lord Rimuru!
 Dialogue: 0,0:00:33.81,0:00:36.85,Main,Soka,0,0,0,,Will the winner claim \Na position in the Elite Four
-Dialogue: 0,0:00:37.02,0:00:39.85,Main,Soka,0,0,0,,or simply be added to \NDemon Lord Rimuru's head count?!
+Dialogue: 0,0:00:37.14,0:00:39.85,Main,Soka,0,0,0,,or simply be added to \NDemon Lord Rimuru's head count?!
 Dialogue: 0,0:00:40.65,0:00:45.02,Main,Soka,0,0,0,,The Tempest Martial Arts \NTournament will now begin!
 Dialogue: 0,0:00:49.20,0:00:51.16,Main,Rimuru,0,0,0,,"Elite Four," huh?
 Dialogue: 0,0:01:55.64,0:02:00.23,Show_Title,Title,0,0,0,,{\fad(2500,1)}That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a {\c&H7E4F0A&}Slime
@@ -60,42 +60,42 @@ Dialogue: 0,0:02:27.50,0:02:30.84,Flashback_Italics,Rimuru,0,0,0,,I mean, if you
 Dialogue: 0,0:02:31.21,0:02:32.63,Flashback,Rimuru,0,0,0,,Ah...
 Dialogue: 0,0:02:32.63,0:02:37.05,Flashback,Rimuru,0,0,0,,The truth is, since you three are by far \Nthe strongest of my subordinates,
 Dialogue: 0,0:02:37.05,0:02:41.52,Flashback,Rimuru,0,0,0,,I want to give you positions in the \Nnew group I'm starting up, the Elite Four.
-Dialogue: 0,0:02:41.68,0:02:43.14,Flashback,Shion/Benimaru,0,0,0,,Elite Four?
+Dialogue: 0,0:02:41.52,0:02:43.14,Flashback,Shion/Benimaru,0,0,0,,Elite Four?
 Dialogue: 0,0:02:43.14,0:02:45.52,Flashback,Diablo,0,0,0,,It has such a delightful ring to it!
 Dialogue: 0,0:02:45.94,0:02:49.36,Flashback,Rimuru,0,0,0,,But I'm having trouble deciding \Nwho the fourth should be.
-Dialogue: 0,0:02:50.23,0:02:55.53,Flashback,Rimuru,0,0,0,,So I want to give the title to the \None who exposes the true strength
+Dialogue: 0,0:02:50.31,0:02:55.53,Flashback,Rimuru,0,0,0,,So I want to give the title to the \None who exposes the true strength
 Dialogue: 0,0:02:55.53,0:02:59.12,Flashback,Rimuru,0,0,0,,of Hero Masayuki and wins \Nthe martial arts tournament.
-Dialogue: 0,0:02:59.66,0:03:00.87,Flashback,Shion,0,0,0,,I see!
-Dialogue: 0,0:03:01.12,0:03:02.70,Flashback,Shion,0,0,0,,So that's what you had in mind!
-Dialogue: 0,0:03:04.96,0:03:09.17,Italics,Rimuru,0,0,0,,I just came up with it on the fly \Nto keep them out of the tournament...
-Dialogue: 0,0:03:09.42,0:03:11.55,Italics,Rimuru,0,0,0,,but it seems to have turned \Ninto a big thing.
+Dialogue: 0,0:02:59.53,0:03:00.87,Flashback,Shion,0,0,0,,I see!
+Dialogue: 0,0:03:01.17,0:03:02.85,Flashback,Shion,0,0,0,,So that's what you had in mind!
+Dialogue: 0,0:03:04.96,0:03:09.31,Italics,Rimuru,0,0,0,,I just came up with it on the fly \Nto keep them out of the tournament...
+Dialogue: 0,0:03:09.31,0:03:11.55,Italics,Rimuru,0,0,0,,but it seems to have turned \Ninto a big thing.
 Dialogue: 0,0:03:12.26,0:03:16.76,Main,Soka,0,0,0,,I, Soka, will be your host \Nfor today's event.
-Dialogue: 0,0:03:17.84,0:03:22.52,Main,Soka,0,0,0,,I will now introduce the six fighters who \Nmade it through yesterday's preliminaries!
+Dialogue: 0,0:03:17.88,0:03:22.52,Main,Soka,0,0,0,,I will now introduce the six fighters who \Nmade it through yesterday's preliminaries!
 Dialogue: 0,0:03:25.39,0:03:29.36,Main,Soka,0,0,0,,First up is our most popular participant:
 Dialogue: 0,0:03:29.36,0:03:34.61,Main,Soka,0,0,0,,The young Hero, Masayuki!
 Dialogue: 0,0:03:39.53,0:03:40.70,Main,Alice,0,0,0,,What are those?!
 Dialogue: 0,0:03:40.70,0:03:42.54,Main,Kenya,0,0,0,,There are pictures floating in the sky!
-Dialogue: 0,0:03:43.66,0:03:45.50,Main,Gazel,0,0,0,,Light magic, eh?
-Dialogue: 0,0:03:45.71,0:03:47.54,Main,Gazel,0,0,0,,Wouldn't have thought to use it that way.
+Dialogue: 0,0:03:43.66,0:03:45.61,Main,Gazel,0,0,0,,Light magic, eh?
+Dialogue: 0,0:03:45.61,0:03:47.54,Main,Gazel,0,0,0,,Wouldn't have thought to use it that way.
 Dialogue: 0,0:03:52.30,0:03:54.88,Main,Soka,0,0,0,,None have witnessed his \Nmagnificent swordsmanship,
 Dialogue: 0,0:03:54.88,0:03:59.93,Main,Soka,0,0,0,,because the very moment he draws steel, \Nhis opponent is already dead!
 Dialogue: 0,0:04:00.22,0:04:03.14,Main,Soka,0,0,0,,Masayuki!
 Dialogue: 0,0:04:03.14,0:04:07.27,Main,Soka,0,0,0,,Revel in how lucky you are \Nto behold his brave countenance!
 Dialogue: 0,0:04:08.39,0:04:11.15,Main,Rimuru,0,0,0,,No one has witnessed his swordsmanship?
 Dialogue: 0,0:04:11.15,0:04:14.23,Main,Rimuru,0,0,0,,How did he get this far \Nin the tournament, then?
-Dialogue: 0,0:04:14.73,0:04:19.70,Main,Soei,0,0,0,,Well, I was unable to discern his true \Nability in yesterday's preliminaries.
+Dialogue: 0,0:04:14.75,0:04:19.70,Main,Soei,0,0,0,,Well, I was unable to discern his true \Nability in yesterday's preliminaries.
 Dialogue: 0,0:04:19.70,0:04:20.24,Main,Rimuru,0,0,0,,Huh?
-Dialogue: 0,0:04:20.45,0:04:23.95,Main,Soka,0,0,0,,And our second fighter is \Na seasoned warrior: Jinrai!
+Dialogue: 0,0:04:20.51,0:04:23.95,Main,Soka,0,0,0,,And our second fighter is \Na seasoned warrior: Jinrai!
 Dialogue: 0,0:04:23.95,0:04:25.62,Main,Soka,0,0,0,,Also known as the Mad Wolf,
 Dialogue: 0,0:04:25.62,0:04:28.25,Main,Soka,0,0,0,,he is Hero Masayuki's right-hand man!
-Dialogue: 0,0:04:28.25,0:04:29.62,Main,Soei,0,0,0,,Because of him.
-Dialogue: 0,0:04:29.83,0:04:32.25,Main,Soei,0,0,0,,That man, a companion of Masayuki's,
+Dialogue: 0,0:04:28.25,0:04:29.73,Main,Soei,0,0,0,,Because of him.
+Dialogue: 0,0:04:29.73,0:04:32.25,Main,Soei,0,0,0,,That man, a companion of Masayuki's,
 Dialogue: 0,0:04:32.25,0:04:34.34,Main,Soei,0,0,0,,mowed down the competition in the
 Dialogue: 0,0:04:34.34,0:04:36.76,Main,Soei,0,0,0,,preliminaries and gave \Nhis victory to the Hero.
 Dialogue: 0,0:04:37.42,0:04:41.72,Main,Soai,0,0,0,,That's how Masayuki won his way to \Nthe top without even drawing his sword.
 Dialogue: 0,0:04:42.47,0:04:46.27,Main,Rimuru,0,0,0,,So we still don't know what \Nthe Hero's really capable of, huh?
 Dialogue: 0,0:04:46.81,0:04:49.94,Main - Top,Soka,0,0,0,,Third, the Flowing Swordsman: Gaiye!
-Dialogue: 0,0:04:49.94,0:04:51.65,Main,Soka,0,0,0,,Amid a vibrant rain of blood,
+Dialogue: 0,0:04:49.94,0:04:51.65,Main - Top,Soka,0,0,0,,Amid a vibrant rain of blood,
 Dialogue: 0,0:04:51.65,0:04:55.28,Main - Top,Soka,0,0,0,,the graceful beauty of his movements \Nwill capture the hearts of all onlookers!
 Dialogue: 0,0:04:56.28,0:04:57.28,Main,Soka,0,0,0,,Our fourth fighter:
 Dialogue: 0,0:04:57.28,0:04:59.53,Main - Top,Soka,0,0,0,,Bovix, head of the Bovoids!
@@ -105,18 +105,18 @@ Dialogue: 0,0:05:05.08,0:05:09.96,Main,Rimuru,0,0,0,,Aren't those the guys I nam
 Dialogue: 0,0:05:09.96,0:05:10.46,Main,Soei,0,0,0,,Yes.
 Dialogue: 0,0:05:10.96,0:05:14.00,Main,Soei,0,0,0,,They entered the preliminaries at the last \Nminute in hopes of joining the Elite Four,
 Dialogue: 0,0:05:14.00,0:05:17.80,Main,Soei,0,0,0,,and they mowed down all the monsters \Naround them to win their way to the top.
-Dialogue: 0,0:05:18.05,0:05:23.18,Main,Soka,0,0,0,,These two brawny beasts will be among the \Nbosses in the new dungeon opening tomorrow!
+Dialogue: 0,0:05:18.07,0:05:23.18,Main,Soka,0,0,0,,These two brawny beasts will be among the \Nbosses in the new dungeon opening tomorrow!
 Dialogue: 0,0:05:23.18,0:05:25.10,Main,Soka,0,0,0,,Those of you who feel confident enough,
 Dialogue: 0,0:05:25.10,0:05:29.81,Main,Soka,0,0,0,,check out the dungeon where they \Nawait in search of wealth and glory!
 Dialogue: 0,0:05:29.81,0:05:32.35,Main,Rimuru,0,0,0,,She's even plugging the dungeon for us.
 Dialogue: 0,0:05:32.35,0:05:34.44,Main,Rimuru,0,0,0,,That Soka's really something!
-Dialogue: 0,0:05:35.36,0:05:39.49,Main,Soka,0,0,0,,Next, the mysterious \Nmasked man who showed us
+Dialogue: 0,0:05:35.39,0:05:39.49,Main,Soka,0,0,0,,Next, the mysterious \Nmasked man who showed us
 Dialogue: 0,0:05:39.49,0:05:41.95,Main,Soka,0,0,0,,his incredible strength \Nin yesterday's preliminaries!
 Dialogue: 0,0:05:42.53,0:05:45.53,Main,Soka,0,0,0,,Is he a hero of justice \Nor a servant of evil?
 Dialogue: 0,0:05:45.87,0:05:50.71,Main - Top,Soka,0,0,0,,Lion Mask!
 Dialogue: 0,0:05:52.25,0:05:54.21,Main,Rimuru,0,0,0,,S-Soei, is that...
 Dialogue: 0,0:05:54.21,0:05:57.21,Main,Soei,0,0,0,,There is no doubt. It must be him.
-Dialogue: 0,0:05:57.46,0:05:58.38,Main,Soka,0,0,0,,What's this?
+Dialogue: 0,0:05:57.51,0:05:58.38,Main,Soka,0,0,0,,What's this?
 Dialogue: 0,0:05:58.38,0:06:00.92,Main,Soka,0,0,0,,We have a message \Nfrom an anonymous individual.
 Dialogue: 0,0:06:01.42,0:06:04.89,Main,Soka,0,0,0,,"Lion Mask, do your best in my place!
 Dialogue: 0,0:06:04.89,0:06:08.77,Main,Soka,0,0,0,,As I'm sure you know, you can't \Nlet your identity be exposed!
@@ -125,14 +125,14 @@ Dialogue: 0,0:06:11.68,0:06:12.98,Main,Soka,0,0,0,,So it says.
 Dialogue: 0,0:06:14.40,0:06:18.98,Main,Rimuru,0,0,0,,Wait, did Milim seriously send \None of her men in her place?
 Dialogue: 0,0:06:19.32,0:06:21.07,Main,Soka,0,0,0,,Now that these six have been introduced,
 Dialogue: 0,0:06:21.07,0:06:23.66,Main,Soka,0,0,0,,only our two special \Nguest participants remain:
-Dialogue: 0,0:06:24.03,0:06:28.49,Main,Soka,0,0,0,,the two true warriors said to be closest \Nto the level of the Elite Four!
+Dialogue: 0,0:06:24.12,0:06:28.49,Main,Soka,0,0,0,,the two true warriors said to be closest \Nto the level of the Elite Four!
 Dialogue: 0,0:06:28.91,0:06:33.96,Main,Soka,0,0,0,,First, our very own head soldier: Gobta!
 Dialogue: 0,0:06:33.96,0:06:39.75,Main,Soka,0,0,0,,The genius, elite warrior whose \Nnihilistic mask is admired by many!
 Dialogue: 0,0:06:40.05,0:06:43.76,Main,Gobta,0,0,0,,When did I get entered in this, exactly?
 Dialogue: 0,0:06:43.97,0:06:47.30,Main,Rimuru,0,0,0,,Jeez, Soka, go easy \Non the backhanded compliments.
 Dialogue: 0,0:06:47.30,0:06:49.89,Main,Rimuru,0,0,0,,I mean, calling Gobta \N"nihilistic" and a "genius"?
 Dialogue: 0,0:06:51.89,0:06:52.52,Main,Rimuru,0,0,0,,Hm?
-Dialogue: 0,0:06:52.77,0:06:55.10,Main,Rimuru,0,0,0,,Were you about to say \Nsomething, Raphael-san?
+Dialogue: 0,0:06:52.77,0:06:55.21,Main,Rimuru,0,0,0,,Were you about to say \Nsomething, Raphael-san?
 Dialogue: 0,0:06:56.10,0:06:58.02,Main,Soka,0,0,0,,And that does it for the opening acts.
 Dialogue: 0,0:06:58.36,0:07:01.61,Main,Soka,0,0,0,,It's time to bring out number eight, \Nour star participant!
 Dialogue: 0,0:07:02.03,0:07:05.45,Main,Soka,0,0,0,,Tempest's guardian god, \Nboasting impenetrable defense:
@@ -140,12 +140,12 @@ Dialogue: 0,0:07:05.82,0:07:11.62,Main,Soka,0,0,0,,the High Orc savior, Geld!
 Dialogue: 0,0:07:12.08,0:07:15.04,Main,Soka,0,0,0,,And now all our participants \Nhave taken the stage!
 Dialogue: 0,0:07:15.04,0:07:17.46,Main,Soka,0,0,0,,Who will lay claim to the glory of victory?
 Dialogue: 0,0:07:17.83,0:07:21.67,Main,Soka,0,0,0,,Great Rimuru will now honor us \Nwith his opening speech.
-Dialogue: 0,0:07:40.82,0:07:41.98,Main,Gail,0,0,0,,Sensei!
+Dialogue: 0,0:07:40.69,0:07:41.98,Main,Gail,0,0,0,,Sensei!
 Dialogue: 0,0:07:41.98,0:07:43.19,Main,Kenya,0,0,0,,Awesome!
 Dialogue: 0,0:07:45.20,0:07:46.20,Main,Rimuru,0,0,0,,Everyone,
 Dialogue: 0,0:07:46.45,0:07:50.49,Main,Rimuru,0,0,0,,if you come through today's \Ncompetition and win the final tomorrow,
-Dialogue: 0,0:07:50.49,0:07:53.37,Main,Rimuru,0,0,0,,I will grant you our nation's highest honor.
-Dialogue: 0,0:07:53.79,0:07:57.21,Main,Rimuru,0,0,0,,The final seat in the Elite Four \Nand the right to challenge me
+Dialogue: 0,0:07:50.49,0:07:53.52,Main,Rimuru,0,0,0,,I will grant you our nation's highest honor.
+Dialogue: 0,0:07:53.84,0:07:57.21,Main,Rimuru,0,0,0,,The final seat in the Elite Four \Nand the right to challenge me
 Dialogue: 0,0:07:57.21,0:07:59.21,Main,Rimuru,0,0,0,,are all yours if you win.
 Dialogue: 0,0:07:59.92,0:08:01.71,Main,Rimuru,0,0,0,,So give it all you've got!
 Dialogue: 0,0:08:09.72,0:08:11.72,Main,Soka,0,0,0,,Hero Masayuki draws number 3!
@@ -156,14 +156,14 @@ Dialogue: 0,0:08:19.69,0:08:22.36,Italics,Rimuru,0,0,0,,and the other match-ups 
 Dialogue: 0,0:08:22.36,0:08:24.73,Italics,Rimuru,0,0,0,,Masayuki has an obvious advantage here!
 Dialogue: 0,0:08:25.15,0:08:28.57,Italics,Rimuru,0,0,0,,Now we'll never get to \Nsee what he's really capable of!
 Dialogue: 0,0:08:29.20,0:08:32.66,Italics,Rimuru,0,0,0,,Did that damned Masayuki \Nmanipulate fate somehow?
-Dialogue: 0,0:08:32.87,0:08:36.25,Main,Soka,0,0,0,,Now, let's get right to the first round!
+Dialogue: 0,0:08:32.90,0:08:36.25,Main,Soka,0,0,0,,Now, let's get right to the first round!
 Dialogue: 0,0:08:36.62,0:08:38.71,Main,Soka,0,0,0,,How will this fateful match-up end?!
 Dialogue: 0,0:08:38.71,0:08:41.50,Main,Soka,0,0,0,,Round 1 is Bovix versus Equix!
-Dialogue: 0,0:08:41.63,0:08:44.50,Main,Bovix,0,0,0,,Our long, long rivalry ends today.
+Dialogue: 0,0:08:41.50,0:08:44.50,Main,Bovix,0,0,0,,Our long, long rivalry ends today.
 Dialogue: 0,0:08:44.50,0:08:47.01,Main,Bovix,0,0,0,,Prepare yourself, Equix!
 Dialogue: 0,0:08:47.01,0:08:51.97,Main,Equix,0,0,0,,It is I who will become one of \NHis Majesty Rimuru's Elite Four!
 Dialogue: 0,0:08:51.97,0:08:56.77,Main,Equix,0,0,0,,You may as well seclude yourself \Nin the dungeon and retire, Bovix!
-Dialogue: 0,0:08:57.06,0:08:59.27,Main,Soka,0,0,0,,Now... begin!
+Dialogue: 0,0:08:57.10,0:08:59.27,Main,Soka,0,0,0,,Now... begin!
 Dialogue: 0,0:09:07.61,0:09:11.82,Main,Bovix,0,0,0,,I have the extra skill that \NGreat Rimuru bestowed upon me:
 Dialogue: 0,0:09:11.82,0:09:13.87,Main,Bovix,0,0,0,,Ultraspeed Regeneration!
 Dialogue: 0,0:09:15.49,0:09:16.58,Main,Equix,0,0,0,,So what?!
@@ -174,7 +174,7 @@ Dialogue: 0,0:09:23.71,0:09:26.96,Main,Soka,0,0,0,,Now this is a true battle \Nb
 Dialogue: 0,0:09:29.09,0:09:31.18,Main,Bovix,0,0,0,,This ends it!
 Dialogue: 0,0:09:34.97,0:09:36.10,Main,Equix,0,0,0,,Gotcha.
 Dialogue: 0,0:09:36.72,0:09:37.31,Main,Bovix,0,0,0,,What?!
-Dialogue: 0,0:09:37.43,0:09:38.47,Main,Equix,0,0,0,,Die!
+Dialogue: 0,0:09:37.31,0:09:38.47,Main,Equix,0,0,0,,Die!
 Dialogue: 0,0:09:38.47,0:09:41.39,Main,Equix,0,0,0,,Horse Ultra Spear!
 Dialogue: 0,0:09:47.86,0:09:49.19,Main,Bovix,0,0,0,,Not good enough!
 Dialogue: 0,0:09:49.19,0:09:50.90,Main,Equix,0,0,0,,What?!
@@ -190,7 +190,7 @@ Dialogue: 0,0:10:15.85,0:10:18.06,Main,Soka,0,0,0,,he's already started regenera
 Dialogue: 0,0:10:18.06,0:10:20.06,Main,Soka,0,0,0,,This is the true talent of an A-ranker!
 Dialogue: 0,0:10:20.39,0:10:24.44,Main,Soka,0,0,0,,They will indeed make \Nexcellent dungeon bosses!
 Dialogue: 0,0:10:27.44,0:10:29.53,Main,Soka,0,0,0,,Now, on to the second round:
-Dialogue: 0,0:10:30.11,0:10:31.36,Main,Soka,0,0,0,,Hero Masayuki versus—
+Dialogue: 0,0:10:29.94,0:10:31.36,Main,Soka,0,0,0,,Hero Masayuki versus—
 Dialogue: 0,0:10:31.36,0:10:34.11,Main,Jinrai,0,0,0,,The winner is Hero Masayuki.
 Dialogue: 0,0:10:34.36,0:10:35.45,Main,Soka,0,0,0,,What's this?!
 Dialogue: 0,0:10:35.45,0:10:38.16,Main,Soka,0,0,0,,Jinrai the Mad Wolf has thrown the match!
@@ -201,7 +201,7 @@ Dialogue: 0,0:10:44.04,0:10:46.04,Main,Alice,0,0,0,,Leave it to Master Masayuki!
 Dialogue: 0,0:10:46.79,0:10:48.04,Main,Rimuru,0,0,0,,I don't get it.
 Dialogue: 0,0:10:50.84,0:10:53.59,Main,Soka,0,0,0,,Now, let's move on to the third round:
 Dialogue: 0,0:10:53.59,0:10:57.05,Main,Soka,0,0,0,,the Flowing Swordsman, Gaiye, versus Gobta!
-Dialogue: 0,0:11:00.97,0:11:01.98,Main,Gaiye,0,0,0,,Demon Lord!
+Dialogue: 0,0:11:00.77,0:11:01.98,Main,Gaiye,0,0,0,,Demon Lord!
 Dialogue: 0,0:11:01.98,0:11:04.73,Main,Gaiye,0,0,0,,I am stronger than \Nthe hero you just witnessed!
 Dialogue: 0,0:11:04.73,0:11:07.40,Main,Gaiye,0,0,0,,When I win, you will fight me!
 Dialogue: 0,0:11:09.02,0:11:09.65,Main,Rimuru,0,0,0,,Huh?
@@ -209,12 +209,12 @@ Dialogue: 0,0:11:11.48,0:11:15.99,Main,Gaiye,0,0,0,,Both the Hero and the \NDemo
 Dialogue: 0,0:11:15.99,0:11:18.70,Main,Diablo,0,0,0,,Such insolence toward \NGreat Rimuru will not be tolerated.
 Dialogue: 0,0:11:18.70,0:11:21.04,Main,Soka,0,0,0,,L-Lord Diablo, you're a judge!
 Dialogue: 0,0:11:21.04,0:11:23.12,Main,Soka,0,0,0,,Let's just let Gobta handle this.
-Dialogue: 0,0:11:23.58,0:11:25.42,Main,Soka,0,0,0,,Now... begin!
+Dialogue: 0,0:11:23.58,0:11:25.29,Main,Soka,0,0,0,,Now... begin!
 Dialogue: 0,0:11:28.88,0:11:31.80,Main,Soka,0,0,0,,Gaiye leads with a fierce\Nattack right off the bat!
 Dialogue: 0,0:11:31.80,0:11:34.51,Main,Soka,0,0,0,,They don't call him the \NFlowing Swordsman for nothing!
 Dialogue: 0,0:11:36.43,0:11:37.26,Main,Gaiye,0,0,0,,It's over!
-Dialogue: 0,0:11:38.43,0:11:39.35,Main,Gaiye,0,0,0,,What?!
-Dialogue: 0,0:11:39.55,0:11:42.06,Main,Gaiye,0,0,0,,That armor is too great for a wimp like you!
+Dialogue: 0,0:11:38.43,0:11:39.46,Main,Gaiye,0,0,0,,What?!
+Dialogue: 0,0:11:39.46,0:11:42.06,Main,Gaiye,0,0,0,,That armor is too great for a wimp like you!
 Dialogue: 0,0:11:43.39,0:11:44.98,Main,Gobta,0,0,0,,You're way too fast!
 Dialogue: 0,0:11:45.31,0:11:46.10,Main,Gaiye,0,0,0,,You won't get away!
 Dialogue: 0,0:11:49.56,0:11:52.23,Main,Gaiye,0,0,0,,Keep running around like \Na clumsy, little wimp!
@@ -222,11 +222,11 @@ Dialogue: 0,0:11:53.61,0:11:57.24,Main,Shion,0,0,0,,Is he trying to make \Na lau
 Dialogue: 0,0:11:57.24,0:11:59.03,Main,Shion,0,0,0,,I don't like it at all.
 Dialogue: 0,0:11:59.03,0:12:03.29,Main,Rimuru,0,0,0,,I'd like to see Gobta try \Na little harder instead of just running.
 Dialogue: 0,0:12:03.29,0:12:04.00,Main,Soei,0,0,0,,And yet...
-Dialogue: 0,0:12:04.41,0:12:06.04,Main,Soei,0,0,0,,Gobta is watching closely.
-Dialogue: 0,0:12:06.29,0:12:08.58,Main,Soei,0,0,0,,If he couldn't see his \Nopponent's sword movements,
-Dialogue: 0,0:12:08.58,0:12:11.17,Main,Soei,0,0,0,,he wouldn't be able to \Nkeep escaping them like that.
+Dialogue: 0,0:12:04.41,0:12:06.18,Main,Soei,0,0,0,,Gobta is watching closely.
+Dialogue: 0,0:12:06.18,0:12:08.58,Main,Soei,0,0,0,,If he couldn't see his \Nopponent's sword movements,
+Dialogue: 0,0:12:08.58,0:12:11.14,Main,Soei,0,0,0,,he wouldn't be able to \Nkeep escaping them like that.
 Dialogue: 0,0:12:11.42,0:12:12.42,Main,Rimuru,0,0,0,,Huh...
-Dialogue: 0,0:12:13.88,0:12:15.30,Main,Rimuru,0,0,0,,Gobta!
+Dialogue: 0,0:12:13.76,0:12:15.55,Main,Rimuru,0,0,0,,Gobta!
 Dialogue: 0,0:12:16.22,0:12:19.34,Main,Rimuru,0,0,0,,Show us what you've got and beat this dude!
 Dialogue: 0,0:12:19.34,0:12:23.89,Main,Rimuru,0,0,0,,If you win, I'll give you \Nthat new fishing rod you wanted!
 Dialogue: 0,0:12:23.89,0:12:26.10,Main,Gobta,0,0,0,,F-For real?!

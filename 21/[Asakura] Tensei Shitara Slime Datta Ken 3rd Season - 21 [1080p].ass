@@ -22,9 +22,7 @@ Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 21 [1080p]
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.750000
-Scroll Position: 510
-Active Line: 520
-Video Position: 33203
+Video Position: 37
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -46,7 +44,6 @@ Style: ED2S3,Seagull Md BT,66,&H00FFFFFF,&H000000FF,&H00D38CF2,&H00BA79D6,0,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:13:25.99,0:13:26.04,Main,chptr,0,0,0,,{Part B}
 Dialogue: 0,0:00:01.52,0:00:02.65,Main,Soka,0,0,0,,The Elite Four.
 Dialogue: 0,0:00:03.15,0:00:06.74,Main,Soka,0,0,0,,This is what we call the four \Nstrongest warriors in Tempest
 Dialogue: 0,0:00:06.74,0:00:09.95,Main,Soka,0,0,0,,who have been chosen \Nto protect Demon Lord Rimuru!

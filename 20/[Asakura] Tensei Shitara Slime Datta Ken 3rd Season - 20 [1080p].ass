@@ -16,15 +16,14 @@ YCbCr Matrix: TV.709
 
 [Aegisub Project Garbage]
 Last Style Storage: Slime
-Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 20 [1080p].mkv
-Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 20 [1080p].mkv
-Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 20 [1080p]_keyframes.txt
+Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 20 [1080p] [C2A005AB].mkv
+Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 20 [1080p] [C2A005AB].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Scroll Position: 382
-Active Line: 1327
-Video Position: 22122
+Scroll Position: 624
+Active Line: 3831
+Video Position: 27912
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -3874,7 +3873,7 @@ Dialogue: 0,0:19:11.63,0:19:14.38,Main,Shion,0,0,0,,But, Great Rimuru, your visi
 Dialogue: 0,0:19:14.38,0:19:19.93,Main,Shion,0,0,0,,Thalion, Blumund, Dwargon, \NFalmuth—excuse me, Falmenace—
 Dialogue: 0,0:19:19.93,0:19:22.67,Main,Shion,0,0,0,,and the territory that \NDemon Lord Milim rules over
 Dialogue: 0,0:19:22.67,0:19:26.19,Main,Shion,0,0,0,,coming together to form \Na co-prosperity sphere, right?
-Dialogue: 0,0:19:24.14,0:19:24.18,Signs,Text,0,0,0,,{=310}{\fade(255,0,255,0,818,4590,4590)\blur1\fnSource Han Serif CN Heavy Strp\fscx76.59\fscy76.59\pos(1317.53,578.47)\bord4.79\3c&H67B5C7&\c&H6BB6C8&\1a&HFF&}Co-Prosperity\NSphere
+Dialogue: 0,0:19:24.14,0:19:24.18,Signs,Text,0,0,0,,{=310=313}{\fade(255,0,255,0,818,4590,4590)\blur1\fnSource Han Serif CN Heavy Strp\fscx76.59\fscy76.59\pos(1317.53,578.47)\bord4.79\3c&H67B5C7&\c&H6BB6C8&\1a&HFF&}Co-Prosperity\NSphere
 Dialogue: 1,0:19:24.14,0:19:24.18,Signs,Text,0,0,0,,{=309}{\fade(255,0,255,0,818,4590,4590)\blur0.6\fnSource Han Serif CN Heavy Strp\fscx76.59\fscy76.59\pos(1317.53,578.47)\c&H0F1A37&\bord0\4a&HFF&}Co-Prosperity\NSphere
 Dialogue: 0,0:19:24.18,0:19:24.22,Signs,Text,0,0,0,,{=310}{\fade(255,0,255,-40,778,4550,4550)\blur1\fnSource Han Serif CN Heavy Strp\fscx76.68\fscy76.68\pos(1316.75,578.53)\bord4.79\3c&H67B5C7&\c&H6BB6C8&\1a&HFF&}Co-Prosperity\NSphere
 Dialogue: 1,0:19:24.18,0:19:24.22,Signs,Text,0,0,0,,{=309}{\fade(255,0,255,-40,778,4550,4550)\blur0.6\fnSource Han Serif CN Heavy Strp\fscx76.68\fscy76.68\pos(1316.75,578.53)\c&H0F1A37&\bord0\4a&HFF&}Co-Prosperity\NSphere
@@ -4093,7 +4092,7 @@ Dialogue: 1,0:19:28.60,0:19:28.64,Signs,Text,0,0,0,,{=309}{\blur0.6\fnSource Han
 Dialogue: 0,0:19:28.64,0:19:28.69,Signs,Text,0,0,0,,{=310}{\blur1\fnSource Han Serif CN Heavy Strp\fscx87.79\fscy87.79\pos(1220.14,587.34)\bord5.49\3c&H67B5C7&\c&H6BB6C8&\1a&HFF&}Co-Prosperity\NSphere
 Dialogue: 1,0:19:28.64,0:19:28.69,Signs,Text,0,0,0,,{=309}{\blur0.6\fnSource Han Serif CN Heavy Strp\fscx87.79\fscy87.79\pos(1220.14,587.34)\c&H0F1A37&\bord0\4a&HFF&}Co-Prosperity\NSphere
 Dialogue: 0,0:19:28.69,0:19:28.73,Signs,Text,0,0,0,,{=310}{\blur1\fnSource Han Serif CN Heavy Strp\fscx87.92\fscy87.92\pos(1219.12,587.41)\bord5.49\3c&H67B5C7&\c&H6BB6C8&\1a&HFF&}Co-Prosperity\NSphere
-Dialogue: 1,0:19:28.69,0:19:28.73,Signs,Text,0,0,0,,{=309}{\blur0.6\fnSource Han Serif CN Heavy Strp\fscx87.92\fscy87.92\pos(1219.12,587.41)\c&H0F1A37&\bord0\4a&HFF&}Co-Prosperity\NSphere
+Dialogue: 1,0:19:28.69,0:19:28.73,Signs,Text,0,0,0,,{=309=314}{\blur0.6\fnSource Han Serif CN Heavy Strp\fscx87.92\fscy87.92\pos(1219.12,587.41)\c&H0F1A37&\bord0\4a&HFF&}Co-Prosperity\NSphere
 Dialogue: 0,0:19:26.35,0:19:28.73,Main,Shion,0,0,0,,And with Tempest at its center,
 Dialogue: 0,0:19:29.19,0:19:32.61,Main,Shion,0,0,0,,wouldn't ignoring us lead \Nto greater losses for them?
 Dialogue: 0,0:19:35.28,0:19:37.95,Main,Diablo,0,0,0,,I can see why you \Nare first secretary, Miss Shion.
@@ -4498,3 +4497,5 @@ Data: 309,a-mo,e{"originalText"#3A"{\\fad(818#2C0)\\blur0.6\\fnSource Han Serif 
 Data: 310,a-mo,e{"originalText"#3A"{\\fad(818#2C0)\\blur1\\fnSource Han Serif CN Heavy Strp\\fscx80\\fscy80\\pos(1288#2C581.14)\\bord5\\3c&H67B5C7&\\c&H6BB6C8&\\1a&HFF&}Co-Prosperity\\NSphere"#2C"uuid"#3A"c4d24c02-4206-4ecc-89ab-2fc05960607a"}
 Data: 311,_aegi_folddata,e0;0;1
 Data: 312,_aegi_folddata,e1;0;1
+Data: 313,_aegi_folddata,e0;1;5
+Data: 314,_aegi_folddata,e1;1;5

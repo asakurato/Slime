@@ -22,9 +22,7 @@ Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 22 [1080p]
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Scroll Position: 630
-Active Line: 633
-Video Position: 34830
+Video Position: 17
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -41,7 +39,6 @@ Style: ED2S3,Seagull Md BT,66,&H00FFFFFF,&H000000FF,&H00D38CF2,&H00BA79D6,0,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:11:52.94,0:11:54.94,Main,chptr,0,0,0,,{Part B}
 Dialogue: 0,0:00:00.69,0:00:02.10,Main,Gazel,0,0,0,,Did I keep you waiting?
 Dialogue: 0,0:00:04.82,0:00:07.36,Main,Rimuru,0,0,0,,Nah, we just got here ourselves.
 Dialogue: 0,0:00:07.36,0:00:09.16,Main,Mjöllmile,0,0,0,,K-King Gazel?!

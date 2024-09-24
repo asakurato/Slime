@@ -16,13 +16,14 @@ YCbCr Matrix: TV.709
 
 [Aegisub Project Garbage]
 Last Style Storage: Slime
-Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 22 [1080p].mkv
-Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 22 [1080p].mkv
-Keyframes File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 22 [1080p]_keyframes.txt
+Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 22 [1080p] [A38CBE48].mkv
+Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 22 [1080p] [A38CBE48].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.625000
-Video Position: 17
+Video Zoom Percent: 0.500000
+Scroll Position: 42
+Active Line: 47
+Video Position: 3046
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -86,7 +87,7 @@ Dialogue: 0,0:01:53.59,0:01:56.85,Main,Elmesia,0,0,0,,Your grandfather \Nwas muc
 Dialogue: 0,0:01:57.48,0:02:00.36,Main,Gazel,0,0,0,,And it was his fault my father \Nendured so much hardship.
 Dialogue: 0,0:02:00.60,0:02:03.98,Main,Gazel,0,0,0,,Enough about that. Just tell \Nus what you're after already.
 Dialogue: 0,0:02:04.40,0:02:05.98,Main,Elmesia,0,0,0,,My, so impatient.
-Dialogue: 0,0:02:06.48,0:02:09.32,Main,Elmesia,0,0,0,,Was he always been so tense?
+Dialogue: 0,0:02:06.48,0:02:09.32,Main,Elmesia,0,0,0,,Has he always been so tense?
 Dialogue: 0,0:02:10.44,0:02:12.32,Main,Elmesia,0,0,0,,Oh, I'd like a drink, as well.
 Dialogue: 0,0:02:12.32,0:02:13.95,Main,Shuna,0,0,0,,Of course, right away.
 Dialogue: 0,0:02:15.16,0:02:17.53,Main,Elmesia,0,0,0,,My, this is delicious, too!

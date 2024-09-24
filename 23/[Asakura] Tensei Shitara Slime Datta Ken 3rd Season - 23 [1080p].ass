@@ -20,10 +20,10 @@ Audio File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 23 [1080p].mkv
 Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 23 [1080p].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.625000
-Scroll Position: 368
-Active Line: 389
-Video Position: 35148
+Video Zoom Percent: 0.750000
+Scroll Position: 601
+Active Line: 609
+Video Position: 34830
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -35,6 +35,11 @@ Style: Italics_Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1
 Style: Show_Title,Arial,72,&H00CD9612,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,3,6,0,8,30,30,30,1
 Style: Ep_Title,Times New Roman,54,&H00FFFFFF,&H000000FF,&H8C000000,&H8C000000,-1,0,0,0,100,100,0,0,1,3,3,3,30,120,150,1
 Style: Next_Ep_Title,Times New Roman,78,&H000D165E,&H000000FF,&H00C6E2E4,&H00000000,-1,0,0,0,100,100,0,0,3,6,0,2,30,30,330,1
+Style: SeriesTitle,Dimbo,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: Episode Title,FOT-ModeMinALarge Std M,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: FormalF,Formal436 BT,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: OP2S3,LT Crafted,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,15,15,30,1
+Style: ED2S3,Seagull Md BT,66,&H00FFFFFF,&H000000FF,&H00D38CF2,&H00BA79D6,0,0,0,0,100,85,0,0,1,3,3,8,15,15,40,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -48,9 +53,40 @@ Dialogue: 0,0:00:27.01,0:00:31.72,Main,Mjöllmile,0,0,0,,His Majesty Demon Lord 
 Dialogue: 0,0:00:31.72,0:00:36.02,Main,Mjöllmile,0,0,0,,Will anyone succeed in conquering it?!
 Dialogue: 0,0:00:36.47,0:00:39.81,Italics,Rimuru,0,0,0,,This thing is gonna be the focal point \Nof our national operations from now on.
 Dialogue: 0,0:00:40.09,0:00:41.34,Italics,Rimuru,0,0,0,,I'm counting on you.
-Dialogue: 0,0:01:45.59,0:01:50.22,Show_Title,Title,0,0,0,,{\fad(2500,1)}That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a {\c&H7E4F0A&}Slime
+Dialogue: 4,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&HCC8700&\blur0.6\fad(1500,0)}That Time I {\c&H4A230D&}Got {\c&H854E0A&\alpha&HFF&}Reincarnated {\c&H4B200A&\alpha&H00&}as a {\c&HCE8B04&}Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H572A0B&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,857,1155,859)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H5B2D0B&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,859,1155,861)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H5E300A&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,861,1155,863)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H62330A&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,863,1155,865)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H66360A&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,865,1155,867)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H693909&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,867,1155,869)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H6D3C09&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,869,1155,871)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H713F09&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,871,1155,873)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H754208&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,873,1155,875)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H784508&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,875,1155,877)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H7C4808&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,877,1155,879)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H804B07&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,879,1155,881)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H834E07&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,881,1155,883)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H875107&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,883,1155,885)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H8B5406&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,885,1155,887)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H8E5606&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,887,1155,889)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H925905&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,889,1155,891)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H965C05&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,891,1155,893)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H995F05&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,893,1155,895)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&H9D6204&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,895,1155,897)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&HA16504&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,897,1155,899)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&HA46804&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,899,1155,901)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&HA86B03&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,901,1155,903)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&HAC6E03&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,903,1155,905)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&HB07103&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,905,1155,907)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&HB37402&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,907,1155,909)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&HB77702&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,909,1155,911)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 2,0:01:45.67,0:01:50.26,SeriesTitle,,0,0,0,,{\pos(954,924)\fscx128\fscy133\c&HBB7A02&\alpha&HFF&\blur0.6\fad(1500,0)\clip(776,911,1155,913)}That Time I Got {\alpha&H00&}Reincarnated {\alpha&HFF&}as a Slime
+Dialogue: 0,0:01:47.17,0:01:50.26,SeriesTitle,,0,0,0,,{\an5\pos(959.83,884)\fscx906\fscy75\bord1.5\c&H473B30&\3c&H2C2620&\1a&HFF&\blur0.6\fad(1060,0)\p1}m 0 0 l 100 0 100 100 0 100
+Dialogue: 1,0:01:47.17,0:01:50.26,SeriesTitle,,0,0,0,,{\an5\pos(959.83,884)\fscx906\fscy75\4a&HFF&\blur0.6\fad(1060,0)\p1}m 0 0 l 100 0 100 100 0 100
 Dialogue: 0,0:02:12.65,0:02:16.12,Main - Top,Soka,0,0,0,,Now, let's waste no time \Nmeeting our challengers!
-Dialogue: 0,0:02:12.82,0:02:17.49,Ep_Title,Title,0,0,0,,{\fad(1325,500)}Episode 71: The Labyrinth Is Opened
+Dialogue: 0,0:02:12.82,0:02:17.49,Episode Title,,0,0,0,,{\an4\fad(1325,500)\fscx103.5\fscy113.5\bord1.2\shad2\3c&H111213&\blur2.5\pos(119.89,979.1)}Episode 71: The Labyrinth Is Opened
+Dialogue: 1,0:02:12.82,0:02:17.49,Episode Title,,0,0,0,,{\an4\fscx103.5\fscy113.5\fad(1325,500)\pos(119.89,979.1)}Episode 71: The Labyrinth Is Opened
 Dialogue: 0,0:02:16.32,0:02:20.91,Main - Top,Soka,0,0,0,,First up is Team Great Lightning, \Nlet by the warrior Basson!
 Dialogue: 0,0:02:20.91,0:02:24.67,Main,Basson,0,0,0,,We're not gonna let you fool us \Ninto being intimidated!
 Dialogue: 0,0:02:24.67,0:02:27.67,Main,LightningA,0,0,0,,Yeah! What Basson said!
@@ -427,4 +463,193 @@ Dialogue: 0,0:22:33.04,0:22:37.30,Italics,Rimuru,0,0,0,,But there's a lot of wor
 Dialogue: 0,0:22:40.67,0:22:44.94,Italics,Rimuru,0,0,0,,The next morning, \NI had one big job left to do.
 Dialogue: 0,0:22:45.85,0:22:49.85,Italics,Rimuru,0,0,0,,Yes, today is the day we \Nhave to pay everyone.
 Dialogue: 0,0:24:25.20,0:24:27.59,Italics_Top,Raphael,0,0,0,,Next time, "After the Festival."
-Dialogue: 0,0:24:25.95,0:24:29.95,Next_Ep_Title,Title,0,0,0,,{\fad(925,0)\c&HC2E1E4&\bord0\u1}After{\u0} {\bord6\c&H071046&}the Festival
+Comment: 0,0:24:25.95,0:24:29.95,Next_Ep_Title,Title,0,0,0,,{\fad(925,0)\c&HC2E1E4&\bord0\u1}After{\u0} {\bord6\c&H071046&}the Festival
+Dialogue: 9,0:24:25.95,0:24:25.99,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H051750&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(917.22,712.16)\bord0\shad0\clip(745.7,576.22,973.7,754.26)}A{\c&H061854&}f{\c&H071858&}t{\c&H08195B&}e{\c&H09195F&}r
+Dialogue: 9,0:24:25.99,0:24:26.03,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H05133D&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(917.22,712.16)\bord0\shad0\clip(745.7,576.22,994.75,752.5)}A{\c&H061546&}f{\c&H07164E&}t{\c&H081857&}e{\c&H09195F&}r
+Dialogue: 9,0:24:26.03,0:24:26.07,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H05133D&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(917.22,712.16)\bord0\shad0\clip(745.7,576.22,1007.02,749.58)}A{\c&H061546&}f{\c&H07164E&}t{\c&H081857&}e{\c&H09195F&}r
+Dialogue: 9,0:24:26.07,0:24:26.11,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H05133D&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(917.22,712.16)\bord0\shad0}A{\c&H061546&}f{\c&H07164E&}t{\c&H081857&}e{\c&H09195F&}r
+Dialogue: 9,0:24:26.11,0:24:26.15,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H05133D&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(917.22,712.16)\bord0\shad0}A{\c&H061546&}f{\c&H07164E&}t{\c&H081857&}e{\c&H09195F&}r
+Dialogue: 9,0:24:26.15,0:24:26.20,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H05133D&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(917.22,712.16)\bord0\shad0}A{\c&H061546&}f{\c&H07164E&}t{\c&H081857&}e{\c&H09195F&}r
+Dialogue: 9,0:24:26.20,0:24:26.24,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H05133D&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(917.22,712.16)\bord0\shad0}A{\c&H061546&}f{\c&H07164E&}t{\c&H081857&}e{\c&H09195F&}r
+Dialogue: 9,0:24:26.24,0:24:29.99,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H05133D&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(917.22,712.16)\bord0\shad0}A{\c&H061546&}f{\c&H07164E&}t{\c&H081857&}e{\c&H09195F&}r
+Dialogue: 4,0:24:25.86,0:24:25.90,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,936.28,751.92)}}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:24:25.90,0:24:25.95,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,944.47,754.26)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:24:25.95,0:24:25.99,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,973.7,754.26)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:24:25.99,0:24:26.03,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,994.75,752.5)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:24:26.03,0:24:26.07,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,1007.02,749.58)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:24:26.07,0:24:26.11,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,1015.21,749.58)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:24:26.11,0:24:26.15,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,1019.89,749.58)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:24:26.15,0:24:26.20,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,1025.15,749)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:24:26.20,0:24:26.24,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,1028.07,758.35)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:24:26.24,0:24:26.28,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,1030.99,754.84)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:24:26.28,0:24:26.32,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,1030.99,753.67)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:24:26.32,0:24:29.99,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)}m 0 0 l 100 0 100 100 0 100
+Comment: 9,0:24:26.32,0:24:26.91,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}Is Opened
+Dialogue: 9,0:24:26.32,0:24:26.40,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}{\alpha&HC0&}E{\alpha&HFF&}s Opened
+Dialogue: 9,0:24:26.40,0:24:26.53,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}I{\alpha&HC0&}s{\alpha&HFF&} Opened
+Dialogue: 9,0:24:26.53,0:24:26.65,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}Is {\alpha&HC0&}O{\alpha&HFF&}pened
+Dialogue: 9,0:24:26.65,0:24:26.74,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}Is Op{\alpha&HC0&}e{\alpha&HFF&}ned
+Dialogue: 9,0:24:26.74,0:24:26.86,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}Is Opend{\alpha&HFF&}d
+Dialogue: 9,0:24:26.86,0:24:26.91,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}Is Opened
+Dialogue: 9,0:24:26.91,0:24:29.95,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}Is Opened
+Dialogue: 4,0:24:26.36,0:24:29.99,FormalF,Line,0,0,0,,{\an4\pos(1047.45,712)\fscx380\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\p1\clip(1042.14,702.68,1088.39,724.5)\t(23,732,0.6,\clip(1042.14,702.68,1521.23,723.98)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 0,0:00:48.03,0:00:51.32,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(600.3,25,602.3,85)\t(0,300,\clip(600.3,25,1319.8,85))}ne wo haru taiju ni yorikakatte chiru taimu
+Dialogue: 0,0:00:51.32,0:00:54.70,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(646.9,25,648.9,85)\t(0,300,\clip(646.9,25,1273.1,85))}sassou to oyoida toumei na kaze wo
+Dialogue: 0,0:00:54.70,0:00:58.04,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(697.4,25,699.4,85)\t(0,300,\clip(697.4,25,1222.5,85))}aisou tsukashitari shinai de ne
+Dialogue: 0,0:00:58.04,0:01:00.71,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(788.5,25,790.5,85)\t(0,300,\clip(788.5,25,1131.5,85))}itaike na bokura wo
+Dialogue: 0,0:01:00.71,0:01:03.92,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(707.4,25,709.4,85)\t(0,300,\clip(707.4,25,1212.7,85))}tsurugi wo nigitte shimattara
+Dialogue: 0,0:01:03.92,0:01:07.51,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(727.8,25,729.8,85)\t(0,300,\clip(727.8,25,1192.1,85))}hikikaesenai puraido nigon
+Dialogue: 0,0:01:07.51,0:01:11.13,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(662.5,25,664.5,85)\t(0,300,\clip(662.5,25,1257.4,85))}kizutsukete shimattara ayamaritai
+Dialogue: 0,0:01:11.13,0:01:15.93,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(687.8,25,689.8,85)\t(0,300,\clip(687.8,25,1232.1,85))}anata ni mo jijou ga arun deshou
+Dialogue: 0,0:01:15.93,0:01:18.31,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(730.8,25,732.8,85)\t(0,300,\clip(730.8,25,1189.2,85))}yume de owarenai sutoorii
+Dialogue: 0,0:01:18.31,0:01:19.77,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(828.2,25,830.2,85)\t(0,300,\clip(828.2,25,1091.8,85))}ai wo tsumuide
+Dialogue: 0,0:01:19.77,0:01:23.52,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(570.1,25,572.1,85)\t(0,300,\clip(570.1,25,1350,85))}nee zettai kienai ito de tsunagari shiji sasete
+Dialogue: 0,0:01:23.52,0:01:25.40,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(761.1,25,763.1,85)\t(0,300,\clip(761.1,25,1158.8,85))}shiyakaku wo hirogete
+Dialogue: 0,0:01:25.40,0:01:27.03,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(733.3,25,735.3,85)\t(0,300,\clip(733.3,25,1186.6,85))}deaddo zoon zero ni shite
+Dialogue: 0,0:01:27.03,0:01:33.36,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(662.8,25,664.8,85)\t(0,300,\clip(662.8,25,1257.1,85))}me ga mawaru sekai ni hitatte iyou
+Dialogue: 0,0:01:33.36,0:01:36.62,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(748,25,750,85)\t(0,300,\clip(748,25,1172,85))}dareka no shiwaza demo
+Dialogue: 0,0:01:36.62,0:01:40.41,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(763.6,25,765.6,85)\t(0,300,\clip(763.6,25,1156.5,85))}kyou wa narezu ni iyou
+Dialogue: 0,0:01:40.41,0:01:43.67,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(777.8,25,779.8,85)\t(0,300,\clip(777.8,25,1142.2,85))}te wo totte nemurou
+Dialogue: 0,0:01:43.67,0:01:44.54,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs70\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(819.1,15,821.1,95)\t(0,300,\clip(819.1,15,1100.8,95))}Day by Day
+Dialogue: 0,0:01:44.54,0:01:48.00,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(640.8,25,642.8,85)\t(0,300,\clip(640.8,25,1279.1,85))}kagiri aru inochi fuan wo dakishimete
+Dialogue: 0,0:01:48.00,0:01:51.51,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(630.2,25,632.2,85)\t(0,300,\clip(630.2,25,1289.8,85))}zettai seikai nante nai kara idomasete
+Dialogue: 0,0:01:51.51,0:01:53.30,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(767.8,25,769.8,85)\t(0,300,\clip(767.8,25,1152.1,85))}heddofon furuwasete
+Dialogue: 0,0:01:53.30,0:01:55.14,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(754.5,25,756.5,85)\t(0,300,\clip(754.5,25,1165.6,85))}kyou wo natsukashinde
+Dialogue: 0,0:01:55.14,0:02:01.35,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(603.7,25,605.7,85)\t(0,300,\clip(603.7,25,1316.2,85))}kinsen ni fureru mono wo daiji ni shite itai
+Dialogue: 0,0:02:01.35,0:02:04.73,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(831.6,25,833.6,85)\t(0,300,\clip(831.6,25,1088.3,85))}hadashi de itai
+Dialogue: 0,0:02:04.73,0:02:08.90,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(757.5,25,759.5,85)\t(0,300,\clip(757.5,25,1162.5,85))}yakusoku wa mamoritai
+Dialogue: 0,0:02:08.90,0:02:11.32,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(830.5,25,832.5,85)\t(0,300,\clip(830.5,25,1089.5,85))}watashi de itai
+Dialogue: 1,0:00:48.03,0:00:51.32,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HC8AE9F&\blur0.8\clip(603.3,28,605.3,82)\t(0,300,\clip(603.3,28,1316.8,82))}ne wo haru taiju ni yorikakatte chiru taimu
+Dialogue: 1,0:00:51.32,0:00:54.70,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&H6FBCB5&\blur0.8\clip(649.9,28,651.9,82)\t(0,300,\clip(649.9,28,1270.1,82))}sassou to oyoida toumei na kaze wo
+Dialogue: 1,0:00:54.70,0:00:58.04,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&H93DCF0&\blur0.8\clip(700.4,28,702.4,82)\t(0,300,\clip(700.4,28,1219.5,82))}aisou tsukashitari shinai de ne
+Dialogue: 1,0:00:58.04,0:01:00.71,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HB4A6D1&\blur0.8\clip(791.5,28,793.5,82)\t(0,300,\clip(791.5,28,1128.5,82))}itaike na bokura wo
+Dialogue: 1,0:01:00.71,0:01:03.92,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HC8AE9F&\blur0.8\clip(710.4,28,712.4,82)\t(0,300,\clip(710.4,28,1209.7,82))}tsurugi wo nigitte shimattara
+Dialogue: 1,0:01:03.92,0:01:07.51,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&H6FBCB5&\blur0.8\clip(730.8,28,732.8,82)\t(0,300,\clip(730.8,28,1189.1,82))}hikikaesenai puraido nigon
+Dialogue: 1,0:01:07.51,0:01:11.13,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&H93DCF0&\blur0.8\clip(665.5,28,667.5,82)\t(0,300,\clip(665.5,28,1254.4,82))}kizutsukete shimattara ayamaritai
+Dialogue: 1,0:01:11.13,0:01:15.93,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HB4A6D1&\blur0.8\clip(690.8,28,692.8,82)\t(0,300,\clip(690.8,28,1229.1,82))}anata ni mo jijou ga arun deshou
+Dialogue: 1,0:01:15.93,0:01:18.31,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HC8AE9F&\blur0.8\clip(733.8,28,735.8,82)\t(0,300,\clip(733.8,28,1186.2,82))}yume de owarenai sutoorii
+Dialogue: 1,0:01:18.31,0:01:19.77,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&H6FBCB5&\blur0.8\clip(831.2,28,833.2,82)\t(0,300,\clip(831.2,28,1088.8,82))}ai wo tsumuide
+Dialogue: 1,0:01:19.77,0:01:23.52,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&H93DCF0&\blur0.8\clip(573.1,28,575.1,82)\t(0,300,\clip(573.1,28,1347,82))}nee zettai kienai ito de tsunagari shiji sasete
+Dialogue: 1,0:01:23.52,0:01:25.40,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HB4A6D1&\blur0.8\clip(764.1,28,766.1,82)\t(0,300,\clip(764.1,28,1155.8,82))}shiyakaku wo hirogete
+Dialogue: 1,0:01:25.40,0:01:27.03,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HC8AE9F&\blur0.8\clip(736.3,28,738.3,82)\t(0,300,\clip(736.3,28,1183.6,82))}deaddo zoon zero ni shite
+Dialogue: 1,0:01:27.03,0:01:33.36,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&H6FBCB5&\blur0.8\clip(665.8,28,667.8,82)\t(0,300,\clip(665.8,28,1254.1,82))}me ga mawaru sekai ni hitatte iyou
+Dialogue: 1,0:01:33.36,0:01:36.62,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&H93DCF0&\blur0.8\clip(751,28,753,82)\t(0,300,\clip(751,28,1169,82))}dareka no shiwaza demo
+Dialogue: 1,0:01:36.62,0:01:40.41,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HB4A6D1&\blur0.8\clip(766.6,28,768.6,82)\t(0,300,\clip(766.6,28,1153.5,82))}kyou wa narezu ni iyou
+Dialogue: 1,0:01:40.41,0:01:43.67,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HC8AE9F&\blur0.8\clip(780.8,28,782.8,82)\t(0,300,\clip(780.8,28,1139.2,82))}te wo totte nemurou
+Dialogue: 1,0:01:43.67,0:01:44.54,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs70\bord2\c&HC8AE9F&\blur0.8\clip(822.1,18,824.1,92)\t(0,300,\clip(822.1,18,1097.8,92))}Day by Day
+Dialogue: 1,0:01:44.54,0:01:48.00,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&H93DCF0&\blur0.8\clip(643.8,28,645.8,82)\t(0,300,\clip(643.8,28,1276.1,82))}kagiri aru inochi fuan wo dakishimete
+Dialogue: 1,0:01:48.00,0:01:51.51,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HB4A6D1&\blur0.8\clip(633.2,28,635.2,82)\t(0,300,\clip(633.2,28,1286.8,82))}zettai seikai nante nai kara idomasete
+Dialogue: 1,0:01:51.51,0:01:53.30,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&H6FBCB5&\blur0.8\clip(770.8,28,772.8,82)\t(0,300,\clip(770.8,28,1149.1,82))}heddofon furuwasete
+Dialogue: 1,0:01:53.30,0:01:55.14,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HC8AE9F&\blur0.8\clip(757.5,28,759.5,82)\t(0,300,\clip(757.5,28,1162.6,82))}kyou wo natsukashinde
+Dialogue: 1,0:01:55.14,0:02:01.35,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&H93DCF0&\blur0.8\clip(606.7,28,608.7,82)\t(0,300,\clip(606.7,28,1313.2,82))}kinsen ni fureru mono wo daiji ni shite itai
+Dialogue: 1,0:02:01.35,0:02:04.73,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HB4A6D1&\blur0.8\clip(834.6,28,836.6,82)\t(0,300,\clip(834.6,28,1085.3,82))}hadashi de itai
+Dialogue: 1,0:02:04.73,0:02:08.90,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&H6FBCB5&\blur0.8\clip(760.5,28,762.5,82)\t(0,300,\clip(760.5,28,1159.5,82))}yakusoku wa mamoritai
+Dialogue: 1,0:02:08.90,0:02:11.32,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord2\c&HC8AE9F&\blur0.8\clip(833.5,28,835.5,82)\t(0,300,\clip(833.5,28,1086.5,82))}watashi de itai
+Dialogue: 0,0:00:48.03,0:00:51.32,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(498.6,75,500.6,145)\t(0,300,\clip(498.6,75,1441.5,145))}Nestled against the roots of a spreading tree
+Dialogue: 0,0:00:51.32,0:00:54.70,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(721,75,723,145)\t(0,300,\clip(721,75,1219,145))}Taking a leisurely break
+Dialogue: 0,0:00:54.70,0:00:58.04,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(638.8,75,640.8,145)\t(0,300,\clip(638.8,75,1301.2,145))}Sprinting through the clear wind
+Dialogue: 0,0:00:58.04,0:01:00.71,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(449.7,75,451.7,145)\t(0,300,\clip(449.7,75,1490.2,145))}Please don't get tired of us, who are still immature
+Dialogue: 0,0:01:00.71,0:01:03.92,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(729.3,75,731.3,145)\t(0,300,\clip(729.3,75,1210.6,145))}Once I grasp the sword
+Dialogue: 0,0:01:03.92,0:01:07.51,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(598.6,75,600.6,145)\t(0,300,\clip(598.6,75,1341.4,145))}My pride says there's no going back
+Dialogue: 0,0:01:07.51,0:01:11.13,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(645.1,75,647.1,145)\t(0,300,\clip(645.1,75,1294.9,145))}I want to apologize if I hurt you
+Dialogue: 0,0:01:11.13,0:01:15.93,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(563.6,75,565.6,145)\t(0,300,\clip(563.6,75,1376.3,145))}You must have your reasons too, right?
+Dialogue: 0,0:01:15.93,0:01:18.31,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(629.8,75,631.8,145)\t(0,300,\clip(629.8,75,1310.3,145))}This story cannot end as a dream
+Dialogue: 0,0:01:18.31,0:01:19.77,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(795.1,75,797.1,145)\t(0,300,\clip(795.1,75,1144.9,145))}So weave in love
+Dialogue: 0,0:01:19.77,0:01:23.52,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(362.7,75,364.7,145)\t(0,300,\clip(362.7,75,1577.3,145))}Hey, I'll believe in the unbreakable threads that connect us
+Dialogue: 0,0:01:23.52,0:01:25.40,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(692.3,75,694.3,145)\t(0,300,\clip(692.3,75,1247.7,145))}Broaden our field of vision
+Dialogue: 0,0:01:25.40,0:01:27.03,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(619.8,75,621.8,145)\t(0,300,\clip(619.8,75,1320.3,145))}To eliminate all of the blind spots
+Dialogue: 0,0:01:27.03,0:01:33.36,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(477,75,479,145)\t(0,300,\clip(477,75,1463,145))}Let's take a deep dive into this confusing world
+Dialogue: 0,0:01:33.36,0:01:36.62,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(567.5,75,569.5,145)\t(0,300,\clip(567.5,75,1372.4,145))}Even if we depending on someone else
+Dialogue: 0,0:01:36.62,0:01:40.41,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(736.2,75,738.2,145)\t(0,300,\clip(736.2,75,1203.8,145))}Let's stay close today
+Dialogue: 0,0:01:40.41,0:01:43.67,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(694.6,75,696.6,145)\t(0,300,\clip(694.6,75,1245.4,145))}Let's hold hands and sleep
+Dialogue: 0,0:01:44.54,0:01:48.00,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(516,75,518,145)\t(0,300,\clip(516,75,1423.9,145))}Embracing my anxiety despite our short life
+Dialogue: 0,0:01:48.00,0:01:51.51,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(383.4,75,385.4,145)\t(0,300,\clip(383.4,75,1556.5,145))}Since there's no definite right answer, let me challenge it
+Dialogue: 0,0:01:51.51,0:01:53.30,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(651.5,75,653.5,145)\t(0,300,\clip(651.5,75,1288.4,145))}Make the headphones tremble
+Dialogue: 0,0:01:53.30,0:01:55.14,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(690.1,75,692.1,145)\t(0,300,\clip(690.1,75,1249.8,145))}I felt nostalgic again today
+Dialogue: 0,0:01:55.14,0:02:01.35,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(484.3,75,486.3,145)\t(0,300,\clip(484.3,75,1455.8,145))}I want to cherish what touches my heartstrings
+Dialogue: 0,0:02:01.35,0:02:04.73,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(716.6,75,718.6,145)\t(0,300,\clip(716.6,75,1223.3,145))}I want to be transparent
+Dialogue: 0,0:02:04.73,0:02:08.90,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(718.2,75,720.2,145)\t(0,300,\clip(718.2,75,1221.7,145))}I want to keep promises
+Dialogue: 0,0:02:08.90,0:02:11.32,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(768,75,770,145)\t(0,300,\clip(768,75,1172,145))}I want to be myself
+Dialogue: 1,0:00:48.03,0:00:51.32,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(501.6,78,503.6,142)\t(0,300,\clip(501.6,78,1438.5,142))}Nestled against the roots of a spreading tree
+Dialogue: 1,0:00:51.32,0:00:54.70,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(724,78,726,142)\t(0,300,\clip(724,78,1216,142))}Taking a leisurely break
+Dialogue: 1,0:00:54.70,0:00:58.04,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(641.8,78,643.8,142)\t(0,300,\clip(641.8,78,1298.2,142))}Sprinting through the clear wind
+Dialogue: 1,0:00:58.04,0:01:00.71,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(452.7,78,454.7,142)\t(0,300,\clip(452.7,78,1487.2,142))}Please don't get tired of us, who are still immature
+Dialogue: 1,0:01:00.71,0:01:03.92,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(732.3,78,734.3,142)\t(0,300,\clip(732.3,78,1207.6,142))}Once I grasp the sword
+Dialogue: 1,0:01:03.92,0:01:07.51,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(601.6,78,603.6,142)\t(0,300,\clip(601.6,78,1338.4,142))}My pride says there's no going back
+Dialogue: 1,0:01:07.51,0:01:11.13,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(648.1,78,650.1,142)\t(0,300,\clip(648.1,78,1291.9,142))}I want to apologize if I hurt you
+Dialogue: 1,0:01:11.13,0:01:15.93,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(566.6,78,568.6,142)\t(0,300,\clip(566.6,78,1373.3,142))}You must have your reasons too, right?
+Dialogue: 1,0:01:15.93,0:01:18.31,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(632.8,78,634.8,142)\t(0,300,\clip(632.8,78,1307.3,142))}This story cannot end as a dream
+Dialogue: 1,0:01:18.31,0:01:19.77,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(798.1,78,800.1,142)\t(0,300,\clip(798.1,78,1141.9,142))}So weave in love
+Dialogue: 1,0:01:19.77,0:01:23.52,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(365.7,78,367.7,142)\t(0,300,\clip(365.7,78,1574.3,142))}Hey, I'll believe in the unbreakable threads that connect us
+Dialogue: 1,0:01:23.52,0:01:25.40,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(695.3,78,697.3,142)\t(0,300,\clip(695.3,78,1244.7,142))}Broaden our field of vision
+Dialogue: 1,0:01:25.40,0:01:27.03,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(622.8,78,624.8,142)\t(0,300,\clip(622.8,78,1317.3,142))}To eliminate all of the blind spots
+Dialogue: 1,0:01:27.03,0:01:33.36,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(480,78,482,142)\t(0,300,\clip(480,78,1460,142))}Let's take a deep dive into this confusing world
+Dialogue: 1,0:01:33.36,0:01:36.62,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(570.5,78,572.5,142)\t(0,300,\clip(570.5,78,1369.4,142))}Even if we depending on someone else
+Dialogue: 1,0:01:36.62,0:01:40.41,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(739.2,78,741.2,142)\t(0,300,\clip(739.2,78,1200.8,142))}Let's stay close today
+Dialogue: 1,0:01:40.41,0:01:43.67,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(697.6,78,699.6,142)\t(0,300,\clip(697.6,78,1242.4,142))}Let's hold hands and sleep
+Dialogue: 1,0:01:44.54,0:01:48.00,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(519,78,521,142)\t(0,300,\clip(519,78,1420.9,142))}Embracing my anxiety despite our short life
+Dialogue: 1,0:01:48.00,0:01:51.51,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(386.4,78,388.4,142)\t(0,300,\clip(386.4,78,1553.5,142))}Since there's no definite right answer, let me challenge it
+Dialogue: 1,0:01:51.51,0:01:53.30,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(654.5,78,656.5,142)\t(0,300,\clip(654.5,78,1285.4,142))}Make the headphones tremble
+Dialogue: 1,0:01:53.30,0:01:55.14,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(693.1,78,695.1,142)\t(0,300,\clip(693.1,78,1246.8,142))}I felt nostalgic again today
+Dialogue: 1,0:01:55.14,0:02:01.35,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(487.3,78,489.3,142)\t(0,300,\clip(487.3,78,1452.8,142))}I want to cherish what touches my heartstrings
+Dialogue: 1,0:02:01.35,0:02:04.73,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(719.6,78,721.6,142)\t(0,300,\clip(719.6,78,1220.3,142))}I want to be transparent
+Dialogue: 1,0:02:04.73,0:02:08.90,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(721.2,78,723.2,142)\t(0,300,\clip(721.2,78,1218.7,142))}I want to keep promises
+Dialogue: 1,0:02:08.90,0:02:11.32,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(771,78,773,142)\t(0,300,\clip(771,78,1169,142))}I want to be myself
+Dialogue: 0,0:23:04.86,0:23:09.90,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}toketeku no soup mitai ni
+Dialogue: 1,0:23:04.86,0:23:09.90,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}toketeku no soup mitai ni
+Dialogue: 0,0:23:09.90,0:23:13.90,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}Time will tell maru de mahou ne
+Dialogue: 1,0:23:09.90,0:23:13.90,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}Time will tell maru de mahou ne
+Dialogue: 0,0:23:15.12,0:23:20.10,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}wakare no spice deai no sugar subete
+Dialogue: 1,0:23:15.12,0:23:20.10,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}wakare no spice deai no sugar subete
+Dialogue: 0,0:23:20.10,0:23:24.00,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}In the mind dakishimete
+Dialogue: 1,0:23:20.10,0:23:24.00,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}In the mind dakishimete
+Dialogue: 0,0:23:34.19,0:23:37.61,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}shiawase wo tasou yo
+Dialogue: 1,0:23:34.19,0:23:37.61,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}shiawase wo tasou yo
+Dialogue: 0,0:23:37.61,0:23:42.10,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}kirakira kirameku bokura no sekai ni
+Dialogue: 1,0:23:37.61,0:23:42.10,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}kirakira kirameku bokura no sekai ni
+Dialogue: 0,0:23:42.10,0:23:47.09,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}meguru meguru mirai wo menu ni kizamou
+Dialogue: 1,0:23:42.10,0:23:47.09,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}meguru meguru mirai wo menu ni kizamou
+Dialogue: 0,0:23:47.62,0:23:52.30,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}dokidoki tokimeku owaranai bouken sa
+Dialogue: 1,0:23:47.62,0:23:52.30,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}dokidoki tokimeku owaranai bouken sa
+Dialogue: 0,0:23:52.30,0:23:57.67,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}namida no aji sae mo spoon de sukuitai na
+Dialogue: 1,0:23:52.30,0:23:57.67,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}namida no aji sae mo spoon de sukuitai na
+Dialogue: 0,0:23:57.67,0:24:02.70,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}minna onaji tu ru ru tu ru
+Dialogue: 1,0:23:57.67,0:24:02.70,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}minna onaji tu ru ru tu ru
+Dialogue: 0,0:24:02.70,0:24:07.89,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}iro janakute ii tu ru ru tu
+Dialogue: 1,0:24:02.70,0:24:07.89,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}iro janakute ii tu ru ru tu
+Dialogue: 0,0:24:07.89,0:24:12.70,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}taisetsu na mono tu ru ru tu ru
+Dialogue: 1,0:24:07.89,0:24:12.70,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}taisetsu na mono tu ru ru tu ru
+Dialogue: 0,0:24:12.70,0:24:17.56,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}Full course de tu ru ru tu
+Dialogue: 1,0:24:12.70,0:24:17.56,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}Full course de tu ru ru tu
+Dialogue: 0,0:23:04.86,0:23:09.90,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Melting away like soup
+Dialogue: 1,0:23:04.86,0:23:09.90,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Melting away like soup
+Dialogue: 0,0:23:09.90,0:23:13.90,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Time will tell, it's just like magic
+Dialogue: 1,0:23:09.90,0:23:13.90,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Time will tell, it's just like magic
+Dialogue: 0,0:23:15.12,0:23:20.10,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Spice of farewell, sugar of encounter, everything
+Dialogue: 1,0:23:15.12,0:23:20.10,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Spice of farewell, sugar of encounter, everything
+Dialogue: 0,0:23:20.10,0:23:24.00,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}In the mind, hold them tight
+Dialogue: 1,0:23:20.10,0:23:24.00,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}In the mind, hold them tight
+Dialogue: 0,0:23:25.13,0:23:28.30,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,40)\c&HD38CF2&}I turn around and you are still there
+Dialogue: 1,0:23:25.13,0:23:28.30,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,40)\shad3\4a&HFF&}I turn around and you are still there
+Dialogue: 0,0:23:28.30,0:23:30.02,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,40)\c&HD38CF2&}Watch over me
+Dialogue: 1,0:23:28.30,0:23:30.02,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,40)\shad3\4a&HFF&}Watch over me
+Dialogue: 0,0:23:30.02,0:23:34.19,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,40)\c&HD38CF2&}We embrace the past and move forward
+Dialogue: 1,0:23:30.02,0:23:34.19,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,40)\shad3\4a&HFF&}We embrace the past and move forward
+Dialogue: 0,0:23:34.19,0:23:37.61,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Let's add happiness
+Dialogue: 1,0:23:34.19,0:23:37.61,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Let's add happiness
+Dialogue: 0,0:23:37.61,0:23:42.10,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}In our sparkling world
+Dialogue: 1,0:23:37.61,0:23:42.10,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}In our sparkling world
+Dialogue: 0,0:23:42.10,0:23:47.09,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Let's carve out the revolving future on the menu
+Dialogue: 1,0:23:42.10,0:23:47.09,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Let's carve out the revolving future on the menu
+Dialogue: 0,0:23:47.62,0:23:52.30,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Heart-pounding, thrilling, endless adventure
+Dialogue: 1,0:23:47.62,0:23:52.30,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Heart-pounding, thrilling, endless adventure
+Dialogue: 0,0:23:52.30,0:23:57.67,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}I want to scoop up even the taste of tears with a spoon
+Dialogue: 1,0:23:52.30,0:23:57.67,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}I want to scoop up even the taste of tears with a spoon
+Dialogue: 0,0:23:57.67,0:24:02.70,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Everyone's the same, tu ru ru tu ru
+Dialogue: 1,0:23:57.67,0:24:02.70,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Everyone's the same, tu ru ru tu ru
+Dialogue: 0,0:24:02.70,0:24:07.89,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}It's okay not to have the same hue, tu ru ru tu
+Dialogue: 1,0:24:02.70,0:24:07.89,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}It's okay not to have the same hue, tu ru ru tu
+Dialogue: 0,0:24:07.89,0:24:12.70,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Important things, tu ru ru tu ru
+Dialogue: 1,0:24:07.89,0:24:12.70,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Important things, tu ru ru tu ru
+Dialogue: 0,0:24:12.70,0:24:17.56,ED2S3,bottom,0,0,0,,{\fad(300,300)\blur5\pos(960,90)\c&HD38CF2&}Full course, tu ru ru tu
+Dialogue: 1,0:24:12.70,0:24:17.56,ED2S3,bottom,0,0,0,,{\fad(300,300)\bord0\blur0.8\pos(960,90)\shad3\4a&HFF&}Full course, tu ru ru tu

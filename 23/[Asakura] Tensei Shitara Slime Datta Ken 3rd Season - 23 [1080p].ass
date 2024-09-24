@@ -21,7 +21,9 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 23 [1080p].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.750000
-Video Position: 47
+Scroll Position: 438
+Active Line: 440
+Video Position: 35186
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -458,7 +460,6 @@ Dialogue: 0,0:22:33.04,0:22:37.30,Italics,Rimuru,0,0,0,,But there's a lot of wor
 Dialogue: 0,0:22:40.67,0:22:44.94,Italics,Rimuru,0,0,0,,The next morning, \NI had one big job left to do.
 Dialogue: 0,0:22:45.85,0:22:49.85,Italics,Rimuru,0,0,0,,Yes, today is the day we \Nhave to pay everyone.
 Dialogue: 0,0:24:25.20,0:24:27.59,Italics_Top,Raphael,0,0,0,,Next time, "After the Festival."
-Comment: 0,0:24:25.95,0:24:29.95,Next_Ep_Title,Title,0,0,0,,{\fad(925,0)\c&HC2E1E4&\bord0\u1}After{\u0} {\bord6\c&H071046&}the Festival
 Dialogue: 9,0:24:25.95,0:24:25.99,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H051750&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(917.22,712.16)\bord0\shad0\clip(745.7,576.22,973.7,754.26)}A{\c&H061854&}f{\c&H071858&}t{\c&H08195B&}e{\c&H09195F&}r
 Dialogue: 9,0:24:25.99,0:24:26.03,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H05133D&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(917.22,712.16)\bord0\shad0\clip(745.7,576.22,994.75,752.5)}A{\c&H061546&}f{\c&H07164E&}t{\c&H081857&}e{\c&H09195F&}r
 Dialogue: 9,0:24:26.03,0:24:26.07,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H05133D&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(917.22,712.16)\bord0\shad0\clip(745.7,576.22,1007.02,749.58)}A{\c&H061546&}f{\c&H07164E&}t{\c&H081857&}e{\c&H09195F&}r
@@ -479,15 +480,15 @@ Dialogue: 4,0:24:26.20,0:24:26.24,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-
 Dialogue: 4,0:24:26.24,0:24:26.28,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,1030.99,754.84)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 4,0:24:26.28,0:24:26.32,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)\clip(745.7,576.22,1030.99,753.67)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 4,0:24:26.32,0:24:29.99,FormalF,Box,0,0,0,,{\an6\fscx269\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\pos(1032.09,678.06)}m 0 0 l 100 0 100 100 0 100
-Comment: 9,0:24:26.32,0:24:26.91,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}Is Opened
-Dialogue: 9,0:24:26.32,0:24:26.40,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}{\alpha&HC0&}E{\alpha&HFF&}s Opened
-Dialogue: 9,0:24:26.40,0:24:26.53,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}I{\alpha&HC0&}s{\alpha&HFF&} Opened
-Dialogue: 9,0:24:26.53,0:24:26.65,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}Is {\alpha&HC0&}O{\alpha&HFF&}pened
-Dialogue: 9,0:24:26.65,0:24:26.74,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}Is Op{\alpha&HC0&}e{\alpha&HFF&}ned
-Dialogue: 9,0:24:26.74,0:24:26.86,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}Is Opend{\alpha&HFF&}d
-Dialogue: 9,0:24:26.86,0:24:26.91,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}Is Opened
-Dialogue: 9,0:24:26.91,0:24:29.95,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}Is Opened
-Dialogue: 4,0:24:26.36,0:24:29.99,FormalF,Line,0,0,0,,{\an4\pos(1047.45,712)\fscx380\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\p1\clip(1042.14,702.68,1088.39,724.5)\t(23,732,0.6,\clip(1042.14,702.68,1521.23,723.98)}m 0 0 l 100 0 100 100 0 100
+Comment: 9,0:24:26.32,0:24:26.91,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}the Festival
+Dialogue: 9,0:24:26.32,0:24:26.40,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}{\alpha&HC0&}x{\alpha&HFF&}he Festival
+Dialogue: 9,0:24:26.40,0:24:26.53,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}th{\alpha&HC0&}b{\alpha&HFF&} Festival
+Dialogue: 9,0:24:26.53,0:24:26.65,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}the F{\alpha&HC0&}w{\alpha&HFF&}stival
+Dialogue: 9,0:24:26.65,0:24:26.74,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}the Fes{\alpha&HC0&}e{\alpha&HFF&}ival
+Dialogue: 9,0:24:26.74,0:24:26.82,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}the Festio{\alpha&HFF&}al
+Dialogue: 9,0:24:26.82,0:24:26.86,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}the Festivaj
+Dialogue: 9,0:24:26.86,0:24:29.95,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1046.62,673.19)}the Festival
+Dialogue: 4,0:24:26.36,0:24:29.99,FormalF,Line,0,0,0,,{\an4\pos(1047.45,712)\fscx410\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\p1\clip(1042.14,702.68,1088.39,724.5)\t(23,732,0.6,\clip(1042.14,702.68,1521.23,723.98)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 0,0:00:48.03,0:00:51.32,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(600.3,25,602.3,85)\t(0,300,\clip(600.3,25,1319.8,85))}ne wo haru taiju ni yorikakatte chiru taimu
 Dialogue: 0,0:00:51.32,0:00:54.70,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(646.9,25,648.9,85)\t(0,300,\clip(646.9,25,1273.1,85))}sassou to oyoida toumei na kaze wo
 Dialogue: 0,0:00:54.70,0:00:58.04,OP2S3,top,0,0,0,,{\an5\pos(960,55)\fs50\bord5\c&HC8AE9F&\3c&HECE8EE&\blur0.8\clip(697.4,25,699.4,85)\t(0,300,\clip(697.4,25,1222.5,85))}aisou tsukashitari shinai de ne

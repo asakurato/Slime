@@ -21,9 +21,9 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 3rd Season - 24 [1080p].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Scroll Position: 11389
-Active Line: 12293
-Video Position: 25346
+Scroll Position: 11356
+Active Line: 11374
+Video Position: 24083
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -41,7 +41,6 @@ Style: Signs,Gandhi Sans,70,&H00FFFFFF,&H000000FF,&H00362205,&H00000000,-1,0,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:09:55.03,0:09:55.07,Main,chptr,0,0,0,,{Part B}
 Dialogue: 0,0:00:00.42,0:00:02.86,Main,MerchantA,0,0,0,,So you thought you could trick us?!
 Dialogue: 0,0:00:02.86,0:00:07.61,Main,Mjöllmile,0,0,0,,I told you, we can pay right away if \Nyou'll accept coins that aren't dwarven.
 Dialogue: 0,0:00:07.61,0:00:09.74,Main,Muese,0,0,0,,Now, now, gentlemen.
@@ -177,8 +176,8 @@ Dialogue: 0,0:07:27.39,0:07:32.02,Main,Rimuru,0,0,0,,We'll make it with a Spirit
 Dialogue: 0,0:07:32.02,0:07:35.31,Main,Rimuru,0,0,0,,and build a system that \Ngives us full control of it.
 Dialogue: 0,0:07:35.31,0:07:36.52,Main,Rimuru,0,0,0,,Perfect, right?
 Dialogue: 0,0:07:37.08,0:07:39.31,Main,Gazel,0,0,0,,Hmph. You make it sound so simple.
-Dialogue: 0,0:07:39.69,0:07:42.19,Main,Rimuru,0,0,0,,Exactly. It's not simple.
-Dialogue: 0,0:07:42.40,0:07:47.70,Main,Rimuru,0,0,0,,Which is why it'd be a huge help if one of \Nyour magic-science specialists could help us.
+Dialogue: 0,0:07:39.69,0:07:42.30,Main,Rimuru,0,0,0,,Exactly. It's not simple.
+Dialogue: 0,0:07:42.30,0:07:47.70,Main,Rimuru,0,0,0,,Which is why it'd be a huge help if one of \Nyour magic-science specialists could help us.
 Dialogue: 0,0:07:47.98,0:07:51.37,Main,Elmesia,0,0,0,,Of course! We'll give you \Nmoney for it, as well!
 Dialogue: 0,0:07:51.37,0:07:53.08,Main,Elmesia,0,0,0,,Right, Erald?
 Dialogue: 0,0:07:53.58,0:07:55.33,Main,Erald,0,0,0,,I'll arrange it.
@@ -11216,7 +11215,7 @@ Dialogue: 0,0:14:53.22,0:14:56.79,Main,Hinata,0,0,0,,The dungeon here is indeed 
 Dialogue: 0,0:14:56.79,0:15:00.21,Main,Hinata,0,0,0,,But when you get used to never dying, \Nyour risk awareness wanes,
 Dialogue: 0,0:15:00.21,0:15:03.63,Main,Hinata,0,0,0,,causing you to grow careless \Nwhen working outside it.
 Dialogue: 0,0:15:04.09,0:15:06.34,Main,Rimuru,0,0,0,,Yeah, that's a good point.
-Dialogue: 0,0:15:06.55,0:15:07.80,Main,Hinata,0,0,0,,So I have a suggestion.
+Dialogue: 0,0:15:06.63,0:15:07.80,Main,Hinata,0,0,0,,So I have a suggestion.
 Dialogue: 0,0:15:08.28,0:15:11.68,Main,Hinata,0,0,0,,I'm thinking of sending a priest \Nfrom the Western Holy Church.
 Dialogue: 0,0:15:11.68,0:15:12.98,Main,Hinata,0,0,0,,A high-ranking one.
 Dialogue: 0,0:15:14.10,0:15:16.48,Main,Fuze,0,0,0,,A-Are you serious, Lady Hinata?!
@@ -11416,7 +11415,7 @@ Dialogue: 0,0:16:24.80,0:16:29.18,Main,Veldora,0,0,0,,I'll be waiting with bated
 Dialogue: 0,0:16:32.64,0:16:33.89,Main,Arnaud,0,0,0,,We're doomed...
 Dialogue: 0,0:16:35.43,0:16:36.27,Main,Yuuki,0,0,0,,Rimuru-san.
 Dialogue: 0,0:16:36.94,0:16:39.98,Main,Yuuki,0,0,0,,I'd like to take your proposal \Ninto consideration.
-Dialogue: 0,0:16:40.34,0:16:40.52,Main,Yuuki,0,0,0,,If we decide to open a branch, \Ncould you provide the building?
+Dialogue: 0,0:16:40.34,0:16:44.57,Main,Yuuki,0,0,0,,If we decide to open a branch, \Ncould you provide the building?
 Dialogue: 0,0:16:44.57,0:16:45.94,Main,Rimuru,0,0,0,,Yeah, of course.
 Dialogue: 0,0:16:46.44,0:16:49.70,Main,Veldora,0,0,0,,Sounds like the dungeon's about \Nto get a lot more exciting!
 Dialogue: 0,0:16:53.62,0:16:56.16,Main,Rimuru,0,0,0,,Well, have we covered \Neverything we needed to cover?

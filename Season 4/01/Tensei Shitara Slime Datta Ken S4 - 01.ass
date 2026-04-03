@@ -15,9 +15,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 01.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 01_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Active Line: 1
-Video Position: 396
+Video Zoom Percent: 0.625000
+Scroll Position: 335
+Active Line: 357
+Video Position: 32165
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -33,23 +34,23 @@ Style: Sign_Basic,Trebuchet MS,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.73,0:00:04.98,Sign_Basic,Sign,0,0,0,,{\fad(500,0)\pos(960,900)\c&H000000&\3c&HE4F5F9&\shad0\fnTimes New Roman\fs30\b1}Tempest Central City, {\fs42}Rimuru
-Dialogue: 0,0:00:16.50,0:00:17.50,Main,Shuna,0,0,0,,He's not here...
-Dialogue: 0,0:00:19.04,0:00:22.96,Main,Shuna,0,0,0,,Oh! Have you two seen Great Rimuru?
+Dialogue: 0,0:00:16.56,0:00:17.50,Main,Shuna,0,0,0,,He's not here...
+Dialogue: 0,0:00:19.05,0:00:22.96,Main,Shuna,0,0,0,,Oh! Have you two seen Great Rimuru?
 Dialogue: 0,0:00:22.96,0:00:24.75,Main,Shion,0,0,0,,Great Rimuru?
 Dialogue: 0,0:00:24.75,0:00:28.42,Main,Diablo,0,0,0,,Tragically, I have yet \Nto lay eyes on him today.
-Dialogue: 0,0:00:29.51,0:00:31.14,Main,Shuna,0,0,0,,I see...
+Dialogue: 0,0:00:29.42,0:00:31.14,Main,Shuna,0,0,0,,I see...
 Dialogue: 0,0:00:33.93,0:00:37.56,Main,Shuna,0,0,0,,Where has Great Rimuru gone?
 Dialogue: 0,0:00:47.69,0:00:51.49,Main,Rimuru,0,0,0,,Man, the place has grown so big.
 Dialogue: 0,0:00:53.58,0:00:55.29,Italics,Rimuru NA,0,0,0,,The festival celebrating the debut
 Dialogue: 0,0:00:55.29,0:00:59.16,Italics,Rimuru NA,0,0,0,,of our nation of monsters, \NTempest, ended in success.
-Dialogue: 0,0:01:02.79,0:01:05.75,Italics,Rimuru NA,0,0,0,,It started out as just \Na small Goblin village.
-Dialogue: 0,0:01:09.26,0:01:14.10,Italics,Rimuru NA,0,0,0,,From there, it slowly but steadily \Ngrew from village to town,
+Dialogue: 0,0:01:02.85,0:01:05.61,Italics,Rimuru NA,0,0,0,,It started out as just \Na small Goblin village.
+Dialogue: 0,0:01:09.32,0:01:14.10,Italics,Rimuru NA,0,0,0,,From there, it slowly but steadily \Ngrew from village to town,
 Dialogue: 0,0:01:14.10,0:01:15.81,Italics,Rimuru NA,0,0,0,,and we gained new allies.
-Dialogue: 0,0:01:17.85,0:01:20.81,Italics,Rimuru NA,0,0,0,,We have all kinds of urban \Nplanning projects underway now,
+Dialogue: 0,0:01:18.15,0:01:20.81,Italics,Rimuru NA,0,0,0,,We have all kinds of urban \Nplanning projects underway now,
 Dialogue: 0,0:01:20.81,0:01:23.86,Italics,Rimuru NA,0,0,0,,including the dungeon \Nwe opened up as a test.
 Dialogue: 0,0:01:27.40,0:01:30.90,Italics,Rimuru NA,0,0,0,,I want to keep this up \Nuntil we build a world
-Dialogue: 0,0:01:30.90,0:01:34.28,Italics,Rimuru NA,0,0,0,,where monsters and humans can \Nco-exist and co-prosper—
-Dialogue: 0,0:01:34.28,0:01:38.04,Italics,Rimuru NA,0,0,0,,yes, a monster-and-man \Ncooperative alliance!
+Dialogue: 0,0:01:30.90,0:01:33.75,Italics,Rimuru NA,0,0,0,,where monsters and humans can \Nco-exist and co-prosper—
+Dialogue: 0,0:01:34.36,0:01:38.04,Italics,Rimuru NA,0,0,0,,yes, a monster-and-man \Ncooperative alliance!
 Dialogue: 0,0:01:43.75,0:01:46.54,Main,Rimuru,0,0,0,,I'm still counting on you, partner!
 Dialogue: 0,0:01:46.54,0:01:49.01,Italics_Top,Raphael,0,0,0,,Understood. Leave it to me, Master.
 Dialogue: 0,0:01:50.01,0:01:50.84,Main,Rimuru,0,0,0,,I will!
@@ -58,26 +59,26 @@ Dialogue: 0,0:03:22.31,0:03:27.23,Ep_Title,Title,0,0,0,,{\fad(1325,681)}Episode 
 Dialogue: 0,0:03:27.23,0:03:29.06,Main,Goblin Boy,0,0,0,,Ken ken po!
 Dialogue: 0,0:03:30.11,0:03:31.86,Main,Human Man (30),0,0,0,,You saved my skin yesterday.
 Dialogue: 0,0:03:31.86,0:03:34.49,Main,Orc Man,0,0,0,,Hey, we all gotta help \Neach other out, right?
-Dialogue: 0,0:03:34.82,0:03:37.28,Main,Goblin Man,0,0,0,,Okay! Why don't we go drinking?
+Dialogue: 0,0:03:34.87,0:03:37.28,Main,Goblin Man,0,0,0,,Okay! Why don't we go drinking?
 Dialogue: 0,0:03:37.28,0:03:38.24,Main,Human Man (40),0,0,0,,Yeah!
 Dialogue: 0,0:03:39.62,0:03:41.08,Main,Human Man (30),0,0,0,,Oh, Great Rimuru!
 Dialogue: 0,0:03:41.08,0:03:41.78,Main,Rimuru,0,0,0,,Hey.
 Dialogue: 0,0:03:41.78,0:03:43.95,Main,Town Woman,0,0,0,,Good morning, Great Rimuru!
 Dialogue: 0,0:03:43.95,0:03:44.75,Main,Rimuru,0,0,0,,Morning.
 Dialogue: 0,0:03:45.12,0:03:47.62,Main,Goblin Girl,0,0,0,,Good day to you, Great Rimuru.
-Dialogue: 0,0:03:47.62,0:03:49.08,Main,Rimuru,0,0,0,,Good day to you, too.
-Dialogue: 0,0:03:49.08,0:03:50.25,Main,Kid1,0,0,0,,It's Great Rimuru!
+Dialogue: 0,0:03:47.62,0:03:49.12,Main,Rimuru,0,0,0,,Good day to you, too.
+Dialogue: 0,0:03:49.12,0:03:50.25,Main,Kid1,0,0,0,,It's Great Rimuru!
 Dialogue: 0,0:03:50.25,0:03:51.50,Main,Kid2,0,0,0,,Heya!
 Dialogue: 0,0:03:52.30,0:03:54.34,Main,Girl,0,0,0,,Wait for me!
 Dialogue: 0,0:03:54.34,0:03:56.76,Main,Rimuru,0,0,0,,Hey, be careful, now.
 Dialogue: 0,0:03:56.76,0:03:58.09,Main,Kids,0,0,0,,Okay!
-Dialogue: 0,0:04:00.22,0:04:01.89,Main,Stall Owner,0,0,0,,Great Rimuru!
+Dialogue: 0,0:04:00.27,0:04:01.89,Main,Stall Owner,0,0,0,,Great Rimuru!
 Dialogue: 0,0:04:01.89,0:04:05.02,Sign_Basic,Text,0,0,0,,{\pos(795.999,176.001)\fnTimes New Roman\b1\c&H75525D&\3c&HF3FAF6&\shad0}Takoyaki
-Dialogue: 0,0:04:01.89,0:04:05.02,Main,Stall Owner,0,0,0,,Hot and fresh! Come have some!
-Dialogue: 0,0:04:05.02,0:04:07.23,Main,Rimuru,0,0,0,,Ooh, are you sure?!
-Dialogue: 0,0:04:08.14,0:04:09.44,Main,Rimuru,0,0,0,,They smell great!
+Dialogue: 0,0:04:02.17,0:04:05.02,Main,Stall Owner,0,0,0,,Hot and fresh! Come have some!
+Dialogue: 0,0:04:05.27,0:04:07.23,Main,Rimuru,0,0,0,,Ooh, are you sure?!
+Dialogue: 0,0:04:08.16,0:04:09.44,Main,Rimuru,0,0,0,,They smell great!
 Dialogue: 0,0:04:12.11,0:04:15.32,Main,Customer,0,0,0,,Great Rimuru, are you here to \Ncheck up on things in town?
-Dialogue: 0,0:04:15.32,0:04:16.78,Main,Rimuru,0,0,0,,Yeah.
+Dialogue: 0,0:04:15.56,0:04:16.78,Main,Rimuru,0,0,0,,Yeah.
 Dialogue: 0,0:04:16.78,0:04:19.11,Main,Rimuru,0,0,0,,Inspection is important work, after all.
 Dialogue: 0,0:04:19.11,0:04:20.99,Main,Stall Owner,0,0,0,,That's our Great Rimuru!
 Dialogue: 0,0:04:25.37,0:04:28.16,Main,Rigurd,0,0,0,,Okay, then, this afternoon—
@@ -88,23 +89,23 @@ Dialogue: 0,0:04:32.25,0:04:32.96,Main,Rigurd,0,0,0,,Great!
 Dialogue: 0,0:04:33.55,0:04:35.71,Main,Gobkyu,0,0,0,,Thank you for always looking out for us.
 Dialogue: 0,0:04:35.71,0:04:38.72,Sign_Basic,Text,0,0,0,,{\fad(1,0)\pos(960,900)\c&H000000&\3c&H79C3E5&\shad0\fnTimes New Roman\fs36\b1}Future Magitrain Station Site
 Dialogue: 0,0:04:42.64,0:04:45.35,Main,Rimuru,0,0,0,,So there's gonna be a \Ntrain station here, huh?
-Dialogue: 0,0:04:46.68,0:04:48.73,Main,Rimuru,0,0,0,,This is every man's dream!
+Dialogue: 0,0:04:46.73,0:04:48.73,Main,Rimuru,0,0,0,,This is every man's dream!
 Dialogue: 0,0:04:48.73,0:04:52.73,Main,Rigurd,0,0,0,,I hear a site has been chosen for \Nthe station in Eurazania, as well.
 Dialogue: 0,0:04:52.73,0:04:53.61,Main,Rimuru,0,0,0,,Yeah.
-Dialogue: 0,0:04:53.61,0:04:55.69,Main,Rimuru,0,0,0,,They're gonna build it\Ninto the first floor
+Dialogue: 0,0:04:53.82,0:04:55.69,Main,Rimuru,0,0,0,,They're gonna build it\Ninto the first floor
 Dialogue: 0,0:04:55.69,0:04:57.94,Main,Rimuru,0,0,0,,of the new castle\Nthat's under construction.
-Dialogue: 0,0:04:57.94,0:05:00.53,Main,Rimuru,0,0,0,,Geld's team is putting in some great work.
-Dialogue: 0,0:05:01.74,0:05:05.49,Main,Rimuru,0,0,0,,Tempest, Eurazania, \Nand eventually, other countries
+Dialogue: 0,0:04:58.20,0:05:00.46,Main,Rimuru,0,0,0,,Geld's team is putting in some great work.
+Dialogue: 0,0:05:01.79,0:05:05.49,Main,Rimuru,0,0,0,,Tempest, Eurazania, \Nand eventually, other countries
 Dialogue: 0,0:05:05.49,0:05:08.41,Main,Rimuru,0,0,0,,are all going to be \Nconnected by Magitrains.
 Dialogue: 0,0:05:09.75,0:05:13.00,Main,Rigurd,0,0,0,,Construction within the city \Nis also proceeding smoothly.
-Dialogue: 0,0:05:13.00,0:05:16.17,Main,Rigurd,0,0,0,,The new assembly building \Nshould be finished soon.
+Dialogue: 0,0:05:13.28,0:05:16.05,Main,Rigurd,0,0,0,,The new assembly building \Nshould be finished soon.
 Dialogue: 0,0:05:16.17,0:05:19.51,Main,Rimuru,0,0,0,,Oh, the one they're making \Nextra gorgeous for no reason?
 Dialogue: 0,0:05:19.51,0:05:20.80,Main,Rigurd,0,0,0,,Yes!
 Dialogue: 0,0:05:20.80,0:05:24.05,Main,Rigurd,0,0,0,,We must make your tremendous \Npower known far and wide!
 Dialogue: 0,0:05:24.39,0:05:28.56,Main,Rimuru,0,0,0,,W-Well, it's good that the \Ncity's seeing some progress.
 Dialogue: 0,0:05:28.85,0:05:32.31,Main,Gobkyu,0,0,0,,Speaking of, I hear development of the \Ndungeon is moving rapidly, as well.
 Dialogue: 0,0:05:32.31,0:05:35.57,Main,Rimuru,0,0,0,,Oh, yeah! I'm glad you brought that up!
-Dialogue: 0,0:05:36.02,0:05:39.57,Main,Rimuru,0,0,0,,We moved Gabiru's research \Nteam out of that cave,
+Dialogue: 0,0:05:36.08,0:05:39.57,Main,Rimuru,0,0,0,,We moved Gabiru's research \Nteam out of that cave,
 Dialogue: 0,0:05:39.57,0:05:44.62,Main,Rimuru,0,0,0,,and we built a members-only \NElf bar on floor 95!
 Dialogue: 0,0:05:44.62,0:05:46.03,Main,Elf,0,0,0,,Mwah.
 Dialogue: 0,0:05:49.00,0:05:51.12,Main,Adventurer,0,0,0,,Dungeon, my ass!
@@ -119,20 +120,20 @@ Dialogue: 0,0:06:05.26,0:06:08.89,Main,Adventurer,0,0,0,,This is the problem wit
 Dialogue: 0,0:06:08.89,0:06:10.18,Main,Guard,0,0,0,,What did you say?!
 Dialogue: 0,0:06:10.18,0:06:11.27,Main,Rigur,0,0,0,,Take it easy.
 Dialogue: 0,0:06:14.81,0:06:16.77,Main,Benimaru,0,0,0,,What's going on? An argument?
-Dialogue: 0,0:06:17.15,0:06:18.32,Main,Adventurer,0,0,0,,What?!
+Dialogue: 0,0:06:17.18,0:06:18.32,Main,Adventurer,0,0,0,,What?!
 Dialogue: 0,0:06:18.57,0:06:19.48,Main,Benimaru,0,0,0,,Huh?
-Dialogue: 0,0:06:25.49,0:06:27.41,Main,Benimaru,0,0,0,,What was his deal?
-Dialogue: 0,0:06:27.41,0:06:28.83,Main,Rimuru,0,0,0,,What's up?
+Dialogue: 0,0:06:25.49,0:06:26.99,Main,Benimaru,0,0,0,,What was his deal?
+Dialogue: 0,0:06:27.44,0:06:28.83,Main,Rimuru,0,0,0,,What's up?
 Dialogue: 0,0:06:28.83,0:06:30.45,Main,Rimuru,0,0,0,,Did something happen?
-Dialogue: 0,0:06:30.83,0:06:32.46,Main,Benimaru,0,0,0,,Great Rimuru.
-Dialogue: 0,0:06:32.46,0:06:34.92,Main,Rigur,0,0,0,,He tried to take on the dungeon,
+Dialogue: 0,0:06:30.83,0:06:31.93,Main,Benimaru,0,0,0,,Great Rimuru.
+Dialogue: 0,0:06:32.51,0:06:34.92,Main,Rigur,0,0,0,,He tried to take on the dungeon,
 Dialogue: 0,0:06:34.92,0:06:38.46,Main,Rigur,0,0,0,,but he can't even reach the second \Nfloor, so he filed a complaint.
-Dialogue: 0,0:06:39.00,0:06:40.71,Main,Rigur,0,0,0,,We've been getting a lot of them lately.
-Dialogue: 0,0:06:41.09,0:06:44.97,Main,Rimuru,0,0,0,,Really? Sorry you got caught up in that.
-Dialogue: 0,0:06:45.30,0:06:48.10,Main,Rigur,0,0,0,,It's all right. They're just lashing out.
+Dialogue: 0,0:06:39.06,0:06:40.71,Main,Rigur,0,0,0,,We've been getting a lot of them lately.
+Dialogue: 0,0:06:41.13,0:06:44.97,Main,Rimuru,0,0,0,,Really? Sorry you got caught up in that.
+Dialogue: 0,0:06:45.34,0:06:48.10,Main,Rigur,0,0,0,,It's all right. They're just lashing out.
 Dialogue: 0,0:06:48.10,0:06:50.27,Main,Benimaru,0,0,0,,It's pathetic to just \Ngive up after losing.
-Dialogue: 0,0:06:50.93,0:06:55.35,Main,Rimuru,0,0,0,,Still, if this keeps up, \Nit'll hurt business.
-Dialogue: 0,0:06:56.06,0:06:57.69,Main,Rimuru,0,0,0,,We'll have to give it some thought.
+Dialogue: 0,0:06:50.98,0:06:55.35,Main,Rimuru,0,0,0,,Still, if this keeps up, \Nit'll hurt business.
+Dialogue: 0,0:06:56.11,0:06:57.65,Main,Rimuru,0,0,0,,We'll have to give it some thought.
 Dialogue: 0,0:06:59.90,0:07:04.03,Main,Hinata,0,0,0,,An elementalist is a special class \Nof mage that commands spirits.
 Dialogue: 0,0:07:04.03,0:07:07.78,Main,Hinata,0,0,0,,Who knows what's unique about \Nthe magic skills they use?
 Dialogue: 0,0:07:07.78,0:07:09.83,Main,Kids,0,0,0,,Me!
@@ -149,20 +150,20 @@ Dialogue: 0,0:07:35.89,0:07:36.94,Main,Rimuru,0,0,0,,Too bad.
 Dialogue: 0,0:07:37.35,0:07:40.94,Main,Rimuru,0,0,0,,I wanted Hinata-sensei to teach me, too.
 Dialogue: 0,0:07:42.36,0:07:47.20,Main,Tiss,0,0,0,,Those kids listen so quietly \Nwhen Hinata-sensei speaks.
 Dialogue: 0,0:07:47.74,0:07:51.45,Main,Tiss,0,0,0,,We really appreciate her taking time \Nfrom her busy schedule to teach.
-Dialogue: 0,0:07:51.45,0:07:54.45,Main,Rimuru,0,0,0,,Hinata's an expert in using spirits.
-Dialogue: 0,0:07:54.45,0:07:56.96,Main,Rimuru,0,0,0,,I figured she'd be the \Nperfect teacher for them.
-Dialogue: 0,0:07:57.29,0:08:01.00,Main,Rimuru,0,0,0,,I never thought she'd actually \Nagree to it, though.
+Dialogue: 0,0:07:51.45,0:07:54.50,Main,Rimuru,0,0,0,,Hinata's an expert in using spirits.
+Dialogue: 0,0:07:54.50,0:07:56.96,Main,Rimuru,0,0,0,,I figured she'd be the \Nperfect teacher for them.
+Dialogue: 0,0:07:57.34,0:08:01.00,Main,Rimuru,0,0,0,,I never thought she'd actually \Nagree to it, though.
 Dialogue: 0,0:08:02.13,0:08:07.76,Main,Tiss,0,0,0,,The kids seem so happy since they \Ntransferred to this school in Tempest.
-Dialogue: 0,0:08:09.01,0:08:12.47,Main,Tiss,0,0,0,,They befriended their new \Nclassmates in no time, too.
+Dialogue: 0,0:08:09.09,0:08:12.47,Main,Tiss,0,0,0,,They befriended their new \Nclassmates in no time, too.
 Dialogue: 0,0:08:12.89,0:08:14.06,Main,Rimuru,0,0,0,,Uh-huh.
-Dialogue: 0,0:08:14.81,0:08:18.60,Italics,Rimuru INT,0,0,0,,Above all, I can't leave them \Nin the care of Engrassia
-Dialogue: 0,0:08:18.60,0:08:21.81,Italics,Rimuru INT,0,0,0,,now that I know Yuuki is a bad guy.
-Dialogue: 0,0:08:32.95,0:08:34.49,Main,Rimuru,0,0,0,,What's that smell?
-Dialogue: 0,0:08:37.79,0:08:42.13,Main,Diablo,0,0,0,,So this is "illness"... \NHow very intriguing...
+Dialogue: 0,0:08:14.86,0:08:18.60,Italics,Rimuru INT,0,0,0,,Above all, I can't leave them \Nin the care of Engrassia
+Dialogue: 0,0:08:18.60,0:08:21.74,Italics,Rimuru INT,0,0,0,,now that I know Yuuki is a bad guy.
+Dialogue: 0,0:08:33.01,0:08:34.49,Main,Rimuru,0,0,0,,What's that smell?
+Dialogue: 0,0:08:37.85,0:08:42.13,Main,Diablo,0,0,0,,So this is "illness"... \NHow very intriguing...
 Dialogue: 0,0:08:42.13,0:08:44.17,Main,Shion,0,0,0,,What are you calling intriguing?
 Dialogue: 0,0:08:44.17,0:08:48.22,Main,Shion,0,0,0,,You think you can serve as Great Rimuru's \Nsecond secretary in that state?!
 Dialogue: 0,0:08:48.22,0:08:49.63,Main,Diablo,0,0,0,,More importantly...
-Dialogue: 0,0:08:50.30,0:08:53.68,Main,Diablo,0,0,0,,did you truly intend \Nto have him drink this?
+Dialogue: 0,0:08:50.35,0:08:53.68,Main,Diablo,0,0,0,,did you truly intend \Nto have him drink this?
 Dialogue: 0,0:08:53.68,0:08:55.22,Main,Shion,0,0,0,,So what if I did?
 Dialogue: 0,0:08:57.64,0:08:59.23,Main,Rimuru,0,0,0,,What're you making?
 Dialogue: 0,0:08:59.23,0:09:01.06,Main,Diablo,0,0,0,,Ah, Great Rimuru!
@@ -173,14 +174,14 @@ Dialogue: 0,0:09:08.86,0:09:13.07,Main,Diablo,0,0,0,,Incidentally, I believe Mis
 Dialogue: 0,0:09:13.07,0:09:15.29,Main,Diablo,0,0,0,,Have you seen her alread—
 Dialogue: 0,0:09:13.99,0:09:15.29,Main,Shion,0,0,0,,Great Rimuru!
 Dialogue: 0,0:09:17.58,0:09:21.08,Main,Shuna,0,0,0,,Oh, thank goodness.\NSo this is where you were.
-Dialogue: 0,0:09:22.29,0:09:24.09,Main,Rimuru,0,0,0,,Has something happened?
+Dialogue: 0,0:09:22.34,0:09:23.64,Main,Rimuru,0,0,0,,Has something happened?
 Dialogue: 0,0:09:28.76,0:09:30.63,Main,Shuna,0,0,0,,It's my latest treat.
 Dialogue: 0,0:09:30.63,0:09:33.01,Main,Rimuru,0,0,0,,Ooh, it looks so good!
 Dialogue: 0,0:09:33.34,0:09:36.51,Main,Shuna,0,0,0,,I wanted you to be the first to try it,
 Dialogue: 0,0:09:36.51,0:09:38.64,Main,Shuna,0,0,0,,so I've been looking for you.
 Dialogue: 0,0:09:39.52,0:09:41.02,Main,Rimuru,0,0,0,,Shuna-san!
 Dialogue: 0,0:09:48.03,0:09:52.28,Sign_Basic,Text,0,0,0,,{\fad(500,450)\pos(960,900)\c&H000000&\3c&HEBEDEF&\shad0\fnTimes New Roman\fs36\b1}Kingdom of Engrassia
-Dialogue: 0,0:09:54.37,0:09:57.16,Main - Top,Yuuki,0,0,0,,Well, now, what to do?
+Dialogue: 0,0:09:54.37,0:09:56.72,Main - Top,Yuuki,0,0,0,,Well, now, what to do?
 Dialogue: 0,0:09:57.79,0:10:01.96,Main,Yuuki,0,0,0,,Demon Lord Rimuru clearly \Ndoesn't trust me at all now.
 Dialogue: 0,0:10:01.96,0:10:02.87,Main,Laplace,0,0,0,,Huh?
 Dialogue: 0,0:10:03.96,0:10:08.96,Main,Yuuki,0,0,0,,I'd rather avoid an antagonistic \Nrelationship with that slime, if possible.
@@ -191,20 +192,20 @@ Dialogue: 0,0:10:21.10,0:10:23.31,Main,Kagali,0,0,0,,And he caught you in the ac
 Dialogue: 0,0:10:23.31,0:10:25.52,Main,Laplace,0,0,0,,Yeah, but you know the boss.
 Dialogue: 0,0:10:25.52,0:10:27.94,Main,Laplace,0,0,0,,He didn't leave a speck \Nof evidence. Did ya?
 Dialogue: 0,0:10:28.27,0:10:29.69,Main,Yuuki,0,0,0,,True.
-Dialogue: 0,0:10:29.69,0:10:33.11,Main,Yuuki,0,0,0,,I carried it all out through Damrada.
-Dialogue: 0,0:10:33.11,0:10:37.83,Main,Yuuki,0,0,0,,But when I learned of Shizu-sensei's \Nrelationship with that slime,
+Dialogue: 0,0:10:29.69,0:10:32.68,Main,Yuuki,0,0,0,,I carried it all out through Damrada.
+Dialogue: 0,0:10:33.14,0:10:37.83,Main,Yuuki,0,0,0,,But when I learned of Shizu-sensei's \Nrelationship with that slime,
 Dialogue: 0,0:10:37.83,0:10:41.00,Main,Yuuki,0,0,0,,I couldn't refuse contact \Nwith the eastern merchants.
-Dialogue: 0,0:10:42.04,0:10:44.62,Main,Yuuki,0,0,0,,Even the paper we use \Nwas made in the empire.
+Dialogue: 0,0:10:42.10,0:10:44.62,Main,Yuuki,0,0,0,,Even the paper we use \Nwas made in the empire.
 Dialogue: 0,0:10:44.62,0:10:49.59,Main,Yuuki,0,0,0,,I can't very well say \Na guild with so many adventurers
 Dialogue: 0,0:10:49.59,0:10:51.09,Main,Yuuki,0,0,0,,has no connection to them.
-Dialogue: 0,0:10:51.59,0:10:55.09,Main,Yuuki,0,0,0,,As far as they're concerned, all the \Ncircumstantial evidence is there.
-Dialogue: 0,0:10:55.64,0:10:58.22,Main,Kagali,0,0,0,,Then will you revise the plan?
+Dialogue: 0,0:10:51.65,0:10:55.09,Main,Yuuki,0,0,0,,As far as they're concerned, all the \Ncircumstantial evidence is there.
+Dialogue: 0,0:10:55.63,0:10:58.22,Main,Kagali,0,0,0,,Then will you revise the plan?
 Dialogue: 0,0:10:58.22,0:11:02.85,Main,Kagali,0,0,0,,So long as he suspects you, we can't \Nproceed as we have been, can we?
 Dialogue: 0,0:11:03.14,0:11:06.35,Main,Yuuki,0,0,0,,No, I think we can \Nmaintain the status quo.
 Dialogue: 0,0:11:06.35,0:11:07.40,Main,Kagali,0,0,0,,But...
 Dialogue: 0,0:11:08.11,0:11:12.28,Main,Yuuki,0,0,0,,I just need to make him think there's no \Nneed for us to be antagonistic right now.
-Dialogue: 0,0:11:12.94,0:11:16.70,Main,Yuuki,0,0,0,,People can change their viewpoints \Nbased on the circumstances.
-Dialogue: 0,0:11:16.70,0:11:20.95,Main,Yuuki,0,0,0,,His side came to me for help \Nmanaging their dungeon, after all.
+Dialogue: 0,0:11:12.94,0:11:16.17,Main,Yuuki,0,0,0,,People can change their viewpoints \Nbased on the circumstances.
+Dialogue: 0,0:11:16.76,0:11:20.95,Main,Yuuki,0,0,0,,His side came to me for help \Nmanaging their dungeon, after all.
 Dialogue: 0,0:11:20.95,0:11:22.04,Main,Laplace,0,0,0,,Huh?!
 Dialogue: 0,0:11:22.33,0:11:26.04,Main,Yuuki,0,0,0,,They want the guild to promote it \Nand the prize money being offered.
 Dialogue: 0,0:11:26.04,0:11:28.59,Main,Laplace,0,0,0,,Whoa, whoa! That sounds way too shady!
@@ -212,9 +213,9 @@ Dialogue: 0,0:11:28.59,0:11:30.46,Main,Tear,0,0,0,,It's obviously a trap!
 Dialogue: 0,0:11:30.88,0:11:33.17,Main,Yuuki,0,0,0,,I'm not so sure.
 Dialogue: 0,0:11:33.17,0:11:36.89,Main,Yuuki,0,0,0,,It really seemed like they were just \Nhoping to balance profits and losses.
 Dialogue: 0,0:11:37.47,0:11:41.47,Main,Yuuki,0,0,0,,Anyway, we'll keep an eye on \Nthings while doing what we can.
-Dialogue: 0,0:11:43.10,0:11:45.60,Main,Yuuki,0,0,0,,For the sake of our ambition, as well.
-Dialogue: 0,0:11:48.52,0:11:50.15,Main,Kagali,0,0,0,,Well, in that case...
-Dialogue: 0,0:11:51.82,0:11:56.57,Main,Yuuki,0,0,0,,I haven't given up on achieving \Nsupremacy over the West, you know.
+Dialogue: 0,0:11:43.19,0:11:45.60,Main,Yuuki,0,0,0,,For the sake of our ambition, as well.
+Dialogue: 0,0:11:48.63,0:11:50.15,Main,Kagali,0,0,0,,Well, in that case...
+Dialogue: 0,0:11:51.84,0:11:56.50,Main,Yuuki,0,0,0,,I haven't given up on achieving \Nsupremacy over the West, you know.
 Dialogue: 0,0:12:03.45,0:12:05.71,Main,Rimuru,0,0,0,,Yum!
 Dialogue: 0,0:12:05.71,0:12:08.96,Main,Veldora,0,0,0,,What is this?! Just what \Nin the world {\i1}is{\i0} this?!
 Dialogue: 0,0:12:08.96,0:12:11.46,Main,Ramiris,0,0,0,,I kinda feel like I could cry!
@@ -225,11 +226,11 @@ Dialogue: 0,0:12:17.88,0:12:20.39,Main,Masayuki,0,0,0,,Um... So about our meetin
 Dialogue: 0,0:12:22.35,0:12:23.22,Main,Rimuru,0,0,0,,Oh.
 Dialogue: 0,0:12:25.06,0:12:26.39,Main - Top,Rimuru,0,0,0,,So anyway...
 Dialogue: 0,0:12:26.81,0:12:28.90,Main - Top,Rimuru,0,0,0,,now that the dungeon's \Nhad its test opening,
-Dialogue: 0,0:12:28.90,0:12:31.90,Main - Top,Rimuru,0,0,0,,we'll be having our first \Nbusiness meeting...
+Dialogue: 0,0:12:28.90,0:12:31.49,Main - Top,Rimuru,0,0,0,,we'll be having our first \Nbusiness meeting...
 Dialogue: 0,0:12:31.90,0:12:34.40,Main,Rimuru,0,0,0,,and frankly, it's a complete failure!
 Dialogue: 0,0:12:35.86,0:12:39.49,Main,Rimuru,0,0,0,,Claims have been filed with the \Ncity, so I looked into them,
 Dialogue: 0,0:12:39.49,0:12:42.12,Main,Rimuru,0,0,0,,and all of the challengers \Nare too low in level!
-Dialogue: 0,0:12:42.45,0:12:46.37,Main,Rimuru,0,0,0,,They rush in without a plan and \Nget lost on the first floor,
+Dialogue: 0,0:12:42.45,0:12:45.99,Main,Rimuru,0,0,0,,They rush in without a plan and \Nget lost on the first floor,
 Dialogue: 0,0:12:46.37,0:12:51.63,Main,Rimuru,0,0,0,,they get trounced by F-rank monsters\Nwhile blinded by their own greed...
 Dialogue: 0,0:12:51.63,0:12:56.13,Main,Rimuru,0,0,0,,Some even give up because \Nthey get too hungry!
 Dialogue: 0,0:12:56.13,0:13:00.89,Main,Rimuru,0,0,0,,I'm not even sure anyone will reach \Nthe tenth floor at this rate!
@@ -251,7 +252,7 @@ Dialogue: 0,0:13:40.72,0:13:42.97,Main - Top,Instructor,0,0,0,,Get 'em! That's i
 Dialogue: 0,0:13:40.72,0:13:45.31,Main,Masayuki,0,0,0,,It would allow people to experience the \Ncombat and traps, like a training course.
 Dialogue: 0,0:13:45.31,0:13:47.81,Main,Rimuru,0,0,0,,That's a great idea! What else ya got?
 Dialogue: 0,0:13:48.10,0:13:49.77,Main,Masayuki,0,0,0,,Well...
-Dialogue: 0,0:13:50.52,0:13:55.15,Main,Masayuki,0,0,0,,I'd like to see lodgings and \Nplaces to eat on each floor.
+Dialogue: 0,0:13:50.52,0:13:54.71,Main,Masayuki,0,0,0,,I'd like to see lodgings and \Nplaces to eat on each floor.
 Dialogue: 0,0:13:55.15,0:13:57.86,Main,Masayuki,0,0,0,,It's tough being in a \Ndungeon with no bathrooms.
 Dialogue: 0,0:13:58.28,0:13:59.86,Main,Rimuru,0,0,0,,Good point.
 Dialogue: 0,0:14:00.20,0:14:03.20,Main,Masayuki,0,0,0,,Oh! And maybe single-use save points?
@@ -273,7 +274,7 @@ Dialogue: 0,0:14:39.65,0:14:40.78,Main,Ramiris,0,0,0,,Uh-huh!
 Dialogue: 0,0:14:40.78,0:14:43.99,Main,Ramiris,0,0,0,,Leave it to another \NOtherworlder like Rimuru!
 Dialogue: 0,0:14:43.99,0:14:45.28,Main,Masayuki,0,0,0,,Um...
 Dialogue: 0,0:14:45.28,0:14:48.79,Main,Rimuru,0,0,0,,Oh, yeah. I guess I never \Nintroduced you to them.
-Dialogue: 0,0:14:49.37,0:14:52.58,Main,Rimuru,0,0,0,,This guy is my best friend, Veldora-san.
+Dialogue: 0,0:14:49.33,0:14:52.58,Main,Rimuru,0,0,0,,This guy is my best friend, Veldora-san.
 Dialogue: 0,0:14:52.58,0:14:55.33,Main,Rimuru,0,0,0,,He's the boss of the hundredth floor.
 Dialogue: 0,0:14:55.33,0:14:57.84,Main,Veldora,0,0,0,,Indeed! Pleasure to meet you!
 Dialogue: 0,0:14:57.84,0:14:59.05,Main,Masayuki,0,0,0,,Veldora?!
@@ -289,28 +290,28 @@ Dialogue: 0,0:15:24.74,0:15:26.32,Main,Mjöllmile,0,0,0,,Great Rimuru.
 Dialogue: 0,0:15:26.32,0:15:31.41,Main,Mjöllmile,0,0,0,,Thanks to Master Masayuki, we have some \Nwonderful ideas to improve the dungeon,
 Dialogue: 0,0:15:31.41,0:15:37.08,Main,Mjöllmile,0,0,0,,but would it be all right if \NI suggested just one more?
 Dialogue: 0,0:15:41.46,0:15:44.34,Main,Man,0,0,0,,A letter of challenge \Nfrom Demon Lord Rimuru!
-Dialogue: 0,0:15:44.67,0:15:47.59,Main,Man,0,0,0,,Some huge news just came in!
-Dialogue: 0,0:15:47.59,0:15:50.10,Main,Man,0,0,0,,Those who get past floor 50 of the dungeon
+Dialogue: 0,0:15:44.67,0:15:47.18,Main,Man,0,0,0,,Some huge news just came in!
+Dialogue: 0,0:15:47.87,0:15:50.10,Main,Man,0,0,0,,Those who get past floor 50 of the dungeon
 Dialogue: 0,0:15:50.10,0:15:53.60,Main,Man,0,0,0,,will receive a stellar gold \Ncoin as a monthly bonus!
 Dialogue: 0,0:15:53.60,0:15:57.10,Main,Man,0,0,0,,There'll be a monetary reward \Nfor defeating each boss, too!
 Dialogue: 0,0:15:57.10,0:15:59.61,Main,Man,0,0,0,,And get this!
 Dialogue: 0,0:15:59.61,0:16:04.11,Main,Man,0,0,0,,Any who conquer the hundredth and last \Nfloor will win 100 stellar gold coins!
 Dialogue: 0,0:16:04.11,0:16:07.11,Main,AdventurerA,0,0,0,,Check it out! A hundred stellar gold!
-Dialogue: 0,0:16:07.49,0:16:10.12,Main,AdventurerB,0,0,0,,As if you could ever get that far.
+Dialogue: 0,0:16:07.56,0:16:10.12,Main,AdventurerB,0,0,0,,As if you could ever get that far.
 Dialogue: 0,0:16:10.12,0:16:12.74,Main,NobleA,0,0,0,,That is quite a lavish reward.
 Dialogue: 0,0:16:13.12,0:16:15.50,Main,NobleB,0,0,0,,Tempest, eh?
 Dialogue: 0,0:16:15.83,0:16:18.00,Main,AdventurerC,0,0,0,,We should go check out Tempest!
 Dialogue: 0,0:16:18.00,0:16:19.75,Main,AdventurerD,0,0,0,,I'm itching to get to it!
 Dialogue: 0,0:16:29.14,0:16:32.06,Main,Rimuru,0,0,0,,Wow, I'd say we got a response!
 Dialogue: 0,0:16:32.43,0:16:38.06,Main,Masayuki,0,0,0,,You were serious about the 100 stellar \Ngold for beating the last floor?
-Dialogue: 0,0:16:38.06,0:16:43.11,Main,Mjöllmile,0,0,0,,Well, it's targeted at sponsors \Nand nobles who hire adventurers.
+Dialogue: 0,0:16:38.34,0:16:43.11,Main,Mjöllmile,0,0,0,,Well, it's targeted at sponsors \Nand nobles who hire adventurers.
 Dialogue: 0,0:16:43.11,0:16:46.03,Main,Mjöllmile,0,0,0,,We need to at least offer that much.
 Dialogue: 0,0:16:46.03,0:16:47.07,Main,Mjöllmile,0,0,0,,Besides...
 Dialogue: 0,0:16:47.07,0:16:51.82,Main,Mjöllmile,0,0,0,,the last floor is guarded \Nby Lord Veldora himself.
 Dialogue: 0,0:16:54.66,0:16:58.83,Main,Veldora,0,0,0,,As a great True Dragon, \Nnone can defeat me!
 Dialogue: 0,0:16:59.17,0:17:01.42,Main,Rimuru,0,0,0,,There's not even the slightest chance.
 Dialogue: 0,0:17:01.42,0:17:04.09,Main,Mjöllmile,0,0,0,,Yes, yes. Precisely.
-Dialogue: 0,0:17:07.38,0:17:10.43,Main,Rimuru,0,0,0,,So anyway, I'll be counting \Non you, too, Masayuki-kun!
+Dialogue: 0,0:17:07.38,0:17:10.08,Main,Rimuru,0,0,0,,So anyway, I'll be counting \Non you, too, Masayuki-kun!
 Dialogue: 0,0:17:10.43,0:17:11.59,Main,Masayuki,0,0,0,,Me?!
 Dialogue: 0,0:17:11.93,0:17:16.39,Main,Rimuru,0,0,0,,We need Team Lightspeed to be our poster \Nchildren and show 'em how it's done.
 Dialogue: 0,0:17:16.39,0:17:20.35,Main,Mjöllmile,0,0,0,,Nothing could be more effective \Nthan being promoted by the Hero!
@@ -319,33 +320,33 @@ Dialogue: 0,0:17:24.15,0:17:26.61,Main,Mjöllmile,0,0,0,,and it was a real pleas
 Dialogue: 0,0:17:32.53,0:17:33.62,Main,Masayuki,0,0,0,,Right...
 Dialogue: 0,0:17:40.08,0:17:41.37,Main,Goblin Kid,0,0,0,,See ya!
 Dialogue: 0,0:17:41.37,0:17:42.29,Main,Kenya,0,0,0,,Yep.
-Dialogue: 0,0:17:42.29,0:17:44.21,Main,Chloe,0,0,0,,See you tomorrow.
-Dialogue: 0,0:17:46.75,0:17:49.88,Main,Rimuru,0,0,0,,Hey, the pub's sales are up.
-Dialogue: 0,0:17:49.88,0:17:53.72,Main,Rimuru,0,0,0,,If the dungeon gets some traction, \Nit'll be great for the town.
-Dialogue: 0,0:17:54.14,0:17:55.22,Main,Diablo,0,0,0,,Yes.
+Dialogue: 0,0:17:42.29,0:17:43.81,Main,Chloe,0,0,0,,See you tomorrow.
+Dialogue: 0,0:17:46.80,0:17:49.58,Main,Rimuru,0,0,0,,Hey, the pub's sales are up.
+Dialogue: 0,0:17:49.94,0:17:53.72,Main,Rimuru,0,0,0,,If the dungeon gets some traction, \Nit'll be great for the town.
+Dialogue: 0,0:17:54.20,0:17:55.22,Main,Diablo,0,0,0,,Yes.
 Dialogue: 0,0:17:55.22,0:17:58.22,Main,Diablo,0,0,0,,It is all as you predicted, Great Rimuru.
-Dialogue: 0,0:17:58.22,0:18:01.48,Main,Rimuru,0,0,0,,Let's see... How are profits elsewhere?
-Dialogue: 0,0:18:01.48,0:18:03.02,Main,Rimuru,0,0,0,,Uh-huh...
-Dialogue: 0,0:18:10.95,0:18:12.74,Main,Rimuru,0,0,0,,Are these different tea leaves?
-Dialogue: 0,0:18:12.74,0:18:14.41,Main,Rimuru,0,0,0,,It doesn't taste like usual.
+Dialogue: 0,0:17:58.44,0:18:01.48,Main,Rimuru,0,0,0,,Let's see... How are profits elsewhere?
+Dialogue: 0,0:18:01.69,0:18:03.02,Main,Rimuru,0,0,0,,Uh-huh...
+Dialogue: 0,0:18:11.03,0:18:12.43,Main,Rimuru,0,0,0,,Are these different tea leaves?
+Dialogue: 0,0:18:12.79,0:18:14.41,Main,Rimuru,0,0,0,,It doesn't taste like usual.
 Dialogue: 0,0:18:14.41,0:18:18.16,Main,Shion,0,0,0,,I-I-I'm so sorry! \NI'll get you a new cup at once!
-Dialogue: 0,0:18:18.37,0:18:19.45,Main,Rimuru,0,0,0,,Huh?
-Dialogue: 0,0:18:19.79,0:18:20.96,Main,Rimuru,0,0,0,,Hey...
-Dialogue: 0,0:18:23.12,0:18:25.17,Main,Rimuru,0,0,0,,Wait, so... you made this?
-Dialogue: 0,0:18:28.05,0:18:33.18,Main,Diablo,0,0,0,,Great Rimuru, I tasted the \Ntea and found it to be safe.
-Dialogue: 0,0:18:37.81,0:18:38.68,Main,Rimuru,0,0,0,,It's good!
-Dialogue: 0,0:18:42.85,0:18:45.69,Main,Rimuru,0,0,0,,Great job, Shion!
-Dialogue: 0,0:18:45.69,0:18:48.61,Main,Shion,0,0,0,,Yes! Thank you so much!
-Dialogue: 0,0:18:49.36,0:18:51.74,Main,Shion,0,0,0,,I'll prepare a second cup for you!
-Dialogue: 0,0:18:59.79,0:19:00.87,Main,Shion,0,0,0,,Yes!
-Dialogue: 0,0:19:02.79,0:19:05.38,Main,Diablo,0,0,0,,Now, I shall also be on my way.
-Dialogue: 0,0:19:05.79,0:19:07.46,Main,Rimuru,0,0,0,,By the way, Diablo,
+Dialogue: 0,0:18:18.49,0:18:19.49,Main,Rimuru,0,0,0,,Huh?
+Dialogue: 0,0:18:19.93,0:18:20.96,Main,Rimuru,0,0,0,,Hey...
+Dialogue: 0,0:18:23.20,0:18:25.17,Main,Rimuru,0,0,0,,Wait, so... you made this?
+Dialogue: 0,0:18:28.08,0:18:33.18,Main,Diablo,0,0,0,,Great Rimuru, I tasted the \Ntea and found it to be safe.
+Dialogue: 0,0:18:37.90,0:18:38.68,Main,Rimuru,0,0,0,,It's good!
+Dialogue: 0,0:18:42.92,0:18:45.69,Main,Rimuru,0,0,0,,Great job, Shion!
+Dialogue: 0,0:18:45.95,0:18:48.61,Main,Shion,0,0,0,,Yes! Thank you so much!
+Dialogue: 0,0:18:49.42,0:18:51.74,Main,Shion,0,0,0,,I'll prepare a second cup for you!
+Dialogue: 0,0:18:59.82,0:19:00.87,Main,Shion,0,0,0,,Yes!
+Dialogue: 0,0:19:02.82,0:19:05.38,Main,Diablo,0,0,0,,Now, I shall also be on my way.
+Dialogue: 0,0:19:05.86,0:19:07.46,Main,Rimuru,0,0,0,,By the way, Diablo,
 Dialogue: 0,0:19:07.46,0:19:11.51,Main,Rimuru,0,0,0,,I never rewarded you for all you \Ndid after the defeat of Falmuth.
 Dialogue: 0,0:19:11.84,0:19:13.55,Main,Diablo,0,0,0,,I need no reward.
 Dialogue: 0,0:19:13.55,0:19:18.01,Main,Diablo,0,0,0,,All I desire is to be of \Nuse to you, Great Rimuru.
-Dialogue: 0,0:19:18.68,0:19:21.02,Main,Rimuru,0,0,0,,Yeah, but still...
-Dialogue: 0,0:19:21.35,0:19:23.31,Main,Diablo,0,0,0,,One thing, then.
-Dialogue: 0,0:19:23.31,0:19:28.52,Main,Diablo,0,0,0,,I would like to have a subordinate \Nto handle miscellaneous tasks for me.
+Dialogue: 0,0:19:18.68,0:19:20.59,Main,Rimuru,0,0,0,,Yeah, but still...
+Dialogue: 0,0:19:21.35,0:19:22.88,Main,Diablo,0,0,0,,One thing, then.
+Dialogue: 0,0:19:23.38,0:19:28.52,Main,Diablo,0,0,0,,I would like to have a subordinate \Nto handle miscellaneous tasks for me.
 Dialogue: 0,0:19:28.90,0:19:30.02,Main,Rimuru,0,0,0,,Oh, yeah...
 Dialogue: 0,0:19:30.02,0:19:33.07,Main,Rimuru,0,0,0,,Powerful Demons don't care for \Njobs like serving tea, huh?
 Dialogue: 0,0:19:33.07,0:19:35.91,Main,Diablo,0,0,0,,No, no! That is not true!
@@ -358,31 +359,31 @@ Dialogue: 0,0:19:53.26,0:19:55.22,Main,Rimuru,0,0,0,,Uh... yeah.
 Dialogue: 0,0:19:55.88,0:20:00.68,Main,Diablo,0,0,0,,If you will allow it, I thought I \Nwould ask an old friend of mine.
 Dialogue: 0,0:20:00.68,0:20:05.27,Main,Diablo,0,0,0,,I would like for you to arrange \Na vessel they can use as a body.
 Dialogue: 0,0:20:05.77,0:20:08.40,Main,Rimuru,0,0,0,,Can it be a doll like \Nthe one I gave Beretta?
-Dialogue: 0,0:20:08.65,0:20:11.52,Main,Diablo,0,0,0,,Yes. I will allow no complaints.
-Dialogue: 0,0:20:11.94,0:20:14.78,Main,Rimuru,0,0,0,,All right. I'll take care of it.
+Dialogue: 0,0:20:08.69,0:20:11.52,Main,Diablo,0,0,0,,Yes. I will allow no complaints.
+Dialogue: 0,0:20:12.03,0:20:14.78,Main,Rimuru,0,0,0,,All right. I'll take care of it.
 Dialogue: 0,0:20:14.78,0:20:17.16,Main,Rimuru,0,0,0,,Just don't get yourself \Nhurt out there, okay?
-Dialogue: 0,0:20:17.86,0:20:19.87,Main,Diablo,0,0,0,,Understood.
+Dialogue: 0,0:20:17.94,0:20:19.87,Main,Diablo,0,0,0,,Understood.
 Dialogue: 0,0:20:19.87,0:20:21.95,Main,Diablo,0,0,0,,As much as it breaks my heart,
 Dialogue: 0,0:20:21.95,0:20:26.62,Main,Diablo,0,0,0,,please forgive me for leaving \Nyour side for a while.
-Dialogue: 0,0:20:26.92,0:20:28.25,Main,Rimuru,0,0,0,,Sure, sure.
-Dialogue: 0,0:20:28.75,0:20:31.63,Main,Diablo,0,0,0,,If you will excuse me, then.
-Dialogue: 0,0:20:36.17,0:20:37.09,Main,Rimuru,0,0,0,,Now...
-Dialogue: 0,0:20:39.43,0:20:40.47,Italics,Rimuru,0,0,0,,Soei.
+Dialogue: 0,0:20:26.92,0:20:28.21,Main,Rimuru,0,0,0,,Sure, sure.
+Dialogue: 0,0:20:28.98,0:20:31.63,Main,Diablo,0,0,0,,If you will excuse me, then.
+Dialogue: 0,0:20:36.25,0:20:37.09,Main,Rimuru,0,0,0,,Now...
+Dialogue: 0,0:20:39.48,0:20:40.47,Italics,Rimuru,0,0,0,,Soei.
 Dialogue: 0,0:20:40.47,0:20:41.18,Italics,Soei,0,0,0,,Yes.
 Dialogue: 0,0:20:41.18,0:20:44.31,Italics,Rimuru,0,0,0,,Has anything changed with Duke Muese?
-Dialogue: 0,0:20:44.60,0:20:45.31,Italics,Soei,0,0,0,,No.
-Dialogue: 0,0:20:45.89,0:20:48.31,Italics,Soei,0,0,0,,He hasn't made any moves yet.
-Dialogue: 0,0:20:48.60,0:20:52.44,Italics,Rimuru,0,0,0,,I see. Keep watching and try \Nto learn about his background.
-Dialogue: 0,0:20:52.86,0:20:53.90,Italics,Soei,0,0,0,,Understood.
+Dialogue: 0,0:20:44.64,0:20:45.31,Italics,Soei,0,0,0,,No.
+Dialogue: 0,0:20:45.95,0:20:48.31,Italics,Soei,0,0,0,,He hasn't made any moves yet.
+Dialogue: 0,0:20:48.66,0:20:52.44,Italics,Rimuru,0,0,0,,I see. Keep watching and try \Nto learn about his background.
+Dialogue: 0,0:20:52.93,0:20:53.80,Italics,Soei,0,0,0,,Understood.
 Dialogue: 0,0:21:09.75,0:21:13.88,Sign_Basic,Text,0,0,0,,{\fad(500,0)\pos(960,900)\c&H000000&\3c&HE5E3E4&\shad0\fnTimes New Roman\fs36\b1}Kingdom of Seltrozzo
-Dialogue: 0,0:21:18.72,0:21:23.68,Main,Maribel,0,0,0,,We're just one step away from total \Nconquest of the Western Nations.
+Dialogue: 0,0:21:18.81,0:21:23.68,Main,Maribel,0,0,0,,We're just one step away from total \Nconquest of the Western Nations.
 Dialogue: 0,0:21:25.10,0:21:27.64,Main,Maribel,0,0,0,,We've spent so much time coming this far
 Dialogue: 0,0:21:27.64,0:21:30.60,Main,Maribel,0,0,0,,for the sake of the Rozzo family's rule.
 Dialogue: 0,0:21:31.35,0:21:33.15,Main,Maribel,0,0,0,,And yet...
 Dialogue: 0,0:21:36.94,0:21:41.20,Main,Maribel,0,0,0,,Tempest... is a nation to be feared.
 Dialogue: 0,0:21:41.95,0:21:44.83,Main,Granville,0,0,0,,It should be no obstacle for you.
-Dialogue: 0,0:21:45.45,0:21:47.20,Main,Granville,0,0,0,,I am not concerned.
-Dialogue: 0,0:21:47.70,0:21:49.41,Main,Maribel,0,0,0,,Of course.
+Dialogue: 0,0:21:45.53,0:21:47.20,Main,Granville,0,0,0,,I am not concerned.
+Dialogue: 0,0:21:47.75,0:21:49.41,Main,Maribel,0,0,0,,Of course.
 Dialogue: 0,0:21:49.41,0:21:51.96,Main,Maribel,0,0,0,,Of course, Grandfather.
 Dialogue: 0,0:21:52.58,0:21:56.25,Main,Maribel,0,0,0,,It is the dearest wish of my magnificent \Ngrandfather, the former Hero
 Dialogue: 0,0:21:56.25,0:21:58.97,Main,Maribel,0,0,0,,and founder of the \NRozzo family, after all.

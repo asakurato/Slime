@@ -15,8 +15,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 02.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 02_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.750000
-Video Position: 2093
+Video Zoom Percent: 0.500000
+Scroll Position: 492
+Active Line: 2246
+Video Position: 34273
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -25,7 +27,6 @@ Style: Italics,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,
 Style: Flashback,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
 Style: Main - Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
 Style: Italics_Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
-Style: Next_Ep_Title,Times New Roman,78,&H00250C00,&H000000FF,&H00D3DFDE,&H00000000,-1,0,0,0,100,100,0,0,3,6,0,2,30,30,330,1
 Style: SeriesTitle,Dimbo,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 Style: Episode Title,FOT-ModeMinALarge Std M,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 Style: Signs,Gandhi Sans,70,&H00FFFFFF,&H000000FF,&H00362205,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,42,1
@@ -210,7 +211,7 @@ Dialogue: 0,0:02:25.00,0:02:26.88,Main,Jiwu,0,0,0,,Mad Hand!
 Dialogue: 0,0:02:32.01,0:02:32.84,Main,Jiwu,0,0,0,,Now's your chance!
 Dialogue: 0,0:02:38.10,0:02:40.27,Main,Bernie,0,0,0,,Wind Cutter!
 Dialogue: 0,0:02:51.86,0:02:53.03,Main,Masayuki,0,0,0,,Jiwu!
-Dialogue: 0,0:02:59.24,0:03:00.87,Main,Jinrai,0,0,0,,Masayuki!
+Dialogue: 0,0:02:59.24,0:03:00.37,Main,Jinrai,0,0,0,,Masayuki!
 Dialogue: 0,0:03:10.17,0:03:11.00,Main,Masayuki,0,0,0,,Huh?
 Dialogue: 0,0:03:25.31,0:03:28.19,Main,Jiwu,0,0,0,,Master Masayuki, you saved me!
 Dialogue: 0,0:03:34.32,0:03:39.12,Main,Stall Owner1,0,0,0,,We've got new merch on sale commemorating \NMasayuki the Hero's conquest of floor 30!
@@ -2280,7 +2281,6 @@ Dialogue: 0,0:23:39.44,0:23:40.98,Main,New AdventurerA,0,0,0,,Well, that was eas
 Dialogue: 0,0:23:40.98,0:23:43.11,Main,New AdventurerB,0,0,0,,Those guys were small fry.
 Dialogue: 0,0:23:45.33,0:23:49.45,Main,Avatar Rimuru,0,0,0,,I can't believe we lost to a rookie party!
 Dialogue: 0,0:23:49.45,0:23:53.91,Main,Avatar Rimuru,0,0,0,,We need training!
-Comment: 0,0:23:56.00,0:24:00.50,Next_Ep_Title,Screen,0,0,0,,{\fad(575,0)\c&H101E68&\3c&HC8E1E6&}The Avatar Team{\bord0} {\u1\c&HC8E1E6&}Is Formed
 Dialogue: 9,0:23:56.00,0:23:56.04,FormalF,Text,0,0,0,,{\pos(916.22,712.16)\fscx153\fscy134\c&H0B1B60&\4c&H60C7EA&\4a&HFF&\blur0.8\clip(563.91,581.58,643.41,748.93)}T{\c&H0B1B61&}h{\c&H0B1C61&}e{\c&H0C1C62&} {\c&H0C1C62&}A{\c&H0C1D63&}v{\c&H0C1D63&}a{\c&H0D1E64&}t{\c&H0D1E64&}a{\c&H0D1E65&}r{\c&H0D1F65&} {\c&H0D1F66&}T{\c&H0E1F66&}e{\c&H0E2067&}a{\c&H0E2067&}m
 Dialogue: 9,0:23:56.04,0:23:56.08,FormalF,Text,0,0,0,,{\pos(916.22,712.16)\fscx153\fscy134\c&H0B1B60&\4c&H60C7EA&\4a&HFF&\blur0.8\clip(563.91,581.58,849.7,759.84)}T{\c&H0B1B61&}h{\c&H0B1C61&}e{\c&H0C1C62&} {\c&H0C1C62&}A{\c&H0C1D63&}v{\c&H0C1D63&}a{\c&H0D1E64&}t{\c&H0D1E64&}a{\c&H0D1E65&}r{\c&H0D1F65&} {\c&H0D1F66&}T{\c&H0E1F66&}e{\c&H0E2067&}a{\c&H0E2067&}m
 Dialogue: 9,0:23:56.08,0:23:56.12,FormalF,Text,0,0,0,,{\pos(916.22,712.16)\fscx153\fscy134\c&H0B1B60&\4c&H60C7EA&\4a&HFF&\blur0.8\clip(563.91,581.58,999.35,760.36)}T{\c&H0B1B61&}h{\c&H0B1C61&}e{\c&H0C1C62&} {\c&H0C1C62&}A{\c&H0C1D63&}v{\c&H0C1D63&}a{\c&H0D1E64&}t{\c&H0D1E64&}a{\c&H0D1E65&}r{\c&H0D1F65&} {\c&H0D1F66&}T{\c&H0E1F66&}e{\c&H0E2067&}a{\c&H0E2067&}m

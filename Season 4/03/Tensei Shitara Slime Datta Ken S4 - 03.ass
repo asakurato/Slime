@@ -17,8 +17,9 @@ Keyframes File: Tensei Shitara Slime Datta Ken S4 - 03_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Active Line: 10
-Video Position: 1388
+Scroll Position: 330
+Active Line: 349
+Video Position: 34459
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -51,19 +52,19 @@ Dialogue: 0,0:00:59.12,0:01:03.71,Italics,Maribel NA,0,0,0,,and before I knew it
 Dialogue: 0,0:01:05.17,0:01:09.72,Italics,Maribel NA,0,0,0,,The fact that I was a woman didn't \Ndetract anything from my position.
 Dialogue: 0,0:01:10.01,0:01:12.72,Italics,Maribel NA,0,0,0,,It's all in the way you do things.
 Dialogue: 0,0:01:13.18,0:01:17.72,Italics,Maribel NA,0,0,0,,I used every means available to \Nme to control the flow of money
-Dialogue: 0,0:01:17.72,0:01:20.56,Italics,Maribel NA,0,0,0,,and even used war as just \Nanother pawn in my game.
-Dialogue: 0,0:01:23.40,0:01:29.07,Italics,Maribel NA,0,0,0,,I built my prosperity upon every \Nkind of fortune and misfortune...
-Dialogue: 0,0:01:31.15,0:01:35.99,Italics,Maribel NA,0,0,0,,and lived happily in the \Nworld I ran from the shadows.
+Dialogue: 0,0:01:17.72,0:01:20.47,Italics,Maribel NA,0,0,0,,and even used war as just \Nanother pawn in my game.
+Dialogue: 0,0:01:23.41,0:01:29.07,Italics,Maribel NA,0,0,0,,I built my prosperity upon every \Nkind of fortune and misfortune...
+Dialogue: 0,0:01:31.15,0:01:35.52,Italics,Maribel NA,0,0,0,,and lived happily in the \Nworld I ran from the shadows.
 Dialogue: 0,0:01:39.12,0:01:42.25,Italics,Maribel NA,0,0,0,,And then, I reached\N the end of my life span.
 Dialogue: 0,0:01:47.38,0:01:51.59,Flashback,Eriola,0,0,0,,I am Eriola. I will serve as the \Nprincess's wet nurse starting today.
-Dialogue: 0,0:01:52.34,0:01:54.18,Flashback,Eriola,0,0,0,,It's an honor to make your acquaintance.
+Dialogue: 0,0:01:52.36,0:01:54.18,Flashback,Eriola,0,0,0,,It's an honor to make your acquaintance.
 Dialogue: 0,0:01:54.18,0:01:57.81,Flashback,Mother,0,0,0,,Go on and say hello to Maribel, too.
 Dialogue: 0,0:01:58.56,0:02:00.73,Flashback,Eriola,0,0,0,,Hello, Your Highness.
 Dialogue: 0,0:02:00.73,0:02:03.35,Flashback,Eriola,0,0,0,,It's an honor to meet... you...
 Dialogue: 0,0:02:05.02,0:02:07.61,Flashback,Father,0,0,0,,Go on. Pick her up.
-Dialogue: 0,0:02:07.98,0:02:09.03,Flashback,Eriola,0,0,0,,Of course.
+Dialogue: 0,0:02:08.03,0:02:09.03,Flashback,Eriola,0,0,0,,Of course.
 Dialogue: 0,0:02:09.03,0:02:11.19,Flashback,Father,0,0,0,,Take good care of Maribel.
-Dialogue: 0,0:02:11.57,0:02:13.40,Flashback,Mother,0,0,0,,We'll be counting on you.
+Dialogue: 0,0:02:11.57,0:02:12.93,Flashback,Mother,0,0,0,,We'll be counting on you.
 Dialogue: 0,0:02:14.99,0:02:17.66,Flashback,Eriola,0,0,0,,Yes. I would give my life for her.
 Dialogue: 0,0:02:19.12,0:02:23.16,Italics,Maribel,0,0,0,,I was born with the unique skill Greed.
 Dialogue: 0,0:02:23.16,0:02:24.62,Flashback,Mother,0,0,0,,Isn't she adorable?
@@ -102,34 +103,34 @@ Dialogue: 0,0:04:17.11,0:04:20.28,Flashback,Granville,0,0,0,,Your siblings, your
 Dialogue: 0,0:04:20.28,0:04:22.87,Flashback,Grandfather,0,0,0,,Oh, and your father, the king.
 Dialogue: 0,0:04:23.54,0:04:26.00,Flashback,Grandfather,0,0,0,,All of them are at your beck and call.
 Dialogue: 0,0:04:26.66,0:04:27.79,Flashback,Maribel,0,0,0,,I...
-Dialogue: 0,0:04:29.50,0:04:33.21,Flashback,Maribel,0,0,0,,I can see other people's greed.
-Dialogue: 0,0:04:33.21,0:04:34.71,Flashback,Maribel,0,0,0,,I can see it.
+Dialogue: 0,0:04:29.50,0:04:32.65,Flashback,Maribel,0,0,0,,I can see other people's greed.
+Dialogue: 0,0:04:33.28,0:04:34.71,Flashback,Maribel,0,0,0,,I can see it.
 Dialogue: 0,0:04:34.71,0:04:38.88,Flashback,Maribel,0,0,0,,And by stimulating it, I can control them.
 Dialogue: 0,0:04:38.88,0:04:42.39,Flashback,Maribel,0,0,0,,Your ambition is \Ngreater than anyone else's,
-Dialogue: 0,0:04:42.76,0:04:46.27,Flashback,Maribel,0,0,0,,but I sensed you also have the \Nstrength of will to contain it.
-Dialogue: 0,0:04:47.18,0:04:48.18,Flashback,Maribel,0,0,0,,That's why.
+Dialogue: 0,0:04:42.80,0:04:46.27,Flashback,Maribel,0,0,0,,but I sensed you also have the \Nstrength of will to contain it.
+Dialogue: 0,0:04:47.23,0:04:48.18,Flashback,Maribel,0,0,0,,That's why.
 Dialogue: 0,0:04:50.31,0:04:53.48,Flashback,Granville,0,0,0,,You could see that much, little girl—
 Dialogue: 0,0:04:53.48,0:04:55.90,Flashback,Granville,0,0,0,,that is, Maribel?
-Dialogue: 0,0:04:56.40,0:04:58.40,Flashback,Granville,0,0,0,,Just who are you?
+Dialogue: 0,0:04:56.41,0:04:58.40,Flashback,Granville,0,0,0,,Just who are you?
 Dialogue: 0,0:05:01.07,0:05:02.28,Flashback,Maribel,0,0,0,,I am...
-Dialogue: 0,0:05:03.24,0:05:05.41,Flashback,Maribel,0,0,0,,Maribel of Greed.
-Dialogue: 0,0:05:13.84,0:05:15.88,Flashback,Granville,0,0,0,,Intriguing.
+Dialogue: 0,0:05:03.27,0:05:05.41,Flashback,Maribel,0,0,0,,Maribel of Greed.
+Dialogue: 0,0:05:13.85,0:05:15.88,Flashback,Granville,0,0,0,,Intriguing.
 Dialogue: 0,0:05:15.88,0:05:20.05,Flashback,Granville,0,0,0,,You so boldly assert yourself before me.
 Dialogue: 0,0:05:21.01,0:05:24.43,Italics,Maribel NA,0,0,0,,I earned the right to \Nspeak with my grandfather.
 Dialogue: 0,0:05:29.06,0:05:33.56,Flashback,Granville,0,0,0,,Maribel, if anything should happen to me,
 Dialogue: 0,0:05:33.56,0:05:35.82,Flashback,Granville,0,0,0,,I want you to carry on my ambition.
 Dialogue: 0,0:05:35.82,0:05:38.86,Flashback,Granville,0,0,0,,My wish is for peace in this world.
-Dialogue: 0,0:05:39.90,0:05:43.32,Flashback,Granville,0,0,0,,Let us create a world \Nwhere all humans are equal
+Dialogue: 0,0:05:39.95,0:05:43.32,Flashback,Granville,0,0,0,,Let us create a world \Nwhere all humans are equal
 Dialogue: 0,0:05:43.32,0:05:47.74,Flashback,Granville,0,0,0,,under the rule of the Rozzo family.
-Dialogue: 0,0:05:48.66,0:05:49.50,Flashback,Maribel,0,0,0,,Yes.
-Dialogue: 0,0:05:50.04,0:05:51.16,Italics,Maribel INT,0,0,0,,And I...
-Dialogue: 0,0:05:51.83,0:05:55.42,Italics,Maribel INT,0,0,0,,will one day rule this world, too.
+Dialogue: 0,0:05:48.71,0:05:49.50,Flashback,Maribel,0,0,0,,Yes.
+Dialogue: 0,0:05:50.07,0:05:51.16,Italics,Maribel INT,0,0,0,,And I...
+Dialogue: 0,0:05:51.83,0:05:55.32,Italics,Maribel INT,0,0,0,,will one day rule this world, too.
 Dialogue: 0,0:07:25.30,0:07:27.97,Show_Title,Title,0,0,0,,That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a Slime\N{\c&HFFFFFF&\3c&HCB910D&}Season {\c&H0CFFFF&}4
 Dialogue: 0,0:07:32.64,0:07:37.35,Ep_Title,Title,0,0,0,,{\fad(1425,525)\fscx95}Episode 75: {\fscx90}The Avatar Team Is Formed
 Dialogue: 0,0:07:33.52,0:07:35.39,Main - Top,RookieA,0,0,0,,Something's there!
 Dialogue: 0,0:07:44.94,0:07:45.65,Main,Avatar Rimuru,0,0,0,,Huh?!
 Dialogue: 0,0:07:48.45,0:07:50.33,Main,RookieA,0,0,0,,Wh-What the heck?
-Dialogue: 0,0:07:51.33,0:07:54.66,Main,Avatar Veldora,0,0,0,,Taste my fatal strike!
+Dialogue: 0,0:07:51.33,0:07:54.21,Main,Avatar Veldora,0,0,0,,Taste my fatal strike!
 Dialogue: 0,0:07:54.66,0:07:55.71,Main,Avatar Rimuru,0,0,0,,Huh?!
 Dialogue: 0,0:07:55.71,0:07:58.42,Main,Avatar Milim,0,0,0,,That hurt! Why are you getting in my way?!
 Dialogue: 0,0:07:58.42,0:07:59.63,Main,Avatar Veldora,0,0,0,,Wh-What are you talking about?!
@@ -157,7 +158,7 @@ Dialogue: 0,0:08:50.39,0:08:53.05,Main,Avatar Rimuru,0,0,0,,I guess just chargin
 Dialogue: 0,0:08:53.05,0:08:55.60,Main,Avatar Ramiris,0,0,0,,We're no match for Green Fury at this rate!
 Dialogue: 0,0:08:55.60,0:08:57.31,Main,Avatar Veldora,0,0,0,,What do we do, Rimuru?!
 Dialogue: 0,0:08:57.60,0:09:01.73,Main,Avatar Rimuru,0,0,0,,Well, our avatars are still \Npretty low-level monsters.
-Dialogue: 0,0:09:02.19,0:09:03.36,Main,Avatar Rimuru,0,0,0,,Right, then!
+Dialogue: 0,0:09:02.28,0:09:03.36,Main,Avatar Rimuru,0,0,0,,Right, then!
 Dialogue: 0,0:09:06.99,0:09:09.07,Main,Rimuru,0,0,0,,Kurobe, you here?
 Dialogue: 0,0:09:10.03,0:09:11.28,Main,ApprenticeA,0,0,0,,Great Rimuru!
 Dialogue: 0,0:09:11.28,0:09:12.49,Main,ApprenticeB,0,0,0,,It's Great Rimuru!
@@ -169,7 +170,7 @@ Dialogue: 0,0:09:22.79,0:09:23.92,Main,Apprentices,0,0,0,,Yes, sir!
 Dialogue: 0,0:09:26.88,0:09:30.76,Main,Garm,0,0,0,,So what brings you all here today?
 Dialogue: 0,0:09:30.76,0:09:34.47,Main,Rimuru,0,0,0,,Well, the thing is, we were \Nhoping to gear up just a bit.
 Dialogue: 0,0:09:34.47,0:09:36.26,Main,Rimuru,0,0,0,,Here, check this out first.
-Dialogue: 0,0:09:37.14,0:09:38.10,Main,Rimuru,0,0,0,,Possess!
+Dialogue: 0,0:09:37.14,0:09:38.14,Main,Rimuru,0,0,0,,Possess!
 Dialogue: 0,0:09:41.64,0:09:43.56,Main,Kurobe,0,0,0,,Oh, my, look at that.
 Dialogue: 0,0:09:43.56,0:09:47.07,Main,Garm,0,0,0,,I see. So you want gear made for monsters.
 Dialogue: 0,0:09:47.07,0:09:49.69,Main,Avatar Rimuru,0,0,0,,Yeah, and we want you guys to make it!
@@ -279,7 +280,7 @@ Dialogue: 0,0:15:12.52,0:15:14.31,Main,MemberB,0,0,0,,Damn! My sword...
 Dialogue: 0,0:15:16.86,0:15:17.98,Main,MemberD,0,0,0,,What happened?!
 Dialogue: 0,0:15:20.61,0:15:21.82,Main,MemberD,0,0,0,,He's dead.
 Dialogue: 0,0:15:22.61,0:15:24.32,Main,MemberD,0,0,0,,There's a scar on the back of his neck.
-Dialogue: 0,0:15:24.32,0:15:26.03,Main,MemberD,0,0,0,,Where did—
+Dialogue: 0,0:15:24.32,0:15:25.33,Main,MemberD,0,0,0,,Where did—
 Dialogue: 0,0:15:31.08,0:15:32.95,Main,Avatar Milim,0,0,0,,Too slow, slowpokes!
 Dialogue: 0,0:15:32.95,0:15:36.00,Main,Ayn,0,0,0,,So the theme of this floor is slimes.
 Dialogue: 0,0:15:44.55,0:15:46.18,Main,MemberG,0,0,0,,Wh-What?!
@@ -296,7 +297,7 @@ Dialogue: 0,0:16:07.82,0:16:10.41,Main,Avatar Rimuru,0,0,0,,Sorry, but that's a 
 Dialogue: 0,0:16:10.41,0:16:12.87,Main,Avatar Rimuru,0,0,0,,I'm gonna take this opportunity \Nto try something.
 Dialogue: 0,0:16:12.87,0:16:17.04,Main,Avatar Rimuru,0,0,0,,I've been wondering whether \NI'd be able to use holy magic
 Dialogue: 0,0:16:17.04,0:16:18.42,Main,Avatar Rimuru,0,0,0,,if my faith was in myself.
-Dialogue: 0,0:16:19.63,0:16:22.38,Main,Avatar Rimuru,0,0,0,,Gods, lend me your strength!
+Dialogue: 0,0:16:19.63,0:16:21.91,Main,Avatar Rimuru,0,0,0,,Gods, lend me your strength!
 Dialogue: 0,0:16:22.38,0:16:23.84,Main,Avatar Rimuru,0,0,0,,Holy Ray!
 Dialogue: 0,0:16:41.44,0:16:43.15,Main,Avatar Rimuru,0,0,0,,So I {\i1}can{\i0} use it.
 Dialogue: 0,0:16:44.40,0:16:48.57,Main,Milim,0,0,0,,We did it! We finally did it!
@@ -305,16 +306,16 @@ Dialogue: 0,0:16:48.86,0:16:50.32,Main,Rimuru,0,0,0,,I see.
 Dialogue: 0,0:16:50.32,0:16:53.24,Main,Rimuru,0,0,0,,So that's what it means \Nto borrow the gods' power.
 Dialogue: 0,0:16:53.24,0:16:56.04,Main,Rimuru,0,0,0,,Instead of giving users the \Nspecific things they ask for,
 Dialogue: 0,0:16:56.04,0:16:58.29,Main,Rimuru,0,0,0,,the gods themselves do the computations.
-Dialogue: 0,0:16:58.92,0:17:01.71,Main - Top,Rimuru,0,0,0,,Not only that, but using the brains
+Dialogue: 0,0:16:58.97,0:17:01.71,Main - Top,Rimuru,0,0,0,,Not only that, but using the brains
 Dialogue: 0,0:17:01.71,0:17:05.21,Main - Top,Rimuru,0,0,0,,of all those holy magic users can \Nexpand a god's computational range.
 Dialogue: 0,0:17:02.63,0:17:05.80,Sign_Basic,Text,0,0,0,,{\fad(350,0)\pos(960,915)\fs45\shad0\c&HB9D7D4&\3a&H55&\be6\b1}God's intelligence increased
 Dialogue: 0,0:17:06.13,0:17:09.30,Main,Veldora,0,0,0,,Hey, Rimuru, \Ndon't look so lost in thought.
 Dialogue: 0,0:17:09.30,0:17:10.59,Main,Veldora,0,0,0,,We won!
-Dialogue: 0,0:17:11.05,0:17:11.97,Main,Rimuru,0,0,0,,Oh...
+Dialogue: 0,0:17:11.10,0:17:11.97,Main,Rimuru,0,0,0,,Oh...
 Dialogue: 0,0:17:11.97,0:17:14.14,Main,Rimuru,0,0,0,,You're right. Sorry about that.
 Dialogue: 0,0:17:15.14,0:17:20.23,Italics,Rimuru INT,0,0,0,,The truth is, I just wanted to enjoy \Nthe dungeon we all built together.
-Dialogue: 0,0:17:20.23,0:17:22.15,Italics,Rimuru INT,0,0,0,,But I'll keep that to myself.
-Dialogue: 0,0:17:23.11,0:17:26.07,Italics,Rimuru INT,0,0,0,,Anyway, Team Green Fury, huh?
+Dialogue: 0,0:17:20.23,0:17:22.01,Italics,Rimuru INT,0,0,0,,But I'll keep that to myself.
+Dialogue: 0,0:17:23.11,0:17:25.92,Italics,Rimuru INT,0,0,0,,Anyway, Team Green Fury, huh?
 Dialogue: 0,0:17:26.61,0:17:28.90,Italics,Rimuru INT,0,0,0,,Which noble is...
 Dialogue: 0,0:17:28.90,0:17:32.12,Main,Ayn,0,0,0,,Damn it! After we got so far!
 Dialogue: 0,0:17:32.12,0:17:33.53,Main,MemberA,0,0,0,,We were out of time.
@@ -326,9 +327,9 @@ Dialogue: 0,0:17:53.47,0:17:58.06,Main,Johann,0,0,0,,As one who invested in the 
 Dialogue: 0,0:17:58.06,0:18:01.44,Main,Johann,0,0,0,,Grandmaster Yuuki Kagurazaka.
 Dialogue: 0,0:18:02.06,0:18:04.06,Main,Yuuki,0,0,0,,I do apologize for that.
 Dialogue: 0,0:18:04.06,0:18:05.98,Main,Yuuki,0,0,0,,I left no evidence, though.
-Dialogue: 0,0:18:07.73,0:18:12.99,Main,Johann,0,0,0,,In that case, why not simply use \Nyour eloquence to get out of it?
-Dialogue: 0,0:18:13.74,0:18:17.62,Main,Johann,0,0,0,,Lord Granville has said that \NDemon Lord Rimuru is in his way.
-Dialogue: 0,0:18:17.62,0:18:19.87,Main,Johann,0,0,0,,Do you think you can defeat him?
+Dialogue: 0,0:18:07.77,0:18:12.99,Main,Johann,0,0,0,,In that case, why not simply use \Nyour eloquence to get out of it?
+Dialogue: 0,0:18:13.74,0:18:17.17,Main,Johann,0,0,0,,Lord Granville has said that \NDemon Lord Rimuru is in his way.
+Dialogue: 0,0:18:17.63,0:18:19.87,Main,Johann,0,0,0,,Do you think you can defeat him?
 Dialogue: 0,0:18:19.87,0:18:23.63,Main,Yuuki,0,0,0,,Well, he has the Storm Dragon \Nhimself on his side.
 Dialogue: 0,0:18:23.63,0:18:26.42,Main,Yuuki,0,0,0,,No mere human stands a chance against him.
 Dialogue: 0,0:18:30.05,0:18:32.63,Main,Maribel,0,0,0,,I want a clear answer.
@@ -336,53 +337,53 @@ Dialogue: 0,0:18:34.84,0:18:37.39,Main,Johann,0,0,0,,A-Ah, Maribel!
 Dialogue: 0,0:18:37.39,0:18:38.89,Main,Johann,0,0,0,,Where is Lord Granville?
 Dialogue: 0,0:18:39.97,0:18:42.44,Main,Maribel,0,0,0,,I came on my own today.
 Dialogue: 0,0:18:42.44,0:18:43.90,Main,Maribel,0,0,0,,But more importantly, answer the question.
-Dialogue: 0,0:18:44.40,0:18:49.23,Main,Maribel,0,0,0,,If you took it seriously, \Ncould you defeat Demon Lord Rimuru?
-Dialogue: 0,0:18:49.23,0:18:51.44,Main,Yuuki,0,0,0,,Even Hinata couldn't pull it off.
+Dialogue: 0,0:18:44.40,0:18:48.83,Main,Maribel,0,0,0,,If you took it seriously, \Ncould you defeat Demon Lord Rimuru?
+Dialogue: 0,0:18:49.28,0:18:51.44,Main,Yuuki,0,0,0,,Even Hinata couldn't pull it off.
 Dialogue: 0,0:18:51.44,0:18:54.41,Main,Yuuki,0,0,0,,I think I'd struggle\N against him in battle.
 Dialogue: 0,0:18:55.70,0:18:58.83,Main,Yuuki,0,0,0,,Although... that would \Ndepend on the conditions.
 Dialogue: 0,0:19:00.70,0:19:05.50,Main,Maribel,0,0,0,,You mean if we got Demon Lord Rimuru \Nalone, he could be ostracized?
 Dialogue: 0,0:19:07.63,0:19:10.88,Italics,Maribel INT,0,0,0,,The real problem here is the Storm Dragon.
 Dialogue: 0,0:19:10.88,0:19:14.26,Italics,Maribel INT,0,0,0,,It would be foolish to poke at \Nthe bush and scare out a snake.
 Dialogue: 0,0:19:14.26,0:19:16.30,Italics,Maribel INT,0,0,0,,We could try to win him over,
-Dialogue: 0,0:19:16.89,0:19:22.02,Italics,Maribel INT,0,0,0,,before Tempest grows in value \Nand becomes a bigger obstacle.
+Dialogue: 0,0:19:16.89,0:19:21.81,Italics,Maribel INT,0,0,0,,before Tempest grows in value \Nand becomes a bigger obstacle.
 Dialogue: 0,0:19:24.48,0:19:28.73,Main,Maribel,0,0,0,,Demon Lord Rimuru wished for \Ncoexistence with humans.
 Dialogue: 0,0:19:28.73,0:19:29.94,Main,Yuuki,0,0,0,,Yes.
 Dialogue: 0,0:19:29.94,0:19:33.11,Main,Yuuki,0,0,0,,He has a thing about human \Nsocieties, you know.
 Dialogue: 0,0:19:33.11,0:19:37.87,Main,Yuuki,0,0,0,,He wants to make it clear that Tempest \Nis safe because they follow human rules.
-Dialogue: 0,0:19:44.04,0:19:46.88,Main,Maribel,0,0,0,,Then I will grant his wish for him.
+Dialogue: 0,0:19:44.05,0:19:46.88,Main,Maribel,0,0,0,,Then I will grant his wish for him.
 Dialogue: 0,0:19:48.96,0:19:53.38,Main,Maribel,0,0,0,,And I will color it with my Greed.
 Dialogue: 0,0:19:55.76,0:19:58.22,Italics_Top,Maribel INT,0,0,0,,The unique skill: Greed.
 Dialogue: 0,0:19:59.30,0:20:01.18,Italics,Maribel INT,0,0,0,,With my power,
-Dialogue: 0,0:20:01.18,0:20:05.35,Italics,Maribel INT,0,0,0,,I can interfere with anyone's \Ngreed and use it to control them.
+Dialogue: 0,0:20:01.18,0:20:05.26,Italics,Maribel INT,0,0,0,,I can interfere with anyone's \Ngreed and use it to control them.
 Dialogue: 0,0:20:06.02,0:20:10.40,Italics,Maribel INT,0,0,0,,I can brainwash them over time \Nthrough frequent conversations,
 Dialogue: 0,0:20:10.40,0:20:12.53,Italics,Maribel INT,0,0,0,,or I can rapidly inject \Nmy own greed into them
-Dialogue: 0,0:20:12.98,0:20:16.74,Italics,Maribel INT,0,0,0,,and destroy their egos, \Nturning them into puppets.
-Dialogue: 0,0:20:18.36,0:20:22.16,Italics,Maribel INT,0,0,0,,But ruling people too \Nforcefully brings risks.
+Dialogue: 0,0:20:13.01,0:20:16.60,Italics,Maribel INT,0,0,0,,and destroy their egos, \Nturning them into puppets.
+Dialogue: 0,0:20:18.38,0:20:22.16,Italics,Maribel INT,0,0,0,,But ruling people too \Nforcefully brings risks.
 Dialogue: 0,0:20:22.16,0:20:23.95,Italics,Maribel INT,0,0,0,,If I'm up against someone strong,
 Dialogue: 0,0:20:23.95,0:20:27.25,Italics,Maribel INT,0,0,0,,they could catch on before \NI'm able to take control.
 Dialogue: 0,0:20:28.96,0:20:33.55,Italics,Maribel INT,0,0,0,,I'll need to find a way to control \NDemon Lord Rimuru safely.
-Dialogue: 0,0:20:34.26,0:20:37.05,Italics,Maribel INT,0,0,0,,I'll try lots of different \Nthings to figure it out.
-Dialogue: 0,0:20:38.05,0:20:42.01,Italics,Maribel INT,0,0,0,,If the worst comes to \Npass, I have a trump card.
-Dialogue: 0,0:20:42.56,0:20:43.89,Main,Johann,0,0,0,,How very scary!
+Dialogue: 0,0:20:34.27,0:20:37.05,Italics,Maribel INT,0,0,0,,I'll try lots of different \Nthings to figure it out.
+Dialogue: 0,0:20:38.09,0:20:42.01,Italics,Maribel INT,0,0,0,,If the worst comes to \Npass, I have a trump card.
+Dialogue: 0,0:20:42.60,0:20:43.89,Main,Johann,0,0,0,,How very scary!
 Dialogue: 0,0:20:43.89,0:20:46.89,Main,Johann,0,0,0,,The very idea of controlling a Demon Lord!
 Dialogue: 0,0:20:47.48,0:20:51.65,Main,Maribel,0,0,0,,Oh, but those I control are very happy.
-Dialogue: 0,0:20:52.23,0:20:54.07,Main,Maribel,0,0,0,,The same goes for Yuuki there.
+Dialogue: 0,0:20:52.28,0:20:54.07,Main,Maribel,0,0,0,,The same goes for Yuuki there.
 Dialogue: 0,0:20:56.65,0:20:59.53,Main,Maribel,0,0,0,,Yuuki's ambition is too great.
 Dialogue: 0,0:20:59.53,0:21:04.74,Main,Maribel,0,0,0,,The only reason he hasn't been crushed \Nby it is because I'm controlling him.
 Dialogue: 0,0:21:05.79,0:21:07.50,Main,Maribel,0,0,0,,He can't lie.
 Dialogue: 0,0:21:07.50,0:21:08.96,Main,Maribel,0,0,0,,He can't defy me.
-Dialogue: 0,0:21:10.00,0:21:13.38,Main,Maribel,0,0,0,,Even when I talk about controlling \Nhim right in front of him,
+Dialogue: 0,0:21:10.01,0:21:13.38,Main,Maribel,0,0,0,,Even when I talk about controlling \Nhim right in front of him,
 Dialogue: 0,0:21:13.38,0:21:15.63,Main,Maribel,0,0,0,,he isn't even capable of suspecting me.
-Dialogue: 0,0:21:16.13,0:21:18.63,Main,Maribel,0,0,0,,My control is flawless.
-Dialogue: 0,0:21:21.14,0:21:23.89,Main,Maribel,0,0,0,,I will write an invitation \Nfor Demon Lord Rimuru.
-Dialogue: 0,0:21:24.47,0:21:28.39,Main,Maribel,0,0,0,,I'll invite him to the Council \Nand gauge his reactions.
+Dialogue: 0,0:21:16.22,0:21:18.63,Main,Maribel,0,0,0,,My control is flawless.
+Dialogue: 0,0:21:21.18,0:21:23.89,Main,Maribel,0,0,0,,I will write an invitation \Nfor Demon Lord Rimuru.
+Dialogue: 0,0:21:24.49,0:21:28.39,Main,Maribel,0,0,0,,I'll invite him to the Council \Nand gauge his reactions.
 Dialogue: 0,0:21:36.90,0:21:39.36,Main - Top,Maribel,0,0,0,,The cleanup is nearly finished.
 Dialogue: 0,0:21:38.95,0:21:41.45,Sign_Basic,Text,0,0,0,,{\fad(500,0)\pos(984,885)\fnTimes New Roman\b1\bord3\fscx90}A Certain City {\fs54}in the Western Nations
 Dialogue: 0,0:21:45.79,0:21:47.83,Italics,Muese INT,0,0,0,,I lost everything.
 Dialogue: 0,0:21:47.83,0:21:50.58,Italics,Muese INT,0,0,0,,All because I underestimated \NDemon Lord Rimuru.
-Dialogue: 0,0:21:52.13,0:21:53.67,Italics,Muese INT,0,0,0,,I'll start over.
+Dialogue: 0,0:21:52.17,0:21:53.67,Italics,Muese INT,0,0,0,,I'll start over.
 Dialogue: 0,0:21:53.67,0:21:55.17,Italics,Muese INT,0,0,0,,I'll be reborn.
 Dialogue: 0,0:21:56.09,0:21:59.38,Italics,Muese INT,0,0,0,,In a peaceful land where \Nmoney means nothing!
 Dialogue: 0,0:22:00.63,0:22:01.59,Main,Soei,0,0,0,,What?
-Dialogue: 0,0:22:20.86,0:22:23.49,Main,Soei,0,0,0,,How in the world...
+Dialogue: 0,0:22:20.86,0:22:23.34,Main,Soei,0,0,0,,How in the world...
 Dialogue: 0,0:23:55.87,0:23:59.96,Next_Ep_Title,Screen,0,0,0,,{\fad(450,0)\c&H101E68&\3c&HC8E1E6&}Invitation

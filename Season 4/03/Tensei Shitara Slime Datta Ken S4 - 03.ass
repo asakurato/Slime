@@ -17,9 +17,9 @@ Keyframes File: Tensei Shitara Slime Datta Ken S4 - 03_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Scroll Position: 330
-Active Line: 349
-Video Position: 34459
+Scroll Position: 527
+Active Line: 921
+Video Position: 34452
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -34,10 +34,16 @@ Style: Next_Ep_Title,Times New Roman,78,&H00250C00,&H000000FF,&H00D3DFDE,&H00000
 Style: Sign_Basic,Trebuchet MS,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,6,3,2,30,30,54,1
 Style: sign_5362_56_Pain_Nullificati,Times New Roman,72,&H00FFFFFF,&H000000FF,&H00030093,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,5,654,654,0,1
 Style: sign_5421_60_Creating_a_body_,Times New Roman,72,&H00FFFFFF,&H000000FF,&H00040A2D,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,5,570,570,0,1
+Style: Episode Title,FOT-ModeMinALarge Std M,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: SeriesTitle,Dimbo,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: General Title,Linux Biolinum,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: Skills,ConferenceD,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: Signs,Gandhi Sans,70,&H00FFFFFF,&H000000FF,&H00362205,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,42,1
+Style: FormalF,Formal436 BT,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:04.53,0:00:08.11,Sign_Basic,Text,0,0,0,,{\fad(500,0)\pos(972,900)\c&H000000&\3c&HDDD9DE&\shad0\fnTimes New Roman\fs36\b1}Kingdom of Seltrozzo
+Dialogue: 2,0:00:04.53,0:00:08.11,General Title,Text,0,0,0,,{\fscx40\fscy40\c&H392922&\4a&HFF&\blur0.6\pos(993.91,942.5)\t(0,517,1,\c&H000000&)}Kingdom of Seltrozzo
 Dialogue: 0,0:00:25.26,0:00:26.42,Main,Maribel,0,0,0,,Good work.
 Dialogue: 0,0:00:28.84,0:00:30.68,Italics,Maribel NA,0,0,0,,I am Maribel Rozzo.
 Dialogue: 0,0:00:31.15,0:00:33.47,Italics,Maribel NA,0,0,0,,I was born the princess of Seltrozzo,
@@ -125,8 +131,173 @@ Dialogue: 0,0:05:43.32,0:05:47.74,Flashback,Granville,0,0,0,,under the rule of t
 Dialogue: 0,0:05:48.71,0:05:49.50,Flashback,Maribel,0,0,0,,Yes.
 Dialogue: 0,0:05:50.07,0:05:51.16,Italics,Maribel INT,0,0,0,,And I...
 Dialogue: 0,0:05:51.83,0:05:55.32,Italics,Maribel INT,0,0,0,,will one day rule this world, too.
-Dialogue: 0,0:07:25.30,0:07:27.97,Show_Title,Title,0,0,0,,That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a Slime\N{\c&HFFFFFF&\3c&HCB910D&}Season {\c&H0CFFFF&}4
-Dialogue: 0,0:07:32.64,0:07:37.35,Ep_Title,Title,0,0,0,,{\fad(1425,525)\fscx95}Episode 75: {\fscx90}The Avatar Team Is Formed
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,364.14)\fscx390\fscy390\c&HCF8701&\blur0.6}That Time I {\c&H4F240F&}Got
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H4F240F&\blur0.6\clip(0,0,1920,475)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H4F240E&\blur0.6\clip(0,475,1920,476)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H50250E&\blur0.6\clip(0,476,1920,477)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H51250E&\blur0.6\clip(0,477,1920,478)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H52260E&\blur0.6\clip(0,478,1920,479)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H53270E&\blur0.6\clip(0,479,1920,480)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H53270E&\blur0.6\clip(0,480,1920,481)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H54280E&\blur0.6\clip(0,481,1920,482)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H55290E&\blur0.6\clip(0,482,1920,483)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H56290E&\blur0.6\clip(0,483,1920,484)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H572A0E&\blur0.6\clip(0,484,1920,485)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H582B0E&\blur0.6\clip(0,485,1920,486)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H582B0D&\blur0.6\clip(0,486,1920,487)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H592C0D&\blur0.6\clip(0,487,1920,488)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H5A2C0D&\blur0.6\clip(0,488,1920,489)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H5B2D0D&\blur0.6\clip(0,489,1920,490)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H5C2E0D&\blur0.6\clip(0,490,1920,491)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H5D2E0D&\blur0.6\clip(0,491,1920,492)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H5D2F0D&\blur0.6\clip(0,492,1920,493)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H5E300D&\blur0.6\clip(0,493,1920,494)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H5F300D&\blur0.6\clip(0,494,1920,495)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H60310D&\blur0.6\clip(0,495,1920,496)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H61320D&\blur0.6\clip(0,496,1920,497)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H62320D&\blur0.6\clip(0,497,1920,498)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H62330C&\blur0.6\clip(0,498,1920,499)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H63330C&\blur0.6\clip(0,499,1920,500)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H64340C&\blur0.6\clip(0,500,1920,501)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H65350C&\blur0.6\clip(0,501,1920,502)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H66350C&\blur0.6\clip(0,502,1920,503)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H67360C&\blur0.6\clip(0,503,1920,504)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H67370C&\blur0.6\clip(0,504,1920,505)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H68370C&\blur0.6\clip(0,505,1920,506)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H69380C&\blur0.6\clip(0,506,1920,507)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H6A390C&\blur0.6\clip(0,507,1920,508)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H6B390C&\blur0.6\clip(0,508,1920,509)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H6C3A0C&\blur0.6\clip(0,509,1920,510)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H6C3A0B&\blur0.6\clip(0,510,1920,511)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H6D3B0B&\blur0.6\clip(0,511,1920,512)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H6E3C0B&\blur0.6\clip(0,512,1920,513)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H6F3C0B&\blur0.6\clip(0,513,1920,514)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H703D0B&\blur0.6\clip(0,514,1920,515)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H713E0B&\blur0.6\clip(0,515,1920,516)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H713E0B&\blur0.6\clip(0,516,1920,517)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H723F0B&\blur0.6\clip(0,517,1920,518)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H73400B&\blur0.6\clip(0,518,1920,519)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H74400B&\blur0.6\clip(0,519,1920,520)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H75410B&\blur0.6\clip(0,520,1920,521)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H76420B&\blur0.6\clip(0,521,1920,522)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H76420A&\blur0.6\clip(0,522,1920,523)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H77430A&\blur0.6\clip(0,523,1920,524)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H78430A&\blur0.6\clip(0,524,1920,525)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H79440A&\blur0.6\clip(0,525,1920,526)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H7A450A&\blur0.6\clip(0,526,1920,527)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H7B450A&\blur0.6\clip(0,527,1920,528)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H7B460A&\blur0.6\clip(0,528,1920,529)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H7C470A&\blur0.6\clip(0,529,1920,530)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H7D470A&\blur0.6\clip(0,530,1920,531)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H7E480A&\blur0.6\clip(0,531,1920,532)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H7F490A&\blur0.6\clip(0,532,1920,533)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H80490A&\blur0.6\clip(0,533,1920,534)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H804A09&\blur0.6\clip(0,534,1920,535)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H814A09&\blur0.6\clip(0,535,1920,536)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H824B09&\blur0.6\clip(0,536,1920,537)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H834C09&\blur0.6\clip(0,537,1920,538)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H844C09&\blur0.6\clip(0,538,1920,539)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H854D09&\blur0.6\clip(0,539,1920,540)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H854E09&\blur0.6\clip(0,540,1920,541)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H864E09&\blur0.6\clip(0,541,1920,542)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H874F09&\blur0.6\clip(0,542,1920,543)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H885009&\blur0.6\clip(0,543,1920,544)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H895009&\blur0.6\clip(0,544,1920,545)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H8A5109&\blur0.6\clip(0,545,1920,546)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H8A5108&\blur0.6\clip(0,546,1920,547)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H8B5208&\blur0.6\clip(0,547,1920,548)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H8C5308&\blur0.6\clip(0,548,1920,549)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H8D5308&\blur0.6\clip(0,549,1920,550)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H8E5408&\blur0.6\clip(0,550,1920,551)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H8F5508&\blur0.6\clip(0,551,1920,552)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H8F5508&\blur0.6\clip(0,552,1920,553)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H905608&\blur0.6\clip(0,553,1920,554)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H915708&\blur0.6\clip(0,554,1920,555)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H925708&\blur0.6\clip(0,555,1920,556)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H935808&\blur0.6\clip(0,556,1920,557)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H945908&\blur0.6\clip(0,557,1920,558)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H945907&\blur0.6\clip(0,558,1920,559)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H955A07&\blur0.6\clip(0,559,1920,560)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H965A07&\blur0.6\clip(0,560,1920,561)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H975B07&\blur0.6\clip(0,561,1920,562)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H985C07&\blur0.6\clip(0,562,1920,563)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H995C07&\blur0.6\clip(0,563,1920,564)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H995D07&\blur0.6\clip(0,564,1920,565)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H9A5E07&\blur0.6\clip(0,565,1920,566)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H9B5E07&\blur0.6\clip(0,566,1920,567)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H9C5F07&\blur0.6\clip(0,567,1920,568)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H9D6007&\blur0.6\clip(0,568,1920,569)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H9E6007&\blur0.6\clip(0,569,1920,570)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H9E6106&\blur0.6\clip(0,570,1920,571)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&H9F6106&\blur0.6\clip(0,571,1920,572)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HA06206&\blur0.6\clip(0,572,1920,573)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HA16306&\blur0.6\clip(0,573,1920,574)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HA26306&\blur0.6\clip(0,574,1920,575)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HA36406&\blur0.6\clip(0,575,1920,576)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HA36506&\blur0.6\clip(0,576,1920,577)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HA46506&\blur0.6\clip(0,577,1920,578)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HA56606&\blur0.6\clip(0,578,1920,579)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HA66706&\blur0.6\clip(0,579,1920,580)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HA76706&\blur0.6\clip(0,580,1920,581)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HA86806&\blur0.6\clip(0,581,1920,582)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HA86805&\blur0.6\clip(0,582,1920,583)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HA96905&\blur0.6\clip(0,583,1920,584)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HAA6A05&\blur0.6\clip(0,584,1920,585)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HAB6A05&\blur0.6\clip(0,585,1920,586)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HAC6B05&\blur0.6\clip(0,586,1920,587)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HAD6C05&\blur0.6\clip(0,587,1920,588)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HAD6C05&\blur0.6\clip(0,588,1920,589)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HAE6D05&\blur0.6\clip(0,589,1920,590)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HAF6E05&\blur0.6\clip(0,590,1920,591)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HB06E05&\blur0.6\clip(0,591,1920,592)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HB16F05&\blur0.6\clip(0,592,1920,593)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HB27005&\blur0.6\clip(0,593,1920,594)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HB27004&\blur0.6\clip(0,594,1920,595)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HB37104&\blur0.6\clip(0,595,1920,596)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HB47104&\blur0.6\clip(0,596,1920,597)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HB57204&\blur0.6\clip(0,597,1920,598)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HB67304&\blur0.6\clip(0,598,1920,599)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HB77304&\blur0.6\clip(0,599,1920,600)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HB77404&\blur0.6\clip(0,600,1920,601)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HB87504&\blur0.6\clip(0,601,1920,602)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HB97504&\blur0.6\clip(0,602,1920,603)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HBA7604&\blur0.6\clip(0,603,1920,604)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HBB7704&\blur0.6\clip(0,604,1920,605)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HBC7704&\blur0.6\clip(0,605,1920,606)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HBC7803&\blur0.6\clip(0,606,1920,607)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HBD7803&\blur0.6\clip(0,607,1920,608)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HBE7903&\blur0.6\clip(0,608,1920,609)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HBF7A03&\blur0.6\clip(0,609,1920,610)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HC07A03&\blur0.6\clip(0,610,1920,611)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HC17B03&\blur0.6\clip(0,611,1920,612)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HC17C03&\blur0.6\clip(0,612,1920,613)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HC27C03&\blur0.6\clip(0,613,1920,614)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HC37D03&\blur0.6\clip(0,614,1920,615)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HC47E03&\blur0.6\clip(0,615,1920,616)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HC57E03&\blur0.6\clip(0,616,1920,617)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HC67F03&\blur0.6\clip(0,617,1920,618)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HC67F02&\blur0.6\clip(0,618,1920,619)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HC78002&\blur0.6\clip(0,619,1920,620)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HC88102&\blur0.6\clip(0,620,1920,621)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HC98102&\blur0.6\clip(0,621,1920,622)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HCA8202&\blur0.6\clip(0,622,1920,623)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HCB8302&\blur0.6\clip(0,623,1920,624)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HCB8302&\blur0.6\clip(0,624,1920,625)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HCC8402&\blur0.6\clip(0,625,1920,626)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HCD8502&\blur0.6\clip(0,626,1920,627)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HCE8502&\blur0.6\clip(0,627,1920,628)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HCF8602&\blur0.6\clip(0,628,1920,629)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HD08702&\blur0.6\clip(0,629,1920,1080)}Reincarnated
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(930.29,937.15)\fscx390\fscy390\c&H4F240F&\blur0.6}as a {\c&HD08802&}Slime
+Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\blur0.6\pos(1414.23,858.65)}Sea\h\h\h\h\h\h\h\h\h\h\hson
+Dialogue: 0,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(1385.39,785.32)\c&HD08802&\p1}m 100.91 87.04 l 100.34 137.96 97.37 159.46 66.97 163.42 54.12 158.72 47.69 159.46 35.58 163.66 28.66 134.74 34.34 92.47 100.91 87.04 m 184.62 93.21 l 187.09 125.1 189.07 144.14 191.05 159.46 215.27 171.58 250.86 160.7 257.54 125.84 255.06 98.9 223.67 95.93 208.35 92.47 184.62 93.21
+Dialogue: 0,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(1400,426.29)\p1}m -417.715 550.85 l 487.425 554.28 568.565 595.42 560.565 882.28 560.215 1140.76 470.535 1140.28 405.145 1161.13 378.855 1246.85 390.285 1374.85 306.855 1417.13 -343.435 1401.13 -424.575 1378.28 -429.145 1007.99 -417.715 550.85
+Dialogue: 0,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(1294.49,720.22)\p1}m 194.85 103.47 b 194.85 103.47 210.85 103.47 210.85 103.47 224.05 103.47 239.65 107.37 251.85 112.07 276.53 120.09 275.55 124.17 269.02 38.68 l 110.14 79.04 b 105.85 149.17 127.75 126.17 154.85 114.17 169.95 107.47 178.95 105.97 194.85 103.47
+Dialogue: 0,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(1464.36,716.62)\p1}m 8.755 16.7 l 20.535 22.84 20.705 16.35 16.265 13.45 8.755 16.7
+Dialogue: 0,0:07:32.64,0:07:37.35,Episode Title,,0,0,0,,{\fad(1425,500)\an4\fscx103.5\fscy113.5\bord1.2\shad2\3c&H111213&\blur2.5\pos(119.89,902.375)}Episode 75:
+Dialogue: 1,0:07:32.64,0:07:37.35,Episode Title,,0,0,0,,{\an4\pos(119.89,902.375)\fscx103.5\fscy113.5\fad(1425,500)}Episode 75:
+Dialogue: 0,0:07:32.64,0:07:37.35,Episode Title,,0,0,0,,{\fad(1425,500)\an4\fscx103.5\fscy113.5\bord1.2\shad2\3c&H111213&\blur2.5\pos(119.89,981.825)}The Avatar Team Is Formed
+Dialogue: 1,0:07:32.64,0:07:37.35,Episode Title,,0,0,0,,{\an4\pos(119.89,981.825)\fscx103.5\fscy113.5\fad(1425,500)}The Avatar Team Is Formed
 Dialogue: 0,0:07:33.52,0:07:35.39,Main - Top,RookieA,0,0,0,,Something's there!
 Dialogue: 0,0:07:44.94,0:07:45.65,Main,Avatar Rimuru,0,0,0,,Huh?!
 Dialogue: 0,0:07:48.45,0:07:50.33,Main,RookieA,0,0,0,,Wh-What the heck?
@@ -218,11 +389,78 @@ Dialogue: 0,0:12:27.56,0:12:30.36,Main,Mjöllmile,0,0,0,,while never breaking th
 Dialogue: 0,0:12:31.11,0:12:33.90,Italics,Rimuru INT,0,0,0,,They might be more of a \Nproblem than I thought.
 Dialogue: 0,0:12:33.90,0:12:36.78,Italics,Rimuru INT,0,0,0,,If only we knew their level...
 Dialogue: 0,0:12:37.24,0:12:38.07,Main,Raphael,0,0,0,,Suggestion.
-Dialogue: 0,0:12:37.03,0:12:38.15,sign_5421_60_Creating_a_body_,Text,0,0,0,,{\fad(300,425)\c&HC8DDE6&\3c&H010120&}Suggestion
+Comment: 0,0:12:37.02,0:12:37.07,Skills,Text,0,0,0,,{=1=2}Suggestion
+Dialogue: 0,0:12:37.02,0:12:37.07,Skills,Text,0,0,0,,{=1}{\fscx98.79\fscy98.79\alpha&H00&\3c&H0B051E&\c&H0B051E&\bord5.93\blur9.46097\frz47.49\pos(793.71,889.27)}Suggestion
+Dialogue: 1,0:12:37.02,0:12:37.07,Skills,Text,0,0,0,,{=0}{\fscx98.79\fscy98.79\alpha&H00&\bord0\4a&HFF&\1c&H40222F&\blur8.9974\frz47.49\pos(793.71,889.27)}Suggestion
+Dialogue: 0,0:12:37.07,0:12:37.11,Skills,Text,0,0,0,,{=1}{\fscx98.79\fscy98.79\frz22.83\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(830.33,825.15)\bord5.93\blur8.69888}Suggestion
+Dialogue: 1,0:12:37.07,0:12:37.11,Skills,Text,0,0,0,,{=0}{\fscx98.79\fscy98.79\frz22.83\alpha&H00&\pos(830.33,825.15)\bord0\4a&HFF&\1c&H58434F&\blur7.57993}Suggestion
+Dialogue: 0,0:12:37.11,0:12:37.15,Skills,Text,0,0,0,,{=1}{\fscx99.85\fscy99.85\frz13.82\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(882.67,810.03)\bord5.99\blur7.91822}Suggestion
+Dialogue: 1,0:12:37.11,0:12:37.15,Skills,Text,0,0,0,,{=0}{\fscx99.85\fscy99.85\frz13.82\alpha&H00&\pos(882.67,810.03)\bord0\4a&HFF&\1c&H706470&\blur6.12788}Suggestion
+Dialogue: 0,0:12:37.15,0:12:37.19,Skills,Text,0,0,0,,{=1}{\fscx99.81\fscy99.81\frz7.49\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(913.85,802.82)\bord5.99\blur7.13755}Suggestion
+Dialogue: 1,0:12:37.15,0:12:37.19,Skills,Text,0,0,0,,{=0}{\fscx99.81\fscy99.81\frz7.49\alpha&H00&\pos(913.85,802.82)\bord0\4a&HFF&\1c&H888590&\blur4.67584}Suggestion
+Dialogue: 0,0:12:37.19,0:12:37.23,Skills,Text,0,0,0,,{=1}{\fscx99.82\fscy99.82\frz3.51\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(933.85,800.19)\bord5.99\blur6.35688}Suggestion
+Dialogue: 1,0:12:37.19,0:12:37.23,Skills,Text,0,0,0,,{=0}{\fscx99.82\fscy99.82\frz3.51\alpha&H00&\pos(933.85,800.19)\bord0\4a&HFF&\1c&HA0A6B1&\blur3.22379}Suggestion
+Dialogue: 0,0:12:37.23,0:12:37.27,Skills,Text,0,0,0,,{=1}{\fscx99.85\fscy99.85\frz1.15\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(945.87,799.34)\bord5.99\blur5.5948}Suggestion
+Dialogue: 1,0:12:37.23,0:12:37.27,Skills,Text,0,0,0,,{=0}{\fscx99.85\fscy99.85\frz1.15\alpha&H00&\pos(945.87,799.34)\bord0\4a&HFF&\1c&HB8C6D1&\blur1.80632}Suggestion
+Dialogue: 0,0:12:37.27,0:12:37.32,Skills,Text,0,0,0,,{=1}{\fscx100.02\fscy100.02\frz0.27\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(952.68,800.08)\bord6\blur5}Suggestion
+Dialogue: 1,0:12:37.27,0:12:37.32,Skills,Text,0,0,0,,{=0}{\fscx100.02\fscy100.02\frz0.27\alpha&H00&\pos(952.68,800.08)\bord0\4a&HFF&\1c&HCBE0EA&\blur0.7}Suggestion
+Dialogue: 0,0:12:37.32,0:12:37.77,Skills,Text,0,0,0,,{=1}{\fscx100\fscy100\frz0\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(954,800)\bord6\blur5}Suggestion
+Dialogue: 1,0:12:37.32,0:12:37.77,Skills,Text,0,0,0,,{=0}{\fscx100\fscy100\frz0\alpha&H00&\pos(954,800)\bord0\4a&HFF&\1c&HCBE0EA&\blur0.7}Suggestion
+Dialogue: 0,0:12:37.77,0:12:37.82,Skills,Text,0,0,0,,{=1}{\fscx100.04\fscy100.04\frz-0.66\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(957.33,800.02)\bord6\blur5}Suggestion
+Dialogue: 1,0:12:37.77,0:12:37.82,Skills,Text,0,0,0,,{=0}{\fscx100.04\fscy100.04\frz-0.66\alpha&H00&\pos(957.33,800.02)\bord0\4a&HFF&\1c&HCBE0EA&\blur0.907977}Suggestion
+Dialogue: 0,0:12:37.82,0:12:37.86,Skills,Text,0,0,0,,{=1}{\fscx100.25\fscy100.25\frz-8.12\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(996.11,802.51)\bord6.01\blur5}Suggestion
+Dialogue: 1,0:12:37.82,0:12:37.86,Skills,Text,0,0,0,,{=0}{\fscx100.25\fscy100.25\frz-8.12\alpha&H00&\pos(996.11,802.51)\bord0\4a&HFF&\1c&HCBE0EA&\blur1.78148}Suggestion
+Dialogue: 0,0:12:37.86,0:12:37.90,Skills,Text,0,0,0,,{=1}{\fscx100.28\fscy100.28\frz-18.65\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(1047.8,813.55)\bord6.02\blur5}Suggestion
+Dialogue: 1,0:12:37.86,0:12:37.90,Skills,Text,0,0,0,,{=0}{\fscx100.28\fscy100.28\frz-18.65\alpha&H00&\pos(1047.8,813.55)\bord0\4a&HFF&\1c&HCBE0EA&\blur2.65499}Suggestion
+Dialogue: 0,0:12:37.90,0:12:37.94,Skills,Text,0,0,0,,{=1}{\fscx100.25\fscy100.25\frz-30.42\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(1101.98,836.54)\bord6.02\blur5}Suggestion
+Dialogue: 1,0:12:37.90,0:12:37.94,Skills,Text,0,0,0,,{=0}{\fscx100.25\fscy100.25\frz-30.42\alpha&H00&\pos(1101.98,836.54)\bord0\4a&HFF&\1c&HCBE0EA&\blur3.52849}Suggestion
+Dialogue: 0,0:12:37.94,0:12:37.98,Skills,Text,0,0,0,,{=1}{\fscx100.15\fscy100.15\frz-42.73\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(1153.05,872.18)\bord6.01\blur5}Suggestion
+Dialogue: 1,0:12:37.94,0:12:37.98,Skills,Text,0,0,0,,{=0}{\fscx100.15\fscy100.15\frz-42.73\alpha&H00&\pos(1153.05,872.18)\bord0\4a&HFF&\1c&HCBE0EA&\blur4.3812}Suggestion
+Dialogue: 0,0:12:37.98,0:12:38.02,Skills,Text,0,0,0,,{=1}{\fscx100.17\fscy100.17\frz-55.41\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(1195.93,919.47)\bord6.01\blur5}Suggestion
+Dialogue: 1,0:12:37.98,0:12:38.02,Skills,Text,0,0,0,,{=0}{\fscx100.17\fscy100.17\frz-55.41\alpha&H00&\pos(1195.93,919.47)\bord0\4a&HFF&\1c&HCBE0EA&\blur5.2547}Suggestion
+Dialogue: 0,0:12:38.02,0:12:38.07,Skills,Text,0,0,0,,{=1}{\fscx100.45\fscy100.45\frz-68.09\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(1226.78,975.52)\bord6.03\blur5}Suggestion
+Dialogue: 1,0:12:38.02,0:12:38.07,Skills,Text,0,0,0,,{=0}{\fscx100.45\fscy100.45\frz-68.09\alpha&H00&\pos(1226.78,975.52)\bord0\4a&HFF&\1c&HCBE0EA&\blur6.12821}Suggestion
+Dialogue: 0,0:12:38.07,0:12:38.11,Skills,Text,0,0,0,,{=1}{\fscx100.44\fscy100.44\frz-80.66\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(1245.16,1035.62)\bord6.03\blur5}Suggestion
+Dialogue: 1,0:12:38.07,0:12:38.11,Skills,Text,0,0,0,,{=0}{\fscx100.44\fscy100.44\frz-80.66\alpha&H00&\pos(1245.16,1035.62)\bord0\4a&HFF&\1c&HCBE0EA&\blur6.98091}Suggestion
+Dialogue: 0,0:12:38.11,0:12:38.15,Skills,Text,0,0,0,,{=1}{\fscx100.51\fscy100.51\frz-92.99\alpha&H00&\3c&H0B051E&\c&H0B051E&\pos(1249.52,1096.14)\bord6.03\blur5}Suggestion
+Dialogue: 1,0:12:38.11,0:12:38.15,Skills,Text,0,0,0,,{=0=3}{\fscx100.51\fscy100.51\frz-92.99\alpha&H00&\pos(1249.52,1096.14)\bord0\4a&HFF&\1c&HCBE0EA&\blur7.85442}Suggestion
 Dialogue: 0,0:12:38.07,0:12:39.57,Main - Top,Raphael,0,0,0,,With permission to interfere
 Dialogue: 0,0:12:39.57,0:12:43.03,Main - Top,Raphael,0,0,0,,in the Mazecraft of the individual \Ncalled Ramiris, I can do it.
-Dialogue: 0,0:12:39.53,0:12:42.12,sign_5421_60_Creating_a_body_,Text,0,0,0,,{\fad(600,0)\pos(582,360)\an2\b0\c&HD1DCD9&\3c&H1D0803&}Mazecraft
-Dialogue: 0,0:12:42.12,0:12:43.03,sign_5421_60_Creating_a_body_,Text,0,0,0,,{\pos(960,345)\c&HC3D2D6&\fs90\bord0}I can do it.
+Comment: 0,0:12:39.53,0:12:39.57,Skills,Text,0,0,0,,{=8}Mazecraft
+Dialogue: 0,0:12:39.53,0:12:39.57,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}M{\alpha&HFF&}azecraft
+Dialogue: 0,0:12:39.57,0:12:39.61,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Mb{\alpha&HFF&}zecraft
+Dialogue: 0,0:12:39.61,0:12:39.66,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Ma{\alpha&HFF&}zecraft
+Dialogue: 0,0:12:39.66,0:12:39.70,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Mae{\alpha&HFF&}ecraft
+Dialogue: 0,0:12:39.70,0:12:39.74,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Maz{\alpha&HFF&}ecraft
+Dialogue: 0,0:12:39.74,0:12:39.78,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Mazq{\alpha&HFF&}craft
+Dialogue: 0,0:12:39.78,0:12:39.82,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Mazew{\alpha&HFF&}raft
+Dialogue: 0,0:12:39.82,0:12:39.86,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Mazec{\alpha&HFF&}raft
+Dialogue: 0,0:12:39.86,0:12:39.91,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Mazeck{\alpha&HFF&}aft
+Dialogue: 0,0:12:39.91,0:12:39.95,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Mazecr{\alpha&HFF&}aft
+Dialogue: 0,0:12:39.95,0:12:39.99,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Mazecrn{\alpha&HFF&}ft
+Dialogue: 0,0:12:39.99,0:12:40.03,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Mazecrar{\alpha&HFF&}t
+Dialogue: 0,0:12:40.03,0:12:40.07,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Mazecraf{\alpha&HFF&}t
+Dialogue: 0,0:12:40.07,0:12:40.11,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Mazecrafb
+Dialogue: 0,0:12:40.11,0:12:40.16,Skills,Text,0,0,0,,{\an4\blur8\fscx160\fscy160\bord20\3c&H160204&\c&H160204&\pos(415.29,311.47)}Mazecraft
+Dialogue: 1,0:12:39.53,0:12:39.57,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}M{\alpha&HFF&}azecraft
+Dialogue: 1,0:12:39.57,0:12:39.61,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}M{\c&H3F2411&}b{\alpha&HFF&}zecraft
+Dialogue: 1,0:12:39.61,0:12:39.66,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Ma{\alpha&HFF&}zecraft
+Dialogue: 1,0:12:39.66,0:12:39.70,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Ma{\c&H3F2411&}e{\alpha&HFF&}ecraft
+Dialogue: 1,0:12:39.70,0:12:39.74,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Ma{\c&H968E8B&}z{\alpha&HFF&}ecraft
+Dialogue: 1,0:12:39.74,0:12:39.78,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Mazq{\alpha&HFF&}craft
+Dialogue: 1,0:12:39.78,0:12:39.82,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Maz{\c&H968E8B&}ew{\alpha&HFF&}raft
+Dialogue: 1,0:12:39.82,0:12:39.86,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Mazec{\alpha&HFF&}raft
+Dialogue: 1,0:12:39.86,0:12:39.91,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Maze{\c&H3F2411&}ck{\alpha&HFF&}aft
+Dialogue: 1,0:12:39.91,0:12:39.95,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Mazecr{\alpha&HFF&}aft
+Dialogue: 1,0:12:39.95,0:12:39.99,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Mazecr{\c&H3F2411&}n{\alpha&HFF&}ft
+Dialogue: 1,0:12:39.99,0:12:40.03,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Mazecr{\c&H968E8B&}ar{\alpha&HFF&}t
+Dialogue: 1,0:12:40.03,0:12:40.07,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Mazecraf{\alpha&HFF&}t
+Dialogue: 1,0:12:40.07,0:12:40.11,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Mazecraf{\c&H968E8B&}b
+Dialogue: 1,0:12:40.11,0:12:40.16,Skills,Text,0,0,0,,{\an4\blur0.7\fscx160\fscy160\c&HCADFDE&\bord0\4a&HFF&\pos(415.29,311.47)}Mazecraft
+Dialogue: 0,0:12:40.16,0:12:42.08,Skills,Text,0,0,0,,{\fad(0,193)\blur8\fscx160\fscy160\pos(415.29,311.47)\bord20\3c&H160204&\c&H160204&\an4}Mazecraft
+Dialogue: 1,0:12:40.16,0:12:42.08,Skills,Text,0,0,0,,{=9}{\fad(0,193)\blur0.7\fscx160\fscy160\pos(415.29,311.47)\c&HCADFDE&\bord0\4a&HFF&\an4}Mazecraft
+Dialogue: 0,0:12:42.12,0:12:43.03,Skills,Text,0,0,0,,{\blur10\bord7\fscx300\fscy300\3c&HAABDC1&\c&HAABDC1&\pos(957.33,871.66)\t(17,59,1,\alpha&HFF&)\t(101,184,1,\alpha&H00&)}I can do it.
+Dialogue: 1,0:12:42.12,0:12:43.03,Skills,Text,0,0,0,,{\blur0.7\c&HC0D1D4&\bord0\fscx300\fscy300\4a&HFF&\pos(957.33,871.66)\t(17,59,1,\alpha&HFF&)\t(101,184,1,\alpha&H00&)}I can do it.
 Dialogue: 0,0:12:43.03,0:12:44.29,Italics,Rimuru INT,0,0,0,,For real?!
 Dialogue: 0,0:12:44.66,0:12:49.00,Main,Rimuru,0,0,0,,Ramiris, I'd like to interfere \Nin your Mazecraft. Is that okay?
 Dialogue: 0,0:12:49.00,0:12:52.59,Main,Ramiris,0,0,0,,Huh? Sure, but do you really want to?
@@ -230,13 +468,80 @@ Dialogue: 0,0:12:52.59,0:12:54.38,Main,Ramiris,0,0,0,,That's a {\i1}lot{\i0} of 
 Dialogue: 0,0:12:54.67,0:12:56.76,Main,Rimuru,0,0,0,,Not a problem. Do it!
 Dialogue: 0,0:12:59.09,0:13:01.26,Main,Ramiris,0,0,0,,Okay! Here we go!
 Dialogue: 0,0:13:06.14,0:13:09.48,Italics_Top,Raphael,0,0,0,,Commencing information gathering.
-Dialogue: 0,0:13:07.27,0:13:08.23,Sign_Basic,Text,0,0,0,,{\fad(325,0)\an5\fnTimes New Roman\b1\shad0\c&H0F9DEA&}Information Gathering
-Dialogue: 0,0:13:08.27,0:13:09.39,Sign_Basic,Text,0,0,0,,{\fad(125,250)\an5\fnTimes New Roman\b1\shad0\c&H0F9DEA&}Commencing
-Dialogue: 0,0:13:12.73,0:13:13.61,sign_5362_56_Pain_Nullificati,Text,0,0,0,,{\fad(200,325)\3c&H1A0072&\c&HC7D2E7&}Notice
+Comment: 0,0:13:07.27,0:13:07.31,Skills,Text,0,0,0,,{=19}Inxormation Gathering
+Dialogue: 0,0:13:07.27,0:13:07.31,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\pos(486.86,842.1)\bord12\3c&H00070E&\c&H00070E&}Inx{\alpha&HFF&}ormation Gathering
+Dialogue: 0,0:13:07.31,0:13:07.35,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\pos(486.86,842.1)\bord12\3c&H00070E&\c&H00070E&}Infoo{\alpha&HFF&}mation Gathering
+Dialogue: 0,0:13:07.35,0:13:07.39,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\pos(486.86,842.1)\bord12\3c&H00070E&\c&H00070E&}Informx{\alpha&HFF&}tion Gathering
+Dialogue: 0,0:13:07.39,0:13:07.43,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\pos(486.86,842.1)\bord12\3c&H00070E&\c&H00070E&}Informatix{\alpha&HFF&}n Gathering
+Dialogue: 0,0:13:07.43,0:13:07.48,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\pos(486.86,842.1)\bord12\3c&H00070E&\c&H00070E&}Information {\alpha&HFF&}Gathering
+Dialogue: 0,0:13:07.48,0:13:07.52,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\pos(486.86,842.1)\bord12\3c&H00070E&\c&H00070E&}Information Ge{\alpha&HFF&}thering
+Dialogue: 0,0:13:07.52,0:13:07.56,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\pos(486.86,842.1)\bord12\3c&H00070E&\c&H00070E&}Information Gatha{\alpha&HFF&}ring
+Dialogue: 0,0:13:07.56,0:13:07.60,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\pos(486.86,842.1)\bord12\3c&H00070E&\c&H00070E&}Information Gathere{\alpha&HFF&}ng
+Dialogue: 1,0:13:07.27,0:13:07.31,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\pos(486.86,842.1)\c&H068CD4&\bord0\4a&HFF&}In{\c&H076CB4&}x{\alpha&HFF&}ormation Gathering
+Dialogue: 1,0:13:07.31,0:13:07.35,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\pos(486.86,842.1)\c&H068CD4&\bord0\4a&HFF&}In{\c&H076CB4&}foo{\alpha&HFF&}mation Gathering
+Dialogue: 1,0:13:07.35,0:13:07.39,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\pos(486.86,842.1)\c&H068CD4&\bord0\4a&HFF&}Info{\c&H076CB4&}rmx{\alpha&HFF&}tion Gathering
+Dialogue: 1,0:13:07.39,0:13:07.43,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\pos(486.86,842.1)\c&H068CD4&\bord0\4a&HFF&}Informatix{\alpha&HFF&}n Gathering
+Dialogue: 1,0:13:07.43,0:13:07.48,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\pos(486.86,842.1)\c&H068CD4&\bord0\4a&HFF&}Informati{\c&H076CB4&}on {\alpha&HFF&}Gathering
+Dialogue: 1,0:13:07.48,0:13:07.52,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\pos(486.86,842.1)\c&H068CD4&\bord0\4a&HFF&}Information {\alpha&HFF&}Gethering
+Dialogue: 1,0:13:07.52,0:13:07.56,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\pos(486.86,842.1)\c&H068CD4&\bord0\4a&HFF&}Information Gatha{\alpha&HFF&}ring
+Dialogue: 1,0:13:07.56,0:13:07.60,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\pos(486.86,842.1)\c&H068CD4&\bord0\4a&HFF&}Information Gath{\c&H076CB4&}ere{\alpha&HFF&}ng
+Dialogue: 0,0:13:07.60,0:13:08.18,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\pos(486.86,842.1)\bord12\3c&H00070E&\c&H00070E&}Information Gathering
+Dialogue: 1,0:13:07.60,0:13:08.18,Skills,Text,0,0,0,,{=20}{\blur0.7\an4\fscx200\fscy200\pos(486.86,842.1)\c&H068CD4&\bord0\4a&HFF&}Information Gathering
+Comment: 1,0:13:08.18,0:13:08.22,Skills,Text,0,0,0,,{=7=12}Commencing
+Dialogue: 1,0:13:08.18,0:13:08.22,Skills,Text,0,0,0,,{=7}{\blur0.7\pos(961.49,591.7)\fscx193\fscy193\c&H068CD4&\alpha&H00&}Commencing
+Dialogue: 1,0:13:08.22,0:13:08.26,Skills,Text,0,0,0,,{=7}{\blur0.7\pos(961.49,591.7)\fscx193\fscy193\c&H068CD4&\alpha&HFF&}Commencing
+Dialogue: 1,0:13:08.26,0:13:08.30,Skills,Text,0,0,0,,{=7}{\blur0.7\pos(961.49,591.7)\fscx193\fscy193\c&H068CD4&\alpha&H81&}Commencing
+Dialogue: 1,0:13:08.30,0:13:09.10,Skills,Text,0,0,0,,{=7}{\blur0.7\pos(961.49,591.7)\fscx193\fscy193\c&H068CD4&\alpha&H00&}Commencing
+Dialogue: 1,0:13:09.10,0:13:09.14,Skills,Text,0,0,0,,{=7}{\blur0.7\pos(961.48,591.7)\fscx192.98\fscy192.98\c&H068CD4&\alpha&H00&}Commencing
+Dialogue: 1,0:13:09.14,0:13:09.18,Skills,Text,0,0,0,,{=7}{\blur0.7\pos(961.47,591.13)\fscx190.74\fscy190.74\c&H068CD4&\alpha&H00&}Commencing
+Dialogue: 1,0:13:09.18,0:13:09.22,Skills,Text,0,0,0,,{=7}{\blur0.7\pos(959.47,590.53)\fscx186.36\fscy186.36\c&H068CD4&\alpha&H00&}Commencing
+Dialogue: 1,0:13:09.22,0:13:09.26,Skills,Text,0,0,0,,{=7}{\blur0.7\pos(959.39,588.76)\fscx179.36\fscy179.36\c&H068CD4&\alpha&H00&}Commencing
+Dialogue: 1,0:13:09.26,0:13:09.31,Skills,Text,0,0,0,,{=7}{\blur0.7\pos(959.43,586.66)\fscx172.16\fscy172.16\c&H068CD4&\alpha&H00&}Commencing
+Dialogue: 1,0:13:09.31,0:13:09.35,Skills,Text,0,0,0,,{=7}{\blur0.7\pos(959.46,586.55)\fscx168.07\fscy168.07\c&H068CD4&\alpha&H00&}Commencing
+Dialogue: 0,0:13:08.18,0:13:08.22,Skills,Text,0,0,0,,{=6}{\fscx100\fscy100\blur5\pos(927.49,409.07)\p1\c&H030403&\alpha&H00&}m 28.495 235.24 l 704.345 235.24 704.345 442.25 28.495 442.25 28.495 235.24 
+Dialogue: 0,0:13:08.22,0:13:08.26,Skills,Text,0,0,0,,{=6}{\fscx100\fscy100\blur5\pos(927.49,409.07)\p1\c&H030403&\alpha&HFF&}m 28.495 235.24 l 704.345 235.24 704.345 442.25 28.495 442.25 28.495 235.24 
+Dialogue: 0,0:13:08.26,0:13:09.10,Skills,Text,0,0,0,,{=6}{\fscx100\fscy100\blur5\pos(927.49,409.07)\p1\c&H030403&\alpha&H00&}m 28.495 235.24 l 704.345 235.24 704.345 442.25 28.495 442.25 28.495 235.24 
+Dialogue: 0,0:13:09.10,0:13:09.14,Skills,Text,0,0,0,,{=6}{\fscx99.99\fscy99.99\blur5\pos(927.48,409.08)\p1\c&H030403&\alpha&H00&}m 28.495 235.24 l 704.345 235.24 704.345 442.25 28.495 442.25 28.495 235.24 
+Dialogue: 0,0:13:09.14,0:13:09.18,Skills,Text,0,0,0,,{=6}{\fscx98.83\fscy98.83\blur5\pos(927.87,410.64)\p1\c&H030403&\alpha&H00&}m 28.495 235.24 l 704.345 235.24 704.345 442.25 28.495 442.25 28.495 235.24 
+Dialogue: 0,0:13:09.18,0:13:09.22,Skills,Text,0,0,0,,{=6}{\fscx96.56\fscy96.56\blur5\pos(926.64,414.18)\p1\c&H030403&\alpha&H00&}m 28.495 235.24 l 704.345 235.24 704.345 442.25 28.495 442.25 28.495 235.24 
+Dialogue: 0,0:13:09.22,0:13:09.26,Skills,Text,0,0,0,,{=6}{\fscx92.93\fscy92.93\blur5\pos(927.79,419.04)\p1\c&H030403&\alpha&H00&}m 28.495 235.24 l 704.345 235.24 704.345 442.25 28.495 442.25 28.495 235.24 
+Dialogue: 0,0:13:09.26,0:13:09.31,Skills,Text,0,0,0,,{=6}{\fscx89.2\fscy89.2\blur5\pos(929.1,423.75)\p1\c&H030403&\alpha&H00&}m 28.495 235.24 l 704.345 235.24 704.345 442.25 28.495 442.25 28.495 235.24 
+Dialogue: 0,0:13:09.31,0:13:09.35,Skills,Text,0,0,0,,{=6=13}{\fscx87.08\fscy87.08\blur5\pos(929.85,427.51)\p1\c&H030403&\alpha&H00&}m 28.495 235.24 l 704.345 235.24 704.345 442.25 28.495 442.25 28.495 235.24 
+Dialogue: 0,0:13:12.73,0:13:13.61,Skills,Text,0,0,0,,{\blur0.7\pos(952,577.14)\c&HC4D8E7&\t(21,63,1,\c&H8174C3&)\t(63,105,1,\c&H14026E&)\t(105,146,1,\c&H8174C3&)\t(146,188,1,\c&HC4D8E7&)\t(188,230,1,\c&HC9E0E7&)\t(313,480,1,\blur3)\t(480,563,1,\blur1.3)\t(563,760,1,\blur10)\t(355,480,1,\fscx110\fscy110)\t(480,563,1,\fscx100\fscy100)\t(563,730,1,\fscx120\fscy120)\t(730,855,1,\fscx105\fscy105)}Notice
 Dialogue: 0,0:13:12.77,0:13:13.61,Italics_Top,Raphael,0,0,0,,Notice.
 Dialogue: 0,0:13:13.61,0:13:16.53,Italics_Top,Raphael,0,0,0,,Appraisal of Team Green Fury is complete.
-Dialogue: 0,0:13:13.90,0:13:16.53,sign_5362_56_Pain_Nullificati,Text,0,0,0,,{\fad(200,0)\pos(960,300)\an8\c&HCADBDE&\3c&H000000&\be6}Team Green Fury
-Dialogue: 0,0:13:14.82,0:13:16.53,Sign_Basic,Text,0,0,0,,{\fad(550,250)\an2\fnTimes New Roman\b1\shad0\be6\c&H04A4D9&\pos(960,768)}Appraisal
+Dialogue: 0,0:13:13.90,0:13:16.53,Skills,Text,0,0,0,,{\blur8\fscx120\fscy120\pos(972.58,377.14)\bord10\3c&H160204&\c&H160204&\t(0,102,1,\alpha&HD0&)\t(102,227,1,\alpha&H00&)}Team Green Fury
+Dialogue: 1,0:13:13.90,0:13:16.53,Skills,Text,0,0,0,,{\blur0.7\fscx120\fscy120\pos(972.58,377.14)\c&HBADCDE&\bord0\4a&HFF&\t(0,102,1,\alpha&HD0&)\t(102,227,1,\alpha&H00&)}Team Green Fury
+Comment: 0,0:13:14.69,0:13:14.73,Skills,Text,0,0,0,,{=36}Appraisal
+Dialogue: 0,0:13:14.69,0:13:14.73,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}J{\alpha&HFF&}praisal
+Dialogue: 0,0:13:14.82,0:13:14.86,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}J{\alpha&HFF&}ppraisal
+Dialogue: 0,0:13:14.86,0:13:14.90,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}Ae{\alpha&HFF&}praisal
+Dialogue: 0,0:13:14.90,0:13:14.94,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}Apj{\alpha&HFF&}raisal
+Dialogue: 0,0:13:14.94,0:13:14.98,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}App{\alpha&HFF&}raisal
+Dialogue: 0,0:13:14.98,0:13:15.02,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}Appj{\alpha&HFF&}aisal
+Dialogue: 0,0:13:15.02,0:13:15.07,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}Apprx{\alpha&HFF&}isal
+Dialogue: 0,0:13:15.07,0:13:15.11,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}Appra{\alpha&HFF&}isal
+Dialogue: 0,0:13:15.11,0:13:15.15,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}Apprad{\alpha&HFF&}sal
+Dialogue: 0,0:13:15.15,0:13:15.19,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}Appraik{\alpha&HFF&}al
+Dialogue: 0,0:13:15.19,0:13:15.23,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}Apprais{\alpha&HFF&}al
+Dialogue: 0,0:13:15.23,0:13:15.28,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}Appraisq{\alpha&HFF&}l
+Dialogue: 0,0:13:15.28,0:13:15.32,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}Appraisaj
+Dialogue: 0,0:13:15.32,0:13:15.36,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}Appraisal
+Dialogue: 1,0:13:14.82,0:13:14.86,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H067FBC&\bord0\4a&HFF&\pos(762.86,715.43)}J{\alpha&HFF&}ppraisal
+Dialogue: 1,0:13:14.86,0:13:14.90,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}Ae{\alpha&HFF&}praisal
+Dialogue: 1,0:13:14.90,0:13:14.94,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}Apj{\alpha&HFF&}raisal
+Dialogue: 1,0:13:14.94,0:13:14.98,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}App{\alpha&HFF&}raisal
+Dialogue: 1,0:13:14.98,0:13:15.02,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}Appj{\alpha&HFF&}aisal
+Dialogue: 1,0:13:15.02,0:13:15.07,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}Apprx{\alpha&HFF&}isal
+Dialogue: 1,0:13:15.07,0:13:15.11,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}Appra{\alpha&HFF&}isal
+Dialogue: 1,0:13:15.11,0:13:15.15,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}Apprad{\alpha&HFF&}sal
+Dialogue: 1,0:13:15.15,0:13:15.19,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}Appraik{\alpha&HFF&}al
+Dialogue: 1,0:13:15.19,0:13:15.23,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}Apprais{\alpha&HFF&}al
+Dialogue: 1,0:13:15.23,0:13:15.28,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}Appraisq{\alpha&HFF&}l
+Dialogue: 1,0:13:15.28,0:13:15.32,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}Appraisaj
+Dialogue: 1,0:13:15.32,0:13:15.36,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}Appraisal
+Dialogue: 0,0:13:15.36,0:13:16.53,Skills,Text,0,0,0,,{\blur8\an4\fscx200\fscy200\bord12\3c&H00070E&\c&H00070E&\pos(762.86,715.43)}Appraisal
+Dialogue: 1,0:13:15.36,0:13:16.53,Skills,Text,0,0,0,,{=37}{\blur0.7\an4\fscx200\fscy200\c&H068CD4&\bord0\4a&HFF&\pos(762.86,715.43)}Appraisal
 Dialogue: 0,0:13:17.40,0:13:18.65,Main,Rimuru,0,0,0,,I see.
 Dialogue: 0,0:13:18.65,0:13:20.57,Main,Ramiris,0,0,0,,Huh? You're done already?
 Dialogue: 0,0:13:20.57,0:13:22.49,Main,Veldora,0,0,0,,Did you find anything out?
@@ -253,18 +558,268 @@ Dialogue: 0,0:13:44.89,0:13:47.81,Main,Kurobe,0,0,0,,What're ya talkin' about, G
 Dialogue: 0,0:13:51.35,0:13:53.69,Main,Garm,0,0,0,,The gear made specially for avatars...
 Dialogue: 0,0:13:53.69,0:13:55.27,Main,Kurobe,0,0,0,,...is done!
 Dialogue: 0,0:13:55.27,0:13:56.82,Main,Rimuru,0,0,0,,You're the best ever!
-Dialogue: 0,0:13:59.07,0:14:01.82,Sign_Basic,Text,0,0,0,,{\fad(175,0)\pos(108,786)\an1\fnTimes New Roman\b1\c&HD1D9D6&}Heavy Living Armor
-Dialogue: 0,0:13:59.07,0:14:01.82,Sign_Basic,Text,0,0,0,,{\fad(825,0)\pos(108,882)\an1\fnTimes New Roman\b1\c&HD1D9D6&\fs54}Class: Berserker
-Dialogue: 0,0:13:59.44,0:14:01.82,Sign_Basic,Text,0,0,0,,{\fad(675,0)\pos(108,975)\an1\fnTimes New Roman\b1\c&HD1D9D6&\fs54}Equipment: Death Axe/Heavy Full Plate
-Dialogue: 0,0:14:04.07,0:14:06.74,Sign_Basic,Text,0,0,0,,{\fad(175,0)\pos(1812,786)\an3\fnTimes New Roman\b1\c&HD1D9D6&}Slime
-Dialogue: 0,0:14:04.24,0:14:06.74,Sign_Basic,Text,0,0,0,,{\fad(675,0)\pos(1812,882)\an3\fnTimes New Roman\b1\c&HD1D9D6&\fs54}Class: Assassin
-Dialogue: 0,0:14:04.45,0:14:06.74,Sign_Basic,Text,0,0,0,,{\fad(675,0)\pos(1812,975)\an3\fnTimes New Roman\b1\c&HD1D9D6&\fs54}Equipment: Death Pickaxe/Crimson Cape
-Dialogue: 0,0:14:09.00,0:14:11.37,Sign_Basic,Text,0,0,0,,{\fad(175,0)\pos(108,786)\an1\fnTimes New Roman\b1\c&HD1D9D6&}Skeleton
-Dialogue: 0,0:14:09.20,0:14:11.37,Sign_Basic,Text,0,0,0,,{\fad(625,0)\pos(108,852)\an1\fnTimes New Roman\b1\c&HD1D9D6&\fs54}Class: Fighter
-Dialogue: 0,0:14:09.37,0:14:11.37,Sign_Basic,Text,0,0,0,,{\fad(675,0)\pos(108,975)\an1\fnTimes New Roman\b1\c&HD1D9D6&\fs54}Equipment: Death Bastard/\NHell Mail/Gate Shield
-Dialogue: 0,0:14:13.63,0:14:16.09,Sign_Basic,Text,0,0,0,,{\fad(175,0)\pos(1812,786)\an3\fnTimes New Roman\b1\c&HD1D9D6&}Ghost
-Dialogue: 0,0:14:13.79,0:14:16.09,Sign_Basic,Text,0,0,0,,{\fad(650,0)\pos(1812,882)\an3\fnTimes New Roman\b1\c&HD1D9D6&\fs54}Class: Sorcerer
-Dialogue: 0,0:14:14.04,0:14:16.09,Sign_Basic,Text,0,0,0,,{\fad(625,0)\pos(1812,975)\an3\fnTimes New Roman\b1\c&HD1D9D6&\fs54}Equipment: Death Scythe/Hell Clothes
+Comment: 0,0:13:59.07,0:14:01.82,Skills,Text,0,0,0,,{=38}Heavy Living Armor
+Dialogue: 0,0:13:59.07,0:14:01.82,Skills,Text,0,0,0,,{\blur7\an4\fscx200\fscy200\pos(144,698.67)\bord11\3c&H000000&\c&H000000&\t(19,61,1,\alpha&HFF&)\t(61,103,1,\alpha&H00&)}Heavy Living Armor
+Dialogue: 1,0:13:59.07,0:14:01.82,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\pos(144,698.67)\c&HC9DADB&\bord0\4a&HFF&\t(19,61,1,\alpha&HFF&)\t(103,186,1,\alpha&H00&)}Heavy Living Armor
+Dialogue: 0,0:13:59.32,0:13:59.36,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Cj{\alpha&HFF&}ass: Berserker
+Dialogue: 0,0:13:59.36,0:13:59.40,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Clz{\alpha&HFF&}ss: Berserker
+Dialogue: 0,0:13:59.40,0:13:59.44,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Clad{\alpha&HFF&}s: Berserker
+Dialogue: 0,0:13:59.44,0:13:59.49,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Clasr{\alpha&HFF&}: Berserker
+Dialogue: 0,0:13:59.49,0:13:59.53,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Class:{\alpha&HFF&} Berserker
+Dialogue: 0,0:13:59.53,0:13:59.57,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Class: {\alpha&HFF&}Berserker
+Dialogue: 0,0:13:59.57,0:13:59.61,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Class: J{\alpha&HFF&}erserker
+Dialogue: 0,0:13:59.61,0:13:59.65,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Class: Bed{\alpha&HFF&}serker
+Dialogue: 0,0:13:59.65,0:13:59.69,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Class: Berr{\alpha&HFF&}erker
+Dialogue: 0,0:13:59.69,0:13:59.74,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Class: Bersz{\alpha&HFF&}rker
+Dialogue: 0,0:13:59.74,0:13:59.78,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Class: Bersek{\alpha&HFF&}ker
+Dialogue: 0,0:13:59.78,0:13:59.82,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Class: Bersere{\alpha&HFF&}er
+Dialogue: 0,0:13:59.82,0:13:59.86,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Class: Berserkq{\alpha&HFF&}r
+Dialogue: 0,0:13:59.86,0:13:59.90,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Class: Berserker
+Dialogue: 1,0:13:59.32,0:13:59.36,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Cj{\alpha&HFF&}ass: Berserker
+Dialogue: 1,0:13:59.36,0:13:59.40,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}C{\c&H676762&}lz{\alpha&HFF&}ss: Berserker
+Dialogue: 1,0:13:59.40,0:13:59.44,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Clad{\alpha&HFF&}s: Berserker
+Dialogue: 1,0:13:59.44,0:13:59.49,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Clasr{\alpha&HFF&}: Berserker
+Dialogue: 1,0:13:59.49,0:13:59.53,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class:{\alpha&HFF&} Berserker
+Dialogue: 1,0:13:59.53,0:13:59.57,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: {\alpha&HFF&}Berserker
+Dialogue: 1,0:13:59.57,0:13:59.61,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: J{\alpha&HFF&}erserker
+Dialogue: 1,0:13:59.61,0:13:59.65,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Bed{\alpha&HFF&}serker
+Dialogue: 1,0:13:59.65,0:13:59.69,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Berr{\alpha&HFF&}erker
+Dialogue: 1,0:13:59.69,0:13:59.74,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Ber{\c&H676762&}sz{\alpha&HFF&}rker
+Dialogue: 1,0:13:59.74,0:13:59.78,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Bersek{\alpha&HFF&}ker
+Dialogue: 1,0:13:59.78,0:13:59.82,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Berse{\c&H676762&}re{\alpha&HFF&}er
+Dialogue: 1,0:13:59.82,0:13:59.86,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Berserkq{\alpha&HFF&}r
+Dialogue: 1,0:13:59.86,0:13:59.90,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Berserk{\c&H676762&}er
+Dialogue: 0,0:13:59.90,0:14:01.82,Skills,Text,0,0,0,,{\blur7\an4\pos(144,829.33)\bord11\3c&H000000&\c&H000000&}Class: Berserker
+Dialogue: 1,0:13:59.90,0:14:01.82,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Berserker
+Dialogue: 0,0:13:59.49,0:13:59.53,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Eqq{\alpha&HFF&}ipment: Death Axe/Heavy Full Plate
+Dialogue: 0,0:13:59.53,0:13:59.57,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equiz{\alpha&HFF&}ment: Death Axe/Heavy Full Plate
+Dialogue: 0,0:13:59.57,0:13:59.61,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipmej{\alpha&HFF&}t: Death Axe/Heavy Full Plate
+Dialogue: 0,0:13:59.61,0:13:59.65,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment:{\alpha&HFF&} Death Axe/Heavy Full Plate
+Dialogue: 0,0:13:59.65,0:13:59.69,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Dz{\alpha&HFF&}ath Axe/Heavy Full Plate
+Dialogue: 0,0:13:59.69,0:13:59.74,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Deaq{\alpha&HFF&}h Axe/Heavy Full Plate
+Dialogue: 0,0:13:59.74,0:13:59.78,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death B{\alpha&HFF&}xe/Heavy Full Plate
+Dialogue: 0,0:13:59.78,0:13:59.82,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Axa{\alpha&HFF&}/Heavy Full Plate
+Dialogue: 0,0:13:59.82,0:13:59.86,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Axe/Hq{\alpha&HFF&}avy Full Plate
+Dialogue: 0,0:13:59.86,0:13:59.90,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Axe/Head{\alpha&HFF&}y Full Plate
+Dialogue: 0,0:13:59.90,0:13:59.94,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Axe/Heavy J{\alpha&HFF&}ull Plate
+Dialogue: 0,0:13:59.94,0:13:59.99,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Axe/Heavy Fum{\alpha&HFF&}l Plate
+Dialogue: 0,0:13:59.99,0:14:00.03,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Axe/Heavy Full E{\alpha&HFF&}late
+Dialogue: 0,0:14:00.03,0:14:00.07,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Axe/Heavy Full Pln{\alpha&HFF&}te
+Dialogue: 0,0:14:00.07,0:14:00.11,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Axe/Heavy Full Plat{\alpha&HFF&}e
+Dialogue: 1,0:13:59.49,0:13:59.53,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Eqq{\alpha&HFF&}ipment: Death Axe/Heavy Full Plate
+Dialogue: 1,0:13:59.53,0:13:59.57,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equiz{\alpha&HFF&}ment: Death Axe/Heavy Full Plate
+Dialogue: 1,0:13:59.57,0:13:59.61,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipmej{\alpha&HFF&}t: Death Axe/Heavy Full Plate
+Dialogue: 1,0:13:59.61,0:13:59.65,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment:{\alpha&HFF&} Death Axe/Heavy Full Plate
+Dialogue: 1,0:13:59.65,0:13:59.69,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Dz{\alpha&HFF&}ath Axe/Heavy Full Plate
+Dialogue: 1,0:13:59.69,0:13:59.74,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Deaq{\alpha&HFF&}h Axe/Heavy Full Plate
+Dialogue: 1,0:13:59.74,0:13:59.78,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death B{\alpha&HFF&}xe/Heavy Full Plate
+Dialogue: 1,0:13:59.78,0:13:59.82,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Axa{\alpha&HFF&}/Heavy Full Plate
+Dialogue: 1,0:13:59.82,0:13:59.86,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Axe{\c&H676762&}/Hq{\alpha&HFF&}avy Full Plate
+Dialogue: 1,0:13:59.86,0:13:59.90,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Axe/{\c&H676762&}Head{\alpha&HFF&}y Full Plate
+Dialogue: 1,0:13:59.90,0:13:59.94,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Axe/Heavy J{\alpha&HFF&}ull Plate
+Dialogue: 1,0:13:59.94,0:13:59.99,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Axe/Heavy {\c&H676762&}Fum{\alpha&HFF&}l Plate
+Dialogue: 1,0:13:59.99,0:14:00.03,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Axe/Heavy Fu{\c&H676762&}ll E{\alpha&HFF&}late
+Dialogue: 1,0:14:00.03,0:14:00.07,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Axe/Heavy Full {\c&H0D100F&}Pln{\alpha&HFF&}te
+Dialogue: 1,0:14:00.07,0:14:00.11,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Axe/Heavy Full Plat{\alpha&HFF&}e
+Dialogue: 0,0:14:00.11,0:14:01.82,Skills,Text,0,0,0,,{\blur7\an4\pos(144,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Axe/Heavy Full Plate
+Dialogue: 1,0:14:00.11,0:14:01.82,Skills,Text,0,0,0,,{=39}{\blur0.7\an4\pos(144,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Axe/Heavy Full Plate
+Comment: 0,0:14:04.07,0:14:06.74,Skills,Text,0,0,0,,{=117}Slime
+Dialogue: 0,0:14:04.07,0:14:06.74,Skills,Text,0,0,0,,{\blur7\an6\fscx200\fscy200\pos(1844,698.67)\bord11\3c&H000000&\c&H000000&\t(19,61,1,\alpha&HFF&)\t(61,103,1,\alpha&H00&)}Slime
+Dialogue: 1,0:14:04.07,0:14:06.74,Skills,Text,0,0,0,,{\blur0.7\an6\fscx200\fscy200\pos(1844,698.67)\c&HC9DADB&\bord0\4a&HFF&\t(19,61,1,\alpha&HFF&)\t(108,186,1,\alpha&H00&)}Slime
+Dialogue: 0,0:14:04.32,0:14:04.37,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}X{\alpha&HFF&}lass: Assassin
+Dialogue: 0,0:14:04.37,0:14:04.41,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Cr{\alpha&HFF&}ass: Assassin
+Dialogue: 0,0:14:04.41,0:14:04.45,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Clk{\alpha&HFF&}ss: Assassin
+Dialogue: 0,0:14:04.45,0:14:04.49,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Clae{\alpha&HFF&}s: Assassin
+Dialogue: 0,0:14:04.49,0:14:04.53,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Clasz{\alpha&HFF&}: Assassin
+Dialogue: 0,0:14:04.53,0:14:04.57,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Class:{\alpha&HFF&} Assassin
+Dialogue: 0,0:14:04.57,0:14:04.62,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Class: {\alpha&HFF&}Assassin
+Dialogue: 0,0:14:04.62,0:14:04.66,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Class: R{\alpha&HFF&}ssassin
+Dialogue: 0,0:14:04.66,0:14:04.70,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Class: Ae{\alpha&HFF&}sassin
+Dialogue: 0,0:14:04.70,0:14:04.74,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Class: Asw{\alpha&HFF&}assin
+Dialogue: 0,0:14:04.74,0:14:04.78,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Class: Asse{\alpha&HFF&}ssin
+Dialogue: 0,0:14:04.78,0:14:04.82,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Class: Assab{\alpha&HFF&}sin
+Dialogue: 0,0:14:04.82,0:14:04.87,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Class: Assasj{\alpha&HFF&}in
+Dialogue: 0,0:14:04.87,0:14:04.91,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Class: Assassd{\alpha&HFF&}n
+Dialogue: 1,0:14:04.32,0:14:04.37,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}X{\alpha&HFF&}lass: Assassin
+Dialogue: 1,0:14:04.37,0:14:04.41,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}C{\c&H676762&}r{\alpha&HFF&}ass: Assassin
+Dialogue: 1,0:14:04.41,0:14:04.45,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Clk{\alpha&HFF&}ss: Assassin
+Dialogue: 1,0:14:04.45,0:14:04.49,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Clae{\alpha&HFF&}s: Assassin
+Dialogue: 1,0:14:04.49,0:14:04.53,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Clasz{\alpha&HFF&}: Assassin
+Dialogue: 1,0:14:04.53,0:14:04.57,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class{\c&H676762&}:{\alpha&HFF&} Assassin
+Dialogue: 1,0:14:04.57,0:14:04.62,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: {\alpha&HFF&}Assassin
+Dialogue: 1,0:14:04.62,0:14:04.66,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: R{\alpha&HFF&}ssassin
+Dialogue: 1,0:14:04.66,0:14:04.70,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Ae{\alpha&HFF&}sassin
+Dialogue: 1,0:14:04.70,0:14:04.74,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: A{\c&H676762&}sw{\alpha&HFF&}assin
+Dialogue: 1,0:14:04.74,0:14:04.78,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Asse{\alpha&HFF&}ssin
+Dialogue: 1,0:14:04.78,0:14:04.82,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Ass{\c&H676762&}ab{\alpha&HFF&}sin
+Dialogue: 1,0:14:04.82,0:14:04.87,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Assasj{\alpha&HFF&}in
+Dialogue: 1,0:14:04.87,0:14:04.91,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Assas{\c&H676762&}sd{\alpha&HFF&}n
+Dialogue: 0,0:14:04.91,0:14:06.74,Skills,Text,0,0,0,,{\blur7\an4\pos(1536.266,829.33)\bord11\3c&H000000&\c&H000000&}Class: Assassin
+Dialogue: 1,0:14:04.91,0:14:06.74,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1536.266,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Assassin
+Dialogue: 0,0:14:04.49,0:14:04.53,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Eqd{\alpha&HFF&}ipment: Death Pickaxe/Crimson Cape
+Dialogue: 0,0:14:04.53,0:14:04.57,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equim{\alpha&HFF&}ment: Death Pickaxe/Crimson Cape
+Dialogue: 0,0:14:04.57,0:14:04.62,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipmew{\alpha&HFF&}t: Death Pickaxe/Crimson Cape
+Dialogue: 0,0:14:04.62,0:14:04.66,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment:{\alpha&HFF&} Death Pickaxe/Crimson Cape
+Dialogue: 0,0:14:04.66,0:14:04.70,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Dm{\alpha&HFF&}ath Pickaxe/Crimson Cape
+Dialogue: 0,0:14:04.70,0:14:04.74,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Dead{\alpha&HFF&}h Pickaxe/Crimson Cape
+Dialogue: 0,0:14:04.74,0:14:04.78,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death D{\alpha&HFF&}ickaxe/Crimson Cape
+Dialogue: 0,0:14:04.78,0:14:04.82,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Pix{\alpha&HFF&}kaxe/Crimson Cape
+Dialogue: 0,0:14:04.82,0:14:04.87,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Pickaw{\alpha&HFF&}e/Crimson Cape
+Dialogue: 0,0:14:04.87,0:14:04.91,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Pickaxe/{\alpha&HFF&}Crimson Cape
+Dialogue: 0,0:14:04.91,0:14:04.95,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Pickaxe/Crn{\alpha&HFF&}mson Cape
+Dialogue: 0,0:14:04.95,0:14:04.99,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Pickaxe/Crimo{\alpha&HFF&}on Cape
+Dialogue: 0,0:14:04.99,0:14:05.03,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Pickaxe/Crimson {\alpha&HFF&}Cape
+Dialogue: 0,0:14:05.03,0:14:05.07,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Pickaxe/Crimson Ca{\alpha&HFF&}pe
+Dialogue: 0,0:14:05.07,0:14:05.12,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Pickaxe/Crimson Capr
+Dialogue: 1,0:14:04.49,0:14:04.53,Skills,Text,0,0,0,,{=100}{\blur0.7\an4\pos(974.469,937.34)\c&H9DA0A4&\bord0\4a&HFF&}Eqd{\alpha&HFF&}ipment: Death Pickaxe/Crimson Cape
+Dialogue: 1,0:14:04.53,0:14:04.57,Skills,Text,0,0,0,,{=101}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Eq{\c&H9DA0A4&}uim{\alpha&HFF&}ment: Death Pickaxe/Crimson Cape
+Dialogue: 1,0:14:04.57,0:14:04.62,Skills,Text,0,0,0,,{=102}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equi{\c&H676762&}pmew{\alpha&HFF&}t: Death Pickaxe/Crimson Cape
+Dialogue: 1,0:14:04.62,0:14:04.66,Skills,Text,0,0,0,,{=103}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment:{\alpha&HFF&} Death Pickaxe/Crimson Cape
+Dialogue: 1,0:14:04.66,0:14:04.70,Skills,Text,0,0,0,,{=104}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Dm{\alpha&HFF&}ath Pickaxe/Crimson Cape
+Dialogue: 1,0:14:04.70,0:14:04.74,Skills,Text,0,0,0,,{=105}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Dead{\alpha&HFF&}h Pickaxe/Crimson Cape
+Dialogue: 1,0:14:04.74,0:14:04.78,Skills,Text,0,0,0,,{=106}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death D{\alpha&HFF&}ickaxe/Crimson Cape
+Dialogue: 1,0:14:04.78,0:14:04.82,Skills,Text,0,0,0,,{=107}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death {\c&H676762&}Pix{\alpha&HFF&}kaxe/Crimson Cape
+Dialogue: 1,0:14:04.82,0:14:04.87,Skills,Text,0,0,0,,{=108}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Pickaw{\alpha&HFF&}e/Crimson Cape
+Dialogue: 1,0:14:04.87,0:14:04.91,Skills,Text,0,0,0,,{=109}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Pickaxe/{\alpha&HFF&}Crimson Cape
+Dialogue: 1,0:14:04.91,0:14:04.95,Skills,Text,0,0,0,,{=110}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Pickaxe/Crn{\alpha&HFF&}mson Cape
+Dialogue: 1,0:14:04.95,0:14:04.99,Skills,Text,0,0,0,,{=111}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Pickaxe/Crimo{\alpha&HFF&}on Cape
+Dialogue: 1,0:14:04.99,0:14:05.03,Skills,Text,0,0,0,,{=112}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Pickaxe/Crimson {\alpha&HFF&}Cape
+Dialogue: 1,0:14:05.03,0:14:05.07,Skills,Text,0,0,0,,{=113}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Pickaxe/Crimson Ca{\alpha&HFF&}pe
+Dialogue: 1,0:14:05.07,0:14:05.12,Skills,Text,0,0,0,,{=114}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Pickaxe/Crimson Capr
+Dialogue: 0,0:14:05.12,0:14:06.74,Skills,Text,0,0,0,,{\blur7\an4\pos(974.469,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Pickaxe/Crimson Cape
+Dialogue: 1,0:14:05.12,0:14:06.74,Skills,Text,0,0,0,,{=118}{\blur0.7\an4\pos(974.469,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Pickaxe/Crimson Cape
+Comment: 0,0:14:09.00,0:14:11.37,Skills,Text,0,0,0,,{=137}Skeleton
+Dialogue: 0,0:14:09.00,0:14:11.37,Skills,Text,0,0,0,,{\blur7\an4\fscx200\fscy200\pos(144,98.67)\bord11\3c&H000000&\c&H000000&\t(19,61,1,\alpha&HFF&)\t(61,103,1,\alpha&H00&)}Skeleton
+Dialogue: 1,0:14:09.00,0:14:11.37,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\pos(144,98.67)\c&HC9DADB&\bord0\4a&HFF&\t(19,57,1,\alpha&HFF&)\t(103,186,1,\alpha&H00&)}Skeleton
+Dialogue: 0,0:14:09.25,0:14:09.29,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}W{\alpha&HFF&}lass: Fighter
+Dialogue: 0,0:14:09.29,0:14:09.33,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Cb{\alpha&HFF&}ass: Fighter
+Dialogue: 0,0:14:09.33,0:14:09.37,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Cle{\alpha&HFF&}ss: Fighter
+Dialogue: 0,0:14:09.37,0:14:09.41,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Clan{\alpha&HFF&}s: Fighter
+Dialogue: 0,0:14:09.41,0:14:09.45,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Clasd{\alpha&HFF&}: Fighter
+Dialogue: 0,0:14:09.45,0:14:09.50,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Class:{\alpha&HFF&} Fighter
+Dialogue: 0,0:14:09.50,0:14:09.54,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Class: {\alpha&HFF&}Fighter
+Dialogue: 0,0:14:09.54,0:14:09.58,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Class: Z{\alpha&HFF&}ighter
+Dialogue: 0,0:14:09.58,0:14:09.62,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Class: Fw{\alpha&HFF&}ghter
+Dialogue: 0,0:14:09.62,0:14:09.66,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Class: Fim{\alpha&HFF&}hter
+Dialogue: 0,0:14:09.66,0:14:09.70,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Class: Figm{\alpha&HFF&}ter
+Dialogue: 0,0:14:09.70,0:14:09.75,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Class: Fighq{\alpha&HFF&}er
+Dialogue: 0,0:14:09.75,0:14:09.79,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Class: Fightx{\alpha&HFF&}r
+Dialogue: 0,0:14:09.79,0:14:09.83,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Class: Fighten
+Dialogue: 0,0:14:09.83,0:14:09.87,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Class: Fighter
+Dialogue: 1,0:14:09.25,0:14:09.29,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}W{\alpha&HFF&}lass: Fighter
+Dialogue: 1,0:14:09.29,0:14:09.33,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}C{\c&H676762&}b{\alpha&HFF&}ass: Fighter
+Dialogue: 1,0:14:09.33,0:14:09.37,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Cle{\alpha&HFF&}ss: Fighter
+Dialogue: 1,0:14:09.37,0:14:09.41,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Clan{\alpha&HFF&}s: Fighter
+Dialogue: 1,0:14:09.41,0:14:09.45,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Clasd{\alpha&HFF&}: Fighter
+Dialogue: 1,0:14:09.45,0:14:09.50,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Class{\c&H676762&}:{\alpha&HFF&} Fighter
+Dialogue: 1,0:14:09.50,0:14:09.54,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Class: {\alpha&HFF&}Fighter
+Dialogue: 1,0:14:09.54,0:14:09.58,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Z{\alpha&HFF&}ighter
+Dialogue: 1,0:14:09.58,0:14:09.62,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Fw{\alpha&HFF&}ghter
+Dialogue: 1,0:14:09.62,0:14:09.66,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Class: F{\c&H676762&}im{\alpha&HFF&}hter
+Dialogue: 1,0:14:09.66,0:14:09.70,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Figm{\alpha&HFF&}ter
+Dialogue: 1,0:14:09.70,0:14:09.75,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Fig{\c&H676762&}hq{\alpha&HFF&}er
+Dialogue: 1,0:14:09.75,0:14:09.79,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Fightx{\alpha&HFF&}r
+Dialogue: 1,0:14:09.79,0:14:09.83,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Fight{\c&H676762&}en
+Dialogue: 1,0:14:09.83,0:14:09.87,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Fighter
+Dialogue: 0,0:14:09.87,0:14:11.37,Skills,Text,0,0,0,,{\blur7\an4\pos(144,229.33)\bord11\3c&H000000&\c&H000000&}Class: Fighter
+Dialogue: 1,0:14:09.87,0:14:11.37,Skills,Text,0,0,0,,{\blur0.7\an4\pos(144,229.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Fighter
+Dialogue: 0,0:14:09.41,0:14:09.45,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Eqz{\alpha&HFF&}ipment: Death Bastard/\NHell Mail/Gate Shield
+Dialogue: 0,0:14:09.45,0:14:09.50,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipn{\alpha&HFF&}ent: Death Bastard/\NHell Mail/Gate Shield
+Dialogue: 0,0:14:09.50,0:14:09.54,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipmenj{\alpha&HFF&}: Death Bastard/\NHell Mail/Gate Shield
+Dialogue: 0,0:14:09.54,0:14:09.58,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: D{\alpha&HFF&}eath Bastard/\NHell Mail/Gate Shield
+Dialogue: 0,0:14:09.58,0:14:09.62,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: Deax{\alpha&HFF&}h Bastard/\NHell Mail/Gate Shield
+Dialogue: 0,0:14:09.62,0:14:09.66,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death R{\alpha&HFF&}astard/\NHell Mail/Gate Shield
+Dialogue: 0,0:14:09.66,0:14:09.70,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Base{\alpha&HFF&}ard/\NHell Mail/Gate Shield
+Dialogue: 0,0:14:09.70,0:14:09.75,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Bastare{\alpha&HFF&}/\NHell Mail/Gate Shield
+Dialogue: 0,0:14:09.75,0:14:09.79,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Bastard/\NM{\alpha&HFF&}ell Mail/Gate Shield
+Dialogue: 0,0:14:09.79,0:14:09.83,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Bastard/\NHelr{\alpha&HFF&} Mail/Gate Shield
+Dialogue: 0,0:14:09.83,0:14:09.87,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Bastard/\NHell Mo{\alpha&HFF&}il/Gate Shield
+Dialogue: 0,0:14:09.87,0:14:09.91,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Bastard/\NHell Mail/{\alpha&HFF&}Gate Shield
+Dialogue: 0,0:14:09.91,0:14:09.95,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Bastard/\NHell Mail/Gax{\alpha&HFF&}e Shield
+Dialogue: 0,0:14:09.95,0:14:10.00,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Bastard/\NHell Mail/Gate R{\alpha&HFF&}hield
+Dialogue: 0,0:14:10.00,0:14:10.04,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Bastard/\NHell Mail/Gate Shib{\alpha&HFF&}ld
+Dialogue: 1,0:14:09.41,0:14:09.45,Skills,Text,0,0,0,,{=121}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Eqz{\alpha&HFF&}ipment: Death Bastard/\NHell Mail/Gate Shield
+Dialogue: 1,0:14:09.45,0:14:09.50,Skills,Text,0,0,0,,{=122}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipn{\alpha&HFF&}ent: Death Bastard/\NHell Mail/Gate Shield
+Dialogue: 1,0:14:09.50,0:14:09.54,Skills,Text,0,0,0,,{=123}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipmenj{\alpha&HFF&}: Death Bastard/\NHell Mail/Gate Shield
+Dialogue: 1,0:14:09.54,0:14:09.58,Skills,Text,0,0,0,,{=124}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: {\c&H9DA0A4&}D{\alpha&HFF&}eath Bastard/\NHell Mail/Gate Shield
+Dialogue: 1,0:14:09.58,0:14:09.62,Skills,Text,0,0,0,,{=125}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: D{\c&H676762&}eax{\alpha&HFF&}h Bastard/\NHell Mail/Gate Shield
+Dialogue: 1,0:14:09.62,0:14:09.66,Skills,Text,0,0,0,,{=126}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death R{\alpha&HFF&}astard/\NHell Mail/Gate Shield
+Dialogue: 1,0:14:09.66,0:14:09.70,Skills,Text,0,0,0,,{=127}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Base{\alpha&HFF&}ard/\NHell Mail/Gate Shield
+Dialogue: 1,0:14:09.70,0:14:09.75,Skills,Text,0,0,0,,{=128}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Bast{\c&H9DA0A4&}are{\alpha&HFF&}/\NHell Mail/Gate Shield
+Dialogue: 1,0:14:09.75,0:14:09.79,Skills,Text,0,0,0,,{=129}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Bastard/\NM{\alpha&HFF&}ell Mail/Gate Shield
+Dialogue: 1,0:14:09.79,0:14:09.83,Skills,Text,0,0,0,,{=130}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Bastard/\NHelr{\alpha&HFF&} Mail/Gate Shield
+Dialogue: 1,0:14:09.83,0:14:09.87,Skills,Text,0,0,0,,{=131}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Bastard/\NHell Mo{\alpha&HFF&}il/Gate Shield
+Dialogue: 1,0:14:09.87,0:14:09.91,Skills,Text,0,0,0,,{=132}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Bastard/\NHell Mail{\c&H676762&}/{\alpha&HFF&}Gate Shield
+Dialogue: 1,0:14:09.91,0:14:09.95,Skills,Text,0,0,0,,{=133}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Bastard/\NHell Mail/Gax{\alpha&HFF&}e Shield
+Dialogue: 1,0:14:09.95,0:14:10.00,Skills,Text,0,0,0,,{=134}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Bastard/\NHell Mail/Gate R{\alpha&HFF&}hield
+Dialogue: 1,0:14:10.00,0:14:10.04,Skills,Text,0,0,0,,{=135}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Bastard/\NHell Mail/Gate {\c&H676762&}Shib{\alpha&HFF&}ld
+Dialogue: 0,0:14:10.04,0:14:11.37,Skills,Text,0,0,0,,{\blur7\an4\pos(144,337.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Bastard/\NHell Mail/Gate Shield
+Dialogue: 1,0:14:10.04,0:14:11.37,Skills,Text,0,0,0,,{=138}{\blur0.7\an4\pos(144,337.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Bastard/\NHell Mail/Gate Shield
+Comment: 0,0:14:13.63,0:14:16.09,Skills,Text,0,0,0,,{=156}Ghost
+Dialogue: 0,0:14:13.63,0:14:16.09,Skills,Text,0,0,0,,{\blur7\an4\fscx200\fscy200\pos(1600.469,698.67)\bord11\3c&H000000&\c&H000000&\t(19,57,1,\alpha&HFF&)\t(61,103,1,\alpha&H00&)}Ghost
+Dialogue: 1,0:14:13.63,0:14:16.09,Skills,Text,0,0,0,,{\blur0.7\an4\fscx200\fscy200\pos(1600.469,698.67)\c&HC9DADB&\bord0\4a&HFF&\t(19,57,1,\alpha&HFF&)\t(103,186,1,\alpha&H00&)}Ghost
+Dialogue: 0,0:14:13.88,0:14:13.92,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}K{\alpha&HFF&}lass: Sorcerer
+Dialogue: 0,0:14:13.92,0:14:13.96,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Cd{\alpha&HFF&}ass: Sorcerer
+Dialogue: 0,0:14:13.96,0:14:14.00,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Clr{\alpha&HFF&}ss: Sorcerer
+Dialogue: 0,0:14:14.00,0:14:14.04,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Clax{\alpha&HFF&}s: Sorcerer
+Dialogue: 0,0:14:14.04,0:14:14.08,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Clasz{\alpha&HFF&}: Sorcerer
+Dialogue: 0,0:14:14.08,0:14:14.13,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Class:{\alpha&HFF&} Sorcerer
+Dialogue: 0,0:14:14.13,0:14:14.17,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Class: {\alpha&HFF&}Sorcerer
+Dialogue: 0,0:14:14.17,0:14:14.21,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Class: E{\alpha&HFF&}orcerer
+Dialogue: 0,0:14:14.21,0:14:14.25,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Class: So{\alpha&HFF&}rcerer
+Dialogue: 0,0:14:14.25,0:14:14.29,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Class: Sow{\alpha&HFF&}cerer
+Dialogue: 0,0:14:14.29,0:14:14.33,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Class: Sorz{\alpha&HFF&}erer
+Dialogue: 0,0:14:14.33,0:14:14.38,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Class: Sorcd{\alpha&HFF&}rer
+Dialogue: 0,0:14:14.38,0:14:14.42,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Class: Sorceb{\alpha&HFF&}er
+Dialogue: 0,0:14:14.42,0:14:14.46,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Class: Sorcerk{\alpha&HFF&}r
+Dialogue: 1,0:14:13.88,0:14:13.92,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}K{\alpha&HFF&}lass: Sorcerer
+Dialogue: 1,0:14:13.92,0:14:13.96,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}C{\c&H676762&}d{\alpha&HFF&}ass: Sorcerer
+Dialogue: 1,0:14:13.96,0:14:14.00,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Clr{\alpha&HFF&}ss: Sorcerer
+Dialogue: 1,0:14:14.00,0:14:14.04,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Clax{\alpha&HFF&}s: Sorcerer
+Dialogue: 1,0:14:14.04,0:14:14.08,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Clasz{\alpha&HFF&}: Sorcerer
+Dialogue: 1,0:14:14.08,0:14:14.13,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class{\c&H676762&}:{\alpha&HFF&} Sorcerer
+Dialogue: 1,0:14:14.13,0:14:14.17,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: {\alpha&HFF&}Sorcerer
+Dialogue: 1,0:14:14.17,0:14:14.21,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: E{\alpha&HFF&}orcerer
+Dialogue: 1,0:14:14.21,0:14:14.25,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: So{\alpha&HFF&}rcerer
+Dialogue: 1,0:14:14.25,0:14:14.29,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: So{\c&H676762&}w{\alpha&HFF&}cerer
+Dialogue: 1,0:14:14.29,0:14:14.33,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Sorz{\alpha&HFF&}erer
+Dialogue: 1,0:14:14.33,0:14:14.38,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Sorcd{\alpha&HFF&}rer
+Dialogue: 1,0:14:14.38,0:14:14.42,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Sorceb{\alpha&HFF&}er
+Dialogue: 1,0:14:14.42,0:14:14.46,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Sorce{\c&H676762&}rk{\alpha&HFF&}r
+Dialogue: 0,0:14:14.46,0:14:16.09,Skills,Text,0,0,0,,{\blur7\an4\pos(1531.672,829.33)\bord11\3c&H000000&\c&H000000&}Class: Sorcerer
+Dialogue: 1,0:14:14.46,0:14:16.09,Skills,Text,0,0,0,,{\blur0.7\an4\pos(1531.672,829.33)\c&HC9DADB&\bord0\4a&HFF&}Class: Sorcerer
+Dialogue: 0,0:14:14.04,0:14:14.08,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Eqr{\alpha&HFF&}ipment: Death Scythe/Hell Clothes
+Dialogue: 0,0:14:14.08,0:14:14.13,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equij{\alpha&HFF&}ment: Death Scythe/Hell Clothes
+Dialogue: 0,0:14:14.13,0:14:14.17,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipmw{\alpha&HFF&}nt: Death Scythe/Hell Clothes
+Dialogue: 0,0:14:14.17,0:14:14.21,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipmenb{\alpha&HFF&}: Death Scythe/Hell Clothes
+Dialogue: 0,0:14:14.21,0:14:14.25,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Z{\alpha&HFF&}eath Scythe/Hell Clothes
+Dialogue: 0,0:14:14.25,0:14:14.29,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Den{\alpha&HFF&}th Scythe/Hell Clothes
+Dialogue: 0,0:14:14.29,0:14:14.33,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Deatq{\alpha&HFF&} Scythe/Hell Clothes
+Dialogue: 0,0:14:14.33,0:14:14.38,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Z{\alpha&HFF&}cythe/Hell Clothes
+Dialogue: 0,0:14:14.38,0:14:14.42,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Scyb{\alpha&HFF&}he/Hell Clothes
+Dialogue: 0,0:14:14.42,0:14:14.46,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Scythk{\alpha&HFF&}/Hell Clothes
+Dialogue: 0,0:14:14.46,0:14:14.50,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Scythe/X{\alpha&HFF&}ell Clothes
+Dialogue: 0,0:14:14.50,0:14:14.54,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Scythe/Heo{\alpha&HFF&}l Clothes
+Dialogue: 0,0:14:14.54,0:14:14.58,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Scythe/Hell X{\alpha&HFF&}lothes
+Dialogue: 0,0:14:14.58,0:14:14.63,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Scythe/Hell Cld{\alpha&HFF&}thes
+Dialogue: 0,0:14:14.63,0:14:14.67,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Scythe/Hell Clote{\alpha&HFF&}es
+Dialogue: 1,0:14:14.67,0:14:14.71,Skills,Text,0,0,0,,{=140}{\blur0.7\an4\pos(1040.406,937.34)\c&H9DA0A4&\bord0\4a&HFF&}Eqr{\alpha&HFF&}ipment: Death Scythe/Hell Clothes
+Dialogue: 1,0:14:14.08,0:14:14.13,Skills,Text,0,0,0,,{=141}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Eq{\c&H9DA0A4&}uij{\alpha&HFF&}ment: Death Scythe/Hell Clothes
+Dialogue: 1,0:14:14.13,0:14:14.17,Skills,Text,0,0,0,,{=142}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equi{\c&H676762&}pmw{\alpha&HFF&}nt: Death Scythe/Hell Clothes
+Dialogue: 1,0:14:14.17,0:14:14.21,Skills,Text,0,0,0,,{=143}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipmenb{\alpha&HFF&}: Death Scythe/Hell Clothes
+Dialogue: 1,0:14:14.21,0:14:14.25,Skills,Text,0,0,0,,{=144}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: {\c&H676762&}Z{\alpha&HFF&}eath Scythe/Hell Clothes
+Dialogue: 1,0:14:14.25,0:14:14.29,Skills,Text,0,0,0,,{=145}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: D{\c&H676762&}en{\alpha&HFF&}th Scythe/Hell Clothes
+Dialogue: 1,0:14:14.29,0:14:14.33,Skills,Text,0,0,0,,{=146}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Deatq{\alpha&HFF&} Scythe/Hell Clothes
+Dialogue: 1,0:14:14.33,0:14:14.38,Skills,Text,0,0,0,,{=147}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Z{\alpha&HFF&}cythe/Hell Clothes
+Dialogue: 1,0:14:14.38,0:14:14.42,Skills,Text,0,0,0,,{=148}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Scyb{\alpha&HFF&}he/Hell Clothes
+Dialogue: 1,0:14:14.42,0:14:14.46,Skills,Text,0,0,0,,{=149}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Scythk{\alpha&HFF&}/Hell Clothes
+Dialogue: 1,0:14:14.46,0:14:14.50,Skills,Text,0,0,0,,{=150}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Scythe/X{\alpha&HFF&}ell Clothes
+Dialogue: 1,0:14:14.50,0:14:14.54,Skills,Text,0,0,0,,{=151}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Scythe/{\c&H676762&}Heo{\alpha&HFF&}l Clothes
+Dialogue: 1,0:14:14.54,0:14:14.58,Skills,Text,0,0,0,,{=152}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Scythe/Hell X{\alpha&HFF&}lothes
+Dialogue: 1,0:14:14.58,0:14:14.63,Skills,Text,0,0,0,,{=153}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Scythe/Hell {\c&H676762&}Cld{\alpha&HFF&}thes
+Dialogue: 1,0:14:14.63,0:14:14.67,Skills,Text,0,0,0,,{=154}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Scythe/Hell Clote{\alpha&HFF&}es
+Dialogue: 0,0:14:14.67,0:14:16.09,Skills,Text,0,0,0,,{\blur7\an4\pos(1040.406,937.34)\bord11\3c&H000000&\c&H000000&}Equipment: Death Scythe/Hell Clothes
+Dialogue: 1,0:14:14.67,0:14:16.09,Skills,Text,0,0,0,,{=157}{\blur0.7\an4\pos(1040.406,937.34)\c&HC9DADB&\bord0\4a&HFF&}Equipment: Death Scythe/Hell Clothes
 Dialogue: 0,0:14:18.55,0:14:20.88,Main,Rimuru,0,0,0,,Off to the final battleground!
 Dialogue: 0,0:14:29.64,0:14:31.85,Main,Ayn,0,0,0,,What is with this floor?
 Dialogue: 0,0:14:41.07,0:14:41.99,Main,Ayn,0,0,0,,Slimes?
@@ -308,7 +863,12 @@ Dialogue: 0,0:16:53.24,0:16:56.04,Main,Rimuru,0,0,0,,Instead of giving users the
 Dialogue: 0,0:16:56.04,0:16:58.29,Main,Rimuru,0,0,0,,the gods themselves do the computations.
 Dialogue: 0,0:16:58.97,0:17:01.71,Main - Top,Rimuru,0,0,0,,Not only that, but using the brains
 Dialogue: 0,0:17:01.71,0:17:05.21,Main - Top,Rimuru,0,0,0,,of all those holy magic users can \Nexpand a god's computational range.
-Dialogue: 0,0:17:02.63,0:17:05.80,Sign_Basic,Text,0,0,0,,{\fad(350,0)\pos(960,915)\fs45\shad0\c&HB9D7D4&\3a&H55&\be6\b1}God's intelligence increased
+Dialogue: 0,0:17:02.63,0:17:05.80,Skills,Text,0,0,0,,{\fad(268,0)\blur8\fnFOT-TsukuARdGothic Std M\b0\fscx90\fscy87\pos(962.87,906.27)\bord6\3c&H000000&\c&H000000&\1a&HFF&}God's intelligence increased
+Dialogue: 1,0:17:02.63,0:17:05.80,Skills,Text,0,0,0,,{\fad(268,0)\blur0.7\fnFOT-TsukuARdGothic Std M\b0\fscx90\fscy87\pos(962.87,903.27)\c&H1848AD&\bord0\4a&HFF&}God's intelligence increased
+Dialogue: 2,0:17:02.63,0:17:05.79,Skills,Text,0,0,0,,{\fad(268,0)\blur0.7\fnFOT-TsukuARdGothic Std M\b0\fscx90\fscy87\pos(962.87,905.27)\c&H5CD6F0&\bord0\4a&HFF&}God's intelligence increased
+Dialogue: 4,0:17:02.63,0:17:05.80,Skills,Text,0,0,0,,{\fad(268,0)\blur0.7\fnFOT-TsukuARdGothic Std M\b0\fscx90\fscy87\pos(962.87,907.27)\c&H9C8F18&\bord0\4a&HFF&}God's intelligence increased
+Dialogue: 3,0:17:02.63,0:17:05.80,Skills,Text,0,0,0,,{\fad(268,0)\blur0.7\fnFOT-TsukuARdGothic Std M\b0\fscx90\fscy87\pos(962.87,908.27)\c&H681008&\bord0\4a&HFF&}God's intelligence increased
+Dialogue: 5,0:17:02.63,0:17:05.80,Skills,Text,0,0,0,,{\fad(268,0)\blur0.7\fnFOT-TsukuARdGothic Std M\b0\fscx90\fscy87\pos(962.87,906.27)\c&HE4EBEC&\bord0\4a&HFF&}God's intelligence increased
 Dialogue: 0,0:17:06.13,0:17:09.30,Main,Veldora,0,0,0,,Hey, Rimuru, \Ndon't look so lost in thought.
 Dialogue: 0,0:17:09.30,0:17:10.59,Main,Veldora,0,0,0,,We won!
 Dialogue: 0,0:17:11.10,0:17:11.97,Main,Rimuru,0,0,0,,Oh...
@@ -386,4 +946,129 @@ Dialogue: 0,0:21:53.67,0:21:55.17,Italics,Muese INT,0,0,0,,I'll be reborn.
 Dialogue: 0,0:21:56.09,0:21:59.38,Italics,Muese INT,0,0,0,,In a peaceful land where \Nmoney means nothing!
 Dialogue: 0,0:22:00.63,0:22:01.59,Main,Soei,0,0,0,,What?
 Dialogue: 0,0:22:20.86,0:22:23.34,Main,Soei,0,0,0,,How in the world...
-Dialogue: 0,0:23:55.87,0:23:59.96,Next_Ep_Title,Screen,0,0,0,,{\fad(450,0)\c&H101E68&\3c&HC8E1E6&}Invitation
+Dialogue: 9,0:23:55.96,0:23:56.00,FormalF,Text,0,0,0,,{\pos(996.22,712.16)\fscx153\fscy134\c&H051045&\4c&H60C7EA&\4a&HFF&\blur0.8\clip(723.5,608.76,1015.18,740.59)}I{\c&H05114B&}n{\c&H051151&}v{\c&H051257&}i{\c&H05125D&}t{\c&H05125D&}a{\c&H051257&}t{\c&H051151&}i{\c&H05114B&}o{\c&H051045&}n
+Dialogue: 9,0:23:56.00,0:23:56.04,FormalF,Text,0,0,0,,{\pos(996.22,712.16)\fscx153\fscy134\c&H051045&\4c&H60C7EA&\4a&HFF&\blur0.8\clip(723.5,608.76,1072.99,743.22)}I{\c&H05114B&}n{\c&H051151&}v{\c&H051257&}i{\c&H05125D&}t{\c&H05125D&}a{\c&H051257&}t{\c&H051151&}i{\c&H05114B&}o{\c&H051045&}n
+Dialogue: 9,0:23:56.04,0:23:56.08,FormalF,Text,0,0,0,,{\pos(996.22,712.16)\fscx153\fscy134\c&H051045&\4c&H60C7EA&\4a&HFF&\blur0.8\clip(723.5,608.76,1108.9,743.65)}I{\c&H05114B&}n{\c&H051151&}v{\c&H051257&}i{\c&H05125D&}t{\c&H05125D&}a{\c&H051257&}t{\c&H051151&}i{\c&H05114B&}o{\c&H051045&}n
+Dialogue: 9,0:23:56.08,0:23:56.12,FormalF,Text,0,0,0,,{\pos(996.22,712.16)\fscx153\fscy134\c&H051045&\4c&H60C7EA&\4a&HFF&\blur0.8\clip(723.5,608.76,1132.12,740.15)}I{\c&H05114B&}n{\c&H051151&}v{\c&H051257&}i{\c&H05125D&}t{\c&H05125D&}a{\c&H051257&}t{\c&H051151&}i{\c&H05114B&}o{\c&H051045&}n
+Dialogue: 9,0:23:56.12,0:23:56.17,FormalF,Text,0,0,0,,{\pos(996.22,712.16)\fscx153\fscy134\c&H051045&\4c&H60C7EA&\4a&HFF&\blur0.8\clip(723.5,608.76,1148.76,733.14)}I{\c&H05114B&}n{\c&H051151&}v{\c&H051257&}i{\c&H05125D&}t{\c&H05125D&}a{\c&H051257&}t{\c&H051151&}i{\c&H05114B&}o{\c&H051045&}n
+Dialogue: 9,0:23:56.17,0:23:56.21,FormalF,Text,0,0,0,,{\pos(996.22,712.16)\fscx153\fscy134\c&H051045&\4c&H60C7EA&\4a&HFF&\blur0.8\clip(723.5,608.76,1160.58,741.46)}I{\c&H05114B&}n{\c&H051151&}v{\c&H051257&}i{\c&H05125D&}t{\c&H05125D&}a{\c&H051257&}t{\c&H051151&}i{\c&H05114B&}o{\c&H051045&}n
+Dialogue: 9,0:23:56.21,0:23:56.25,FormalF,Text,0,0,0,,{\pos(996.22,712.16)\fscx153\fscy134\c&H051045&\4c&H60C7EA&\4a&HFF&\blur0.8}I{\c&H05114B&}n{\c&H051151&}v{\c&H051257&}i{\c&H05125D&}t{\c&H05125D&}a{\c&H051257&}t{\c&H051151&}i{\c&H05114B&}o{\c&H051045&}n
+Dialogue: 9,0:23:56.25,0:23:56.29,FormalF,Text,0,0,0,,{\pos(996.22,712.16)\fscx153\fscy134\c&H051045&\4c&H60C7EA&\4a&HFF&\blur0.8}I{\c&H05114B&}n{\c&H051151&}v{\c&H051257&}i{\c&H05125D&}t{\c&H05125D&}a{\c&H051257&}t{\c&H051151&}i{\c&H05114B&}o{\c&H051045&}n
+Dialogue: 9,0:23:56.29,0:23:56.33,FormalF,Text,0,0,0,,{\pos(996.22,712.16)\fscx153\fscy134\c&H051045&\4c&H60C7EA&\4a&HFF&\blur0.8}I{\c&H05114B&}n{\c&H051151&}v{\c&H051257&}i{\c&H05125D&}t{\c&H05125D&}a{\c&H051257&}t{\c&H051151&}i{\c&H05114B&}o{\c&H051045&}n
+Dialogue: 9,0:23:56.33,0:23:56.37,FormalF,Text,0,0,0,,{\pos(996.22,712.16)\fscx153\fscy134\c&H051045&\4c&H60C7EA&\4a&HFF&\blur0.8}I{\c&H05114B&}n{\c&H051151&}v{\c&H051257&}i{\c&H05125D&}t{\c&H05125D&}a{\c&H051257&}t{\c&H051151&}i{\c&H05114B&}o{\c&H051045&}n
+Dialogue: 4,0:23:55.87,0:23:55.92,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\clip(723.5,608.76,912.7,737.96)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:55.92,0:23:55.96,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\clip(723.5,608.76,934.6,739.27)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:55.96,0:23:56.00,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\clip(723.5,608.76,1015.18,740.59)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.00,0:23:56.04,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\clip(723.5,608.76,1072.99,743.22)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.04,0:23:56.08,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\clip(723.5,608.76,1108.9,743.65)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.08,0:23:56.12,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\clip(723.5,608.76,1132.12,740.15)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.12,0:23:56.17,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\clip(723.5,608.76,1148.76,733.14)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.17,0:23:56.21,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\clip(723.5,608.76,1160.58,741.46)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.21,0:23:56.25,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\clip(723.5,608.76,1168.9,743.65)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.25,0:23:56.29,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\clip(723.5,608.76,1175.47,740.59)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.29,0:23:56.33,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\clip(723.5,608.76,1179.85,740.59)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.33,0:23:56.37,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1\clip(723.5,608.76,1181.17,737.96)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 9,0:23:56.37,0:23:59.96,FormalF,Text,0,0,0,,{\pos(996.22,712.16)\fscx153\fscy134\c&H051045&\4c&H60C7EA&\4a&HFF&\blur0.8}I{\c&H05114B&}n{\c&H051151&}v{\c&H051257&}i{\c&H05125D&}t{\c&H05125D&}a{\c&H051257&}t{\c&H051151&}i{\c&H05114B&}o{\c&H051045&}n
+Dialogue: 4,0:23:56.37,0:23:59.96,FormalF,Box,0,0,0,,{\an6\pos(1182.09,678.06)\fscx443\fscy85\xshad-2\c&HCAE0EA&\4c&HC5B14A&\blur1\p1}m 0 0 l 100 0 100 100 0 100
+
+[Aegisub Extradata]
+Data: 0,a-mo,e{"originalText"#3A"{\\blur10\\c&H300C19&\\pos(954#2C800)\\bord0\\4a&HFF&\\t(0#2C269#2C1#2C\\c&HCBE0EA&)\\t(0#2C269#2C1#2C\\blur0.7)\\t(769#2C0#2C1#2C\\blur8)}Suggestion"#2C"uuid"#3A"6552dee0-0977-493c-aa44-0b2781acf1e6"}
+Data: 1,a-mo,e{"originalText"#3A"{\\blur10\\3c&H0B051E&\\c&H0B051E&\\pos(954#2C800)\\bord6\\t(0#2C269#2C1#2C\\blur5)}Suggestion"#2C"uuid"#3A"91dfea59-017f-4930-a516-55442306a9f6"}
+Data: 2,_aegi_folddata,e0;1;1
+Data: 3,_aegi_folddata,e1;1;1
+Data: 6,a-mo,e{"originalText"#3A"{\\blur5\\pos(927.49#2C409.07)\\p1\\c&H030403&\\t(25#2C67#2C1#2C\\alpha&HFF&)\\t(67#2C108#2C1#2C\\alpha&H00&)}m 28.495 235.24 l 704.345 235.24 704.345 442.25 28.495 442.25 28.495 235.24 "#2C"uuid"#3A"f4f7d4ee-e8a9-4522-8812-e660334e2d46"}
+Data: 7,a-mo,e{"originalText"#3A"{\\blur0.7\\pos(961.49#2C591.7)\\fscx193\\fscy193\\c&H068CD4&\\t(25#2C67#2C1#2C\\alpha&HFF&)\\t(67#2C150#2C1#2C\\alpha&H00&)}Commencing"#2C"uuid"#3A"61cffddc-f85e-45f5-a39c-930df9ddbd4f"}
+Data: 8,_aegi_folddata,e0;1;2
+Data: 9,_aegi_folddata,e1;1;2
+Data: 10,_aegi_folddata,e0;1;3
+Data: 11,_aegi_folddata,e1;1;3
+Data: 12,_aegi_folddata,e0;1;4
+Data: 13,_aegi_folddata,e1;1;4
+Data: 14,_aegi_folddata,e0;0;2
+Data: 15,_aegi_folddata,e1;0;2
+Data: 16,_aegi_folddata,e1;0;5
+Data: 17,_aegi_folddata,e0;0;4
+Data: 18,_aegi_folddata,e1;0;4
+Data: 19,_aegi_folddata,e0;0;3
+Data: 20,_aegi_folddata,e1;0;3
+Data: 21,_aegi_folddata,e1;0;6
+Data: 22,_aegi_folddata,e1;0;7
+Data: 23,_aegi_folddata,e1;0;8
+Data: 24,_aegi_folddata,e1;0;9
+Data: 25,_aegi_folddata,e1;0;10
+Data: 26,_aegi_folddata,e1;0;11
+Data: 27,_aegi_folddata,e1;0;12
+Data: 28,_aegi_folddata,e1;0;13
+Data: 29,_aegi_folddata,e1;0;14
+Data: 30,_aegi_folddata,e1;0;15
+Data: 31,_aegi_folddata,e1;0;16
+Data: 32,_aegi_folddata,e1;0;17
+Data: 33,_aegi_folddata,e1;0;18
+Data: 34,_aegi_folddata,e1;0;19
+Data: 35,_aegi_folddata,e1;0;20
+Data: 36,_aegi_folddata,e0;1;21
+Data: 37,_aegi_folddata,e1;1;21
+Data: 38,_aegi_folddata,e0;1;22
+Data: 39,_aegi_folddata,e1;1;22
+Data: 40,_aegi_folddata,e0;0;22
+Data: 41,_aegi_folddata,e1;0;22
+Data: 42,_aegi_folddata,e1;0;23
+Data: 43,_aegi_folddata,e1;0;24
+Data: 44,_aegi_folddata,e1;0;25
+Data: 45,_aegi_folddata,e1;0;26
+Data: 100,_aegi_folddata,e1;0;27
+Data: 101,_aegi_folddata,e1;0;28
+Data: 102,_aegi_folddata,e1;0;29
+Data: 103,_aegi_folddata,e1;0;30
+Data: 104,_aegi_folddata,e1;0;31
+Data: 105,_aegi_folddata,e1;0;32
+Data: 106,_aegi_folddata,e1;0;33
+Data: 107,_aegi_folddata,e1;0;34
+Data: 108,_aegi_folddata,e1;0;35
+Data: 109,_aegi_folddata,e1;0;36
+Data: 110,_aegi_folddata,e1;0;37
+Data: 111,_aegi_folddata,e1;0;38
+Data: 112,_aegi_folddata,e1;0;39
+Data: 113,_aegi_folddata,e1;0;40
+Data: 114,_aegi_folddata,e1;0;41
+Data: 117,_aegi_folddata,e0;1;42
+Data: 118,_aegi_folddata,e1;1;42
+Data: 119,_aegi_folddata,e1;0;43
+Data: 120,_aegi_folddata,e1;0;44
+Data: 121,_aegi_folddata,e1;0;45
+Data: 122,_aegi_folddata,e1;0;46
+Data: 123,_aegi_folddata,e1;0;47
+Data: 124,_aegi_folddata,e1;0;48
+Data: 125,_aegi_folddata,e1;0;49
+Data: 126,_aegi_folddata,e1;0;50
+Data: 127,_aegi_folddata,e1;0;51
+Data: 128,_aegi_folddata,e1;0;52
+Data: 129,_aegi_folddata,e1;0;53
+Data: 130,_aegi_folddata,e1;0;54
+Data: 131,_aegi_folddata,e1;0;55
+Data: 132,_aegi_folddata,e1;0;56
+Data: 133,_aegi_folddata,e1;0;57
+Data: 134,_aegi_folddata,e1;0;58
+Data: 135,_aegi_folddata,e1;0;59
+Data: 136,_aegi_folddata,e1;0;60
+Data: 137,_aegi_folddata,e0;1;60
+Data: 138,_aegi_folddata,e1;1;60
+Data: 139,_aegi_folddata,e1;0;61
+Data: 140,_aegi_folddata,e1;0;62
+Data: 141,_aegi_folddata,e1;0;63
+Data: 142,_aegi_folddata,e1;0;64
+Data: 143,_aegi_folddata,e1;0;65
+Data: 144,_aegi_folddata,e1;0;66
+Data: 145,_aegi_folddata,e1;0;67
+Data: 146,_aegi_folddata,e1;0;68
+Data: 147,_aegi_folddata,e1;0;69
+Data: 148,_aegi_folddata,e1;0;70
+Data: 149,_aegi_folddata,e1;0;71
+Data: 150,_aegi_folddata,e1;0;72
+Data: 151,_aegi_folddata,e1;0;73
+Data: 152,_aegi_folddata,e1;0;74
+Data: 153,_aegi_folddata,e1;0;75
+Data: 154,_aegi_folddata,e1;0;76
+Data: 155,_aegi_folddata,e1;0;77
+Data: 156,_aegi_folddata,e0;1;77
+Data: 157,_aegi_folddata,e1;1;77

@@ -15,9 +15,9 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 01 [1080p WEB 
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Scroll Position: 492
-Active Line: 507
-Video Position: 30444
+Scroll Position: 545
+Active Line: 560
+Video Position: 34524
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -592,4 +592,4 @@ Dialogue: 4,0:23:56.92,0:23:56.96,FormalF,Line,0,0,0,,{\an4\pos(1144.76,711.59)\
 Dialogue: 4,0:23:56.96,0:23:57.00,FormalF,Line,0,0,0,,{\an4\pos(1144.76,711.59)\fscx270\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\clip(1132.74,616.57,1377.57,727.59)\p1}m 0 0 l 100 0 100 100 0 100
 Dialogue: 4,0:23:57.00,0:23:57.04,FormalF,Line,0,0,0,,{\an4\pos(1144.76,711.59)\fscx270\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\clip(1132.74,616.57,1380.16,732.21)\p1}m 0 0 l 100 0 100 100 0 100
 Dialogue: 4,0:23:57.04,0:23:57.08,FormalF,Line,0,0,0,,{\an4\pos(1144.76,711.59)\fscx270\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\clip(1132.74,616.57,1379.52,738.55)\p1}m 0 0 l 100 0 100 100 0 100
-Dialogue: 4,0:23:57.08,0:24:26.40,FormalF,Line,0,0,0,,{\an4\pos(1144.76,711.59)\fscx270\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\clip(1132.74,616.57,1382.24,738.23)\p1}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:57.08,0:23:59.96,FormalF,Line,0,0,0,,{\an4\pos(1144.76,711.59)\fscx270\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\clip(1132.74,616.57,1382.24,738.23)\p1}m 0 0 l 100 0 100 100 0 100

@@ -5,21 +5,20 @@ Title: English (US)
 ScriptType: v4.00+
 WrapStyle: 0
 ScaledBorderAndShadow: yes
-YCbCr Matrix: TV.601
+YCbCr Matrix: TV.709
 PlayResX: 1920
 PlayResY: 1080
 
 [Aegisub Project Garbage]
 Last Style Storage: Slime
-Audio File: Tensei Shitara Slime Datta Ken S4 - 03.mkv
-Video File: Tensei Shitara Slime Datta Ken S4 - 03.mkv
-Keyframes File: Tensei Shitara Slime Datta Ken S4 - 03_keyframes.txt
+Audio File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 03 [1080p WEB AAC x264] [0796CBAD].mkv
+Video File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 03 [1080p WEB AAC x264] [0796CBAD].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.750000
-Scroll Position: 498
-Active Line: 895
-Video Position: 31144
+Video Zoom Percent: 0.625000
+Scroll Position: 510
+Active Line: 908
+Video Position: 34449
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -37,7 +36,7 @@ Style: Signs,Gandhi Sans,70,&H00FFFFFF,&H000000FF,&H00362205,&H00000000,-1,0,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:04.53,0:00:08.11,General Title,Text,0,0,0,,{\fscx40\fscy40\c&H392922&\4a&HFF&\blur0.6\pos(993.91,942.5)\t(0,517,1,\c&H000000&)}Kingdom of Seltrozzo
+Dialogue: 2,0:00:04.53,0:00:08.11,General Title,Text,0,0,0,,{\fscx40\fscy40\c&H392922&\4a&HFF&\blur0.4\pos(993.91,942.5)\t(0,517,1,\c&H000000&)}Kingdom of Seltrozzo
 Dialogue: 0,0:00:25.26,0:00:26.42,Main,Maribel,0,0,0,,Good work.
 Dialogue: 0,0:00:28.84,0:00:30.68,Italics,Maribel NA,0,0,0,,I am Maribel Rozzo.
 Dialogue: 0,0:00:31.15,0:00:33.47,Italics,Maribel NA,0,0,0,,I was born the princess of Seltrozzo,
@@ -284,10 +283,10 @@ Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx3
 Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(955.43,666.28)\fscx390\fscy390\c&HD08702&\blur0.6\clip(0,629,1920,1080)}Reincarnated
 Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(930.29,937.15)\fscx390\fscy390\c&H4F240F&\blur0.6}as a {\c&HD08802&}Slime
 Dialogue: 5,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\blur0.6\pos(1414.23,858.65)}Sea\h\h\h\h\h\h\h\h\h\h\hson
-Dialogue: 0,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(1385.39,785.32)\c&HD08802&\p1}m 100.91 87.04 l 100.34 137.96 97.37 159.46 66.97 163.42 54.12 158.72 47.69 159.46 35.58 163.66 28.66 134.74 34.34 92.47 100.91 87.04 m 184.62 93.21 l 187.09 125.1 189.07 144.14 191.05 159.46 215.27 171.58 250.86 160.7 257.54 125.84 255.06 98.9 223.67 95.93 208.35 92.47 184.62 93.21
-Dialogue: 0,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(1400,426.29)\p1}m -417.715 550.85 l 487.425 554.28 568.565 595.42 560.565 882.28 560.215 1140.76 470.535 1140.28 405.145 1161.13 378.855 1246.85 390.285 1374.85 306.855 1417.13 -343.435 1401.13 -424.575 1378.28 -429.145 1007.99 -417.715 550.85
-Dialogue: 0,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(1294.49,720.22)\p1}m 194.85 103.47 b 194.85 103.47 210.85 103.47 210.85 103.47 224.05 103.47 239.65 107.37 251.85 112.07 276.53 120.09 275.55 124.17 269.02 38.68 l 110.14 79.04 b 105.85 149.17 127.75 126.17 154.85 114.17 169.95 107.47 178.95 105.97 194.85 103.47
-Dialogue: 0,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(1464.36,716.62)\p1}m 8.755 16.7 l 20.535 22.84 20.705 16.35 16.265 13.45 8.755 16.7
+Dialogue: 0,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(1385.39,785.32)\c&HCF8701&\p1}m 100.91 87.04 l 100.34 137.96 97.37 159.46 66.97 163.42 54.12 158.72 47.69 159.46 35.58 163.66 28.66 134.74 34.34 92.47 100.91 87.04 m 184.62 93.21 l 187.09 125.1 189.07 144.14 191.05 159.46 215.27 171.58 250.86 160.7 257.54 125.84 255.06 98.9 223.67 95.93 208.35 92.47 184.62 93.21
+Dialogue: 0,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(1400,426.29)\p1\c&HFFFFFF&}m -417.715 550.85 l 487.425 554.28 568.565 595.42 560.565 882.28 560.215 1140.76 470.535 1140.28 405.145 1161.13 378.855 1246.85 390.285 1374.85 306.855 1417.13 -343.435 1401.13 -424.575 1378.28 -429.145 1007.99 -417.715 550.85
+Dialogue: 0,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(1294.49,720.22)\p1\c&HFFFFFF&}m 194.85 103.47 b 194.85 103.47 210.85 103.47 210.85 103.47 224.05 103.47 239.65 107.37 251.85 112.07 276.53 120.09 275.55 124.17 269.02 38.68 l 110.14 79.04 b 105.85 149.17 127.75 126.17 154.85 114.17 169.95 107.47 178.95 105.97 194.85 103.47
+Dialogue: 0,0:07:25.30,0:07:27.97,SeriesTitle,,0,0,0,,{\pos(1464.36,716.62)\p1\c&HFFFFFF&}m 8.755 16.7 l 20.535 22.84 20.705 16.35 16.265 13.45 8.755 16.7
 Dialogue: 0,0:07:32.64,0:07:37.35,Episode Title,,0,0,0,,{\fad(1425,500)\an4\fscx103.5\fscy113.5\bord1.2\shad2\3c&H111213&\blur2.5\pos(119.89,902.375)}Episode 75:
 Dialogue: 1,0:07:32.64,0:07:37.35,Episode Title,,0,0,0,,{\an4\pos(119.89,902.375)\fscx103.5\fscy113.5\fad(1425,500)}Episode 75:
 Dialogue: 0,0:07:32.64,0:07:37.35,Episode Title,,0,0,0,,{\fad(1425,500)\an4\fscx103.5\fscy113.5\bord1.2\shad2\3c&H111213&\blur2.5\pos(119.89,981.825)}The Avatar Team Is Formed

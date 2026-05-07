@@ -15,8 +15,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 04.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 04_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.875000
-Video Position: 365
+Video Zoom Percent: 0.625000
+Scroll Position: 361
+Active Line: 650
+Video Position: 34441
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -239,7 +241,7 @@ Dialogue: 0,0:03:30.61,0:03:32.40,Main,Avatar Veldora,0,0,0,,Of course I remembe
 Dialogue: 0,0:03:32.65,0:03:36.45,Main,Avatar Rimuru,0,0,0,,That said... how about one more hunt?
 Dialogue: 0,0:03:36.45,0:03:37.91,Main,Avatar Milim,0,0,0,,Hell yeah!
 Dialogue: 0,0:03:45.96,0:03:48.12,Italics,Rimuru NA,0,0,0,,Ever since that whole thing \Nwith Team Green Fury,
-Dialogue: 0,0:03:48.35,0:03:51.13,Italics,Rimuru NA,0,0,0,,we've spent our days hunting \Ndown challengers—
+Dialogue: 0,0:03:48.12,0:03:51.13,Italics,Rimuru NA,0,0,0,,we've spent our days hunting \Ndown challengers—
 Dialogue: 0,0:03:51.13,0:03:52.63,Italics,Rimuru NA,0,0,0,,I mean, training hard.
 Dialogue: 0,0:03:54.01,0:03:57.22,Italics,Rimuru NA,0,0,0,,Green Fury could always come \Nback for revenge, after all.
 Dialogue: 0,0:03:59.01,0:04:01.43,Italics,Rimuru NA,0,0,0,,With the excellent \Nmanagement of the dungeon,
@@ -679,12 +681,12 @@ Dialogue: 4,0:23:56.17,0:23:56.21,FormalF,Box,0,0,0,,{\an6\pos(1046.09,678.06)\f
 Dialogue: 4,0:23:56.21,0:23:56.25,FormalF,Box,0,0,0,,{\an6\pos(1046.09,678.06)\fscx339\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(680.42,612.42,1043.48,741.23)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 4,0:23:56.25,0:23:56.29,FormalF,Box,0,0,0,,{\an6\pos(1046.09,678.06)\fscx339\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(680.42,612.42,1045.24,740.88)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 4,0:23:56.29,0:23:59.88,FormalF,Box,0,0,0,,{\an6\pos(1046.09,678.06)\fscx339\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1}m 0 0 l 100 0 100 100 0 100
-Dialogue: 9,0:23:56.29,0:23:56.33,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}Is {\alpha&HFF&}Forked
-Dialogue: 9,0:23:56.33,0:23:56.37,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}Is {\c&H496580&}Forked
-Dialogue: 9,0:23:56.37,0:23:56.42,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}Is {\alpha&HFF&}Formed
-Dialogue: 9,0:23:56.42,0:23:56.46,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}Is Formed
-Dialogue: 9,0:23:56.46,0:23:59.88,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}Is Formed
-Dialogue: 4,0:23:56.29,0:24:00.04,FormalF,Line,0,0,0,,{\an4\pos(1072.76,711.59)\fscx360\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\p1\clip(1065.19,699.14,1087.36,728.21)\t(21,730,0.3\clip(1065.19,699.14,1437.36,728.21))}m 0 0 l 100 0 100 100 0 100
+Dialogue: 9,0:23:56.29,0:23:56.33,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}St{\alpha&HFF&}ep
+Dialogue: 9,0:23:56.33,0:23:56.37,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}St{\c&H47607F&}pe
+Dialogue: 9,0:23:56.37,0:23:56.42,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}St{\alpha&HFF&}ep
+Dialogue: 9,0:23:56.42,0:23:56.46,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}Step
+Dialogue: 9,0:23:56.46,0:23:59.88,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}Step
+Dialogue: 4,0:23:56.29,0:24:00.04,FormalF,Line,0,0,0,,{\an4\pos(1072.76,721.59)\fscx360\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\p1\clip(1065.19,709.14,1087.36,738.21)\t(21,730,0.3\clip(1065.19,709.14,1237.36,738.21))}m 0 0 l 100 0 100 100 0 100
 Dialogue: 0,0:23:55.16,0:23:57.75,Italics_Top,Raphael,0,0,0,,Next time, "The First Step."
 
 [Aegisub Extradata]

@@ -16,8 +16,9 @@ Keyframes File: Tensei Shitara Slime Datta Ken S4 - 07_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Active Line: 2
-Video Position: 755
+Scroll Position: 307
+Active Line: 336
+Video Position: 34472
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -41,8 +42,8 @@ Dialogue: 0,0:00:39.39,0:00:43.23,Main,Glenda,0,0,0,,Clearly I underestimated\Nt
 Dialogue: 0,0:00:43.23,0:00:44.36,Main,Soei,0,0,0,,Indeed.
 Dialogue: 0,0:00:48.44,0:00:50.86,Main,Soei,0,0,0,,You underestimate Great Rimuru.
 Dialogue: 0,0:00:52.20,0:00:57.25,Main,Soei,0,0,0,,You are a fool to remain here after\Nfailing in your assassination attempt.
-Dialogue: 0,0:00:58.16,0:00:59.87,Main,Glenda,0,0,0,,Who are you?
-Dialogue: 0,0:00:59.87,0:01:03.88,Main,Soei,0,0,0,,Soei. Great Rimuru's loyal spy.
+Dialogue: 0,0:00:58.16,0:00:59.37,Main,Glenda,0,0,0,,Who are you?
+Dialogue: 0,0:00:59.91,0:01:03.88,Main,Soei,0,0,0,,Soei. Great Rimuru's loyal spy.
 Dialogue: 0,0:01:04.17,0:01:06.63,Italics,Glenda INT,0,0,0,,That Demon Lord. I knew it.
 Dialogue: 0,0:01:08.09,0:01:11.34,Main,Soei,0,0,0,,You will tell me everything you know.
 Dialogue: 0,0:01:11.34,0:01:13.14,Main,Soei,0,0,0,,If you wish to resist, be my guest.
@@ -57,7 +58,7 @@ Dialogue: 0,0:03:00.99,0:03:04.62,Main,Glenda,0,0,0,,I can't afford another fail
 Dialogue: 0,0:03:05.92,0:03:07.25,Italics,Glenda INT,0,0,0,,I should've expected that.
 Dialogue: 0,0:03:07.25,0:03:10.04,Italics,Glenda INT,0,0,0,,He noticed that my knife's\Nwrapped in magic.
 Dialogue: 0,0:03:14.38,0:03:18.89,Italics,Glenda INT,0,0,0,,He instantly identifies anything\Nthat's about to harm him and evades.
-Dialogue: 0,0:03:18.89,0:03:21.64,Italics,Glenda INT,0,0,0,,I can tell he's one of those\Nguys who hates inefficiency.
+Dialogue: 0,0:03:19.26,0:03:21.64,Italics,Glenda INT,0,0,0,,I can tell he's one of those\Nguys who hates inefficiency.
 Dialogue: 0,0:03:22.02,0:03:23.60,Italics,Glenda INT,0,0,0,,For his type...
 Dialogue: 0,0:03:29.69,0:03:32.11,Main,Soei,0,0,0,,Oh? Very perceptive of you.
 Dialogue: 0,0:03:32.90,0:03:34.24,Main,Glenda,0,0,0,,Well, thanks.
@@ -74,8 +75,8 @@ Dialogue: 0,0:04:12.57,0:04:15.19,Main,Glenda,0,0,0,,See how well it works\Neven
 Dialogue: 0,0:04:15.19,0:04:17.20,Main,Glenda,0,0,0,,who aren't affected by regular bullets?
 Dialogue: 0,0:04:17.70,0:04:18.95,Main,Soei,0,0,0,,I do see.
 Dialogue: 0,0:04:18.95,0:04:23.20,Main,Soei,0,0,0,,Why don't you finish your explanation\Nin Great Rimuru's presence?
-Dialogue: 0,0:04:23.54,0:04:25.70,Main,Soei,0,0,0,,He is very kind.
-Dialogue: 0,0:04:26.29,0:04:28.96,Main,Soei,0,0,0,,So long as you are honest,\Nhe won't kill you.
+Dialogue: 0,0:04:23.48,0:04:25.70,Main,Soei,0,0,0,,He is very kind.
+Dialogue: 0,0:04:26.30,0:04:28.96,Main,Soei,0,0,0,,So long as you are honest,\Nhe won't kill you.
 Dialogue: 0,0:04:29.21,0:04:30.96,Main,Glenda,0,0,0,,Sore loser, huh?
 Dialogue: 0,0:04:30.96,0:04:32.29,Main,Glenda,0,0,0,,I'm sorry, though.
 Dialogue: 0,0:04:33.38,0:04:37.67,Main,Glenda,0,0,0,,Since you've seen me,\NI have no choice but to kill you.
@@ -101,17 +102,17 @@ Dialogue: 0,0:06:00.13,0:06:01.72,Main,Soei,0,0,0,,Shall we begin?
 Dialogue: 0,0:06:03.72,0:06:06.76,Main,Glenda,0,0,0,,Damn you!
 Dialogue: 0,0:06:08.89,0:06:10.10,Main,Rimuru,0,0,0,,Man...
 Dialogue: 0,0:06:10.52,0:06:13.35,Main,Rimuru,0,0,0,,That was such a long meeting!
-Dialogue: 0,0:06:13.35,0:06:15.86,Main,Benimaru,0,0,0,,A lot happened in the process, as well.
+Dialogue: 0,0:06:13.61,0:06:15.86,Main,Benimaru,0,0,0,,A lot happened in the process, as well.
 Dialogue: 0,0:06:15.86,0:06:17.44,Main,Rimuru,0,0,0,,Yeah, for real.
 Dialogue: 0,0:06:20.28,0:06:23.40,Italics,Rimuru NA,0,0,0,,That Gaban guy's plot was poorly executed,
 Dialogue: 0,0:06:23.40,0:06:26.53,Italics,Rimuru NA,0,0,0,,but he was obviously\Nantagonistic toward me.
-Dialogue: 0,0:06:26.53,0:06:29.24,Italics,Rimuru NA,0,0,0,,In the failed assassination\Nof Prince Elric,
+Dialogue: 0,0:06:26.53,0:06:28.76,Italics,Rimuru NA,0,0,0,,In the failed assassination\Nof Prince Elric,
 Dialogue: 0,0:06:29.24,0:06:31.00,Italics,Rimuru NA,0,0,0,,all the others were just disposable pawns.
-Dialogue: 0,0:06:31.00,0:06:35.21,Italics,Rimuru NA,0,0,0,,His true goal was to frame me\Nfor the prince's assassination
-Dialogue: 0,0:06:35.21,0:06:39.00,Italics,Rimuru NA,0,0,0,,and have Tempest removed\Nfrom the Western Nations.
+Dialogue: 0,0:06:31.00,0:06:35.18,Italics,Rimuru NA,0,0,0,,His true goal was to frame me\Nfor the prince's assassination
+Dialogue: 0,0:06:35.18,0:06:39.00,Italics,Rimuru NA,0,0,0,,and have Tempest removed\Nfrom the Western Nations.
 Dialogue: 0,0:06:40.13,0:06:41.51,Main,Rimuru,0,0,0,,A lot happened,
-Dialogue: 0,0:06:41.51,0:06:45.43,Main,Rimuru,0,0,0,,but I was lucky Hinata and\NShuna snapped before I did.
-Dialogue: 0,0:06:45.43,0:06:49.22,Main,Rimuru,0,0,0,,As the nation's ruler, I shouldn't\Nbe the one doing the fighting.
+Dialogue: 0,0:06:41.78,0:06:44.82,Main,Rimuru,0,0,0,,but I was lucky Hinata and\NShuna snapped before I did.
+Dialogue: 0,0:06:45.44,0:06:49.22,Main,Rimuru,0,0,0,,As the nation's ruler, I shouldn't\Nbe the one doing the fighting.
 Dialogue: 0,0:06:49.72,0:06:52.43,Main,Hinata,0,0,0,,I wouldn't say I snapped.
 Dialogue: 0,0:06:52.43,0:06:55.10,Main,Hinata,0,0,0,,I merely corrected his manners a bit.
 Dialogue: 0,0:06:55.52,0:06:58.19,Main,Shuna,0,0,0,,Same goes for me, Great Rimuru.
@@ -128,18 +129,18 @@ Dialogue: 0,0:07:30.76,0:07:31.64,Main,Benimaru,0,0,0,,It was just a joke.
 Dialogue: 0,0:07:31.64,0:07:34.27,Main,Rimuru,0,0,0,,Liar! You used your serious tone!
 Dialogue: 0,0:07:34.93,0:07:36.10,Main,Rimuru,0,0,0,,Sheesh...
 Dialogue: 0,0:07:36.64,0:07:37.73,Italics,Rimuru INT,0,0,0,,That was close.
-Dialogue: 0,0:07:37.73,0:07:40.82,Italics,Rimuru INT,0,0,0,,I already had one foot on the path\Nto being an enemy of all humans.
-Dialogue: 0,0:07:40.82,0:07:44.82,Italics,Rimuru INT,0,0,0,,I'll have to think carefully about\Nwho I appoint as our councilor.
+Dialogue: 0,0:07:37.73,0:07:40.51,Italics,Rimuru INT,0,0,0,,I already had one foot on the path\Nto being an enemy of all humans.
+Dialogue: 0,0:07:40.85,0:07:44.82,Italics,Rimuru INT,0,0,0,,I'll have to think carefully about\Nwho I appoint as our councilor.
 Dialogue: 0,0:07:45.86,0:07:46.86,Main,Soei,0,0,0,,Great Rimuru.
 Dialogue: 0,0:07:46.86,0:07:48.62,Main,Rimuru,0,0,0,,Oh, you're back.
 Dialogue: 0,0:07:49.41,0:07:50.07,Main,Soei,0,0,0,,Yes.
 Dialogue: 0,0:07:56.41,0:07:57.37,Main,Rimuru,0,0,0,,I see.
 Dialogue: 0,0:07:57.67,0:07:59.33,Main,Rimuru,0,0,0,,So that's what it was.
 Dialogue: 0,0:08:00.00,0:08:02.17,Main,Rimuru,0,0,0,,Good job nabbing the shooter.
-Dialogue: 0,0:08:02.17,0:08:04.13,Main,Rimuru,0,0,0,,You never let me down, Soei.
+Dialogue: 0,0:08:02.17,0:08:03.75,Main,Rimuru,0,0,0,,You never let me down, Soei.
 Dialogue: 0,0:08:04.13,0:08:05.63,Main,Soei,0,0,0,,Thank you.
-Dialogue: 0,0:08:06.01,0:08:09.89,Main,Soei,0,0,0,,Still, she managed to take\Nout three of my doubles.
-Dialogue: 0,0:08:09.89,0:08:12.01,Main,Soei,0,0,0,,I still have a long way to go.
+Dialogue: 0,0:08:06.01,0:08:09.37,Main,Soei,0,0,0,,Still, she managed to take\Nout three of my doubles.
+Dialogue: 0,0:08:09.88,0:08:11.50,Main,Soei,0,0,0,,I still have a long way to go.
 Dialogue: 0,0:08:12.31,0:08:15.89,Main,Rimuru,0,0,0,,So she never gave you her name, huh?
 Dialogue: 0,0:08:15.89,0:08:18.48,Main,Soei,0,0,0,,Correct. Her identity is unknown,
 Dialogue: 0,0:08:18.48,0:08:22.40,Main,Soei,0,0,0,,but she called you "that demon's master,"
@@ -155,11 +156,11 @@ Dialogue: 0,0:08:46.92,0:08:47.92,Italics_Top,Raphael,0,0,0,,Answer.
 Dialogue: 0,0:08:46.92,0:08:47.92,sign_5362_56_Pain_Nullificati,Text,0,0,0,,{\fad(550,0)\c&HC6DAE4&\3c&H060056&}Answer
 Dialogue: 0,0:08:48.22,0:08:52.43,Italics_Top,Raphael,0,0,0,,I surmise that the shooter created\Nit herself from her own magic.
 Dialogue: 0,0:08:52.43,0:08:54.93,Italics_Top,Raphael,0,0,0,,It seems quite similar to Reality Weapon.
-Dialogue: 0,0:08:55.35,0:08:56.98,Italics,Rimuru INT,0,0,0,,Which means...
-Dialogue: 0,0:08:56.98,0:09:01.44,Main,Rimuru,0,0,0,,She's probably an Otherworlder who\Nmanifested it from her memories.
-Dialogue: 0,0:09:02.06,0:09:03.11,Main,Hinata,0,0,0,,Yes.
+Dialogue: 0,0:08:55.35,0:08:56.42,Italics,Rimuru INT,0,0,0,,Which means...
+Dialogue: 0,0:08:56.99,0:09:01.44,Main,Rimuru,0,0,0,,She's probably an Otherworlder who\Nmanifested it from her memories.
+Dialogue: 0,0:09:01.94,0:09:03.11,Main,Hinata,0,0,0,,Yes.
 Dialogue: 0,0:09:03.94,0:09:07.19,Main,Hinata,0,0,0,,It seems she was hiding\Na most troublesome skill.
-Dialogue: 0,0:09:08.19,0:09:09.70,Main,Rimuru,0,0,0,,Hinata?
+Dialogue: 0,0:09:08.19,0:09:09.26,Main,Rimuru,0,0,0,,Hinata?
 Dialogue: 0,0:09:10.15,0:09:12.91,Main,Hinata,0,0,0,,You'll find out either way,\Nso I'll tell you now.
 Dialogue: 0,0:09:13.74,0:09:17.25,Main,Hinata,0,0,0,,The woman I saw through\Nmy Thought Communication
 Dialogue: 0,0:09:17.25,0:09:19.46,Main,Hinata,0,0,0,,was one of the Three Battlesages\Nof the Master Rooks.
@@ -174,7 +175,7 @@ Dialogue: 0,0:09:55.45,0:09:58.24,Main,Glenda,0,0,0,,I guess this is the end\Nof
 Dialogue: 0,0:09:58.24,0:10:01.33,Main,Glenda,0,0,0,,Just kill me. Any spy who\Ngets caught is just—
 Dialogue: 0,0:10:01.33,0:10:02.08,Main,Soei,0,0,0,,Quiet.
 Dialogue: 0,0:10:02.96,0:10:05.84,Main,Soei,0,0,0,,All you need to do is\Nanswer our questions.
-Dialogue: 0,0:10:06.29,0:10:08.71,Main,Rimuru INT,0,0,0,,Looks like her spirit's already broken.
+Dialogue: 0,0:10:06.29,0:10:08.71,Italics,Rimuru INT,0,0,0,,Looks like her spirit's already broken.
 Dialogue: 0,0:10:09.51,0:10:11.34,Main,Hinata,0,0,0,,May I go first?
 Dialogue: 0,0:10:11.34,0:10:12.80,Main,Rimuru,0,0,0,,S-Sure.
 Dialogue: 0,0:10:24.40,0:10:26.44,Main,Hinata,0,0,0,,I thought it was strange.
@@ -204,42 +205,42 @@ Dialogue: 0,0:11:49.98,0:11:52.61,Main,Shuna,0,0,0,,I will simply use resurrecti
 Dialogue: 0,0:11:52.90,0:11:56.32,Main,Hinata,0,0,0,,Exactly. I can also use Resurrection.
 Dialogue: 0,0:11:56.32,0:11:57.86,Main,Hinata,0,0,0,,It wouldn't have been a problem.
 Dialogue: 0,0:11:57.86,0:12:00.62,Main,Rimuru,0,0,0,,Uh, that's not the point here.
-Dialogue: 0,0:12:01.08,0:12:04.54,Main,Rimuru,0,0,0,,Anyway, Hinata, just keep\Nquiet and watch for a while.
-Dialogue: 0,0:12:10.84,0:12:13.71,Main,Rimuru,0,0,0,,From now on, I'll ask the questions.
-Dialogue: 0,0:12:17.05,0:12:20.39,Main,Rimuru,0,0,0,,Now, let's start over, Glenda-san.
+Dialogue: 0,0:12:01.08,0:12:03.99,Main,Rimuru,0,0,0,,Anyway, Hinata, just keep\Nquiet and watch for a while.
+Dialogue: 0,0:12:10.85,0:12:13.62,Main,Rimuru,0,0,0,,From now on, I'll ask the questions.
+Dialogue: 0,0:12:17.05,0:12:19.93,Main,Rimuru,0,0,0,,Now, let's start over, Glenda-san.
 Dialogue: 0,0:12:20.39,0:12:22.10,Main,Rimuru,0,0,0,,I am Demon Lord Rimuru.
 Dialogue: 0,0:12:22.89,0:12:24.06,Main,Glenda,0,0,0,,Charmed.
 Dialogue: 0,0:12:24.56,0:12:27.10,Main,Rimuru,0,0,0,,Before I start, let me say one thing.
-Dialogue: 0,0:12:27.10,0:12:31.56,Main,Rimuru,0,0,0,,I'm sure just asking a pro like you\Nto give me answers isn't gonna work.
-Dialogue: 0,0:12:31.56,0:12:34.82,Main,Rimuru,0,0,0,,So for now, you can just hear me out.
-Dialogue: 0,0:12:35.32,0:12:38.74,Main,Rimuru,0,0,0,,Try to keep up that poker face if you can.
-Dialogue: 0,0:12:38.74,0:12:41.82,Main,Glenda,0,0,0,,Hmph. As if I needed the invitation.
+Dialogue: 0,0:12:27.10,0:12:31.28,Main,Rimuru,0,0,0,,I'm sure just asking a pro like you\Nto give me answers isn't gonna work.
+Dialogue: 0,0:12:31.57,0:12:34.82,Main,Rimuru,0,0,0,,So for now, you can just hear me out.
+Dialogue: 0,0:12:35.32,0:12:38.12,Main,Rimuru,0,0,0,,Try to keep up that poker face if you can.
+Dialogue: 0,0:12:38.77,0:12:41.82,Main,Glenda,0,0,0,,Hmph. As if I needed the invitation.
 Dialogue: 0,0:12:42.62,0:12:45.83,Italics,Rimuru NA,0,0,0,,Okay, Raphael-sensei, you're up!
 Dialogue: 0,0:12:46.25,0:12:50.38,Italics_Top,Raphael,0,0,0,,Understood. Commencing interrogation\Nof the individual named Glenda.
-Dialogue: 0,0:12:51.88,0:12:54.00,Main,Rimuru,0,0,0,,Okay, let's get started.
+Dialogue: 0,0:12:51.88,0:12:53.92,Main,Rimuru,0,0,0,,Okay, let's get started.
 Dialogue: 0,0:12:54.84,0:12:58.22,Italics_Top,Raphael,0,0,0,,Unique skills are often\Nrooted in one's soul.
 Dialogue: 0,0:12:54.84,0:12:58.22,Main,Rimuru,0,0,0,,Unique skills are often\Nrooted in one's soul.
 Dialogue: 0,0:12:59.01,0:13:01.26,Main,Rimuru,0,0,0,,It seems you are no exception.
-Dialogue: 0,0:13:01.26,0:13:04.43,Main,Rimuru,0,0,0,,There's a strong force\Nconnecting you with your soul.
-Dialogue: 0,0:13:04.43,0:13:07.02,Main,Glenda,0,0,0,,Really? First I've heard of it.
+Dialogue: 0,0:13:01.26,0:13:04.09,Main,Rimuru,0,0,0,,There's a strong force\Nconnecting you with your soul.
+Dialogue: 0,0:13:04.42,0:13:07.02,Main,Glenda,0,0,0,,Really? First I've heard of it.
 Dialogue: 0,0:13:07.02,0:13:08.48,Main,Glenda,0,0,0,,And? So what?
 Dialogue: 0,0:13:08.89,0:13:11.60,Main,Rimuru,0,0,0,,There were many councilors\Nat today's meeting
 Dialogue: 0,0:13:11.60,0:13:13.69,Main,Rimuru,0,0,0,,whose souls were stained with greed.
 Dialogue: 0,0:13:14.52,0:13:18.99,Main,Rimuru,0,0,0,,It was most likely planted there\Nby someone else's unique skill.
 Dialogue: 0,0:13:18.99,0:13:22.99,Main,Glenda,0,0,0,,Hah! All humans are greedy by nature.
 Dialogue: 0,0:13:23.45,0:13:24.74,Main,Rimuru,0,0,0,,That's true.
-Dialogue: 0,0:13:25.24,0:13:29.50,Main,Rimuru,0,0,0,,But all of them displayed\Ngreed on the same wavelength.
+Dialogue: 0,0:13:25.25,0:13:29.50,Main,Rimuru,0,0,0,,But all of them displayed\Ngreed on the same wavelength.
 Dialogue: 0,0:13:30.25,0:13:33.75,Main,Rimuru,0,0,0,,I believe that was due to the\Ninfluence of a third party's ability.
 Dialogue: 0,0:13:34.25,0:13:38.72,Main,Rimuru,0,0,0,,And you, Glenda,\Nare also under its influence.
 Dialogue: 0,0:13:39.72,0:13:40.76,Main,Glenda,0,0,0,,What did you say?
 Dialogue: 0,0:13:41.47,0:13:42.89,Main,Rimuru,0,0,0,,But in your case,
-Dialogue: 0,0:13:42.89,0:13:46.60,Main,Rimuru,0,0,0,,your own unique skill preserves your soul.
-Dialogue: 0,0:13:46.60,0:13:50.64,Main,Rimuru,0,0,0,,That seems to have prevented it\Nfrom being completely overtaken.
+Dialogue: 0,0:13:42.89,0:13:46.00,Main,Rimuru,0,0,0,,your own unique skill preserves your soul.
+Dialogue: 0,0:13:46.65,0:13:50.64,Main,Rimuru,0,0,0,,That seems to have prevented it\Nfrom being completely overtaken.
 Dialogue: 0,0:13:51.23,0:13:54.36,Italics,Rimuru INT,0,0,0,,Raphael-sensei, this is\Nall news to me, too...
 Dialogue: 0,0:13:54.36,0:13:55.36,Italics_Top,Raphael,0,0,0,,Continuing.
 Dialogue: 0,0:13:54.44,0:13:57.65,sign_5362_56_Pain_Nullificati,Text,0,0,0,,{\fad(375,0)\pos(960,786)\c&HDDE4E7&\3c&H651600&\be9}Continuing.
 Dialogue: 0,0:13:55.36,0:13:56.52,Italics,Rimuru,0,0,0,,Yes, ma'am.
-Dialogue: 0,0:13:58.48,0:14:03.41,Main,Rimuru,0,0,0,,Actually, there were some people at\Nour festival with that same greed.
+Dialogue: 0,0:13:58.48,0:14:02.75,Main,Rimuru,0,0,0,,Actually, there were some people at\Nour festival with that same greed.
 Dialogue: 0,0:14:04.12,0:14:06.74,Main,Rimuru,0,0,0,,And when a large number of people\Nare affected by such a skill,
 Dialogue: 0,0:14:06.74,0:14:09.33,Main,Rimuru,0,0,0,,its user is likely to be somewhere nearby.
 Dialogue: 0,0:14:10.37,0:14:14.54,Main,Rimuru,0,0,0,,In other words,\Nyour employer was at our festival.
@@ -249,8 +250,8 @@ Dialogue: 0,0:14:20.42,0:14:25.05,Main,Rimuru,0,0,0,,it can even tell when someo
 Dialogue: 0,0:14:26.10,0:14:30.73,Main,Rimuru,0,0,0,,This person must've really wanted to\Nprevent me from figuring out their skill.
 Dialogue: 0,0:14:30.73,0:14:35.06,Main,Rimuru,0,0,0,,That's why they dispatched a subordinate\Ncarrying hints of their presence.
 Dialogue: 0,0:14:36.11,0:14:37.57,Main,Rimuru,0,0,0,,Maribel Rozzo.
-Dialogue: 0,0:14:38.94,0:14:41.07,Main,Rimuru,0,0,0,,Does that name ring a bell?
-Dialogue: 0,0:14:41.07,0:14:43.32,Main,Glenda,0,0,0,,C-Couldn't say.
+Dialogue: 0,0:14:38.94,0:14:40.64,Main,Rimuru,0,0,0,,Does that name ring a bell?
+Dialogue: 0,0:14:41.08,0:14:43.32,Main,Glenda,0,0,0,,C-Couldn't say.
 Dialogue: 0,0:14:43.70,0:14:44.70,Main,Hinata,0,0,0,,Rozzo?
 Dialogue: 0,0:14:45.62,0:14:49.33,Main,Hinata,0,0,0,,I see. So the Rozzo family\Nis involved in this.
 Dialogue: 0,0:14:50.16,0:14:53.50,Main,Hinata,0,0,0,,Their head is Granville Rozzo,\Nthe former Hero
@@ -260,10 +261,10 @@ Dialogue: 0,0:15:04.88,0:15:07.43,Main,Rimuru,0,0,0,,Maribel's the one who\Nhire
 Dialogue: 0,0:15:13.02,0:15:16.94,Main,Maribel,0,0,0,,It didn't work. We failed.
 Dialogue: 0,0:15:17.52,0:15:19.36,Main,Johann,0,0,0,,It's a shame about Gaban.
 Dialogue: 0,0:15:19.36,0:15:21.82,Main,Johann,0,0,0,,He really devoted his all to you.
-Dialogue: 0,0:15:22.32,0:15:26.45,Main,Yuuki,0,0,0,,But we did draw out the\NMagic Inquisitors thanks to him.
-Dialogue: 0,0:15:26.45,0:15:28.45,Main,Yuuki,0,0,0,,Isn't that a win in itself?
-Dialogue: 0,0:15:28.78,0:15:29.95,Main,Maribel,0,0,0,,True.
-Dialogue: 0,0:15:30.95,0:15:33.33,Italics,Maribel INT,0,0,0,,Grandfather was concerned,
+Dialogue: 0,0:15:22.32,0:15:26.01,Main,Yuuki,0,0,0,,But we did draw out the\NMagic Inquisitors thanks to him.
+Dialogue: 0,0:15:26.49,0:15:28.45,Main,Yuuki,0,0,0,,Isn't that a win in itself?
+Dialogue: 0,0:15:28.79,0:15:29.95,Main,Maribel,0,0,0,,True.
+Dialogue: 0,0:15:30.96,0:15:33.33,Italics,Maribel INT,0,0,0,,Grandfather was concerned,
 Dialogue: 0,0:15:33.33,0:15:36.96,Italics,Maribel INT,0,0,0,,so I investigated through Gaban\Nwhile I was controlling him...
 Dialogue: 0,0:15:37.33,0:15:40.59,Italics,Maribel INT,0,0,0,,and he was absolutely useless\Nagainst a Demon Lord.
 Dialogue: 0,0:15:40.59,0:15:42.71,Italics,Maribel INT,0,0,0,,Not even worth mentioning.
@@ -276,7 +277,7 @@ Dialogue: 0,0:16:01.11,0:16:06.49,Main,Maribel,0,0,0,,Johann, I intend to have y
 Dialogue: 0,0:16:06.86,0:16:09.03,Main,Johann,0,0,0,,Me? The Demon Lord?
 Dialogue: 0,0:16:09.87,0:16:14.79,Main,Maribel,0,0,0,,You don't know why I\Npitted you against Gaban?
 Dialogue: 0,0:16:15.83,0:16:19.25,Main,Maribel,0,0,0,,I did it to make the\NDemon Lord trust you more.
-Dialogue: 0,0:16:20.84,0:16:24.21,Italics,Johann INT,0,0,0,,And if I fail, I'll be eliminated, too?
+Dialogue: 0,0:16:20.84,0:16:24.07,Italics,Johann INT,0,0,0,,And if I fail, I'll be eliminated, too?
 Dialogue: 0,0:16:27.68,0:16:31.43,Main,Johann,0,0,0,,Maybe working with Demon Lord\NRimuru is the wiser move?
 Dialogue: 0,0:16:31.43,0:16:34.77,Main,Johann,0,0,0,,He desires coexistence\Nwith humans, does he not?
 Dialogue: 0,0:16:34.77,0:16:37.52,Main,Johann,0,0,0,,So why go out of our way\Nto make Tempest the enemy?
@@ -289,7 +290,7 @@ Dialogue: 0,0:16:56.91,0:17:01.38,Main,Maribel,0,0,0,,Yes, but that's only the o
 Dialogue: 0,0:17:01.71,0:17:03.00,Main,Maribel,0,0,0,,The true reason is...
 Dialogue: 0,0:17:03.59,0:17:07.13,Main,Maribel,0,0,0,,because we'd be left with no way\Nto go up against a Demon Lord.
 Dialogue: 0,0:17:08.42,0:17:09.88,Main,Johann,0,0,0,,What do you mean?
-Dialogue: 0,0:17:10.93,0:17:14.35,Main,Maribel,0,0,0,,The Demon Lord has\Ntremendous combat potential.
+Dialogue: 0,0:17:10.93,0:17:13.85,Main,Maribel,0,0,0,,The Demon Lord has\Ntremendous combat potential.
 Dialogue: 0,0:17:14.35,0:17:16.98,Main,Maribel,0,0,0,,He has the Storm Dragon\Non his side, no less.
 Dialogue: 0,0:17:17.93,0:17:20.02,Main,Maribel,0,0,0,,And what do we do if a Demon Lord
 Dialogue: 0,0:17:20.02,0:17:23.23,Main,Maribel,0,0,0,,with that kind of power comes\Ntrying to negotiate with us?
@@ -305,16 +306,16 @@ Dialogue: 0,0:17:53.72,0:17:56.43,Main,Maribel,0,0,0,,They may speak of friendly
 Dialogue: 0,0:17:57.02,0:18:00.56,Main,Maribel,0,0,0,,but that only works as long as\Nthe Demon Lord allows it to!
 Dialogue: 0,0:18:10.11,0:18:12.36,Main,Maribel,0,0,0,,Humans live short lives.
 Dialogue: 0,0:18:12.95,0:18:15.87,Main,Maribel,0,0,0,,If we don't stop this\NDemon Lord's ambitions now,
-Dialogue: 0,0:18:15.87,0:18:19.33,Main,Maribel,0,0,0,,the Rozzos' dearest wish\Nis as good as doomed.
-Dialogue: 0,0:18:19.87,0:18:23.50,Main,Maribel,0,0,0,,The idea of working with a\NDemon Lord, or even using him...
-Dialogue: 0,0:18:23.50,0:18:26.25,Main,Maribel,0,0,0,,There was never any\Nchance of that working.
+Dialogue: 0,0:18:15.87,0:18:18.83,Main,Maribel,0,0,0,,the Rozzos' dearest wish\Nis as good as doomed.
+Dialogue: 0,0:18:19.87,0:18:23.02,Main,Maribel,0,0,0,,The idea of working with a\NDemon Lord, or even using him...
+Dialogue: 0,0:18:23.54,0:18:26.25,Main,Maribel,0,0,0,,There was never any\Nchance of that working.
 Dialogue: 0,0:18:27.46,0:18:29.21,Main,Glenda,0,0,0,,Give me a break!
 Dialogue: 0,0:18:29.59,0:18:33.47,Main,Glenda,0,0,0,,This makes it look like I coughed\Nup all the info you wanted!
 Dialogue: 0,0:18:35.22,0:18:37.26,Main,Hinata,0,0,0,,Serves you right, Glenda.
 Dialogue: 0,0:18:37.81,0:18:40.27,Main,Hinata,0,0,0,,A fitting ending for a traitor.
 Dialogue: 0,0:18:41.31,0:18:44.27,Main,Glenda,0,0,0,,Damn it... The way this is going...
 Dialogue: 0,0:18:44.56,0:18:47.15,Main,Glenda,0,0,0,,The way this is going, I'll be killed.
-Dialogue: 0,0:18:48.82,0:18:52.57,Main,Rimuru,0,0,0,,Is this Maribel person that dangerous?
+Dialogue: 0,0:18:48.82,0:18:52.20,Main,Rimuru,0,0,0,,Is this Maribel person that dangerous?
 Dialogue: 0,0:18:54.57,0:18:56.82,Main,Glenda,0,0,0,,It's way beyond that.
 Dialogue: 0,0:18:58.24,0:19:01.66,Main,Glenda,0,0,0,,People like us who were\Nsummoned from the other world
 Dialogue: 0,0:19:01.66,0:19:04.83,Main,Glenda,0,0,0,,are bound by a curse that\Nprevents us from disobeying her.
@@ -341,14 +342,14 @@ Dialogue: 0,0:20:36.38,0:20:39.89,Main,Rimuru,0,0,0,,In other words, you're free
 Dialogue: 0,0:20:40.26,0:20:41.39,Main,Glenda,0,0,0,,Wha...
 Dialogue: 0,0:20:42.81,0:20:45.14,Main,Hinata,0,0,0,,You really can do anything, can't you?
 Dialogue: 0,0:20:45.14,0:20:47.69,Main,Rimuru,0,0,0,,Oh, and this goes without saying,
-Dialogue: 0,0:20:47.69,0:20:51.19,Main,Rimuru,0,0,0,,but if you decide to be our enemy,\Nwe'll show no mercy.
-Dialogue: 0,0:20:51.19,0:20:52.90,Main,Glenda,0,0,0,,No, that's not...
+Dialogue: 0,0:20:47.69,0:20:50.53,Main,Rimuru,0,0,0,,but if you decide to be our enemy,\Nwe'll show no mercy.
+Dialogue: 0,0:20:51.16,0:20:52.90,Main,Glenda,0,0,0,,No, that's not...
 Dialogue: 0,0:20:52.90,0:20:55.90,Main,Hinata,0,0,0,,I'll overlook what you've done this time.
 Dialogue: 0,0:20:55.90,0:20:57.61,Main,Glenda,0,0,0,,That's not the issue here!
 Dialogue: 0,0:20:58.78,0:21:02.20,Main,Glenda,0,0,0,,You said you removed the curse...
 Dialogue: 0,0:21:02.20,0:21:03.79,Main,Glenda,0,0,0,,Is that true?
 Dialogue: 0,0:21:03.79,0:21:06.29,Main,Rimuru,0,0,0,,Yep. You feel better, don't you?
-Dialogue: 0,0:21:13.88,0:21:16.59,Main,Glenda,0,0,0,,I realize this is impudent of me,
+Dialogue: 0,0:21:13.88,0:21:16.42,Main,Glenda,0,0,0,,I realize this is impudent of me,
 Dialogue: 0,0:21:17.13,0:21:18.88,Main,Glenda,0,0,0,,but I have a favor to ask.
 Dialogue: 0,0:21:19.51,0:21:22.80,Main,Glenda,0,0,0,,Would you please hire me?
 Dialogue: 0,0:21:22.80,0:21:23.43,Main,Rimuru,0,0,0,,Huh?

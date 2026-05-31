@@ -12,12 +12,13 @@ PlayResY: 1080
 Last Style Storage: Slime
 Audio File: Tensei Shitara Slime Datta Ken S4 - 08.mkv
 Video File: Tensei Shitara Slime Datta Ken S4 - 08.mkv
+Keyframes File: Tensei Shitara Slime Datta Ken S4 - 08_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Scroll Position: 117
-Active Line: 151
-Video Position: 15196
+Video Zoom Percent: 0.750000
+Scroll Position: 344
+Active Line: 360
+Video Position: 32202
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -37,36 +38,36 @@ Dialogue: 0,0:01:33.74,0:01:36.53,Flashback,Glenda,0,0,0,,{\an8}Yuuki Kagurazaka
 Dialogue: 0,0:01:37.33,0:01:41.33,Flashback,Glenda,0,0,0,,{\an8}He's completely under Maribel's control!
 Dialogue: 0,0:01:41.79,0:01:43.96,Main,Yuuki,0,0,0,,Maribel is right.
 Dialogue: 0,0:01:43.96,0:01:46.54,Main,Yuuki,0,0,0,,Joining forces with a\NDemon Lord is inconceivable.
-Dialogue: 0,0:01:47.09,0:01:49.21,Main,Yuuki,0,0,0,,But what {\i1}do{\i0} we do, then?
-Dialogue: 0,0:01:49.21,0:01:53.51,Main,Yuuki,0,0,0,,Rimuru-san's influence on human\Nsociety grows by the day.
+Dialogue: 0,0:01:47.09,0:01:48.76,Main,Yuuki,0,0,0,,But what {\i1}do{\i0} we do, then?
+Dialogue: 0,0:01:49.19,0:01:53.51,Main,Yuuki,0,0,0,,Rimuru-san's influence on human\Nsociety grows by the day.
 Dialogue: 0,0:01:54.51,0:01:56.97,Italics,Blood Shadow,0,0,0,,Lord Johann. I have an urgent report.
-Dialogue: 0,0:01:58.35,0:02:00.48,Main,Johann,0,0,0,,I just got a magic call.
-Dialogue: 0,0:02:02.44,0:02:06.15,Main,Johann,0,0,0,,Impossible! That crafty vixen?!
+Dialogue: 0,0:01:58.35,0:02:00.09,Main,Johann,0,0,0,,I just got a magic call.
+Dialogue: 0,0:02:02.44,0:02:05.66,Main,Johann,0,0,0,,Impossible! That crafty vixen?!
 Dialogue: 0,0:02:06.65,0:02:09.61,Main,Johann,0,0,0,,Glenda has been captured\Nby Demon Lord Rimuru.
 Dialogue: 0,0:02:09.61,0:02:11.95,Main,Johann,0,0,0,,Could you look into it with Greed?
 Dialogue: 0,0:02:13.11,0:02:15.62,Main,Maribel,0,0,0,,So that's why I can't\Npick up her emotions.
-Dialogue: 0,0:02:15.62,0:02:16.57,Main,Johann,0,0,0,,What?
+Dialogue: 0,0:02:15.62,0:02:16.66,Main,Johann,0,0,0,,What?
 Dialogue: 0,0:02:17.20,0:02:21.37,Main,Maribel,0,0,0,,Glenda has probably been\Nkilled by Demon Lord Rimuru.
-Dialogue: 0,0:02:24.42,0:02:29.25,Main,Maribel,0,0,0,,Yuuki, have you no opportunities to\Nmake contact with Demon Lord Rimuru?
+Dialogue: 0,0:02:24.42,0:02:28.75,Main,Maribel,0,0,0,,Yuuki, have you no opportunities to\Nmake contact with Demon Lord Rimuru?
 Dialogue: 0,0:02:29.63,0:02:31.09,Main,Yuuki,0,0,0,,With Rimuru-san?
 Dialogue: 0,0:02:31.67,0:02:33.30,Main,Yuuki,0,0,0,,Well...
 Dialogue: 0,0:02:33.30,0:02:35.80,Main,Yuuki,0,0,0,,One of mine, Kagali,\Nis supposed to go with him
 Dialogue: 0,0:02:35.80,0:02:39.10,Main,Yuuki,0,0,0,,to investigate an\Nancient ruin called Amrita.
 Dialogue: 0,0:02:40.10,0:02:43.69,Main,Maribel,0,0,0,,Amrita... I've heard of it.
-Dialogue: 0,0:02:44.44,0:02:47.40,Main,Yuuki,0,0,0,,It's an ancient ruin\Nlocated beneath Distave.
-Dialogue: 0,0:02:47.40,0:02:52.40,Main,Yuuki,0,0,0,,It was a city modeled after the\NGreat Sorcerous Nation of Soma.
+Dialogue: 0,0:02:44.44,0:02:47.04,Main,Yuuki,0,0,0,,It's an ancient ruin\Nlocated beneath Distave.
+Dialogue: 0,0:02:47.39,0:02:51.85,Main,Yuuki,0,0,0,,It was a city modeled after the\NGreat Sorcerous Nation of Soma.
 Dialogue: 0,0:02:52.40,0:02:57.66,Main,Yuuki,0,0,0,,According to Kagali, it even has\Na magic-controlled power reactor.
 Dialogue: 0,0:02:57.66,0:03:00.45,Main,Johann,0,0,0,,A magic-controlled power reactor?
 Dialogue: 0,0:03:00.45,0:03:03.79,Main,Yuuki,0,0,0,,It's a power reactor that was\Nused to run the city of Soma.
-Dialogue: 0,0:03:04.41,0:03:07.63,Main,Yuuki,0,0,0,,It's the culmination of\Nold-world magical technology.
-Dialogue: 0,0:03:07.63,0:03:11.80,Main,Yuuki,0,0,0,,If it goes out of control, it could\Nwipe out the entire surrounding region.
+Dialogue: 0,0:03:04.41,0:03:07.13,Main,Yuuki,0,0,0,,It's the culmination of\Nold-world magical technology.
+Dialogue: 0,0:03:07.65,0:03:11.65,Main,Yuuki,0,0,0,,If it goes out of control, it could\Nwipe out the entire surrounding region.
 Dialogue: 0,0:03:15.63,0:03:20.60,Main,Maribel,0,0,0,,Yuuki, you said Demon Lord Rimuru can\Nbe defeated if he's alone, right?
-Dialogue: 0,0:03:20.60,0:03:23.43,Main,Yuuki,0,0,0,,You want to go after him {\i1}there{\i0}?!
+Dialogue: 0,0:03:20.60,0:03:23.33,Main,Yuuki,0,0,0,,You want to go after him {\i1}there{\i0}?!
 Dialogue: 0,0:03:23.98,0:03:25.73,Main,Yuuki,0,0,0,,Uh, I wouldn't do that.
 Dialogue: 0,0:03:25.73,0:03:28.81,Main,Yuuki,0,0,0,,I've heard Demon Lord Milim will\Nbe with him on the investigation.
 Dialogue: 0,0:03:28.81,0:03:31.65,Main,Johann,0,0,0,,Two Demon Lords?!\NThat would be insane!
-Dialogue: 0,0:03:32.15,0:03:35.82,Main,Maribel,0,0,0,,No. That {\i1}is{\i0} where we'll strike.
-Dialogue: 0,0:03:35.82,0:03:38.45,Main,Maribel,0,0,0,,We'll take Demon Lord Milim\Nout along with him.
+Dialogue: 0,0:03:32.15,0:03:35.19,Main,Maribel,0,0,0,,No. That {\i1}is{\i0} where we'll strike.
+Dialogue: 0,0:03:35.87,0:03:38.45,Main,Maribel,0,0,0,,We'll take Demon Lord Milim\Nout along with him.
 Dialogue: 0,0:03:38.45,0:03:42.37,Main,Johann,0,0,0,,Madness! Where do you expect to\Nfind anyone powerful enough?!
 Dialogue: 0,0:03:46.00,0:03:48.50,Main,Maribel,0,0,0,,We will put all our strength into it.
 Dialogue: 0,0:03:48.50,0:03:49.79,Main,Maribel,0,0,0,,{\i1}All{\i0} of it.
@@ -92,15 +93,15 @@ Dialogue: 0,0:04:50.65,0:04:55.78,Main,Yuuki,0,0,0,,Yeah. If we fail to control 
 Dialogue: 0,0:04:56.53,0:05:00.95,Main,Yuuki,0,0,0,,worst case, that Evil Dragon\Ncould wipe out humanity.
 Dialogue: 0,0:05:04.70,0:05:07.66,Main,Maribel,0,0,0,,No need to worry about that.
 Dialogue: 0,0:05:07.66,0:05:13.25,Main,Maribel,0,0,0,,You can just focus on defeating\NDemon Lord Rimuru and nothing else.
-Dialogue: 0,0:05:16.46,0:05:19.72,Main,Yuuki,0,0,0,,Well, if you say so, I'll trust you.
+Dialogue: 0,0:05:16.46,0:05:19.58,Main,Yuuki,0,0,0,,Well, if you say so, I'll trust you.
 Dialogue: 0,0:05:22.09,0:05:23.85,Main,Rimuru,0,0,0,,Yuuki's under her control?
 Dialogue: 0,0:05:23.85,0:05:25.31,Main,Rimuru,0,0,0,,Are you sure?
 Dialogue: 0,0:05:26.31,0:05:27.35,Main,Glenda,0,0,0,,Yeah.
 Dialogue: 0,0:05:28.31,0:05:31.60,Main,Glenda,0,0,0,,Maribel said it herself,\Nright in front of him.
 Dialogue: 0,0:05:32.31,0:05:37.65,Main,Glenda,0,0,0,,Those under her control never\Nrealize it, no matter what they're told.
 Dialogue: 0,0:05:38.23,0:05:42.07,Italics,Rimuru INT,0,0,0,,I don't think Yuuki got any unique\Nskills when he crossed into this world,
-Dialogue: 0,0:05:42.07,0:05:44.78,Italics,Rimuru INT,0,0,0,,so I guess he couldn't defend himself.
-Dialogue: 0,0:05:44.78,0:05:48.91,Italics,Rimuru INT,0,0,0,,But then that would mean\NYuuki is innocent...
+Dialogue: 0,0:05:42.07,0:05:44.25,Italics,Rimuru INT,0,0,0,,so I guess he couldn't defend himself.
+Dialogue: 0,0:05:44.82,0:05:48.91,Italics,Rimuru INT,0,0,0,,But then that would mean\NYuuki is innocent...
 Dialogue: 0,0:05:48.91,0:05:50.83,Main,Glenda,0,0,0,,Come on, Great Demon Lord! Please!
 Dialogue: 0,0:05:50.83,0:05:52.42,Main,Glenda,0,0,0,,I can tell you more stuff!
 Dialogue: 0,0:05:52.42,0:05:54.13,Main,Glenda,0,0,0,,Just let me work for you!
@@ -162,13 +163,13 @@ Dialogue: 0,0:09:04.36,0:09:07.74,Main,Glenda,0,0,0,,I've always put money above
 Dialogue: 0,0:09:08.11,0:09:10.53,Main,Glenda,0,0,0,,but today changed the way I think.
 Dialogue: 0,0:09:11.20,0:09:13.91,Main,Glenda,0,0,0,,Starting today, I live for points!
 Dialogue: 0,0:09:14.49,0:09:17.54,Main,Rimuru,0,0,0,,Yeah? Well, good luck.
-Dialogue: 0,0:09:20.29,0:09:24.17,Main,Rimuru,0,0,0,,Okay, could you give me any\Nother info you have now?
+Dialogue: 0,0:09:20.51,0:09:24.17,Main,Rimuru,0,0,0,,Okay, could you give me any\Nother info you have now?
 Dialogue: 0,0:09:25.84,0:09:29.17,Main,Glenda,0,0,0,,Right, well...\NStarting with the Council...
 Dialogue: 0,0:09:29.17,0:09:32.76,Main,Glenda,0,0,0,,Some old bigshots called\Nthe Five Elders control it.
 Dialogue: 0,0:09:33.39,0:09:35.85,Main,Glenda,0,0,0,,Their leader, of course, is Granville.
-Dialogue: 0,0:09:35.85,0:09:40.77,Main,Glenda,0,0,0,,And the one whose scheming caused\Nall that chaos was Maribel.
+Dialogue: 0,0:09:35.85,0:09:40.40,Main,Glenda,0,0,0,,And the one whose scheming caused\Nall that chaos was Maribel.
 Dialogue: 0,0:09:41.31,0:09:45.52,Main,Rimuru,0,0,0,,So even the main offender,\NGaban, was being manipulated?
-Dialogue: 0,0:09:45.90,0:09:48.23,Main,Glenda,0,0,0,,He's one of the Five Elders.
+Dialogue: 0,0:09:45.91,0:09:48.23,Main,Glenda,0,0,0,,He's one of the Five Elders.
 Dialogue: 0,0:09:48.23,0:09:50.03,Main,Glenda,0,0,0,,Johann is, too.
 Dialogue: 0,0:09:50.32,0:09:55.12,Main,Rimuru,0,0,0,,Huh? Wasn't Johann the decent\Nguy who admonished Gaban?
 Dialogue: 0,0:09:55.12,0:09:59.12,Main,Benimaru,0,0,0,,Yes. They seemed to have\Ndiffering opinions.
@@ -180,17 +181,17 @@ Dialogue: 0,0:10:14.84,0:10:18.43,Main,Glenda,0,0,0,,For the two of them,\Nit wa
 Dialogue: 0,0:10:18.43,0:10:23.60,Main,Glenda,0,0,0,,but to Maribel, she gets her way no\Nmatter which pawn stays in the game.
 Dialogue: 0,0:10:23.60,0:10:26.48,Main,Benimaru,0,0,0,,And the devious wench\Nnever even shows her face.
 Dialogue: 0,0:10:26.48,0:10:28.86,Main,Benimaru,0,0,0,,It makes me want to burn it all down.
-Dialogue: 0,0:10:28.86,0:10:31.36,Main,Rimuru,0,0,0,,I get how you feel, but don't!
+Dialogue: 0,0:10:28.86,0:10:30.94,Main,Rimuru,0,0,0,,I get how you feel, but don't!
 Dialogue: 0,0:10:31.99,0:10:33.36,Main,Glenda,0,0,0,,And one other thing...
 Dialogue: 0,0:10:33.78,0:10:38.87,Main,Glenda,0,0,0,,There's a group called Blood Shadow that\Nhandles the Rozzo family's dirty work.
 Dialogue: 0,0:10:39.79,0:10:43.21,Main,Glenda,0,0,0,,You'll wanna be careful.\NThey're in the shadows everywhere.
-Dialogue: 0,0:10:45.71,0:10:48.38,Main,Glenda,0,0,0,,And that's everything I know.
+Dialogue: 0,0:10:45.71,0:10:47.92,Main,Glenda,0,0,0,,And that's everything I know.
 Dialogue: 0,0:10:48.84,0:10:49.96,Main,Rimuru,0,0,0,,I see...
 Dialogue: 0,0:10:50.55,0:10:53.93,Main,Rimuru,0,0,0,,Seriously, though, why do\Nthey all see me as an enemy?
 Dialogue: 0,0:10:53.93,0:10:56.26,Main,Rimuru,0,0,0,,I'm just a harmless, insignificant slime!
-Dialogue: 0,0:10:56.26,0:10:56.84,Main,Benimaru,0,0,0,,Huh?
-Dialogue: 0,0:10:56.84,0:10:57.22,Main,Soei,0,0,0,,Huh?
-Dialogue: 0,0:10:57.22,0:10:57.97,Main,Shuna,0,0,0,,Huh?
+Dialogue: 0,0:10:56.26,0:10:56.76,Main,Benimaru,0,0,0,,Huh?
+Dialogue: 0,0:10:56.76,0:10:57.22,Main,Soei,0,0,0,,Huh?
+Dialogue: 0,0:10:57.22,0:10:57.68,Main,Shuna,0,0,0,,Huh?
 Dialogue: 0,0:10:57.97,0:10:59.60,Main,Rimuru,0,0,0,,Huh? Eh?
 Dialogue: 0,0:10:59.60,0:11:00.18,Main,Rimuru,0,0,0,,Huh?!
 Dialogue: 0,0:11:00.56,0:11:03.94,Main,Glenda,0,0,0,,Dude, when you go picking\Nfights like that,
@@ -204,7 +205,7 @@ Dialogue: 0,0:11:13.36,0:11:16.07,Main,Soei,0,0,0,,And I thought my intel-gather
 Dialogue: 0,0:11:16.07,0:11:16.66,Main,Rimuru,0,0,0,,What?!
 Dialogue: 0,0:11:16.66,0:11:19.16,Main,Hinata,0,0,0,,You really did all that with\Nno awareness of how it looked?
 Dialogue: 0,0:11:19.53,0:11:23.00,Main,Rimuru,0,0,0,,W-Well, I'm not saying I\Nhad no intention of that,
-Dialogue: 0,0:11:23.00,0:11:26.37,Main,Rimuru,0,0,0,,but I thought peaceful negotiations\Nwould be enough for a while...
+Dialogue: 0,0:11:23.00,0:11:25.82,Main,Rimuru,0,0,0,,but I thought peaceful negotiations\Nwould be enough for a while...
 Dialogue: 0,0:11:26.37,0:11:30.09,Main,Hinata,0,0,0,,Welcoming the newcomer who\Nransacks your domestic market?
 Dialogue: 0,0:11:30.09,0:11:32.80,Main,Hinata,0,0,0,,Not many leaders are such easy marks.
 Dialogue: 0,0:11:33.88,0:11:35.34,Italics,Rimuru INT,0,0,0,,She has a point...
@@ -212,7 +213,7 @@ Dialogue: 0,0:11:36.76,0:11:39.18,Main,Rimuru,0,0,0,,Th-Then I'll do my best
 Dialogue: 0,0:11:39.18,0:11:42.10,Main,Rimuru,0,0,0,,to single-handedly carry the economies\Nof the Western Nations!
 Dialogue: 0,0:11:42.10,0:11:42.77,Main,Benimaru,0,0,0,,Right!
 Dialogue: 0,0:11:43.52,0:11:45.56,Main,Gobta,0,0,0,,Sounds like they're having fun over there.
-Dialogue: 0,0:11:46.10,0:11:50.40,Main,Rimuru,0,0,0,,Anyway, I've got the overall picture\Nof the enemy from Glenda's info.
+Dialogue: 0,0:11:46.10,0:11:49.95,Main,Rimuru,0,0,0,,Anyway, I've got the overall picture\Nof the enemy from Glenda's info.
 Dialogue: 0,0:11:50.77,0:11:54.65,Main,Rimuru,0,0,0,,Soei, look into the Rozzo\Nfamily and the Five Elders.
 Dialogue: 0,0:11:54.65,0:11:55.90,Main,Soei,0,0,0,,Understood.
 Dialogue: 0,0:11:55.90,0:11:58.41,Main,Hinata,0,0,0,,We should also be wary\Nof what Yuuki might do.
@@ -261,7 +262,7 @@ Dialogue: 0,0:13:55.94,0:13:57.86,Italics,Raphael,0,0,0,,Negative. She is not.
 Dialogue: 0,0:13:59.03,0:14:01.95,Main,Rimuru,0,0,0,,Anyway, we have our plan.
 Dialogue: 0,0:14:01.95,0:14:04.32,Main,Rimuru,0,0,0,,Now we just need to get\Nready for the big day!
 Dialogue: 0,0:14:13.12,0:14:15.04,Main,Rimuru,0,0,0,,Nice!
-Dialogue: 0,0:14:16.34,0:14:17.38,Main,Rimuru,0,0,0,,It's open.
+Dialogue: 0,0:14:16.19,0:14:17.38,Main,Rimuru,0,0,0,,It's open.
 Dialogue: 0,0:14:18.80,0:14:20.88,Main,Shion,0,0,0,,You wished to see me, Great Rimuru?
 Dialogue: 0,0:14:21.34,0:14:22.59,Main,Rimuru,0,0,0,,Yeah.
 Dialogue: 0,0:14:23.05,0:14:24.47,Main,Rimuru,0,0,0,,Here you go.
@@ -269,7 +270,7 @@ Dialogue: 0,0:14:24.76,0:14:27.85,Main,Rimuru,0,0,0,,I bought it for you in Engr
 Dialogue: 0,0:14:28.97,0:14:32.31,Main,Shion,0,0,0,,I'm so happy! I'll hang it\Nup and treasure it forever!
 Dialogue: 0,0:14:32.56,0:14:35.40,Main,Rimuru,0,0,0,,Actually, I'd prefer if you opened it.
 Dialogue: 0,0:14:35.40,0:14:36.31,Main,Shion,0,0,0,,Right!
-Dialogue: 0,0:14:40.44,0:14:42.20,Main,Shion,0,0,0,,May I try it on?
+Dialogue: 0,0:14:40.46,0:14:42.20,Main,Shion,0,0,0,,May I try it on?
 Dialogue: 0,0:14:42.20,0:14:43.74,Main,Rimuru,0,0,0,,Yeah, of course.
 Dialogue: 0,0:14:51.62,0:14:54.33,Main,Shion,0,0,0,,Great Rimuru, what do you think?
 Dialogue: 0,0:14:54.62,0:14:56.83,Main,Rimuru,0,0,0,,Hey, it looks great on you!
@@ -288,8 +289,8 @@ Dialogue: 0,0:15:35.96,0:15:38.63,Main,Gobta,0,0,0,,If we're doing this,\Nwe mig
 Dialogue: 0,0:15:38.63,0:15:42.88,Main,Rimuru,0,0,0,,Right? I'm not sure about the\Nshort sleeves and shorts, but...
 Dialogue: 0,0:15:42.88,0:15:44.55,Main,Rimuru,0,0,0,,We look good, so I'll take it!
 Dialogue: 0,0:15:45.93,0:15:47.59,Main,Shion,0,0,0,,I apologize for the delay!
-Dialogue: 0,0:15:47.59,0:15:49.60,Main,Shion,0,0,0,,Off we go to the ruins!
-Dialogue: 0,0:15:49.60,0:15:53.27,Main,Rimuru,0,0,0,,Denied! Go change into\Nruin-exploring clothes!
+Dialogue: 0,0:15:47.59,0:15:49.51,Main,Shion,0,0,0,,Off we go to the ruins!
+Dialogue: 0,0:15:49.51,0:15:52.89,Main,Rimuru,0,0,0,,Denied! Go change into\Nruin-exploring clothes!
 Dialogue: 0,0:15:53.27,0:15:54.52,Main,Shion,0,0,0,,Huh?
 Dialogue: 0,0:15:55.85,0:15:57.40,Main,Shion,0,0,0,,Okay...
 Dialogue: 0,0:16:00.57,0:16:02.07,Main,Rimuru,0,0,0,,I swear...
@@ -314,18 +315,18 @@ Dialogue: 0,0:17:05.26,0:17:07.92,Main,Kagali,0,0,0,,We'll be setting off once\N
 Dialogue: 0,0:17:09.18,0:17:11.34,Main,Yuuki,0,0,0,,I can't be there,
 Dialogue: 0,0:17:11.34,0:17:14.01,Main,Yuuki,0,0,0,,but give my regards to\Neveryone on the team.
 Dialogue: 0,0:17:14.56,0:17:16.31,Main,Kagali,0,0,0,,I will, boss.
-Dialogue: 0,0:17:16.98,0:17:18.64,Main,Yuuki,0,0,0,,Still, you sure about this?
-Dialogue: 0,0:17:19.73,0:17:23.11,Main,Yuuki,0,0,0,,Demon Lord Milim is\Nsupposed to be there, too.
-Dialogue: 0,0:17:23.11,0:17:25.86,Main,Yuuki,0,0,0,,She's the one who destroyed\Nyour former homeland, right?
-Dialogue: 0,0:17:27.61,0:17:29.11,Main,Kagali,0,0,0,,I'll be fine.
-Dialogue: 0,0:17:29.11,0:17:32.62,Main,Kagali,0,0,0,,I overcame that trauma when\NI became a Demon Lord.
-Dialogue: 0,0:17:32.62,0:17:35.99,Main,Kagali,0,0,0,,I'll activate Amrita's defense\Nmechanism as planned.
-Dialogue: 0,0:17:36.37,0:17:39.66,Main,Kagali,0,0,0,,Just starting it up shouldn't\Ndraw any suspicion.
+Dialogue: 0,0:17:17.01,0:17:18.64,Main,Yuuki,0,0,0,,Still, you sure about this?
+Dialogue: 0,0:17:19.73,0:17:22.69,Main,Yuuki,0,0,0,,Demon Lord Milim is\Nsupposed to be there, too.
+Dialogue: 0,0:17:23.13,0:17:25.86,Main,Yuuki,0,0,0,,She's the one who destroyed\Nyour former homeland, right?
+Dialogue: 0,0:17:27.61,0:17:28.72,Main,Kagali,0,0,0,,I'll be fine.
+Dialogue: 0,0:17:29.11,0:17:32.04,Main,Kagali,0,0,0,,I overcame that trauma when\NI became a Demon Lord.
+Dialogue: 0,0:17:32.64,0:17:35.99,Main,Kagali,0,0,0,,I'll activate Amrita's defense\Nmechanism as planned.
+Dialogue: 0,0:17:36.37,0:17:39.58,Main,Kagali,0,0,0,,Just starting it up shouldn't\Ndraw any suspicion.
 Dialogue: 0,0:17:40.33,0:17:43.00,Main,Yuuki,0,0,0,,I see. I'm counting on you, then.
-Dialogue: 0,0:17:43.50,0:17:47.88,Main,Yuuki,0,0,0,,This is also our chance to find out\Nwhat Demon Lord Rimuru is capable of.
-Dialogue: 0,0:17:47.88,0:17:51.09,Main,Kagali,0,0,0,,It's just like you to think\Nthat far ahead, boss.
-Dialogue: 0,0:17:51.76,0:17:54.18,Main,Yuuki,0,0,0,,I just want to do what I can.
-Dialogue: 0,0:17:55.43,0:17:58.27,Main,Yuuki,0,0,0,,I have big ambitions, after all.
+Dialogue: 0,0:17:43.50,0:17:47.45,Main,Yuuki,0,0,0,,This is also our chance to find out\Nwhat Demon Lord Rimuru is capable of.
+Dialogue: 0,0:17:47.92,0:17:51.09,Main,Kagali,0,0,0,,It's just like you to think\Nthat far ahead, boss.
+Dialogue: 0,0:17:51.76,0:17:54.06,Main,Yuuki,0,0,0,,I just want to do what I can.
+Dialogue: 0,0:17:55.43,0:17:58.12,Main,Yuuki,0,0,0,,I have big ambitions, after all.
 Dialogue: 0,0:18:00.39,0:18:02.52,Main,Granville,0,0,0,,Yuuki Kagurazaka...
 Dialogue: 0,0:18:03.81,0:18:06.90,Main,Granville,0,0,0,,Can we trust him?
 Dialogue: 0,0:18:07.44,0:18:10.20,Main,Maribel,0,0,0,,You needn't worry, Grandfather.
@@ -377,7 +378,7 @@ Dialogue: 0,0:20:50.52,0:20:54.69,Main,Kagali,0,0,0,,It looks to me like you peo
 Dialogue: 0,0:20:54.98,0:20:57.24,Main,Rimuru,0,0,0,,Aw, we'll be fine.
 Dialogue: 0,0:20:57.24,0:21:00.82,Main,Rimuru,0,0,0,,Despite appearances, we have a\Nlot of adventuring experience.
 Dialogue: 0,0:21:01.16,0:21:05.20,Main,Kagali,0,0,0,,Well, if you insist, it's fine with me,
-Dialogue: 0,0:21:05.20,0:21:08.62,Main,Kagali,0,0,0,,but if you get into any trouble,\Ncome to me at once.
+Dialogue: 0,0:21:05.20,0:21:08.12,Main,Kagali,0,0,0,,but if you get into any trouble,\Ncome to me at once.
 Dialogue: 0,0:21:08.62,0:21:10.33,Main,Kagali,0,0,0,,I'll show you to your carriage.
 Dialogue: 0,0:21:10.33,0:21:11.71,Main,Rimuru,0,0,0,,We won't need a carriage, either.
 Dialogue: 0,0:21:12.09,0:21:12.75,Main,Kagali,0,0,0,,Huh?

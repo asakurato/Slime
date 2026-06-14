@@ -16,7 +16,9 @@ Keyframes File: Tensei Shitara Slime Datta Ken S4 - 10_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Video Position: 31
+Scroll Position: 210
+Active Line: 383
+Video Position: 22464
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -272,7 +274,7 @@ Dialogue: 0,0:05:52.50,0:05:55.75,Main,Maribel,0,0,0,,No one, no matter how stro
 Dialogue: 0,0:05:56.17,0:05:58.84,Main,Maribel,0,0,0,,That's what makes me invincible.
 Dialogue: 0,0:05:59.13,0:06:01.76,Main,Maribel,0,0,0,,There is nothing stronger than my Greed.
 Dialogue: 0,0:06:02.63,0:06:04.09,Main,Rimuru,0,0,0,,I get it.
-Dialogue: 0,0:06:05.18,0:06:09.85,Main,Rimuru INT,0,0,0,,All living things instinctively\Npossess the desire to live,
+Dialogue: 0,0:06:05.18,0:06:09.85,Main,Rimuru,0,0,0,,All living things instinctively\Npossess the desire to live,
 Dialogue: 0,0:06:09.85,0:06:11.98,Main,Rimuru,0,0,0,,and your skill reverses that.
 Dialogue: 0,0:06:12.56,0:06:15.06,Main,Rimuru,0,0,0,,Definitely the strongest\Nskill there could be.
 Dialogue: 0,0:06:15.40,0:06:16.86,Main,Maribel,0,0,0,,It can't be...
@@ -416,8 +418,8 @@ Dialogue: 0,0:15:23.07,0:15:25.45,Main,Gobta/Ranga,0,0,0,,When Glenda took his s
 Dialogue: 0,0:15:25.45,0:15:28.20,Main,Gobta/Ranga,0,0,0,,she apparently stole his\Nheart along with it.
 Dialogue: 0,0:15:28.20,0:15:31.49,Main,Lamar,0,0,0,,I wish you'd told me sooner\Nthat Glenda was still alive.
 Dialogue: 0,0:15:31.49,0:15:33.25,Main,Gobta/Ranga,0,0,0,,I told you a million times!
-Dialogue: 0,0:15:33.71,0:15:36.92,Main,Rimuru INT,0,0,0,,Oh, and Yuuki's wounds have been healed.
-Dialogue: 0,0:15:36.92,0:15:41.00,Main,Rimuru INT,0,0,0,,Apparently, he can turn\NAnti-skill on and off himself.
+Dialogue: 0,0:15:33.71,0:15:36.92,Italics,Rimuru INT,0,0,0,,Oh, and Yuuki's wounds have been healed.
+Dialogue: 0,0:15:36.92,0:15:41.00,Italics,Rimuru INT,0,0,0,,Apparently, he can turn\NAnti-skill on and off himself.
 Dialogue: 0,0:15:41.00,0:15:44.26,Main,Yuuki,0,0,0,,Looks like I caused a lot of trouble.\NSorry about that.
 Dialogue: 0,0:15:44.26,0:15:45.93,Main,Yuuki,0,0,0,,You saved my skin, though!
 Dialogue: 0,0:15:47.76,0:15:49.51,Italics,Rimuru INT,0,0,0,,This is just absurd.

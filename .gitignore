@@ -9,3 +9,9 @@
 !*_keyframes.txt
 *.png
 *.opdownload
+*.zip
+*.sh
+*.command
+*.bat
+*.exe
+*.vcdiff

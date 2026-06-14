@@ -15,8 +15,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 09.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 09_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.750000
-Video Position: 302
+Video Zoom Percent: 0.875000
+Scroll Position: 345
+Active Line: 3160
+Video Position: 34479
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -457,15 +459,15 @@ Dialogue: 0,0:13:29.46,0:13:33.21,Main,Rimuru,0,0,0,,but mostly, I didn't want t
 Dialogue: 0,0:13:33.21,0:13:36.92,Main,Rimuru,0,0,0,,I'd like to preserve this\Nas much as possible.
 Dialogue: 0,0:13:37.84,0:13:39.42,Main,Kagali,0,0,0,,I see...
 Dialogue: 0,0:13:40.26,0:13:42.47,Main,Kagali,0,0,0,,I'd love to learn from your example.
-Dialogue: 0,0:13:44.43,0:13:49.43,Main,Rimuru NA,0,0,0,,After that, we got into the real\Ninvestigation of the middle level.
-Dialogue: 0,0:13:49.43,0:13:53.31,Main,Rimuru NA,0,0,0,,The investigative team really\Nis an inquisitive bunch.
-Dialogue: 0,0:13:54.15,0:13:56.36,Main,Rimuru NA,0,0,0,,When I talked to them about
-Dialogue: 0,0:13:56.36,0:13:59.78,Main,Rimuru NA,0,0,0,,the maze-like layout of the middle level\Nand strategies for conquering our dungeon,
-Dialogue: 0,0:13:59.78,0:14:01.82,Main,Rimuru NA,0,0,0,,they really latched on.
-Dialogue: 0,0:14:02.16,0:14:05.03,Main,Rimuru NA,0,0,0,,Thanks to that, we were\Nable to map out the area,
-Dialogue: 0,0:14:05.03,0:14:08.58,Main,Rimuru NA,0,0,0,,and completing our passage through\Nthe middle level was a piece of cake.
-Dialogue: 0,0:14:08.58,0:14:11.08,Main,Rimuru NA,0,0,0,,Then, on the third day\Nof our investigation,
-Dialogue: 0,0:14:11.08,0:14:15.08,Main,Rimuru NA,0,0,0,,we reached the door leading\Nto the bottom level.
+Dialogue: 0,0:13:44.43,0:13:49.43,Italics,Rimuru NA,0,0,0,,After that, we got into the real\Ninvestigation of the middle level.
+Dialogue: 0,0:13:49.43,0:13:53.31,Italics,Rimuru NA,0,0,0,,The investigative team really\Nis an inquisitive bunch.
+Dialogue: 0,0:13:54.15,0:13:56.36,Italics,Rimuru NA,0,0,0,,When I talked to them about
+Dialogue: 0,0:13:56.36,0:13:59.78,Italics,Rimuru NA,0,0,0,,the maze-like layout of the middle level\Nand strategies for conquering our dungeon,
+Dialogue: 0,0:13:59.78,0:14:01.82,Italics,Rimuru NA,0,0,0,,they really latched on.
+Dialogue: 0,0:14:02.16,0:14:05.03,Italics,Rimuru NA,0,0,0,,Thanks to that, we were\Nable to map out the area,
+Dialogue: 0,0:14:05.03,0:14:08.58,Italics,Rimuru NA,0,0,0,,and completing our passage through\Nthe middle level was a piece of cake.
+Dialogue: 0,0:14:08.58,0:14:11.08,Italics,Rimuru NA,0,0,0,,Then, on the third day\Nof our investigation,
+Dialogue: 0,0:14:11.08,0:14:15.08,Italics,Rimuru NA,0,0,0,,we reached the door leading\Nto the bottom level.
 Dialogue: 0,0:14:16.42,0:14:19.21,Main,Member2,0,0,0,,It's the same mechanism as\Nthe one on the top level,
 Dialogue: 0,0:14:19.21,0:14:21.72,Main,Member2,0,0,0,,but the magic spells are different.
 Dialogue: 0,0:14:22.30,0:14:24.93,Main,Kagali,0,0,0,,I don't want to spring a trap\Nafter we've come this far.
@@ -3196,7 +3198,7 @@ Dialogue: 9,0:23:56.46,0:23:56.50,FormalF,Title,0,0,0,,{\an4\pos(1069.99,672.66)
 Dialogue: 9,0:23:56.50,0:23:56.54,FormalF,Title,0,0,0,,{\an4\pos(1069.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}Gre{\c&H57769C&}w{\alpha&HFF&}d
 Dialogue: 9,0:23:56.54,0:23:56.58,FormalF,Title,0,0,0,,{\an4\pos(1069.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}Gre
 Dialogue: 9,0:23:56.58,0:24:00.04,FormalF,Title,0,0,0,,{\an4\pos(1069.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}Greed
-Dialogue: 4,0:23:56.46,0:23:59.96,FormalF,Line,0,0,0,,{\an4\pos(1058.26,721.59)\fscx360\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1048.13,612.8,1073.86,757.23)\t(0,727,0.5\clip(1048.13,612.8,1300.07,774.77)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.46,0:23:59.96,FormalF,Line,0,0,0,,{\an4\pos(1073.26,721.59)\fscx360\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1063.13,612.8,1088.86,757.23)\t(0,727,0.5\clip(1063.13,612.8,1315.07,774.77)}m 0 0 l 100 0 100 100 0 100
 
 [Aegisub Extradata]
 Data: 0,_aegi_folddata,e1;1;1

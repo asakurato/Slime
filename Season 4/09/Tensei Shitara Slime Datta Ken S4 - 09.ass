@@ -15,9 +15,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 09.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 09_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Active Line: 4
-Video Position: 714
+Video Zoom Percent: 0.625000
+Scroll Position: 308
+Active Line: 330
+Video Position: 34489
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -40,17 +41,17 @@ Dialogue: 0,0:00:25.09,0:00:29.76,Main,Member2,0,0,0,,This place used to be\NDem
 Dialogue: 0,0:00:29.76,0:00:30.76,Main,Leader,0,0,0,,Yeah...
 Dialogue: 0,0:00:30.76,0:00:34.64,Main,Gobta,0,0,0,,Great Rimuru, are the\Nruins inside the castle?
 Dialogue: 0,0:00:34.64,0:00:38.64,Main,Rimuru,0,0,0,,Of course not. There's an entrance\Non the other side of the castle.
-Dialogue: 0,0:00:39.06,0:00:43.73,Main,Rimuru,0,0,0,,Clayman's castle was built on top\Nof the ancient ruins of Amrita.
+Dialogue: 0,0:00:39.05,0:00:43.60,Main,Rimuru,0,0,0,,Clayman's castle was built on top\Nof the ancient ruins of Amrita.
 Dialogue: 0,0:00:46.40,0:00:48.44,Main,Gobta,0,0,0,,What a view!
 Dialogue: 0,0:00:48.44,0:00:50.45,Main,Milim,0,0,0,,Isn't this exciting, Rimuru?!
 Dialogue: 0,0:00:50.45,0:00:53.70,Main,Rimuru,0,0,0,,Eyes forward! You're gonna hurt yourse—
 Dialogue: 0,0:00:55.62,0:00:57.20,Main,Rimuru,0,0,0,,I swear...
-Dialogue: 0,0:00:59.71,0:01:04.34,Main,Eva,0,0,0,,This is the entrance to the ruins\Nof the underground capital Amrita.
-Dialogue: 0,0:01:04.34,0:01:06.13,Main,Member2,0,0,0,,We're finally here!
+Dialogue: 0,0:00:59.96,0:01:04.34,Main,Eva,0,0,0,,This is the entrance to the ruins\Nof the underground capital Amrita.
+Dialogue: 0,0:01:04.60,0:01:06.13,Main,Member2,0,0,0,,We're finally here!
 Dialogue: 0,0:01:06.13,0:01:06.96,Main,Kagali,0,0,0,,Yes.
-Dialogue: 0,0:01:29.11,0:01:31.36,Main,Gobta,0,0,0,,Awesome!
+Dialogue: 0,0:01:29.11,0:01:31.25,Main,Gobta,0,0,0,,Awesome!
 Dialogue: 0,0:01:33.87,0:01:37.16,Main,Rimuru,0,0,0,,So this is the ancient city of Amrita?
-Dialogue: 0,0:01:39.45,0:01:42.79,Italics,Kagali INT,0,0,0,,Amrita was modeled after a different city.
+Dialogue: 0,0:01:39.45,0:01:42.64,Italics,Kagali INT,0,0,0,,Amrita was modeled after a different city.
 Dialogue: 0,0:01:47.50,0:01:49.63,Italics,Kagali INT,0,0,0,,The Great Sorcerous Nation of Soma.
 Dialogue: 0,0:01:50.30,0:01:56.64,Italics,Kagali INT,0,0,0,,An ancient nation that once\Nprospered as an Elven paradise.
 Dialogue: 0,0:01:57.68,0:01:58.77,Italics,Kagali INT,0,0,0,,But then...
@@ -65,8 +66,8 @@ Dialogue: 0,0:02:29.67,0:02:32.26,Italics,Kagali INT,0,0,0,,we built a capital c
 Dialogue: 0,0:02:32.67,0:02:35.34,Italics,Kagali INT,0,0,0,,to ensure that Elven\Ntechnology would not be lost
 Dialogue: 0,0:02:35.34,0:02:38.14,Italics,Kagali INT,0,0,0,,and that all of it would\Npersist in a tangible form.
 Dialogue: 0,0:02:39.64,0:02:41.77,Italics,Kagali INT,0,0,0,,And that was the birth of...
-Dialogue: 0,0:02:42.06,0:02:45.81,Italics,Kagali INT,0,0,0,,Amrita, the capital of\NPuppet Nation Distave,
-Dialogue: 0,0:02:46.40,0:02:50.44,Italics,Kagali INT,0,0,0,,and the true form of the\Nancient ruins known as Amrita.
+Dialogue: 0,0:02:42.06,0:02:45.73,Italics,Kagali INT,0,0,0,,Amrita, the capital of\NPuppet Nation Distave,
+Dialogue: 0,0:02:46.40,0:02:50.37,Italics,Kagali INT,0,0,0,,and the true form of the\Nancient ruins known as Amrita.
 Dialogue: 0,0:04:19.32,0:04:21.99,Show_Title,Title,0,0,0,,That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a Slime\N{\c&HFFFFFF&\3c&HCB910D&}Season {\c&H0CFFFF&}4
 Dialogue: 0,0:04:22.20,0:04:27.04,Ep_Title,Title,0,0,0,,{\fad(1550,525)}Episode 81: {\fscx90}Investigating the Ruins
 Dialogue: 0,0:04:25.50,0:04:27.46,Main - Top,Shion,0,0,0,,It looks less like a ruin...
@@ -91,7 +92,7 @@ Dialogue: 0,0:05:30.48,0:05:33.69,Main,Eva,0,0,0,,This is the door leading\Nto t
 Dialogue: 0,0:05:39.36,0:05:42.32,Main,Kagali,0,0,0,,Have investigations been conducted\Nbeyond the middle level?
 Dialogue: 0,0:05:42.32,0:05:43.41,Main,Eva,0,0,0,,No.
 Dialogue: 0,0:05:43.41,0:05:47.33,Main,Eva,0,0,0,,I've heard that there are\Ngraves in the bottom level,
-Dialogue: 0,0:05:47.99,0:05:53.58,Main,Eva,0,0,0,,but the only one who could open\Nthis door was Lord Clayman.
+Dialogue: 0,0:05:47.99,0:05:53.14,Main,Eva,0,0,0,,but the only one who could open\Nthis door was Lord Clayman.
 Dialogue: 0,0:05:53.58,0:05:57.67,Main,Gobta,0,0,0,,What? If no one can open it,\Nhow are we gonna investigate it?
 Dialogue: 0,0:05:59.05,0:06:00.84,Main,Milim,0,0,0,,Very naïve of you, Gobta.
 Dialogue: 0,0:06:00.84,0:06:01.59,Main,Milim,0,0,0,,Shion!
@@ -99,10 +100,10 @@ Dialogue: 0,0:06:01.59,0:06:03.26,Main,Shion,0,0,0,,Leave it to me!
 Dialogue: 0,0:06:03.26,0:06:05.80,Main,Shion,0,0,0,,I will cut it down with a single slice!
 Dialogue: 0,0:06:05.80,0:06:07.60,Main,Rimuru,0,0,0,,You absolutely will not!
 Dialogue: 0,0:06:07.60,0:06:09.72,Main,Kagali,0,0,0,,I see.
-Dialogue: 0,0:06:10.85,0:06:13.44,Main,Kagali,0,0,0,,This is the work of ancient magic.
-Dialogue: 0,0:06:13.44,0:06:18.48,Main,Kagali,0,0,0,,Trying to open it by force will\Nawaken the city's defense mechanism.
+Dialogue: 0,0:06:10.85,0:06:12.97,Main,Kagali,0,0,0,,This is the work of ancient magic.
+Dialogue: 0,0:06:13.47,0:06:18.48,Main,Kagali,0,0,0,,Trying to open it by force will\Nawaken the city's defense mechanism.
 Dialogue: 0,0:06:19.19,0:06:21.74,Main,Rimuru,0,0,0,,So it's a trap to keep invaders out, huh?
-Dialogue: 0,0:06:21.74,0:06:23.95,Main,Rimuru,0,0,0,,Good thing you didn't cut it down.
+Dialogue: 0,0:06:21.74,0:06:23.95,Main,Gobta,0,0,0,,Good thing you didn't cut it down.
 Dialogue: 0,0:06:23.95,0:06:27.16,Main,Milim,0,0,0,,W-Well, it's just some\Nantique mechanism, right?
 Dialogue: 0,0:06:27.16,0:06:31.00,Main,Shion,0,0,0,,Right! I find it hard to believe\Nthe trap could still be active!
 Dialogue: 0,0:06:31.37,0:06:33.21,Main,Member2,0,0,0,,Oh, I think it is.
@@ -171,7 +172,7 @@ Dialogue: 0,0:09:49.86,0:09:52.36,Main,Milim,0,0,0,,Well, c'mon! Let's get going
 Dialogue: 0,0:09:52.36,0:09:53.74,Main,Rimuru,0,0,0,,Yeah.
 Dialogue: 0,0:09:53.74,0:09:55.62,Main,Rimuru,0,0,0,,At least, that's what I'd like to say...
 Dialogue: 0,0:09:55.62,0:09:57.62,Main,Rimuru,0,0,0,,but it's already getting dark.
-Dialogue: 0,0:09:57.99,0:10:00.87,Main,Rimuru,0,0,0,,Let's save the real\Ninvestigation for tomorrow.
+Dialogue: 0,0:09:57.99,0:10:00.72,Main,Rimuru,0,0,0,,Let's save the real\Ninvestigation for tomorrow.
 Dialogue: 0,0:10:09.38,0:10:12.55,Main,Rimuru,0,0,0,,It really is linked with the surface.
 Dialogue: 0,0:10:13.76,0:10:17.39,Main,Rimuru,0,0,0,,What do you think, Milim?\NWas anyone on the team acting shady?
 Dialogue: 0,0:10:17.97,0:10:20.52,Main,Milim,0,0,0,,No, I didn't notice anything.
@@ -201,7 +202,7 @@ Dialogue: 0,0:11:50.65,0:11:52.40,Main,Member3,0,0,0,,It's in great condition.
 Dialogue: 0,0:11:52.40,0:11:54.94,Main,Member3,0,0,0,,This alone has value as a work of art.
 Dialogue: 0,0:11:55.99,0:11:57.82,Main,Rimuru,0,0,0,,Makes you think, doesn't it?
 Dialogue: 0,0:11:58.20,0:12:02.04,Main,Rimuru,0,0,0,,We're making contact with the\Nkind of ancient civilization
-Dialogue: 0,0:12:02.04,0:12:04.54,Main,Rimuru,0,0,0,,that we've only ever\Nheard of in fairy tales.
+Dialogue: 0,0:12:02.04,0:12:04.43,Main,Rimuru,0,0,0,,that we've only ever\Nheard of in fairy tales.
 Dialogue: 0,0:12:07.25,0:12:08.83,Main,Milim,0,0,0,,When you put it that way...
 Dialogue: 0,0:12:09.42,0:12:13.34,Main,Milim,0,0,0,,it reminds me a bit of the past.
 Dialogue: 0,0:12:14.92,0:12:15.84,Italics,Rimuru INT,0,0,0,,That's right.
@@ -222,12 +223,12 @@ Dialogue: 0,0:12:59.76,0:13:02.01,Main,Milim,0,0,0,,It's delicious!
 Dialogue: 0,0:13:02.47,0:13:05.31,Main,Member2,0,0,0,,But... where were you carrying all this?
 Dialogue: 0,0:13:05.31,0:13:07.64,Main,Rimuru,0,0,0,,Oh, don't worry about that.
 Dialogue: 0,0:13:07.64,0:13:10.02,Italics,Rimuru INT,0,0,0,,I had it stored in my belly...
-Dialogue: 0,0:13:10.02,0:13:13.90,Italics,Rimuru INT,0,0,0,,but if I tell them that and they get the\Nwrong idea, they'll lose their appetites.
+Dialogue: 0,0:13:10.02,0:13:13.38,Italics,Rimuru INT,0,0,0,,but if I tell them that and they get the\Nwrong idea, they'll lose their appetites.
 Dialogue: 0,0:13:14.40,0:13:18.90,Main,Kagali,0,0,0,,I never imagined I'd get to eat\Nsuch fine food inside these ruins.
 Dialogue: 0,0:13:18.90,0:13:23.66,Main,Rimuru,0,0,0,,The truth is, I didn't\Nwant to use fire in here.
 Dialogue: 0,0:13:23.95,0:13:26.16,Main,Kagali,0,0,0,,Oh... Why not?
-Dialogue: 0,0:13:26.54,0:13:29.50,Main,Rimuru,0,0,0,,Well, there's the safety aspect,
-Dialogue: 0,0:13:29.50,0:13:33.21,Main,Rimuru,0,0,0,,but mostly, I didn't want to get soot\Nall over the ancient people's legacy.
+Dialogue: 0,0:13:26.54,0:13:29.10,Main,Rimuru,0,0,0,,Well, there's the safety aspect,
+Dialogue: 0,0:13:29.47,0:13:33.21,Main,Rimuru,0,0,0,,but mostly, I didn't want to get soot\Nall over the ancient people's legacy.
 Dialogue: 0,0:13:33.21,0:13:36.92,Main,Rimuru,0,0,0,,I'd like to preserve this\Nas much as possible.
 Dialogue: 0,0:13:37.84,0:13:39.42,Main,Kagali,0,0,0,,I see...
 Dialogue: 0,0:13:40.26,0:13:42.47,Main,Kagali,0,0,0,,I'd love to learn from your example.
@@ -264,7 +265,7 @@ Dialogue: 0,0:15:51.72,0:15:53.64,Main,Rimuru,0,0,0,,No, this is...
 Dialogue: 0,0:15:58.52,0:16:02.78,Main,Maribel,0,0,0,,Now, rampage as your greed directs you.
 Dialogue: 0,0:16:19.83,0:16:21.54,Main,Shion,0,0,0,,What could that have been?
 Dialogue: 0,0:16:21.54,0:16:24.34,Main,Gobta,0,0,0,,I have a bad feeling about this...
-Dialogue: 0,0:16:24.63,0:16:28.59,Italics,Rimuru INT,0,0,0,,It felt like a massive energy response\Njust blew across the surface.
+Dialogue: 0,0:16:24.63,0:16:28.06,Italics,Rimuru INT,0,0,0,,It felt like a massive energy response\Njust blew across the surface.
 Dialogue: 0,0:16:30.05,0:16:32.14,Italics,Defense Mechanism,0,0,0,,Intruders to Amrita detected.
 Dialogue: 0,0:16:32.14,0:16:33.22,Italics,Defense Mechanism,0,0,0,,Eliminate.
 Dialogue: 0,0:16:33.22,0:16:35.39,Italics,Defense Mechanism,0,0,0,,Intruders to Amrita detected.
@@ -307,7 +308,7 @@ Dialogue: 0,0:18:49.53,0:18:53.03,Italics,Rimuru INT,0,0,0,,I guess they're real
 Dialogue: 0,0:18:53.70,0:18:55.82,Main,Rimuru,0,0,0,,Sorry to get you involved in this.
 Dialogue: 0,0:18:56.28,0:18:59.04,Main,Kagali,0,0,0,,It seems you have a lot\Nof enemies, Lord Rimuru.
 Dialogue: 0,0:18:59.41,0:19:02.04,Main,Rimuru,0,0,0,,It sure isn't what I wanted, though.
-Dialogue: 0,0:19:02.41,0:19:07.29,Main,Rimuru,0,0,0,,The Kingdom of Falmuth,\NDemon Lord Clayman, Hinata the Saint...
+Dialogue: 0,0:19:02.41,0:19:07.04,Main,Rimuru,0,0,0,,The Kingdom of Falmuth,\NDemon Lord Clayman, Hinata the Saint...
 Dialogue: 0,0:19:07.29,0:19:10.46,Main,Rimuru,0,0,0,,It's always the other\Nparty coming after me.
 Dialogue: 0,0:19:10.46,0:19:12.88,Main,Rimuru,0,0,0,,All I did was play along.
 Dialogue: 0,0:19:13.47,0:19:15.72,Main,Kagali,0,0,0,,Is there a solution that doesn't\Nrely on military might?
@@ -320,10 +321,10 @@ Dialogue: 0,0:19:35.70,0:19:40.37,Main,Kagali,0,0,0,,But if we look for a way to
 Dialogue: 0,0:19:40.37,0:19:41.45,Main,Maribel,0,0,0,,That's impossible.
 Dialogue: 0,0:19:42.41,0:19:43.75,Main,Maribel,0,0,0,,Just impossible.
 Dialogue: 0,0:19:45.33,0:19:47.92,Main,Maribel,0,0,0,,The greed of man is endless.
-Dialogue: 0,0:19:47.92,0:19:51.63,Main,Maribel,0,0,0,,If his opponent gives in,\Nhis demands grow even greater.
-Dialogue: 0,0:19:52.09,0:19:54.05,Main,Maribel,0,0,0,,That's how humans work.
+Dialogue: 0,0:19:47.92,0:19:51.08,Main,Maribel,0,0,0,,If his opponent gives in,\Nhis demands grow even greater.
+Dialogue: 0,0:19:52.17,0:19:54.05,Main,Maribel,0,0,0,,That's how humans work.
 Dialogue: 0,0:19:54.97,0:19:58.64,Main,Rimuru,0,0,0,,Seems we think alike.\NI'm Demon Lord Rimuru.
-Dialogue: 0,0:19:59.01,0:20:02.56,Main,Maribel,0,0,0,,Pleasure to meet you, Demon Lord Rimuru.
+Dialogue: 0,0:19:59.01,0:20:02.16,Main,Maribel,0,0,0,,Pleasure to meet you, Demon Lord Rimuru.
 Dialogue: 0,0:20:02.56,0:20:06.64,Main,Maribel,0,0,0,,I am Maribel Rozzo, your enemy.
 Dialogue: 0,0:20:06.94,0:20:08.44,Main,Rimuru,0,0,0,,Enemy, huh?
 Dialogue: 0,0:20:09.19,0:20:12.53,Main,Rimuru,0,0,0,,There's one thing I want\Nto try. Is that okay?
@@ -332,7 +333,7 @@ Dialogue: 0,0:20:15.03,0:20:16.86,Main,Rimuru,0,0,0,,Work for me.
 Dialogue: 0,0:20:16.86,0:20:19.91,Main,Rimuru,0,0,0,,Do that and we can avoid\Nany unnecessary fighting.
 Dialogue: 0,0:20:20.24,0:20:22.49,Main,Maribel,0,0,0,,That's exactly what I should say to you.
 Dialogue: 0,0:20:23.08,0:20:25.91,Main,Maribel,0,0,0,,It is you who should work for me.
-Dialogue: 0,0:20:26.54,0:20:29.54,Main,Rimuru,0,0,0,,Your policies and mine aren't compatible.
+Dialogue: 0,0:20:26.54,0:20:29.00,Main,Rimuru,0,0,0,,Your policies and mine aren't compatible.
 Dialogue: 0,0:20:29.54,0:20:33.46,Main,Rimuru,0,0,0,,Your methods mean many of\Nyour people have to suffer
 Dialogue: 0,0:20:33.46,0:20:36.67,Main,Rimuru,0,0,0,,for the sake of protecting a few.
 Dialogue: 0,0:20:37.09,0:20:40.55,Main,Maribel,0,0,0,,For the weak to be bled\Ndry is nature's way.
@@ -340,16 +341,16 @@ Dialogue: 0,0:20:40.55,0:20:43.18,Main,Maribel,0,0,0,,Isn't it survival of the\N
 Dialogue: 0,0:20:44.02,0:20:45.68,Main,Rimuru,0,0,0,,True.
 Dialogue: 0,0:20:45.68,0:20:49.06,Main,Rimuru,0,0,0,,But the thing is, I hate that idea.
 Dialogue: 0,0:20:49.60,0:20:53.73,Main,Rimuru,0,0,0,,Sure, there may be some who\Nare hopeless no matter what,
-Dialogue: 0,0:20:53.73,0:20:57.99,Main,Rimuru,0,0,0,,but someone's worth isn't something\Nyou can just toss out so easily.
-Dialogue: 0,0:20:57.99,0:21:00.78,Main,Rimuru,0,0,0,,People have limitless potential.
+Dialogue: 0,0:20:53.73,0:20:57.45,Main,Rimuru,0,0,0,,but someone's worth isn't something\Nyou can just toss out so easily.
+Dialogue: 0,0:20:58.01,0:21:00.78,Main,Rimuru,0,0,0,,People have limitless potential.
 Dialogue: 0,0:21:00.78,0:21:06.33,Main,Rimuru,0,0,0,,But the way you do things doesn't\Ngive them even a single chance.
 Dialogue: 0,0:21:06.33,0:21:09.33,Main,Rimuru,0,0,0,,Don't you think that's wasteful?
 Dialogue: 0,0:21:10.79,0:21:14.09,Main,Maribel,0,0,0,,That's absurd. Just absurd.
 Dialogue: 0,0:21:14.88,0:21:17.84,Main,Maribel,0,0,0,,There are differences between people\Nfrom the moment they're born.
-Dialogue: 0,0:21:17.84,0:21:20.68,Main,Maribel,0,0,0,,That is absolutely a matter of course.
-Dialogue: 0,0:21:20.68,0:21:25.27,Main,Maribel,0,0,0,,The idea that everyone should be\Nequal is either a child's idealism
+Dialogue: 0,0:21:17.84,0:21:20.03,Main,Maribel,0,0,0,,That is absolutely a matter of course.
+Dialogue: 0,0:21:20.65,0:21:25.27,Main,Maribel,0,0,0,,The idea that everyone should be\Nequal is either a child's idealism
 Dialogue: 0,0:21:25.27,0:21:27.60,Main,Maribel,0,0,0,,or the wish of those who have nothing.
-Dialogue: 0,0:21:27.60,0:21:31.10,Main,Maribel,0,0,0,,I never imagined a Demon Lord\Nwould be such a dreamer.
+Dialogue: 0,0:21:27.85,0:21:31.10,Main,Maribel,0,0,0,,I never imagined a Demon Lord\Nwould be such a dreamer.
 Dialogue: 0,0:21:31.98,0:21:34.61,Main,Maribel,0,0,0,,Let me teach you what reality is.
 Dialogue: 0,0:21:37.19,0:21:38.36,Main,Kagali,0,0,0,,Grandmaster Yuuki?!
 Dialogue: 0,0:21:38.36,0:21:40.86,Main,Member2,0,0,0,,It can't be... But why?

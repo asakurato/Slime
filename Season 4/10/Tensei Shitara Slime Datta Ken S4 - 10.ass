@@ -10,15 +10,14 @@ PlayResY: 1080
 
 [Aegisub Project Garbage]
 Last Style Storage: Slime
-Audio File: Tensei Shitara Slime Datta Ken S4 - 10.mkv
-Video File: Tensei Shitara Slime Datta Ken S4 - 10.mkv
-Keyframes File: Tensei Shitara Slime Datta Ken S4 - 10_keyframes.txt
+Audio File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 10 [1080p WEB AAC x264] [598E1DEF].mkv
+Video File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 10 [1080p WEB AAC x264] [598E1DEF].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Scroll Position: 210
-Active Line: 383
-Video Position: 22464
+Scroll Position: 322
+Active Line: 3078
+Video Position: 34471
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -3099,11 +3098,11 @@ Dialogue: 0,0:23:36.40,0:23:38.40,ED1S4 E,,0,0,0,,{\an7\pos(0,0)\fscx727.46\fscy
 Dialogue: 0,0:23:36.40,0:23:38.40,ED1S4 E,,0,0,0,,{\an7\pos(0,0)\fscx727.46\fscy1036.19\shad3\c&H846DE8&\4c&H846DE8&\4a&HFF&\blur0.7\q2\t(0,50,0.8,\fscx785.31\fscy1036.19)\t(50,100,0.8,\fscx714.36\fscy1036.19)\t(100,150,0.8,\fscx724.76\fscy1036.19)\t(150,200,0.8,\fscx755.36\fscy1036.19)\t(200,250,0.8,\fscx678.16\fscy1036.19)\t(250,300,0.8,\fscx772.76\fscy1036.19)\t(300,350,0.8,\fscx778.36\fscy1036.19)\t(350,400,0.8,\fscx727.46\fscy1036.19)\t(1590,1640,0.8,\fscx798.31\fscy1036.19)\t(1640,1690,0.8,\fscx756.86\fscy1036.19)\t(1690,1740,0.8,\fscx777.61\fscy1036.19)\t(1740,1790,0.8,\fscx745.81\fscy1036.19)\t(1790,1840,0.8,\fscx697.36\fscy1036.19)\t(1840,1890,0.8,\fscx699.21\fscy1036.19)\t(1890,1940,0.8,\fscx693.26\fscy1036.19)\t(1940,1990,0.8,\fscx727.46\fscy1036.19)\p1}m 0 0 m 100 100{\r\shad3\c&H846DE8&\4c&H846DE8&\4a&HFF&\blur0.7\fad(120,120)\p0}I stand at the summit
 Dialogue: 0,0:23:38.40,0:23:43.36,ED1S4 E,,0,0,0,,{\an7\pos(0,0)\fscx594.58\fscy1036.19\bord1.5\shad3\3c&HFFFFFF&\4c&H000200&\blur0.7\q2\t(0,50,0.8,\fscx597.53\fscy1036.19)\t(50,100,0.8,\fscx647.78\fscy1036.19)\t(100,150,0.8,\fscx529.58\fscy1036.19)\t(150,200,0.8,\fscx550.08\fscy1036.19)\t(200,250,0.8,\fscx547.08\fscy1036.19)\t(250,300,0.8,\fscx560.83\fscy1036.19)\t(300,350,0.8,\fscx603.33\fscy1036.19)\t(350,400,0.8,\fscx594.58\fscy1036.19)\t(4550,4600,0.8,\fscx643.18\fscy1036.19)\t(4600,4650,0.8,\fscx544.28\fscy1036.19)\t(4650,4700,0.8,\fscx623.08\fscy1036.19)\t(4700,4750,0.8,\fscx622.78\fscy1036.19)\t(4750,4800,0.8,\fscx586.03\fscy1036.19)\t(4800,4850,0.8,\fscx584.83\fscy1036.19)\t(4850,4900,0.8,\fscx667.38\fscy1036.19)\t(4900,4950,0.8,\fscx594.58\fscy1036.19)\p1}m 0 0 m 100 100{\r\bord1.5\shad3\3c&HFFFFFF&\4c&H000200&\blur0.7\fad(120,120)\p0}Be greedy-embrace your craving
 Dialogue: 0,0:23:38.40,0:23:43.36,ED1S4 E,,0,0,0,,{=2}{\an7\pos(0,0)\fscx594.58\fscy1036.19\shad3\c&H846DE8&\4c&H846DE8&\4a&HFF&\blur0.7\q2\t(0,50,0.8,\fscx579.53\fscy1036.19)\t(50,100,0.8,\fscx623.63\fscy1036.19)\t(100,150,0.8,\fscx597.28\fscy1036.19)\t(150,200,0.8,\fscx620.28\fscy1036.19)\t(200,250,0.8,\fscx610.03\fscy1036.19)\t(250,300,0.8,\fscx652.23\fscy1036.19)\t(300,350,0.8,\fscx589.83\fscy1036.19)\t(350,400,0.8,\fscx594.58\fscy1036.19)\t(4550,4600,0.8,\fscx556.98\fscy1036.19)\t(4600,4650,0.8,\fscx632.73\fscy1036.19)\t(4650,4700,0.8,\fscx633.78\fscy1036.19)\t(4700,4750,0.8,\fscx539.83\fscy1036.19)\t(4750,4800,0.8,\fscx613.63\fscy1036.19)\t(4800,4850,0.8,\fscx524.93\fscy1036.19)\t(4850,4900,0.8,\fscx636.98\fscy1036.19)\t(4900,4950,0.8,\fscx594.58\fscy1036.19)\p1}m 0 0 m 100 100{\r\shad3\c&H846DE8&\4c&H846DE8&\4a&HFF&\blur0.7\fad(120,120)\p0}Be greedy-embrace your craving
-Dialogue: 9,0:23:55.92,0:23:55.96,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6\clip(444.92,590.58,1001.46,762.87)}Milim's
-Dialogue: 9,0:23:55.96,0:23:56.00,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6\clip(444.92,590.58,1059.37,763.93)}Milim's
-Dialogue: 9,0:23:56.00,0:23:56.04,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6\clip(444.92,590.58,1093.91,763.28)}Milim's
-Dialogue: 9,0:23:56.04,0:23:56.08,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6\clip(444.92,590.58,1118.2,775.65)}Milim's
-Dialogue: 9,0:23:56.08,0:23:56.12,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6\clip(444.92,590.58,1134.45,770.84)}Milim's
+Dialogue: 9,0:23:55.92,0:23:55.96,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6\clip(324.92,590.58,881.46,762.87)}Milim's
+Dialogue: 9,0:23:55.96,0:23:56.00,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6\clip(324.92,590.58,939.37,763.93)}Milim's
+Dialogue: 9,0:23:56.00,0:23:56.04,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6\clip(324.92,590.58,973.91,763.28)}Milim's
+Dialogue: 9,0:23:56.04,0:23:56.08,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6\clip(324.92,590.58,998.2,775.65)}Milim's
+Dialogue: 9,0:23:56.08,0:23:56.12,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6\clip(324.92,590.58,1014.45,770.84)}Milim's
 Dialogue: 9,0:23:56.12,0:23:56.17,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6\clip(444.92,590.58,1147.44,779.6)}Milim's
 Dialogue: 9,0:23:56.17,0:23:56.21,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6}Milim's
 Dialogue: 9,0:23:56.21,0:23:59.92,FormalF,Text,0,0,0,,{\pos(903.09,712.16)\fscx153\fscy134\c&H0E2469&\blur0.6}Milim's

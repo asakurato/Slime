@@ -14,10 +14,8 @@ Audio File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 01 [1080p WEB 
 Video File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 01 [1080p WEB AAC x264] [87DB773F].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.625000
-Scroll Position: 545
-Active Line: 560
-Video Position: 34524
+Video Zoom Percent: 0.750000
+Video Position: 41
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -32,7 +30,7 @@ Style: FormalF,Formal436 BT,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.73,0:00:04.98,General Title,Text,0,0,0,,{\blur0.6\pos(964.85,938.49)\fscx40\fscy40\c&H96C3DA&\t(42,42,\c&H8CB4C9&)\t(83,83,\c&H7EA3B6&)\t(125,125,\c&H6D90A2&)\t(167,167,\c&H668292&)\t(209,209,\c&H577280&)\t(250,250,\c&H4B626E&)\t(292,292,\c&H384E57&)\t(334,334,\c&H313F47&)\t(375,375,\c&H243038&)\t(417,417,\c&H1B2125&)\t(459,459,\c&H0B1012&)\t(501,501,\c&H000103&)\t(542,542,\c&H000101&)}Tempest Central City, Rimuru
+Dialogue: 1,0:00:00.73,0:00:04.98,General Title,Text,0,0,0,,{\blur0.6\pos(964.85,938.49)\fscx40\fscy40\c&H96C3DA&\t(42,42,\c&H8CB4C9&)\t(83,83,\c&H7EA3B6&)\t(125,125,\c&H6D90A2&)\t(167,167,\c&H668292&)\t(209,209,\c&H577280&)\t(250,250,\c&H4B626E&)\t(292,292,\c&H384E57&)\t(334,334,\c&H313F47&)\t(375,375,\c&H243038&)\t(417,417,\c&H1B2125&)\t(459,459,\c&H0B1012&)\t(501,501,\c&H000103&)\t(542,542,\c&H000101&)}Tempest Capital City, Rimuru
 Dialogue: 0,0:00:16.56,0:00:17.50,Main,Shuna,0,0,0,,He's not here...
 Dialogue: 0,0:00:19.05,0:00:22.96,Main,Shuna,0,0,0,,Oh! Have you two seen Great Rimuru?
 Dialogue: 0,0:00:22.96,0:00:24.75,Main,Shion,0,0,0,,Great Rimuru?

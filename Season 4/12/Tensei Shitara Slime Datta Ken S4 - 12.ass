@@ -15,8 +15,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 12.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 12_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.625000
-Video Position: 81
+Video Zoom Percent: 0.750000
+Scroll Position: 408
+Active Line: 7428
+Video Position: 14837
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -5492,7 +5494,7 @@ Dialogue: 4,0:06:14.35,0:06:19.98,General Title,Text,0,0,0,main,{\blur0.7\fscx11
 Dialogue: 3,0:06:14.35,0:06:19.98,General Title,Text,0,0,0,brown,{\blur0.7\fscx110\fscy110\c&H1B68B5&\pos(1586.95,345.4)}Judicial:\N {\fscx70\fscy70}Uses law to judge
 Dialogue: 2,0:06:14.35,0:06:19.98,General Title,Text,0,0,0,yellow,{\blur0.7\fscx110\fscy110\c&H489DD4&\pos(1586.95,345.4)}Judicial:\N {\fscx70\fscy70}Uses law to judge
 Dialogue: 1,0:06:14.35,0:06:19.98,General Title,Text,0,0,0,blue,{\blur0.7\fscx110\fscy110\c&H515E60&\pos(1589.45,345.4)}Judicial:\N {\fscx70\fscy70}Uses law to judge
-Dialogue: 1,0:06:15.61,0:06:19.98,General Title,Sign,0,0,0,,{\fad(308,0)\c&H143E6B&\fscx65\fscy65\pos(964,1005.81)}Public \NProsecutor's\N Office
+Dialogue: 1,0:06:15.61,0:06:19.98,General Title,Sign,0,0,0,,{\blur0.7\fad(308,0)\c&H143E6B&\fscx65\fscy65\pos(964,1005.81)}Public \NProsecutor's\N Office
 Dialogue: 0,0:06:15.61,0:06:19.98,General Title,Sign,0,0,0,,{\blur2\pos(1060.14,962.46)\p1\c&H7EA1BB&\t(0,309,1,\c&HD4DDE7&)}m -98.205 39.06 l 195.345 39.06 195.345 150.37 -98.205 150.37 -98.205 39.06
 Dialogue: 1,0:06:17.57,0:06:19.98,General Title,Sign,0,0,0,,{\blur0.7\fad(308,0)\c&H102E56&\pos(1570.36,963.59)\fscx85\fscy85}Courthouse
 Dialogue: 0,0:06:17.57,0:06:19.98,General Title,Sign,0,0,0,,{\blur2\p1\c&H7EA1BB&\pos(1668.01,963.64)\t(0,309,1,\c&HD4DDE7&)}m -98.205 39.06 l 195.345 39.06 195.345 150.37 -98.205 150.37 -98.205 39.06
@@ -7438,7 +7440,7 @@ Dialogue: 0,0:10:14.88,0:10:14.92,Skills,Text,0,0,0,,{=38}{\fscx20.1\fscy20.1\bl
 Dialogue: 0,0:10:14.92,0:10:14.96,Skills,Text,0,0,0,,{=38}{\fscx8.78\fscy8.78\blur0.05\pos(958.44,563.08)\alpha&H00&\1c&H3A2753&}Notice
 Dialogue: 0,0:10:14.96,0:10:15.01,Skills,Text,0,0,0,,{=38}{\fscx4.03\fscy4.03\blur0.02\alpha&H00&\1c&H7173AB&\pos(958.55,554.42)}Notice
 Dialogue: 0,0:10:15.01,0:10:15.05,Skills,Text,0,0,0,,{=38=40}{\fscx3.2\fscy3.2\blur0.02\alpha&H00&\1c&H7979B8&\pos(958.58,549.65)}Notice
-Comment: 0,0:10:15.22,0:10:23.44,Skills,Text,0,0,0,,{=41}Combos
+Comment: 0,0:10:15.22,0:10:23.44,Skills,Text,0,0,0,,{=62}Combos
 Dialogue: 0,0:10:15.22,0:10:23.44,Skills,Text,0,0,0,,{\an5\bord0\shad0\blur2.5\p1\c&H000000&\pos(275.56,210.67)\fscx311\fscy325}m 0 0 l 100 0 100 100 0 100
 Dialogue: 1,0:10:15.22,0:10:16.47,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\3c&H671D0E&\c&H671D0E&\pos(277.33,132.31)\fscx70\fscy70\bord2\1a&HFF&\t(521,688,1,\3c&HCFE0E5&\c&HCFE0E5&)}Water Wind Fire
 Dialogue: 2,0:10:15.22,0:10:16.47,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\c&HD2E6E2&\pos(277.33,132.31)\fscx70\fscy70\bord0\t(521,688,1,\c&H491907&)\4a&HFF&}Water Wind Fire
@@ -7464,14 +7466,14 @@ Dialogue: 0,0:10:17.64,0:10:18.81,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\3c&H
 Dialogue: 1,0:10:17.64,0:10:18.81,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\c&HD2E6E2&\fscx70\fscy70\bord0\pos(277.33,273.78)\4a&HFF&\t(228,436,1,\c&H00056D&)}Water Fire Earth
 Dialogue: 0,0:10:17.64,0:10:18.81,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\3c&H671D0E&\c&H671D0E&\fscx70\fscy70\bord2\1a&HFF&\pos(277.33,339.56)\t(228,436,1,\3c&H020613&)}Fire Wind
 Dialogue: 1,0:10:17.64,0:10:18.81,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\c&HD2E6E2&\fscx70\fscy70\bord0\pos(277.33,339.56)\4a&HFF&\t(228,436,1,\c&H00056D&)}Fire Wind
-Dialogue: 1,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\3c&H671D0E&\c&H671D0E&\pos(277.33,132.31)\fscx70\fscy70\bord2\1a&HFF&\t(434,601,1,\3c&H0320BA&)}Earth Water
-Dialogue: 2,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\c&HD2E6E2&\pos(277.33,132.31)\fscx70\fscy70\bord0\4a&HFF&\t(434,601,1,\c&H0290E9&)}Earth Water
-Dialogue: 0,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\3c&H671D0E&\c&H671D0E&\fscx70\fscy70\bord2\1a&HFF&\pos(277.33,203.55)\t(434,601,1,\3c&H0320BA&)}Earth Water Wind
-Dialogue: 1,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\c&HD2E6E2&\fscx70\fscy70\bord0\pos(277.33,203.55)\4a&HFF&\t(434,601,1,\c&H0290E9&)}Earth Water Wind
-Dialogue: 0,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\3c&H671D0E&\c&H671D0E&\fscx70\fscy70\bord2\1a&HFF&\pos(277.33,273.78)\t(434,601,1,\3c&H0320BA&)}Fire Fire Water
-Dialogue: 1,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\c&HD2E6E2&\fscx70\fscy70\bord0\pos(277.33,273.78)\4a&HFF&\t(434,601,1,\c&H0290E9&)}Fire Fire Water
-Dialogue: 0,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\3c&H671D0E&\c&H671D0E&\fscx70\fscy70\bord2\1a&HFF&\pos(277.33,339.56)\t(434,601,1,\3c&H0320BA&)}Earth Wind
-Dialogue: 1,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{=42}{\fad(145,145)\blur0.7\c&HD2E6E2&\fscx70\fscy70\bord0\pos(277.33,339.56)\4a&HFF&\t(434,601,1,\c&H0290E9&)}Earth Wind
+Dialogue: 1,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,0)\blur0.7\3c&H671D0E&\c&H671D0E&\pos(277.33,132.31)\fscx70\fscy70\bord2\1a&HFF&\t(434,601,1,\3c&H0320BA&)}Earth Water
+Dialogue: 2,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,0)\blur0.7\c&HD2E6E2&\pos(277.33,132.31)\fscx70\fscy70\bord0\4a&HFF&\t(434,601,1,\c&H0290E9&)}Earth Water
+Dialogue: 0,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,0)\blur0.7\3c&H671D0E&\c&H671D0E&\fscx70\fscy70\bord2\1a&HFF&\pos(277.33,203.55)\t(434,601,1,\3c&H0320BA&)}Earth Water Wind
+Dialogue: 1,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,0)\blur0.7\c&HD2E6E2&\fscx70\fscy70\bord0\pos(277.33,203.55)\4a&HFF&\t(434,601,1,\c&H0290E9&)}Earth Water Wind
+Dialogue: 0,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,0)\blur0.7\3c&H671D0E&\c&H671D0E&\fscx70\fscy70\bord2\1a&HFF&\pos(277.33,273.78)\t(434,601,1,\3c&H0320BA&)}Fire Fire Water
+Dialogue: 1,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,0)\blur0.7\c&HD2E6E2&\fscx70\fscy70\bord0\pos(277.33,273.78)\4a&HFF&\t(434,601,1,\c&H0290E9&)}Fire Fire Water
+Dialogue: 0,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,0)\blur0.7\3c&H671D0E&\c&H671D0E&\fscx70\fscy70\bord2\1a&HFF&\pos(277.33,339.56)\t(434,601,1,\3c&H0320BA&)}Earth Wind
+Dialogue: 1,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{=63}{\fad(145,0)\blur0.7\c&HD2E6E2&\fscx70\fscy70\bord0\pos(277.33,339.56)\4a&HFF&\t(434,601,1,\c&H0290E9&)}Earth Wind
 Dialogue: 1,0:11:34.05,0:11:36.34,General Title,Text,0,0,0,,{\blur0.5\fscx40\fscy40\c&H030200&\pos(972.25,881.65)}Animal Kingdom of Eurazania
 Dialogue: 1,0:13:52.48,0:13:57.61,General Title,Text,0,0,0,,{\blur0.5\fscx40\fscy40\c&H030200&\fad(520,523)\pos(928.26,915.52)}Toward Thalion
 Dialogue: 1,0:13:57.78,0:14:01.03,General Title,Text,0,0,0,,{\fad(475,0)\blur0.5\fscx40\fscy40\c&H030200&\pos(928.26,913.52)}Toward Engrassia
@@ -7739,3 +7741,7 @@ Data: 54,_aegi_folddata,e0;1;11
 Data: 55,_aegi_folddata,e1;1;11
 Data: 56,_aegi_folddata,e0;1;12
 Data: 57,_aegi_folddata,e1;1;12
+Data: 60,_aegi_folddata,e0;0;3
+Data: 61,_aegi_folddata,e1;0;3
+Data: 62,_aegi_folddata,e0;0;8
+Data: 63,_aegi_folddata,e1;0;8

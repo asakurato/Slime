@@ -15,9 +15,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 13.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 13_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Active Line: 3
-Video Position: 346
+Video Zoom Percent: 0.625000
+Scroll Position: 326
+Active Line: 348
+Video Position: 34474
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -38,10 +39,10 @@ Dialogue: 0,0:00:06.69,0:00:09.57,Main,Rimuru,0,0,0,,but I wish it didn't come \
 Dialogue: 0,0:00:11.78,0:00:13.16,Main,Rimuru,0,0,0,,What the hell?!
 Dialogue: 0,0:00:14.41,0:00:18.37,Main,Milim,0,0,0,,Rimuru! I'm going on \Nan adventure with Gaia!
 Dialogue: 0,0:00:19.50,0:00:21.50,Main,Rimuru,0,0,0,,Uh, an adventure?
-Dialogue: 0,0:00:21.88,0:00:25.05,Main,Milim,0,0,0,,This will be an important \Nexperience for Gaia!
+Dialogue: 0,0:00:21.92,0:00:25.05,Main,Milim,0,0,0,,This will be an important \Nexperience for Gaia!
 Dialogue: 0,0:00:25.05,0:00:27.84,Main,Milim,0,0,0,,After all, as apex predators,
 Dialogue: 0,0:00:27.84,0:00:31.14,Main,Milim,0,0,0,,dragons only eat prey \Nthey've killed themselves.
-Dialogue: 0,0:00:31.14,0:00:34.39,Main,Milim,0,0,0,,So I'm going to teach it how to hunt!
+Dialogue: 0,0:00:31.39,0:00:34.39,Main,Milim,0,0,0,,So I'm going to teach it how to hunt!
 Dialogue: 0,0:00:37.98,0:00:39.44,Main,Milim,0,0,0,,Go, Gaia!
 Dialogue: 0,0:00:50.74,0:00:53.20,Main,Rimuru,0,0,0,,That's a former Chaos Dragon for you!
 Dialogue: 0,0:00:53.20,0:00:53.95,Main,Veldora,0,0,0,,Oho?
@@ -50,7 +51,7 @@ Dialogue: 0,0:00:57.12,0:01:01.04,Italics,Rimuru NA,0,0,0,,Gaia was reborn as an
 Dialogue: 0,0:01:02.00,0:01:06.34,Italics,Rimuru NA,0,0,0,,Elemental Dragons are the \Nprogenitors of all dragons,
 Dialogue: 0,0:01:07.01,0:01:09.88,Italics,Rimuru NA,0,0,0,,and it was the most powerful of the \NTrue Dragons, the Star King Dragon,
 Dialogue: 0,0:01:09.88,0:01:11.43,Italics,Rimuru NA,0,0,0,,who brought them into existence.
-Dialogue: 0,0:01:12.09,0:01:16.85,Italics,Rimuru NA,0,0,0,,There are only four True Dragons \Nin existence, including Veldora.
+Dialogue: 0,0:01:12.12,0:01:16.85,Italics,Rimuru NA,0,0,0,,There are only four True Dragons \Nin existence, including Veldora.
 Dialogue: 0,0:01:16.85,0:01:19.56,Italics,Rimuru NA,0,0,0,,Dragons are beings in \Na class all their own.
 Dialogue: 0,0:01:23.27,0:01:25.90,Main,Bovix,0,0,0,,R-Regrettable...
 Dialogue: 0,0:01:35.70,0:01:39.33,Main,Veldora,0,0,0,,Even Bovix is no match for us now!
@@ -68,14 +69,12 @@ Dialogue: 0,0:02:15.91,0:02:18.66,Main,Rimuru,0,0,0,,Sure. I'll raise it well fo
 Dialogue: 0,0:02:20.45,0:02:24.92,Italics,Rimuru INT,0,0,0,,The labyrinth is the only place \NGaia will have room to grow.
 Dialogue: 0,0:02:25.46,0:02:26.42,Italics,Rimuru INT,0,0,0,,Now...
 Dialogue: 0,0:02:26.42,0:02:30.26,Italics,Rimuru INT,0,0,0,,I need to get my act together \Nbefore Shuna gets cross with me.
-Dialogue: 0,0:02:30.80,0:02:35.68,Italics,Rimuru INT,0,0,0,,Time to really get to work on \Nthe vessels I promised Diablo!
-Dialogue: 0,0:04:05.81,0:04:06.98,Show_Title,Title,0,0,0,,That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a Slime\N{\c&HFFFFFF&\3c&HCB910D&}Season {\c&H0CFFFF&}4
-Dialogue: 0,0:04:07.23,0:04:11.15,Ep_Title,Title,0,0,0,,{\fad(1500,550)}Episode 85: New Companions
+Dialogue: 0,0:02:30.80,0:02:35.59,Italics,Rimuru INT,0,0,0,,Time to really get to work on \Nthe vessels I promised Diablo!
 Dialogue: 0,0:04:08.14,0:04:09.23,Main - Top,Rimuru,0,0,0,,Right, then.
 Dialogue: 0,0:04:10.40,0:04:13.69,Main - Top,Rimuru,0,0,0,,Now that I take a good look, \Nthere sure are a lot.
 Dialogue: 0,0:04:15.07,0:04:18.66,Italics,Rimuru INT,0,0,0,,I never expected them to \Nprepare so many for me.
 Dialogue: 0,0:04:22.83,0:04:24.33,Italics,Diablo,0,0,0,,Great Rimuru.
-Dialogue: 0,0:04:24.87,0:04:26.33,Italics,Rimuru,0,0,0,,What's up, Diablo?
+Dialogue: 0,0:04:24.89,0:04:26.33,Italics,Rimuru,0,0,0,,What's up, Diablo?
 Dialogue: 0,0:04:26.33,0:04:30.92,Italics,Diablo,0,0,0,,I had forgotten to tell you how many \Nsubordinates I will be bringing.
 Dialogue: 0,0:04:30.92,0:04:32.84,Italics,Rimuru,0,0,0,,Oh, okay. How many?
 Dialogue: 0,0:04:33.13,0:04:35.09,Italics,Diablo,0,0,0,,A few hundred at most.
@@ -85,7 +84,7 @@ Dialogue: 0,0:04:42.93,0:04:45.27,Main,Rimuru,0,0,0,,I do have all these ready, 
 Dialogue: 0,0:04:47.64,0:04:50.77,Main,Rimuru,0,0,0,,Is he really gonna bring \Na thousand of them here?
 Dialogue: 0,0:04:51.86,0:04:54.15,Main,Rimuru,0,0,0,,I mean, knowing him, it's possible.
 Dialogue: 0,0:04:54.15,0:04:56.69,Main,Ramiris,0,0,0,,Master! This one next, please!
-Dialogue: 0,0:04:57.19,0:04:59.15,Main,Rimuru,0,0,0,,Hey, they're hard at work.
+Dialogue: 0,0:04:57.24,0:04:59.15,Main,Rimuru,0,0,0,,Hey, they're hard at work.
 Dialogue: 0,0:05:00.86,0:05:03.12,Main,Ramiris,0,0,0,,Vesta, you start collecting data!
 Dialogue: 0,0:05:03.12,0:05:06.58,Main,Ramiris,0,0,0,,Once you finish that, you can get \Nthe paperwork together, and then—
 Dialogue: 0,0:05:06.58,0:05:07.79,Main,Rimuru,0,0,0,,Heya.
@@ -97,10 +96,10 @@ Dialogue: 0,0:05:18.88,0:05:20.97,Main,Rimuru,0,0,0,,What's wrong with them?
 Dialogue: 0,0:05:20.97,0:05:25.76,Main,Ramiris,0,0,0,,Nothing, except there's so much \Nto do and not enough of us.
 Dialogue: 0,0:05:27.10,0:05:31.02,Main,Rimuru,0,0,0,,That much? \NBut the vessels are already made...
 Dialogue: 0,0:05:31.90,0:05:33.52,Main,Rimuru,0,0,0,,An elemental core?!
-Dialogue: 0,0:05:33.86,0:05:35.98,Main,Ramiris,0,0,0,,That was my idea!
+Dialogue: 0,0:05:33.88,0:05:35.98,Main,Ramiris,0,0,0,,That was my idea!
 Dialogue: 0,0:05:35.98,0:05:40.07,Main,Ramiris,0,0,0,,I figured having a powerful core \Nwould make it even stronger!
 Dialogue: 0,0:05:40.07,0:05:45.58,Main,Vesta,0,0,0,,All of Lady Ramiris's ideas are \Nso magnificent and intriguing.
-Dialogue: 0,0:05:45.95,0:05:49.00,Main,Rimuru,0,0,0,,You're gonna put one in {\i1}all{\i0} of them?!
+Dialogue: 0,0:05:45.97,0:05:49.00,Main,Rimuru,0,0,0,,You're gonna put one in {\i1}all{\i0} of them?!
 Dialogue: 0,0:05:49.00,0:05:49.58,Main,Ramiris,0,0,0,,Yep!
 Dialogue: 0,0:05:50.08,0:05:55.25,Italics,Rimuru INT,0,0,0,,There's no way she can come up with \Nelemental cores for a thousand vessels!
 Dialogue: 0,0:05:55.67,0:05:58.25,Italics,Rimuru INT,0,0,0,,And she's putting pseudo \Nsouls in them, too?
@@ -108,8 +107,8 @@ Dialogue: 0,0:05:58.25,0:06:00.26,Main,Ramiris,0,0,0,,Well? Pretty cool, huh?
 Dialogue: 0,0:06:02.22,0:06:07.06,Main,Veldora,0,0,0,,Just seeing Rimuru make that face \Nwas all I needed out of this!
 Dialogue: 0,0:06:07.06,0:06:10.10,Main,Rimuru,0,0,0,,Yeah, I can see why you're short-handed.
 Dialogue: 0,0:06:10.10,0:06:12.85,Main,Ramiris,0,0,0,,Which is why I want an assistant!
-Dialogue: 0,0:06:12.85,0:06:13.77,Main,Vesta,0,0,0,,Hm?
-Dialogue: 0,0:06:13.77,0:06:17.82,Main,Ramiris,0,0,0,,I mean, Vesta and Master \Nhave other work to do.
+Dialogue: 0,0:06:12.85,0:06:13.69,Main,Vesta,0,0,0,,Hm?
+Dialogue: 0,0:06:13.69,0:06:17.82,Main,Ramiris,0,0,0,,I mean, Vesta and Master \Nhave other work to do.
 Dialogue: 0,0:06:17.82,0:06:20.53,Main,Ramiris,0,0,0,,And everything going \Non here is top secret,
 Dialogue: 0,0:06:20.53,0:06:22.90,Main,Ramiris,0,0,0,,so it's not like just anyone will do.
 Dialogue: 0,0:06:22.90,0:06:24.70,Main,Rimuru,0,0,0,,More help, huh?
@@ -119,7 +118,7 @@ Dialogue: 0,0:06:28.45,0:06:29.54,Main,Rimuru,0,0,0,,Shuna?
 Dialogue: 0,0:06:30.66,0:06:32.71,Main,Rimuru,0,0,0,,What brings you all the way out here?
 Dialogue: 0,0:06:33.12,0:06:35.46,Main,Shuna,0,0,0,,There's someone here to see you.
 Dialogue: 0,0:06:35.46,0:06:36.29,Main,Rimuru,0,0,0,,There is?
-Dialogue: 0,0:06:36.71,0:06:39.59,Main,Shuna,0,0,0,,He says he knows you.
+Dialogue: 0,0:06:36.73,0:06:39.59,Main,Shuna,0,0,0,,He says he knows you.
 Dialogue: 0,0:06:39.59,0:06:41.09,Main,Shuna,0,0,0,,His name is Deeno.
 Dialogue: 0,0:06:41.34,0:06:42.09,Main,Rimuru,0,0,0,,Huh?
 Dialogue: 0,0:06:42.80,0:06:44.22,Main,Rimuru,0,0,0,,Wasn't Deeno...
@@ -130,12 +129,12 @@ Dialogue: 0,0:06:52.52,0:06:54.85,Italics,Rimuru INT,0,0,0,,He's in Octagram, li
 Dialogue: 0,0:06:54.85,0:06:57.90,Italics,Rimuru INT,0,0,0,,I think his nickname was "Sleeping Ruler."
 Dialogue: 0,0:07:04.03,0:07:05.07,Main,Shuna,0,0,0,,Take your time.
 Dialogue: 0,0:07:08.74,0:07:11.29,Main,Deeno,0,0,0,,So? You doing good?
-Dialogue: 0,0:07:11.70,0:07:15.79,Main,Rimuru,0,0,0,,Yeah. Lots of problems to deal with, \Nof course, so it hasn't been easy.
+Dialogue: 0,0:07:11.73,0:07:15.79,Main,Rimuru,0,0,0,,Yeah. Lots of problems to deal with, \Nof course, so it hasn't been easy.
 Dialogue: 0,0:07:16.37,0:07:18.00,Main,Rimuru,0,0,0,,And what about you?
-Dialogue: 0,0:07:18.54,0:07:19.88,Main,Rimuru,0,0,0,,What brings you here?
-Dialogue: 0,0:07:20.75,0:07:23.67,Main,Deeno,0,0,0,,Just came to hang out \Nas fellow Demon Lords.
-Dialogue: 0,0:07:25.80,0:07:27.93,Main,Rimuru,0,0,0,,And the real reason?
-Dialogue: 0,0:07:27.93,0:07:31.93,Main,Deeno,0,0,0,,Thing is, I was run out \Nof where I'd been living.
+Dialogue: 0,0:07:18.59,0:07:19.78,Main,Rimuru,0,0,0,,What brings you here?
+Dialogue: 0,0:07:20.77,0:07:23.67,Main,Deeno,0,0,0,,Just came to hang out \Nas fellow Demon Lords.
+Dialogue: 0,0:07:25.83,0:07:27.93,Main,Rimuru,0,0,0,,And the real reason?
+Dialogue: 0,0:07:28.27,0:07:31.93,Main,Deeno,0,0,0,,Thing is, I was run out \Nof where I'd been living.
 Dialogue: 0,0:07:31.93,0:07:32.72,Main,Rimuru,0,0,0,,Huh?
 Dialogue: 0,0:07:33.18,0:07:35.56,Main,Deeno,0,0,0,,Well, I don't have a home, see,
 Dialogue: 0,0:07:35.56,0:07:38.44,Main,Deeno,0,0,0,,so I've been crashing with Daggrull.
@@ -145,7 +144,7 @@ Dialogue: 0,0:07:43.15,0:07:45.20,Italics,Rimuru INT,0,0,0,,This guy's actually 
 Dialogue: 0,0:07:45.20,0:07:49.07,Main,Deeno,0,0,0,,Now you know, so... I wanna crash here.
 Dialogue: 0,0:07:49.07,0:07:50.58,Main,Rimuru,0,0,0,,Not a chance.
 Dialogue: 0,0:07:52.79,0:07:53.79,Main,Deeno,0,0,0,,What?!
-Dialogue: 0,0:07:54.41,0:07:55.08,Main,Rimuru,0,0,0,,Huh?
+Dialogue: 0,0:07:54.43,0:07:55.08,Main,Rimuru,0,0,0,,Huh?
 Dialogue: 0,0:07:55.08,0:07:56.96,Main,Deeno,0,0,0,,H-Hang on just a minute!
 Dialogue: 0,0:07:56.96,0:07:59.25,Main,Deeno,0,0,0,,What, you want me to just \Ndie by the wayside, then?!
 Dialogue: 0,0:07:59.25,0:08:00.13,Main,Rimuru,0,0,0,,No, just work.
@@ -164,7 +163,7 @@ Dialogue: 0,0:08:43.67,0:08:46.17,Main - Top,Deeno,0,0,0,,I wanna! I wanna!
 Dialogue: 0,0:08:43.67,0:08:46.17,Italics,Rimuru INT,0,0,0,,He really is useless.
 Dialogue: 0,0:08:46.80,0:08:48.68,Main,Rimuru,0,0,0,,Go on, get outta here.
 Dialogue: 0,0:08:51.68,0:08:54.31,Main,Deeno,0,0,0,,Can you still say that after seeing this?
-Dialogue: 0,0:08:54.72,0:08:59.81,Main,Deeno,0,0,0,,It's a letter for you from the oldest \Nof the Demon Lords, Guy Crimson.
+Dialogue: 0,0:08:54.75,0:08:59.81,Main,Deeno,0,0,0,,It's a letter for you from the oldest \Nof the Demon Lords, Guy Crimson.
 Dialogue: 0,0:09:00.14,0:09:02.56,Main,Rimuru,0,0,0,,Guy? The red-haired one?
 Dialogue: 0,0:09:06.90,0:09:09.57,Main,Rimuru,0,0,0,,"Please look after Deeno."
 Dialogue: 0,0:09:10.99,0:09:13.91,Italics,Rimuru INT,0,0,0,,Say what?! Why do I have \Nto take care of him?!
@@ -174,13 +173,13 @@ Dialogue: 0,0:09:17.29,0:09:22.75,Italics_Top,Raphael,0,0,0,,dumped the individu
 Dialogue: 0,0:09:22.75,0:09:23.63,Main,Deeno,0,0,0,,See?
 Dialogue: 0,0:09:23.63,0:09:25.63,Main,Rimuru,0,0,0,,Don't you "See?" me!
 Dialogue: 0,0:09:28.42,0:09:32.05,Italics,Rimuru INT,0,0,0,,It sucks, but I don't \Nwant Guy on my bad side.
-Dialogue: 0,0:09:33.64,0:09:35.60,Main,Rimuru,0,0,0,,Okay, fine.
+Dialogue: 0,0:09:33.88,0:09:35.60,Main,Rimuru,0,0,0,,Okay, fine.
 Dialogue: 0,0:09:35.60,0:09:38.89,Main,Rimuru,0,0,0,,I'll take care of you, \Nbut you're gonna work for it.
 Dialogue: 0,0:09:38.89,0:09:39.85,Main,Deeno,0,0,0,,Huh?!
 Dialogue: 0,0:09:39.85,0:09:41.31,Main,Deeno,0,0,0,,Work?!
-Dialogue: 0,0:09:42.02,0:09:46.44,Main,Rimuru,0,0,0,,Well, I call it "work," \Nbut it's really simple stuff.
+Dialogue: 0,0:09:42.05,0:09:46.44,Main,Rimuru,0,0,0,,Well, I call it "work," \Nbut it's really simple stuff.
 Dialogue: 0,0:09:46.44,0:09:48.82,Main,Rimuru,0,0,0,,I want you to be Ramiris's assistant.
-Dialogue: 0,0:09:49.19,0:09:50.86,Main,Deeno,0,0,0,,Ramiris?
+Dialogue: 0,0:09:49.21,0:09:50.86,Main,Deeno,0,0,0,,Ramiris?
 Dialogue: 0,0:09:50.86,0:09:54.41,Main,Deeno,0,0,0,,Isn't she just like me? I mean, she was \Nholed up in that labyrinth so long...
 Dialogue: 0,0:09:54.41,0:09:58.24,Main,Ramiris,0,0,0,,W-Wait, Master! Stop!
 Dialogue: 0,0:09:59.50,0:10:01.83,Main,Veldora,0,0,0,,The capsule's cracked!
@@ -206,9 +205,9 @@ Dialogue: 0,0:11:08.73,0:11:11.57,Main,Ramiris,0,0,0,,That would make them happy
 Dialogue: 0,0:11:11.57,0:11:14.24,Main,Ramiris,0,0,0,,and then I'd have more help \Naround here, you know?
 Dialogue: 0,0:11:15.15,0:11:16.91,Main,Treyni,0,0,0,,Lady Ramiris...
 Dialogue: 0,0:11:18.74,0:11:21.49,Main,Rimuru,0,0,0,,You should've just talked to me, then.
-Dialogue: 0,0:11:21.70,0:11:23.87,Main,Rimuru,0,0,0,,Diablo isn't back yet, anyway.
-Dialogue: 0,0:11:23.87,0:11:26.96,Main,Rimuru,0,0,0,,I'll get you some bodies \Nfor the Dryads first.
-Dialogue: 0,0:11:26.96,0:11:28.25,Main,Rimuru,0,0,0,,Really?!
+Dialogue: 0,0:11:21.76,0:11:23.87,Main,Rimuru,0,0,0,,Diablo isn't back yet, anyway.
+Dialogue: 0,0:11:23.87,0:11:26.56,Main,Rimuru,0,0,0,,I'll get you some bodies \Nfor the Dryads first.
+Dialogue: 0,0:11:26.92,0:11:28.25,Main,Rimuru,0,0,0,,Really?!
 Dialogue: 0,0:11:28.63,0:11:29.75,Main,Rimuru,0,0,0,,Of course!
 Dialogue: 0,0:11:31.96,0:11:34.01,Main,Ramiris,0,0,0,,Thanks, Rimuru!
 Dialogue: 0,0:11:34.84,0:11:35.88,Main,Rimuru,0,0,0,,Also...
@@ -216,8 +215,8 @@ Dialogue: 0,0:11:36.38,0:11:38.14,Main,Rimuru,0,0,0,,As for more help...
 Dialogue: 0,0:11:41.64,0:11:44.68,Main,Deeno,0,0,0,,So... I don't wanna work,
 Dialogue: 0,0:11:44.68,0:11:46.94,Main,Deeno,0,0,0,,but I wasn't really given a choice.
 Dialogue: 0,0:11:46.94,0:11:47.94,Main,Deeno,0,0,0,,I'll be helping out.
-Dialogue: 0,0:11:47.94,0:11:49.86,Main,Ramiris,0,0,0,,Glad to have you!
-Dialogue: 0,0:11:49.86,0:11:53.94,Main,Vesta,0,0,0,,Well, then, Mr. Deeno, \Nshall we get started right away?
+Dialogue: 0,0:11:47.94,0:11:49.41,Main,Ramiris,0,0,0,,Glad to have you!
+Dialogue: 0,0:11:49.87,0:11:53.94,Main,Vesta,0,0,0,,Well, then, Mr. Deeno, \Nshall we get started right away?
 Dialogue: 0,0:11:53.94,0:11:54.90,Main,Deeno,0,0,0,,Huh?
 Dialogue: 0,0:11:54.90,0:11:57.36,Main,Vesta,0,0,0,,"Huh?" is not an answer.
 Dialogue: 0,0:11:58.41,0:12:02.08,Main,Vesta,0,0,0,,Now, our time is limited!
@@ -230,6 +229,7 @@ Dialogue: 0,0:12:15.34,0:12:17.55,Main,Rimuru,0,0,0,,I should get back to my own
 Dialogue: 0,0:12:16.55,0:12:17.55,Main - Top,Veldora,0,0,0,,Wait.
 Dialogue: 0,0:12:19.51,0:12:20.47,Main,Veldora,0,0,0,,Rimuru...
 Dialogue: 0,0:12:21.26,0:12:22.93,Main,Veldora,0,0,0,,I have a favor to ask, too.
+Dialogue: 0,0:12:23.93,0:12:23.97,Main,chptr,0,0,0,,{Part B}
 Dialogue: 0,0:12:26.68,0:12:28.94,Main,Rimuru,0,0,0,,A favor? From me?
 Dialogue: 0,0:12:29.35,0:12:30.19,Main,Veldora,0,0,0,,Yes.
 Dialogue: 0,0:12:31.02,0:12:32.94,Main,Veldora,0,0,0,,I want an assistant, too!
@@ -255,24 +255,24 @@ Dialogue: 0,0:13:26.20,0:13:28.33,Italics,Rimuru INT,0,0,0,,When did they become
 Dialogue: 0,0:13:29.25,0:13:30.37,Italics_Top,Raphael,0,0,0,,Answer.
 Dialogue: 0,0:13:30.37,0:13:32.25,Italics_Top,Raphael,0,0,0,,When you Predated Ifrit,
 Dialogue: 0,0:13:32.25,0:13:37.17,Italics_Top,Raphael,0,0,0,,the individual named Veldora intervened \Nso that they were held in the same place.
-Dialogue: 0,0:13:37.76,0:13:42.59,Italics_Top,Raphael,0,0,0,,Ever since, then two of them have been \Ntogether and fostered a friendship.
+Dialogue: 0,0:13:37.82,0:13:42.59,Italics_Top,Raphael,0,0,0,,Ever since, then two of them have been \Ntogether and fostered a friendship.
 Dialogue: 0,0:13:42.59,0:13:46.18,Italics,Rimuru INT,0,0,0,,All that happened inside my stomach?
 Dialogue: 0,0:13:47.27,0:13:51.60,Main,Rimuru,0,0,0,,Um... so you want me to \Nbring Ifrit back, right?
 Dialogue: 0,0:13:53.52,0:13:56.48,Main,Veldora,0,0,0,,I knew you'd catch on quick, Rimuru!
 Dialogue: 0,0:13:57.78,0:14:01.11,Italics,Rimuru INT,0,0,0,,My feelings on that are kind of mixed.
 Dialogue: 0,0:14:01.53,0:14:06.62,Italics,Rimuru INT,0,0,0,,Ifrit may have saved Shizu-san \Nafter she was summoned here,
-Dialogue: 0,0:14:06.62,0:14:09.25,Italics,Rimuru INT,0,0,0,,but he also made her suffer a lot.
-Dialogue: 0,0:14:09.70,0:14:12.00,Italics,Rimuru INT,0,0,0,,I can't agree to that so easily.
+Dialogue: 0,0:14:06.62,0:14:08.72,Italics,Rimuru INT,0,0,0,,but he also made her suffer a lot.
+Dialogue: 0,0:14:09.70,0:14:11.85,Italics,Rimuru INT,0,0,0,,I can't agree to that so easily.
 Dialogue: 0,0:14:15.08,0:14:16.75,Main,Veldora,0,0,0,,Y-You won't do it?
 Dialogue: 0,0:14:17.42,0:14:19.76,Main,Ramiris,0,0,0,,Rimuru! I'm asking you, too!
 Dialogue: 0,0:14:20.13,0:14:23.34,Main,Ramiris,0,0,0,,Please grant Master's wish!
-Dialogue: 0,0:14:25.35,0:14:31.02,Main,Rimuru,0,0,0,,I think Ifrit swore his loyalty \Nto Demon Lord Leon, though.
+Dialogue: 0,0:14:25.38,0:14:31.02,Main,Rimuru,0,0,0,,I think Ifrit swore his loyalty \Nto Demon Lord Leon, though.
 Dialogue: 0,0:14:31.56,0:14:34.77,Main,Rimuru,0,0,0,,If I do bring him back, \Nwill he actually serve you?
 Dialogue: 0,0:14:36.56,0:14:37.69,Main,Veldora,0,0,0,,Hmm...
 Dialogue: 0,0:14:38.32,0:14:39.53,Main,Veldora,0,0,0,,I see.
 Dialogue: 0,0:14:39.82,0:14:42.28,Main,Veldora,0,0,0,,No need to worry about that.
 Dialogue: 0,0:14:42.28,0:14:47.53,Main,Veldora,0,0,0,,My passion has gotten through to him, \Nand now he is eager to be my assistant!
-Dialogue: 0,0:14:47.53,0:14:49.24,Main,Rimuru,0,0,0,,Really?
+Dialogue: 0,0:14:47.82,0:14:49.24,Main,Rimuru,0,0,0,,Really?
 Dialogue: 0,0:14:49.24,0:14:51.83,Main,Rimuru,0,0,0,,Also, were you just \Ntalking to Ifrit there?
 Dialogue: 0,0:14:51.83,0:14:55.38,Main,Veldora,0,0,0,,Yes! Nothing is impossible for me!
 Dialogue: 0,0:14:55.38,0:14:57.50,Main,Ramiris,0,0,0,,Master's amazing, you know!
@@ -301,8 +301,8 @@ Dialogue: 0,0:15:58.61,0:15:59.48,Italics_Top,Raphael,0,0,0,,Notice.
 Dialogue: 0,0:15:59.48,0:16:01.90,Italics_Top,Raphael,0,0,0,,Vestiges of Ifrit confirmed.
 Dialogue: 0,0:16:01.90,0:16:04.07,Italics_Top,Raphael,0,0,0,,Transferring to Charybdis's chaos core.
 Dialogue: 0,0:16:04.99,0:16:06.70,Italics_Top,Raphael,0,0,0,,Successful.
-Dialogue: 0,0:16:07.53,0:16:10.95,Italics_Top,Raphael,0,0,0,,Proceeding to creation of soul vessel.
-Dialogue: 0,0:16:10.95,0:16:14.04,Italics_Top,Raphael,0,0,0,,Fusing with Dragotite vessel.
+Dialogue: 0,0:16:07.53,0:16:10.49,Italics_Top,Raphael,0,0,0,,Proceeding to creation of soul vessel.
+Dialogue: 0,0:16:11.00,0:16:14.04,Italics_Top,Raphael,0,0,0,,Fusing with Dragotite vessel.
 Dialogue: 0,0:16:25.13,0:16:26.55,Main,Deeno,0,0,0,,Whoa...
 Dialogue: 0,0:16:28.51,0:16:29.47,Main,Rimuru,0,0,0,,Huh?
 Dialogue: 0,0:16:32.97,0:16:34.60,Italics_Top,Raphael,0,0,0,,Ejecting culture fluid.
@@ -313,8 +313,8 @@ Dialogue: 0,0:16:51.12,0:16:54.54,Main,Veldora,0,0,0,,How does it feel to finall
 Dialogue: 0,0:16:55.37,0:17:00.04,Main,Ifrit,0,0,0,,Lord Veldora, this is the first \Ntime we've met in real life.
 Dialogue: 0,0:17:00.92,0:17:02.71,Main,Ifrit,0,0,0,,And Great Rimuru.
 Dialogue: 0,0:17:02.71,0:17:06.63,Main,Ifrit,0,0,0,,I cannot thank you enough for reviving me.
-Dialogue: 0,0:17:06.63,0:17:09.88,Main,Rimuru,0,0,0,,S-Sure. I'm glad you seem well.
-Dialogue: 0,0:17:09.88,0:17:13.47,Main,Rimuru,0,0,0,,So... there's something \NI wanted to ask you...
+Dialogue: 0,0:17:06.63,0:17:09.53,Main,Rimuru,0,0,0,,S-Sure. I'm glad you seem well.
+Dialogue: 0,0:17:09.93,0:17:13.47,Main,Rimuru,0,0,0,,So... there's something \NI wanted to ask you...
 Dialogue: 0,0:17:13.47,0:17:16.93,Main,Rimuru,0,0,0,,Weren't you, um... \Nyou know, more... well...
 Dialogue: 0,0:17:20.27,0:17:23.65,Main,Ifrit,0,0,0,,I suspect this form was \NLord Veldora's idea.
 Dialogue: 0,0:17:23.65,0:17:25.40,Main,Rimuru,0,0,0,,Ah.
@@ -324,20 +324,20 @@ Dialogue: 0,0:17:34.28,0:17:35.70,Main,Veldora,0,0,0,,Uh-huh!
 Dialogue: 0,0:17:35.70,0:17:39.04,Main,Ifrit,0,0,0,,In addition, Charybdis was also female.
 Dialogue: 0,0:17:39.46,0:17:41.25,Main,Rimuru,0,0,0,,If you'd rather have your old form—
 Dialogue: 0,0:17:41.25,0:17:42.75,Main,Ifrit,0,0,0,,Not at all.
-Dialogue: 0,0:17:43.88,0:17:49.88,Main,Ifrit,0,0,0,,Appearances aside, this form is far \Nmore powerful than my previous form.
-Dialogue: 0,0:17:50.55,0:17:51.63,Main,Rimuru,0,0,0,,Oh, okay.
-Dialogue: 0,0:17:52.26,0:17:54.51,Main,Rimuru,0,0,0,,But before... well...
+Dialogue: 0,0:17:43.88,0:17:50.05,Main,Ifrit,0,0,0,,Appearances aside, this form is far \Nmore powerful than my previous form.
+Dialogue: 0,0:17:50.60,0:17:51.63,Main,Rimuru,0,0,0,,Oh, okay.
+Dialogue: 0,0:17:52.28,0:17:54.51,Main,Rimuru,0,0,0,,But before... well...
 Dialogue: 0,0:17:55.26,0:17:57.43,Main,Rimuru,0,0,0,,Don't you have a grudge against me?
-Dialogue: 0,0:17:57.77,0:17:59.14,Main,Ifrit,0,0,0,,No.
+Dialogue: 0,0:17:57.80,0:17:59.14,Main,Ifrit,0,0,0,,No.
 Dialogue: 0,0:17:59.56,0:18:06.32,Main,Ifrit,0,0,0,,Your attempt to eliminate me out of \Nconcern for Shizue Izawa was only natural.
 Dialogue: 0,0:18:06.94,0:18:10.90,Main,Ifrit,0,0,0,,She and I had differing opinions.
 Dialogue: 0,0:18:10.90,0:18:13.28,Main,Ifrit,0,0,0,,The two of us could never mix.
-Dialogue: 0,0:18:14.24,0:18:17.83,Main,Ifrit,0,0,0,,I'm sure there must have \Nbeen some other way...
+Dialogue: 0,0:18:14.26,0:18:17.83,Main,Ifrit,0,0,0,,I'm sure there must have \Nbeen some other way...
 Dialogue: 0,0:18:17.83,0:18:20.62,Main,Ifrit,0,0,0,,but all I can do now is \Nlament what happened.
 Dialogue: 0,0:18:24.88,0:18:28.55,Italics,Rimuru NA,0,0,0,,Ifrit and I talked about \Nthings after that.
-Dialogue: 0,0:18:28.96,0:18:31.30,Italics,Rimuru NA,0,0,0,,We told stories of our \Nstruggles with Veldora,
-Dialogue: 0,0:18:31.55,0:18:35.72,Italics,Rimuru NA,0,0,0,,and of Demon Lord Leon, \Nthe one she used to serve.
-Dialogue: 0,0:18:46.94,0:18:53.03,Main,Ifrit,0,0,0,,I am what remains after you \Ndefeated and killed me.
+Dialogue: 0,0:18:29.04,0:18:31.30,Italics,Rimuru NA,0,0,0,,We told stories of our \Nstruggles with Veldora,
+Dialogue: 0,0:18:31.63,0:18:35.72,Italics,Rimuru NA,0,0,0,,and of Demon Lord Leon, \Nthe one she used to serve.
+Dialogue: 0,0:18:47.04,0:18:53.03,Main,Ifrit,0,0,0,,I am what remains after you \Ndefeated and killed me.
 Dialogue: 0,0:18:53.03,0:18:57.58,Main,Ifrit,0,0,0,,I had the good fortune to be saved \Nby Veldora, so my ego was spared,
 Dialogue: 0,0:18:57.58,0:19:01.25,Main,Ifrit,0,0,0,,but I am aware that I am not \Nthe same being I was back then.
 Dialogue: 0,0:19:04.75,0:19:08.55,Main,Ifrit,0,0,0,,I believe that Lord Leon \Nis a great Demon Lord,
@@ -380,11 +380,13 @@ Dialogue: 0,0:21:36.82,0:21:42.78,Italics,Rimuru NA,0,0,0,,There were nearly ten
 Dialogue: 0,0:21:43.32,0:21:47.75,Italics,Rimuru NA,0,0,0,,and we were up to over a hundred Treants \Nready to work in the labyrinth.
 Dialogue: 0,0:21:48.79,0:21:51.54,Main,Treyni,0,0,0,,Thank you, Great Rimuru.
 Dialogue: 0,0:21:53.54,0:21:56.34,Italics,Rimuru NA,0,0,0,,We're not gonna be short-handed \Nagain for a while.
-Dialogue: 0,0:22:02.43,0:22:05.68,Italics,Rimuru INT,0,0,0,,All that's left is to wait \Nfor Diablo to get back.
+Dialogue: 0,0:22:02.43,0:22:05.56,Italics,Rimuru INT,0,0,0,,All that's left is to wait \Nfor Diablo to get back.
 Dialogue: 0,0:22:10.81,0:22:15.69,Main,Diablo,0,0,0,,I'm sure Great Rimuru will be \Npleased with them, as well.
 Dialogue: 0,0:23:55.16,0:23:57.79,Italics_Top,Raphael,0,0,0,,Next time, "The Black Numbers."
 Dialogue: 0,0:00:44.44,0:00:46.44,Sign_Basic,Text,0,0,0,,{\pos(960,498)\fnTimes New Roman\b1\shad0}Chaotic Breath
 Dialogue: 0,0:01:31.07,0:01:33.07,Sign_Basic,Text,0,0,0,,{\fad(625,0)\an8\fnTimes New Roman\b1\c&H0600B2&\shad0\be3\frz21.8\frx18\fry356\pos(1416,314.001)}Floor 50 Conquered!!
+Dialogue: 0,0:04:05.81,0:04:06.98,Show_Title,Title,0,0,0,,That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a Slime\N{\c&HFFFFFF&\3c&HCB910D&}Season {\c&H0CFFFF&}4
+Dialogue: 0,0:04:07.23,0:04:11.15,Ep_Title,Title,0,0,0,,{\fad(1500,550)}Episode 85: New Companions
 Dialogue: 0,0:05:56.34,0:05:58.71,Sign_Basic,Text,0,0,0,,{\fad(125,325)\pos(552,630)\fnTimes New Roman\b1\bord12}Pseudo Soul
 Dialogue: 0,0:10:39.33,0:10:40.33,sign_5362_56_Pain_Nullificati,Text,0,0,0,,{\fad(125,300)\c&HB6CEDE&\3c&H080051&}Notice
 Dialogue: 0,0:10:40.83,0:10:42.83,sign_5362_56_Pain_Nullificati,Text,0,0,0,,{\fad(250,525)\an2\fs42\q2\c&HC4DEE9&\3c&H222E48&\pos(960,684)\be6}Magisteel Doll

@@ -10,15 +10,14 @@ PlayResY: 1080
 
 [Aegisub Project Garbage]
 Last Style Storage: Slime
-Audio File: Tensei Shitara Slime Datta Ken S4 - 12.mkv
-Video File: Tensei Shitara Slime Datta Ken S4 - 12.mkv
-Keyframes File: Tensei Shitara Slime Datta Ken S4 - 12_keyframes.txt
+Audio File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 12 [1080p WEB AAC x264].mkv
+Video File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 12 [1080p WEB AAC x264].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.750000
-Scroll Position: 408
-Active Line: 7428
-Video Position: 14837
+Video Zoom Percent: 0.625000
+Scroll Position: 365
+Active Line: 372
+Video Position: 3141
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -7440,7 +7439,7 @@ Dialogue: 0,0:10:14.88,0:10:14.92,Skills,Text,0,0,0,,{=38}{\fscx20.1\fscy20.1\bl
 Dialogue: 0,0:10:14.92,0:10:14.96,Skills,Text,0,0,0,,{=38}{\fscx8.78\fscy8.78\blur0.05\pos(958.44,563.08)\alpha&H00&\1c&H3A2753&}Notice
 Dialogue: 0,0:10:14.96,0:10:15.01,Skills,Text,0,0,0,,{=38}{\fscx4.03\fscy4.03\blur0.02\alpha&H00&\1c&H7173AB&\pos(958.55,554.42)}Notice
 Dialogue: 0,0:10:15.01,0:10:15.05,Skills,Text,0,0,0,,{=38=40}{\fscx3.2\fscy3.2\blur0.02\alpha&H00&\1c&H7979B8&\pos(958.58,549.65)}Notice
-Comment: 0,0:10:15.22,0:10:23.44,Skills,Text,0,0,0,,{=62}Combos
+Comment: 0,0:10:15.22,0:10:23.44,Skills,Text,0,0,0,,{=41}Combos
 Dialogue: 0,0:10:15.22,0:10:23.44,Skills,Text,0,0,0,,{\an5\bord0\shad0\blur2.5\p1\c&H000000&\pos(275.56,210.67)\fscx311\fscy325}m 0 0 l 100 0 100 100 0 100
 Dialogue: 1,0:10:15.22,0:10:16.47,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\3c&H671D0E&\c&H671D0E&\pos(277.33,132.31)\fscx70\fscy70\bord2\1a&HFF&\t(521,688,1,\3c&HCFE0E5&\c&HCFE0E5&)}Water Wind Fire
 Dialogue: 2,0:10:15.22,0:10:16.47,Skills,Text,0,0,0,,{\fad(145,145)\blur0.7\c&HD2E6E2&\pos(277.33,132.31)\fscx70\fscy70\bord0\t(521,688,1,\c&H491907&)\4a&HFF&}Water Wind Fire
@@ -7473,7 +7472,7 @@ Dialogue: 1,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,0)\blur0.7\c&HD2E
 Dialogue: 0,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,0)\blur0.7\3c&H671D0E&\c&H671D0E&\fscx70\fscy70\bord2\1a&HFF&\pos(277.33,273.78)\t(434,601,1,\3c&H0320BA&)}Fire Fire Water
 Dialogue: 1,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,0)\blur0.7\c&HD2E6E2&\fscx70\fscy70\bord0\pos(277.33,273.78)\4a&HFF&\t(434,601,1,\c&H0290E9&)}Fire Fire Water
 Dialogue: 0,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{\fad(145,0)\blur0.7\3c&H671D0E&\c&H671D0E&\fscx70\fscy70\bord2\1a&HFF&\pos(277.33,339.56)\t(434,601,1,\3c&H0320BA&)}Earth Wind
-Dialogue: 1,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{=63}{\fad(145,0)\blur0.7\c&HD2E6E2&\fscx70\fscy70\bord0\pos(277.33,339.56)\4a&HFF&\t(434,601,1,\c&H0290E9&)}Earth Wind
+Dialogue: 1,0:10:18.81,0:10:23.44,Skills,Text,0,0,0,,{=42}{\fad(145,0)\blur0.7\c&HD2E6E2&\fscx70\fscy70\bord0\pos(277.33,339.56)\4a&HFF&\t(434,601,1,\c&H0290E9&)}Earth Wind
 Dialogue: 1,0:11:34.05,0:11:36.34,General Title,Text,0,0,0,,{\blur0.5\fscx40\fscy40\c&H030200&\pos(972.25,881.65)}Animal Kingdom of Eurazania
 Dialogue: 1,0:13:52.48,0:13:57.61,General Title,Text,0,0,0,,{\blur0.5\fscx40\fscy40\c&H030200&\fad(520,523)\pos(928.26,915.52)}Toward Thalion
 Dialogue: 1,0:13:57.78,0:14:01.03,General Title,Text,0,0,0,,{\fad(475,0)\blur0.5\fscx40\fscy40\c&H030200&\pos(928.26,913.52)}Toward Engrassia
@@ -7745,3 +7744,5 @@ Data: 60,_aegi_folddata,e0;0;3
 Data: 61,_aegi_folddata,e1;0;3
 Data: 62,_aegi_folddata,e0;0;8
 Data: 63,_aegi_folddata,e1;0;8
+Data: 64,_aegi_folddata,e0;0;1
+Data: 65,_aegi_folddata,e1;0;1

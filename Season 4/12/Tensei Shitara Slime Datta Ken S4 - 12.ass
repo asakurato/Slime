@@ -15,9 +15,9 @@ Video File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 12 [1080p WEB 
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Scroll Position: 365
-Active Line: 372
-Video Position: 3141
+Scroll Position: 377
+Active Line: 7363
+Video Position: 12758
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -7392,7 +7392,7 @@ Dialogue: 1,0:08:51.26,0:08:51.30,Skills,Text,0,0,0,,{\blur0.6\c&HB5D1E1&\pos(96
 Dialogue: 1,0:08:51.30,0:08:51.34,Skills,Text,0,0,0,,{\blur0.6\c&HB5D1E1&\pos(961.44,745.55)\iclip(m 946 683 l 954 683 815 748 807 748 m 962 683 l 970 683 831 748 823 748 m 978 683 l 986 683 847 748 839 748 m 994 683 l 1002 683 863 748 855 748 m 1010 683 l 1018 683 879 748 871 748 m 1026 683 l 1034 683 895 748 887 748 m 1042 683 l 1050 683 911 748 903 748 m 1058 683 l 1066 683 927 748 919 748 m 1074 683 l 1082 683 943 748 935 748 m 1090 683 l 1098 683 959 748 951 748 m 1027 683 l 1035 683 896 748 888 748 m 1043 683 l 1051 683 912 748 904 748 m 1059 683 l 1067 683 928 748 920 748 m 1075 683 l 1083 683 944 748 936 748 m 1091 683 l 1099 683 960 748 952 748 m 1107 683 l 1115 683 976 748 968 748 m 1123 683 l 1131 683 992 748 984 748 m 1139 683 l 1147 683 1008 748 1000 748 m 1155 683 l 1163 683 1024 748 1016 748 m 1171 683 l 1179 683 1040 748 1032 748)}Answer
 Dialogue: 1,0:08:51.34,0:08:51.47,Skills,Text,0,0,0,,{\blur3\pos(961.44,745.55)\bord3\3c&H191872&\c&H191872&\shad0.01\1a&HF8&\3a&HF8&\4c&H191872&\t(0,106,1,\blur7\3c&H04074B&)\t(0,106,1,\4c&H04074B&)}Answer
 Dialogue: 2,0:08:51.34,0:08:51.47,Skills,Text,0,0,0,,{=28=33}{\blur0.6\c&H656EAD&\pos(961.44,745.55)\iclip(m 945 683 l 955 683 816 748 806 748 m 961 683 l 971 683 832 748 822 748 m 977 683 l 987 683 848 748 838 748 m 993 683 l 1003 683 864 748 854 748 m 1009 683 l 1019 683 880 748 870 748 m 1025 683 l 1035 683 896 748 886 748 m 1041 683 l 1051 683 912 748 902 748 m 1057 683 l 1067 683 928 748 918 748 m 1073 683 l 1083 683 944 748 934 748 m 1089 683 l 1099 683 960 748 950 748 m 1026 683 l 1036 683 897 748 887 748 m 1042 683 l 1052 683 913 748 903 748 m 1058 683 l 1068 683 929 748 919 748 m 1074 683 l 1084 683 945 748 935 748 m 1090 683 l 1100 683 961 748 951 748 m 1106 683 l 1116 683 977 748 967 748 m 1122 683 l 1132 683 993 748 983 748 m 1138 683 l 1148 683 1009 748 999 748 m 1154 683 l 1164 683 1025 748 1015 748 m 1170 683 l 1180 683 1041 748 1031 748)\bord0\4a&HFF&\t(0,106,1,\blur6\c&H04074B&)}Answer
-Comment: 0,0:08:52.10,0:08:52.35,Skills,Text,0,0,0,,{=34}Weapon
+Comment: 0,0:08:52.10,0:08:52.35,Skills,Text,0,0,0,,{=68}Weapon
 Comment: 0,0:08:52.10,0:08:52.35,Skills,Text,0,0,0,,{\an4\blur8\fscx58\fscy58\pos(912.176,673.62)\bord4\3c&H000000&\c&H000000&\alpha&H40&}Weapon
 Dialogue: 0,0:08:52.10,0:08:52.14,Skills,Text,0,0,0,,{\an4\blur8\fscx58\fscy58\pos(912.176,673.62)\bord4\3c&H000000&\c&H000000&\alpha&H00&}O{\alpha&HFF&}eapon
 Dialogue: 0,0:08:52.14,0:08:52.18,Skills,Text,0,0,0,,{\an4\blur8\fscx58\fscy58\pos(912.176,673.62)\bord4\3c&H000000&\c&H000000&}O{\alpha&HFF&}apon
@@ -7426,7 +7426,7 @@ Dialogue: 1,0:08:54.22,0:08:54.26,Skills,Text,0,0,0,,{\blur0.7\an4\c&HDADBEE&\bo
 Dialogue: 1,0:08:54.26,0:08:54.31,Skills,Text,0,0,0,,{\blur0.7\an4\c&HDADBEE&\bord0\pos(866.86,671.44)\fscx58\fscy58\4a&HFF&}Magic Weapd{\alpha&HFF&}n
 Dialogue: 1,0:08:54.31,0:08:54.35,Skills,Text,0,0,0,,{\blur0.7\an4\c&HDADBEE&\bord0\pos(866.86,671.44)\fscx58\fscy58\4a&HFF&}Magic Weap{\c&H9074AE&}ox
 Dialogue: 0,0:08:54.35,0:08:56.52,Skills,Text,0,0,0,,{\blur8\an4\3c&H110714&\c&H110714&\bord4.5\pos(866.86,671.44)\fscx58\fscy58}Magic Weapon
-Dialogue: 1,0:08:54.35,0:08:56.52,Skills,Text,0,0,0,,{=35}{\blur0.7\an4\c&HDADBEE&\bord0\pos(866.86,671.44)\fscx58\fscy58\4a&HFF&}Magic Weapon
+Dialogue: 1,0:08:54.35,0:08:56.52,Skills,Text,0,0,0,,{=69}{\blur0.7\an4\c&HDADBEE&\bord0\pos(866.86,671.44)\fscx58\fscy58\4a&HFF&}Magic Weapon
 Comment: 0,0:10:14.34,0:10:14.38,Skills,Text,0,0,0,,{=38=39}Notice
 Dialogue: 0,0:10:14.34,0:10:14.38,Skills,Text,0,0,0,,{=38}{\fscx100\fscy100\blur0.6\pos(961.72,752.24)\alpha&H00&\1c&HB3D1E3&}Notice
 Dialogue: 0,0:10:14.38,0:10:14.42,Skills,Text,0,0,0,,{=38}{\fscx100\fscy100\blur0.6\pos(961.72,752.24)\alpha&HFF&\1c&HB3D1E3&}Notice
@@ -7746,3 +7746,7 @@ Data: 62,_aegi_folddata,e0;0;8
 Data: 63,_aegi_folddata,e1;0;8
 Data: 64,_aegi_folddata,e0;0;1
 Data: 65,_aegi_folddata,e1;0;1
+Data: 66,_aegi_folddata,e0;0;9
+Data: 67,_aegi_folddata,e1;0;9
+Data: 68,_aegi_folddata,e0;0;6
+Data: 69,_aegi_folddata,e1;0;6

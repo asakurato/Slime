@@ -15,8 +15,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 13.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 13_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Video Position: 94
+Video Zoom Percent: 0.625000
+Scroll Position: 374
+Active Line: 33151
+Video Position: 34440
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -197,7 +199,7 @@ Dialogue: 0,0:10:36.49,0:10:39.04,Italics,Rimuru INT,0,0,0,,I should scold them 
 Dialogue: 0,0:10:39.04,0:10:40.25,Italics_Top,Raphael,0,0,0,,Notice.
 Dialogue: 0,0:10:40.25,0:10:45.92,Italics_Top,Raphael,0,0,0,,The individual named Veldora's waves \Nmade the magisteel Bone Golem transform.
 Dialogue: 0,0:10:45.92,0:10:47.88,Italics,Raphael,0,0,0,,It is a form of Adamantite.
-Dialogue: 0,0:10:47.88,0:10:51.05,Italics_Top,Raphael,0,0,0,,It could be provisionally named Dragotite.
+Dialogue: 0,0:10:47.88,0:10:51.05,Italics_Top,Raphael,0,0,0,,It could be provisionally named Dragontite.
 Dialogue: 0,0:10:51.34,0:10:53.68,Italics,Rimuru INT,0,0,0,,Well, that was an unexpected result.
 Dialogue: 0,0:10:54.80,0:10:58.51,Main,Rimuru,0,0,0,,Why were you in such a rush \Nto finish the vessel, though?
 Dialogue: 0,0:10:58.51,0:11:00.72,Main,Ramiris,0,0,0,,Well, um...
@@ -32960,8 +32962,8 @@ Dialogue: 5,0:04:05.81,0:04:06.98,SeriesTitle,,0,0,0,,{\fscx250\fscy250\c&H4F240
 Dialogue: 5,0:04:05.81,0:04:06.98,SeriesTitle,,0,0,0,,{\blur0.6\pos(1255.9,748.92)\fscx65\fscy65}Sea\h\h\h\h\h\h\h\h\h\h\hson
 Dialogue: 0,0:04:05.81,0:04:06.98,SeriesTitle,,0,0,0,,{\blur1.5\pos(640,441.6)\p1}m 894.28 782.63 b 901.01 777.04 913.66 768.68 921.93 764.93 934.48 759.22 960.55 757.45 976.11 765.27 981.99 769.24 992.82 774.76 1000.1 780.13 l 987.75 761.04 985.55 691.82 983.27 421.26 959.27 386.97 354.7 370.97 338.7 498.97 331.84 717.26 338.7 880.69 348.99 922.97 634.7 918.4 835.84 921.83 861.45 911.6 863.23 839.01 868.58 775.77 894.28 782.63
 Dialogue: 0,0:04:05.81,0:04:06.98,SeriesTitle,,0,0,0,,{\blur1\pos(1225.09,684.11)\p1\c&HD08802&}m 78.265 79.94 l 76.535 107.62 76.105 116.27 74.595 127.51 49.935 126.87 44.965 122.76 35.225 127.51 29.385 109.78 32.195 85.13 48.425 72.58 78.265 79.94 m 129.965 81.45 l 131.905 101.13 133.635 112.16 136.015 123.84 136.665 134 165.005 132.92 177.765 124.27 180.355 107.83 177.765 88.8 173.435 83.18 158.085 83.4 143.805 78.64 129.965 81.45
-Dialogue: 0,0:04:07.23,0:04:11.15,Episode Title,,0,0,0,,{\fad(1500,550)\an4\fscx103.5\fscy113.5\bord1.2\shad2\3c&H111213&\blur2.5\pos(119.89,981.825)}Episode 85: New Companions
-Dialogue: 1,0:04:07.23,0:04:11.15,Episode Title,,0,0,0,,{\an4\pos(119.89,981.825)\fscx103.5\fscy113.5\fad(1500,550)}Episode 85: New Companions
+Dialogue: 0,0:04:07.23,0:04:11.15,Episode Title,,0,0,0,,{\fad(1500,550)\an4\fscx99.5\fscy109.5\bord1.2\shad2\3c&H111213&\blur2.5\pos(119.89,981.825)}Episode 85: New Companions
+Dialogue: 1,0:04:07.23,0:04:11.15,Episode Title,,0,0,0,,{\an4\pos(119.89,981.825)\fscx99.5\fscy109.5\fad(1500,550)}Episode 85: New Companions
 Dialogue: 2,0:05:56.34,0:05:58.71,Skills,Text,0,0,0,,{\fad(0,310)\blur0.7\fscx136\fscy136\pos(551.32,580.64)\t(16,58,1,\alpha&HF0&)\t(58,141,1,\alpha&H00&)}Pseudo Soul
 Dialogue: 1,0:05:56.34,0:05:58.71,Skills,Text,0,0,0,,{\fad(0,310)\an5\shad0\blur1\p1\fscx490\fscy131\c&H090808&\3c&HFFFFFF&\pos(562.97,547.22)\t(16,58,1,\alpha&HF0&)\t(58,141,1,\alpha&H00&)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 0,0:05:56.34,0:05:58.71,Skills,Text,0,0,0,,{\fad(0,310)\an5\shad0\blur1\p1\fscx519\fscy160\c&HFFFFFF&\3c&HFFFFFF&\pos(562.97,547.22)\iclip(319.2,482.41,806.96,611.69)\t(16,58,1,\alpha&HF0&)\t(58,141,1,\alpha&H00&)}m 0 0 l 100 0 100 100 0 100

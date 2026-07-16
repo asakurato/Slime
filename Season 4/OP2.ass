@@ -16,14 +16,12 @@ Keyframes File: 13/Tensei Shitara Slime Datta Ken S4 - 13_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Scroll Position: 18
-Active Line: 31
-Video Position: 5100
+Video Position: 3944
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: OP2S4 R,UDReiminPr6N-Heavy-Bold-STR,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,15,15,30,1
-Style: OP2S4 E,UDReiminPr6N-Heavy-Bold-STR,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,15,15,30,1
+Style: OP2S4 R,BM DoHyeon OTF,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,15,15,30,1
+Style: OP2S4 E,BM DoHyeon OTF,55,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,15,15,30,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -131,6 +129,7 @@ Comment: 0,0:04:00.31,0:04:01.67,OP2S4 E,,0,0,0,,{\blur3\bord0.6\3c&H1B1109&\c&H
 Comment: 1,0:04:00.31,0:04:01.67,OP2S4 E,,0,0,0,,{\blur0.7\c&HEA57A8&\bord0\4a&HFF&}Rumination-a solitary song
 Comment: 0,0:04:01.67,0:04:03.06,OP2S4 E,,0,0,0,,{\blur3\bord0.6\3c&H1B1109&\c&H1B1109&}Fear the Veritas
 Comment: 1,0:04:01.67,0:04:03.06,OP2S4 E,,0,0,0,,{\blur0.7\c&HEFAE2F&\bord0\4a&HFF&}Fear the Veritas
+Comment: 0,0:02:37.01,0:02:39.01,OP2S4 R,,0,0,0,,OP start
 Dialogue: -2,0:02:43.64,0:02:43.68,OP2S4 R,,0,0,0,,{\pos(979.00,30.00)\an8\bord0.6\clip(-1183,25,3102,40)\c&H1B1109&\alpha&H69&\fscx107.0\fscy107.0\fax0.22\blur5.0}Trust me, Ready
 Dialogue: -2,0:02:43.64,0:02:43.68,OP2S4 R,,0,0,0,,{\pos(957.00,30.00)\an8\bord0.6\clip(-1183,31,3102,49)\c&H1B1109&\alpha&H73&\fscx107.0\fscy107.0\fax-0.04\blur5.0}Trust me, Ready
 Dialogue: -2,0:02:43.64,0:02:43.68,OP2S4 R,,0,0,0,,{\pos(943.00,30.00)\an8\bord0.6\clip(-1183,40,3102,55)\c&H1B1109&\alpha&H86&\fscx107.0\fscy107.0\fax-0.16\blur5.0}Trust me, Ready

@@ -17,8 +17,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 14.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 14_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.625000
-Video Position: 34404
+Video Zoom Percent: 0.875000
+Scroll Position: 357
+Active Line: 32790
+Video Position: 24495
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -203,7 +205,7 @@ Dialogue: 0,0:13:09.44,0:13:10.65,Main,Rimuru,0,0,0,,Ahem.
 Dialogue: 0,0:13:10.65,0:13:12.36,Main,Rimuru,0,0,0,,Those are impressive disguises.
 Dialogue: 0,0:13:12.36,0:13:14.48,Main,Rimuru,0,0,0,,You just look like ordinary humans.
 Dialogue: 0,0:13:14.48,0:13:18.86,Main,Rimuru,0,0,0,,I bet even a Holy Knight wouldn't be \Nable to tell you guys are Arch Demons.
-Dialogue: 0,0:13:20.41,0:13:22.16,Italics,Rimuru INT,0,0,0,,Did I say something wrong?
+Dialogue: 0,0:13:20.41,0:13:22.16,Main,Rimuru,0,0,0,,Did I say something wrong?
 Dialogue: 0,0:13:23.32,0:13:25.29,Main,Diablo,0,0,0,,That's my Great Rimuru.
 Dialogue: 0,0:13:25.70,0:13:28.79,Main,Diablo,0,0,0,,Now, let's have them introduce themselves.
 Dialogue: 0,0:13:32.75,0:13:34.00,Main,Rimuru,0,0,0,,Nice to meet you.
@@ -32828,8 +32830,8 @@ Dialogue: 2,0:16:56.70,0:16:56.75,Skills,Text,0,0,0,,{\blur0.7\an7\c&HCBE1E2&\fs
 Dialogue: 2,0:16:56.62,0:16:56.66,Skills,Text,0,0,0,,{\blur0.7\an7\c&HCBE1E2&\fscx67\fscy67\bord0\4a&HFF&\2a&HFF&\pos(1467.81,508.44)\clip(129.92,493.04,1858.48,545.22)}Age: 0-30 years
 Dialogue: 2,0:16:56.66,0:16:56.70,Skills,Text,0,0,0,,{\blur0.7\an7\c&HCBE1E2&\fscx67\fscy67\bord0\4a&HFF&\2a&HFF&\pos(1467.81,508.44)\clip(128.32,488.57,1850.08,533.88)}Age: 0-30 years
 Dialogue: 2,0:16:56.70,0:16:56.75,Skills,Text,0,0,0,,{\blur0.7\an7\c&HCBE1E2&\fscx67\fscy67\bord0\4a&HFF&\2a&HFF&\pos(1467.81,508.44)\clip(130.76,445.71,1885.56,525.31)}Age: 0-30 years
-Dialogue: 0,0:16:58.83,0:17:03.75,Skills,Text,0,0,0,,{\blur0.7\c&H0B5AA4&\fscx80\fscy80\pos(1635.2,804.8)}Dominant Class
-Dialogue: 0,0:16:58.83,0:17:03.75,Skills,Text,0,0,0,,{\blur0.7\c&H0B5AA4&\fscx80\fscy80\pos(284.61,798.88)}Dominant Class
+Dialogue: 0,0:16:58.83,0:17:03.75,Skills,Text,0,0,0,,{\fad(0,560)\blur0.7\c&H0B5AA4&\fscx80\fscy80\pos(284.61,798.88)\t(22,64,1,\alpha&HFF&)\t(64,356,1,\alpha&H00&)}Dominant Class
+Dialogue: 0,0:16:58.83,0:17:03.59,Skills,Text,0,0,0,,{\fad(0,984)\blur0.7\c&H0B5AA4&\fscx80\fscy80\pos(1635.2,804.8)\t(22,64,1,\alpha&HFF&)\t(64,356,1,\alpha&H00&)}Dominant Class
 Dialogue: 0,0:19:46.08,0:19:47.83,General Title,Text,0,0,0,,{\blur0.7\fad(425,0)\an2\fs48\c&HFFFFFF&\bord3\shad3\b1\move(486,626,6,626)}Arch Demon\NEsprit
 Dialogue: 0,0:19:46.08,0:19:49.84,General Title,Text,0,0,0,,{\blur0.7\fad(425,0)\an2\fs48\c&HFFFFFF&\bord3\shad3\b1\move(936,818,-108,818)}Arch Demon\NAgera
 Dialogue: 0,0:19:46.08,0:19:49.84,General Title,Text,0,0,0,,{\blur0.7\fad(425,0)\an2\fs48\c&HFFFFFF&\bord3\shad3\b1\move(1722,828,690,828)}Arch Demon\NZonda

@@ -18,373 +18,378 @@ Keyframes File: Tensei Shitara Slime Datta Ken S4 - 15_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 326
-Active Line: 354
-Video Position: 34488
+Scroll Position: 334
+Active Line: 355
+Video Position: 34432
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Main,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
 Style: Italics,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
 Style: Main - Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
+Style: Flashback,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
+Style: Flashback_Italics,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
+Style: Italics_Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
+Style: Flashback - Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:01.94,0:00:03.69,Main - Top,,0,0,0,,The only thing I vaguely remember is...
-Dialogue: 0,0:00:04.03,0:00:06.28,Main,,0,0,0,,I think I went on a rampage.
-Dialogue: 0,0:00:07.11,0:00:11.37,Main,,0,0,0,,And I'm pretty sure that was a\Ndifferent personality, not me.
-Dialogue: 0,0:00:12.33,0:00:14.87,Main,,0,0,0,,So when the time comes...
-Dialogue: 0,0:00:15.12,0:00:16.50,Main,,0,0,0,,That's fine.
-Dialogue: 0,0:00:16.50,0:00:18.46,Main,,0,0,0,,Leave it all to me.
-Dialogue: 0,0:00:18.46,0:00:24.71,Main,,0,0,0,,I promise that I will lift your\Nseals when the time comes.
-Dialogue: 0,0:00:25.84,0:00:30.64,Italics,,0,0,0,,Shortly thereafter,\Nshe faded out of the limelight.
-Dialogue: 0,0:00:32.18,0:00:36.27,Italics,,0,0,0,,Demon Lord Luminus has kept her sealed
-Dialogue: 0,0:00:36.27,0:00:38.35,Italics,,0,0,0,,and hidden for several centuries since.
-Dialogue: 0,0:00:39.52,0:00:41.19,Italics,,0,0,0,,The way she fought...
-Dialogue: 0,0:00:41.73,0:00:45.28,Italics,,0,0,0,,She was worthy of being\Ncalled the ultimate weapon.
-Dialogue: 0,0:00:45.28,0:00:47.74,Italics,,0,0,0,,She was truly a sublime being.
-Dialogue: 0,0:00:49.99,0:00:52.45,Main,,0,0,0,,Demon Lord Luminus's hidden treasure...
-Dialogue: 0,0:00:53.53,0:00:56.29,Main,,0,0,0,,If I were to hide it,\NI think it would be...
-Dialogue: 0,0:01:03.42,0:01:04.25,Main,,0,0,0,,Enter.
-Dialogue: 0,0:01:07.55,0:01:09.67,Main,,0,0,0,,You called for me, Lady Luminus?
-Dialogue: 0,0:01:10.51,0:01:14.05,Main,,0,0,0,,Hinata, how are things in Tempest?
-Dialogue: 0,0:01:14.05,0:01:15.60,Main,,0,0,0,,What... do you mean?
-Dialogue: 0,0:01:16.14,0:01:19.60,Main,,0,0,0,,They formed a non-aggression\Npact with Lubelius
-Dialogue: 0,0:01:19.60,0:01:22.56,Main,,0,0,0,,and promised cultural exchange\Nbetween the two nations.
-Dialogue: 0,0:01:22.94,0:01:24.36,Main,,0,0,0,,And yet...
-Dialogue: 0,0:01:24.69,0:01:28.48,Main,,0,0,0,,I have seen no signs of any\Nsort of cultural exchange.
-Dialogue: 0,0:01:29.19,0:01:30.32,Main,,0,0,0,,Oh...
-Dialogue: 0,0:01:30.32,0:01:34.37,Main,,0,0,0,,Their country's hot spring\Nfelt quite nice.
-Dialogue: 0,0:01:34.95,0:01:37.33,Main,,0,0,0,,The sukiyaki... the tempura...
-Dialogue: 0,0:01:37.33,0:01:42.33,Main,,0,0,0,,The musical performance at their\Nfestival was wonderful, as well.
-Dialogue: 0,0:01:42.79,0:01:46.29,Main,,0,0,0,,So... you see where I'm\Ngoing with this, no?
-Dialogue: 0,0:03:18.22,0:03:20.22,Main - Top,,0,0,0,,Diablo brought back a bunch of demons.
-Dialogue: 0,0:03:20.64,0:03:25.85,Italics,,0,0,0,,I decided to put the three ladies\Nhe's known forever in charge of them.
-Dialogue: 0,0:03:27.56,0:03:28.65,Main,,0,0,0,,Testarossa.
-Dialogue: 0,0:03:29.06,0:03:29.94,Main,,0,0,0,,Ultima.
-Dialogue: 0,0:03:30.27,0:03:31.57,Main,,0,0,0,,Carrera.
-Dialogue: 0,0:03:31.57,0:03:34.07,Main,,0,0,0,,Since you'll be working in this country,
-Dialogue: 0,0:03:34.07,0:03:36.57,Main,,0,0,0,,I'm going to assign you jobs.
-Dialogue: 0,0:03:37.20,0:03:40.87,Main,,0,0,0,,Testarossa, you'll participate in\Nthe Council as our military attaché
-Dialogue: 0,0:03:40.87,0:03:43.37,Main,,0,0,0,,and keep the Western Nations in line.
-Dialogue: 0,0:03:43.37,0:03:45.83,Main,,0,0,0,,I humbly accept.
-Dialogue: 0,0:03:46.25,0:03:49.17,Main,,0,0,0,,The Council will probably\Nget irritating at times,
-Dialogue: 0,0:03:49.17,0:03:52.09,Main,,0,0,0,,but don't forget that you're\Nrepresenting our nation.
-Dialogue: 0,0:03:52.34,0:03:54.26,Main,,0,0,0,,You can count on me.
-Dialogue: 0,0:03:54.26,0:03:55.88,Main,,0,0,0,,Even in the worst-case scenario,
-Dialogue: 0,0:03:55.88,0:03:59.09,Main,,0,0,0,,I will leave no evidence\Nof my involvement.
-Dialogue: 0,0:04:01.14,0:04:03.77,Main,,0,0,0,,Ultima, you'll investigate criminal acts
-Dialogue: 0,0:04:03.77,0:04:06.23,Main,,0,0,0,,as prosecutor general at our\NPublic Prosecutor's Office.
-Dialogue: 0,0:04:06.56,0:04:09.81,Main,,0,0,0,,You'll be working closely\Nwith our guard force.
-Dialogue: 0,0:04:10.23,0:04:12.86,Main,,0,0,0,,I just have to find people\Nmore evil than me?
-Dialogue: 0,0:04:12.86,0:04:14.36,Main,,0,0,0,,That sounds fun!
-Dialogue: 0,0:04:14.36,0:04:16.99,Main,,0,0,0,,That's not exactly what it means, but...
-Dialogue: 0,0:04:17.65,0:04:21.24,Main,,0,0,0,,Carrera, you'll be the chief justice\Nof our Supreme Court.
-Dialogue: 0,0:04:21.24,0:04:24.58,Main,,0,0,0,,You'll judge all cases fairly\Nin accordance with the law.
-Dialogue: 0,0:04:24.58,0:04:26.75,Main,,0,0,0,,My judgment is always fair.
-Dialogue: 0,0:04:26.75,0:04:30.17,Main,,0,0,0,,I will give my all in the hope of\Nliving up to your expectations.
-Dialogue: 0,0:04:30.58,0:04:34.13,Main,,0,0,0,,You might end up a target\Nof resentment in some cases,
-Dialogue: 0,0:04:34.13,0:04:37.67,Main,,0,0,0,,and there might be some people\Nwho try to bribe you...
-Dialogue: 0,0:04:37.67,0:04:43.18,Main,,0,0,0,,Any who attempt to do so will\Nbe granted death equally!
-Dialogue: 0,0:04:43.18,0:04:47.89,Italics,,0,0,0,,I'm sure they're perfectly capable,\Nbut are they gonna be okay?
-Dialogue: 0,0:04:47.89,0:04:48.94,Italics,,0,0,0,,Glance.
-Dialogue: 0,0:04:49.31,0:04:52.15,Main,,0,0,0,,I am certain they will be of use to you.
-Dialogue: 0,0:04:52.15,0:04:54.86,Main,,0,0,0,,You just don't wanna be the\None doing any of those jobs!
-Dialogue: 0,0:04:56.48,0:05:00.11,Italics,,0,0,0,,If any of them screw up,\NI'll just have Diablo take their job.
-Dialogue: 0,0:05:00.11,0:05:02.62,Main,,0,0,0,,Okay, I'll be counting on you all.
-Dialogue: 0,0:05:03.20,0:05:04.74,Main,,0,0,0,,Leave it to us!
-Dialogue: 0,0:05:05.08,0:05:09.25,Italics,,0,0,0,,With the biggest problems that had\Nbeen plaguing me for months resolved,
-Dialogue: 0,0:05:09.25,0:05:13.67,Italics,,0,0,0,,Tempest was finally able to take a step\Ntoward becoming a constitutional state.
-Dialogue: 0,0:05:14.21,0:05:16.34,Italics,,0,0,0,,There's still a lot to do,
-Dialogue: 0,0:05:16.34,0:05:19.22,Italics,,0,0,0,,but now I should be able\Nto relax for a while.
-Dialogue: 0,0:05:22.93,0:05:23.76,Main,,0,0,0,,Ow, hot!
-Dialogue: 0,0:05:24.97,0:05:28.22,Italics,,0,0,0,,I'll have to be careful not\Nto get arrested myself.
-Dialogue: 0,0:05:29.81,0:05:33.94,Main,,0,0,0,,How does it feel working in the\Nnew school building, Tiss-sensei?
-Dialogue: 0,0:05:33.94,0:05:36.65,Main,,0,0,0,,All of the teachers are thrilled with it.
-Dialogue: 0,0:05:37.15,0:05:41.91,Main,,0,0,0,,And all the students who attend\Nhere are studying diligently.
-Dialogue: 0,0:05:41.91,0:05:45.70,Main,,0,0,0,,The lessons the adults learn are directly\Nlinked to their jobs, after all.
-Dialogue: 0,0:05:46.12,0:05:48.33,Main,,0,0,0,,We're still a bit short on teachers,
-Dialogue: 0,0:05:48.75,0:05:53.67,Main,,0,0,0,,but we have some merchants and\NCrusaders helping us, so we're managing.
-Dialogue: 0,0:05:54.25,0:05:55.84,Main,,0,0,0,,Better hurry or he'll get ya!
-Dialogue: 0,0:05:55.84,0:05:57.88,Main,,0,0,0,,Hey, wait up!
-Dialogue: 0,0:05:57.88,0:05:59.88,Main,,0,0,0,,How about the children?
-Dialogue: 0,0:05:59.88,0:06:02.30,Main,,0,0,0,,They're all getting\Nalong and studying well.
-Dialogue: 0,0:06:02.30,0:06:04.59,Main,,0,0,0,,Still as full of energy as ever, too.
-Dialogue: 0,0:06:05.85,0:06:07.26,Main,,0,0,0,,Great Rimuru!
-Dialogue: 0,0:06:08.51,0:06:11.14,Main,,0,0,0,,How lovely it is to see you again!
-Dialogue: 0,0:06:17.94,0:06:20.74,Main,,0,0,0,,Wait, are you... Kumara?
-Dialogue: 0,0:06:20.74,0:06:22.20,Main,,0,0,0,,Indeed I am!
-Dialogue: 0,0:06:22.53,0:06:25.53,Main,,0,0,0,,So you can take on a human form now, huh?
-Dialogue: 0,0:06:25.53,0:06:27.16,Main,,0,0,0,,I surely can!
-Dialogue: 0,0:06:27.16,0:06:31.79,Main,,0,0,0,,Thus I have decided to attend\Nthis school with everyone else!
-Dialogue: 0,0:06:31.79,0:06:33.41,Main,,0,0,0,,Oh, yeah? Well, do your-
-Dialogue: 0,0:06:33.41,0:06:34.04,Main,,0,0,0,,Sensei!
-Dialogue: 0,0:06:34.79,0:06:36.79,Main,,0,0,0,,Chloe!
-Dialogue: 0,0:06:36.79,0:06:40.05,Main,,0,0,0,,I didn't sense your presence\Nat all. Nice going!
-Dialogue: 0,0:06:41.21,0:06:43.68,Main,,0,0,0,,So how's school? Having fun?
-Dialogue: 0,0:06:43.68,0:06:44.55,Main,,0,0,0,,Yeah!
-Dialogue: 0,0:06:45.89,0:06:47.64,Main,,0,0,0,,Rimuru-sensei!
-Dialogue: 0,0:06:47.64,0:06:49.93,Main,,0,0,0,,I didn't know you were here!
-Dialogue: 0,0:06:49.93,0:06:52.60,Main,,0,0,0,,Kumara and Chloe got to\Nsee you first! No fair!
-Dialogue: 0,0:06:52.60,0:06:54.96,Main,,0,0,0,,You shoulda told us you were coming!
-Dialogue: 0,0:06:54.96,0:06:55.52,Main,,0,0,0,,For real!
-Dialogue: 0,0:06:55.52,0:06:56.64,Main,,0,0,0,,Right, sorry about that.
-Dialogue: 0,0:06:56.64,0:06:57.94,Main,,0,0,0,,Well, Sensei's busy, you know.
-Dialogue: 0,0:06:57.94,0:06:59.90,Main,,0,0,0,,That's no excuse!
-Dialogue: 0,0:07:07.48,0:07:09.24,Main,,0,0,0,,We have come to ask that you
-Dialogue: 0,0:07:09.24,0:07:13.66,Main,,0,0,0,,allow us to stop selling you\Nour "top-secret merchandise."
-Dialogue: 0,0:07:14.50,0:07:15.54,Main,,0,0,0,,What?
-Dialogue: 0,0:07:15.54,0:07:17.96,Main,,0,0,0,,A-As you are aware,
-Dialogue: 0,0:07:17.96,0:07:21.59,Main,,0,0,0,,Demon Lord Rimuru is gaining\Npower in the Western Nations.
-Dialogue: 0,0:07:21.59,0:07:26.22,Main,,0,0,0,,He loathes the summoning of\NOtherworlders and strictly forbids it.
-Dialogue: 0,0:07:26.22,0:07:29.51,Main,,0,0,0,,For this reason,\Nwe have found it difficult
-Dialogue: 0,0:07:29.51,0:07:33.73,Main,,0,0,0,,to obtain enough merchandise—that is,\Nchildren who couldn't become Heroes.
-Dialogue: 0,0:07:34.57,0:07:36.35,Main,,0,0,0,,Rimuru, eh?
-Dialogue: 0,0:07:39.23,0:07:41.65,Main,,0,0,0,,I'm afraid that can't be helped,
-Dialogue: 0,0:07:41.65,0:07:44.49,Main,,0,0,0,,but you still have the East, do you not?
-Dialogue: 0,0:07:44.49,0:07:46.99,Main,,0,0,0,,I can answer that.
-Dialogue: 0,0:07:46.99,0:07:50.58,Main,,0,0,0,,The thing is, the East\Nis actin' shady now, too.
-Dialogue: 0,0:07:50.58,0:07:53.49,Main,,0,0,0,,Seems like they're preparin'\Nfor war behind closed doors,
-Dialogue: 0,0:07:53.49,0:07:58.12,Main,,0,0,0,,which is makin' it harder to get hold\Nof the people we need for the summoning.
-Dialogue: 0,0:07:58.12,0:08:02.00,Main,,0,0,0,,But this doesn't mean we won't\Nbe doin' business anymore.
-Dialogue: 0,0:08:02.00,0:08:05.26,Main,,0,0,0,,We'll be in touch as soon as\Nwe're able to summon again.
-Dialogue: 0,0:08:09.59,0:08:12.35,Main,,0,0,0,,Why are your lips so loose?
-Dialogue: 0,0:08:13.86,0:08:16.73,Italics,,0,0,0,,Uh-oh... Did I screw up?
-Dialogue: 0,0:08:17.03,0:08:19.60,Main,,0,0,0,,Tell me everything you're hiding from me.
-Dialogue: 0,0:08:22.86,0:08:26.19,Main,,0,0,0,,Can't put nothin' past you,\NDemon Lord Leon!
-Dialogue: 0,0:08:26.19,0:08:31.87,Main,,0,0,0,,Thing is, the kids Shizue Izawa\Ntook in are still out there.
-Dialogue: 0,0:08:31.87,0:08:32.78,Main,,0,0,0,,Shizu...
-Dialogue: 0,0:08:32.78,0:08:33.87,Main,,0,0,0,,But, well...
-Dialogue: 0,0:08:33.87,0:08:36.96,Main,,0,0,0,,it's where they\Nare that's the problem...
-Dialogue: 0,0:08:36.96,0:08:38.37,Main,,0,0,0,,Is it Tempest?
-Dialogue: 0,0:08:38.37,0:08:41.38,Main,,0,0,0,,Right on the money as always!
-Dialogue: 0,0:08:41.38,0:08:43.17,Main,,0,0,0,,So that's why there's nothin' we can—
-Dialogue: 0,0:08:43.17,0:08:44.57,Main,,0,0,0,,These children...
-Dialogue: 0,0:08:44.57,0:08:45.13,Main,,0,0,0,,Wha?
-Dialogue: 0,0:08:45.13,0:08:47.38,Main,,0,0,0,,What are their names?
-Dialogue: 0,0:08:47.80,0:08:54.76,Main,,0,0,0,,Ken Mizaru, Ryozeki, Gail Ribus,\NAlison, and Kurobe Hoeru.
-Dialogue: 0,0:08:56.39,0:08:59.39,Main,,0,0,0,,Yeah! Somethin' like that!
-Dialogue: 0,0:08:59.39,0:09:03.77,Main,,0,0,0,,I doubt yer interested in merchandise\Nya can't get yer hands on, though.
-Dialogue: 0,0:09:04.94,0:09:07.03,Main,,0,0,0,,Are those names accurate?
-Dialogue: 0,0:09:07.03,0:09:08.32,Main,,0,0,0,,Eh?
-Dialogue: 0,0:09:08.65,0:09:12.70,Main,,0,0,0,,Is it truly Kurobe and not Chloe?
-Dialogue: 0,0:09:13.58,0:09:16.72,Italics,,0,0,0,,Wow, he's gettin' awful heated.
-Dialogue: 0,0:09:17.08,0:09:18.91,Main,,0,0,0,,I am terribly sorry.
-Dialogue: 0,0:09:18.91,0:09:21.58,Main,,0,0,0,,All of those names are inaccurate.
-Dialogue: 0,0:09:23.25,0:09:24.34,Main,,0,0,0,,I see.
-Dialogue: 0,0:09:25.21,0:09:29.76,Main,,0,0,0,,W-Well, then, Demon Lord Leon,\Nwe will take our leave now.
-Dialogue: 0,0:09:33.18,0:09:35.31,Main,,0,0,0,,Shall I eliminate those three?
-Dialogue: 0,0:09:35.31,0:09:37.10,Main,,0,0,0,,Leave them.
-Dialogue: 0,0:09:37.10,0:09:39.68,Main,,0,0,0,,I am more concerned about this war.
-Dialogue: 0,0:09:40.31,0:09:42.69,Main,,0,0,0,,If enough people die, it could give rise
-Dialogue: 0,0:09:42.69,0:09:45.57,Main,,0,0,0,,to the manifestation\Nof a troublesome demon.
-Dialogue: 0,0:09:45.97,0:09:48.74,Main,,0,0,0,,We already have our hands full with Jaune.
-Dialogue: 0,0:09:49.94,0:09:52.49,Main,,0,0,0,,Now, as for Tempest...
-Dialogue: 0,0:09:52.49,0:09:53.78,Main,,0,0,0,,Yes, sire.
-Dialogue: 0,0:09:53.78,0:09:56.24,Main,,0,0,0,,I will send the Blue Knights\Nto investigate.
-Dialogue: 0,0:09:56.24,0:09:57.62,Main,,0,0,0,,Please do.
-Dialogue: 0,0:10:19.81,0:10:22.27,Main,,0,0,0,,Where in the world are you,
-Dialogue: 0,0:10:23.09,0:10:24.15,Main,,0,0,0,,Chloe?
-Dialogue: 0,0:10:25.73,0:10:27.61,Main,,0,0,0,,Cut it out already!
-Dialogue: 0,0:10:27.61,0:10:29.07,Main,,0,0,0,,What's your problem?! Shut up!
-Dialogue: 0,0:10:29.07,0:10:32.78,Main,,0,0,0,,Come on, you boys! Stop playing\Nand help us clean the classroom!
-Dialogue: 0,0:10:32.78,0:10:36.78,Main,,0,0,0,,Huh? Why should we have to do a job\Nthat's such a pain in the neck?
-Dialogue: 0,0:10:36.78,0:10:40.25,Main,,0,0,0,,Ken-chan, you don't want\Nto make Alice-chan mad.
-Dialogue: 0,0:10:40.25,0:10:41.45,Main,,0,0,0,,Shut up!
-Dialogue: 0,0:10:41.45,0:10:44.83,Main,,0,0,0,,Today's the day I beat Alice\Nand become the real boss!
-Dialogue: 0,0:10:44.83,0:10:48.80,Main,,0,0,0,,Is that so?! Well, I'll show\Nyou just how scary I can be!
-Dialogue: 0,0:10:49.09,0:10:53.30,Italics,,0,0,0,,Looks like Kenya's in charge\Nof the class all of a sudden.
-Dialogue: 0,0:10:53.30,0:10:55.68,Italics,,0,0,0,,And Alice is the class rep, I guess?
-Dialogue: 0,0:10:55.68,0:10:58.60,Main,,0,0,0,,Hey, who do you think is gonna win today?
-Dialogue: 0,0:10:58.60,0:11:01.06,Main,,0,0,0,,It's gotta be our empress, Alice!
-Dialogue: 0,0:11:01.06,0:11:04.77,Main,,0,0,0,,No way Kenya can beat Alice.\NHe's head over heels for her.
-Dialogue: 0,0:11:04.77,0:11:06.15,Italics,,0,0,0,,Wait, what?! He is?!
-Dialogue: 0,0:11:06.15,0:11:08.98,Main,,0,0,0,,Hey, Gail! Who said you\Ncould run your mouth?!
-Dialogue: 0,0:11:08.98,0:11:11.69,Main,,0,0,0,,Yeah! There's no way Kenya likes me!
-Dialogue: 0,0:11:11.69,0:11:13.53,Main,,0,0,0,,Are you crazy?
-Dialogue: 0,0:11:13.95,0:11:18.37,Italics,,0,0,0,,These kids aren't ready for romance yet.\NIn any case...
-Dialogue: 0,0:11:18.37,0:11:21.87,Main,,0,0,0,,Excuse me... Could you all, um...
-Dialogue: 0,0:11:21.87,0:11:24.87,Italics,,0,0,0,,They shouldn't be giving\Ntheir teacher a hard time.
-Dialogue: 0,0:11:26.54,0:11:28.29,Main,,0,0,0,,Okay, that's enough!
-Dialogue: 0,0:11:31.55,0:11:33.97,Main,,0,0,0,,Thanks for your help, Rimuru-sensei.
-Dialogue: 0,0:11:33.97,0:11:37.64,Main,,0,0,0,,Whew... Good work handling\Nthat class, Tiss-sensei.
-Dialogue: 0,0:11:37.64,0:11:39.93,Main,,0,0,0,,Hey! If it isn't His Majesty Rimuru!
-Dialogue: 0,0:11:39.93,0:11:41.22,Main,,0,0,0,,You're here today?
-Dialogue: 0,0:11:41.60,0:11:43.89,Main,,0,0,0,,Hey, Fritz. Bacchus, too.
-Dialogue: 0,0:11:43.89,0:11:46.73,Main,,0,0,0,,I really appreciate you\Nguys helping out here.
-Dialogue: 0,0:11:48.02,0:11:49.69,Main,,0,0,0,,Please, stop.
-Dialogue: 0,0:11:49.69,0:11:54.82,Main,,0,0,0,,This is heaven compared to our\Ntraining with the Crusaders.
-Dialogue: 0,0:11:54.82,0:11:57.49,Main,,0,0,0,,All the members have been\Nfighting for the job!
-Dialogue: 0,0:11:57.49,0:12:00.99,Main,,0,0,0,,We get meals, the kids respect us...
-Dialogue: 0,0:12:00.99,0:12:04.75,Main,,0,0,0,,It's nothing like\NLady Hinata's brutal training!
-Dialogue: 0,0:12:04.75,0:12:07.46,Main,,0,0,0,,Uh, Fritz... You should probably stop...
-Dialogue: 0,0:12:07.46,0:12:09.00,Main,,0,0,0,,Well, it's true, ain't it?
-Dialogue: 0,0:12:09.00,0:12:12.30,Main,,0,0,0,,Lady Hinata doesn't know\Nthe meaning of restraint!
-Dialogue: 0,0:12:12.30,0:12:15.76,Main,,0,0,0,,Anyone would rather be here than go through that hellish-
-Dialogue: 0,0:12:14.24,0:12:16.01,Main - Top,,0,0,0,,Oh?
-Dialogue: 0,0:12:16.80,0:12:18.76,Main,,0,0,0,,Well, I do apologize.
-Dialogue: 0,0:12:18.76,0:12:20.97,Main,,0,0,0,,Gah! Lady Hinata!
-Dialogue: 0,0:12:20.97,0:12:25.35,Main,,0,0,0,,I was actually holding back based\Non each of your strength levels,
-Dialogue: 0,0:12:25.35,0:12:27.77,Main,,0,0,0,,but it seems I needn't have bothered.
-Dialogue: 0,0:12:29.69,0:12:31.15,Main,,0,0,0,,I blew it, huh?
-Dialogue: 0,0:12:31.15,0:12:32.27,Main,,0,0,0,,Yep.
-Dialogue: 0,0:12:33.90,0:12:37.90,Main,,0,0,0,,Anyway, Hinata, why'd you\Nask me to come to school?
-Dialogue: 0,0:12:38.28,0:12:40.62,Main,,0,0,0,,I apologize for taking up your time.
-Dialogue: 0,0:12:40.62,0:12:43.49,Main,,0,0,0,,We shouldn't talk here.\NCome with me to the dungeon.
-Dialogue: 0,0:12:45.66,0:12:50.00,Main,,0,0,0,,Have a good look at how\Nthese children have grown.
-Dialogue: 0,0:12:50.75,0:12:51.79,Main,,0,0,0,,Sure...
-Dialogue: 0,0:12:52.25,0:12:53.88,Main,,0,0,0,,And...
-Dialogue: 0,0:12:53.88,0:12:57.01,Main,,0,0,0,,I'll be seeing you two later.
-Dialogue: 0,0:12:57.01,0:13:00.09,Main,,0,0,0,,Y-Yes, ma'am!
-Dialogue: 0,0:13:05.10,0:13:06.85,Main,,0,0,0,,Sounds like it went well.
-Dialogue: 0,0:13:06.85,0:13:09.27,Main,,0,0,0,,Even if it was as a favor to you,
-Dialogue: 0,0:13:09.27,0:13:14.40,Main,,0,0,0,,havin' to bow to the guy who killed\NPresident Kazalim really sucked.
-Dialogue: 0,0:13:14.40,0:13:15.98,Main,,0,0,0,,I appreciate it.
-Dialogue: 0,0:13:15.98,0:13:20.28,Main,,0,0,0,,I wanted to get my work here sorted out\Nbefore leaving the Western Nations.
-Dialogue: 0,0:13:20.70,0:13:24.62,Main,,0,0,0,,And Misha, sorry to do this after you\Ncame all the way here from the East...
-Dialogue: 0,0:13:24.62,0:13:27.08,Main,,0,0,0,,as one of the bosses of Cerberus.
-Dialogue: 0,0:13:27.91,0:13:29.87,Main,,0,0,0,,You can say that again.
-Dialogue: 0,0:13:29.87,0:13:33.96,Main,,0,0,0,,And after I took over our base\Nin the West from Damrada, too.
-Dialogue: 0,0:13:33.96,0:13:36.55,Main,,0,0,0,,Also, are you sure halting business
-Dialogue: 0,0:13:36.55,0:13:39.01,Main,,0,0,0,,between Cerberus and\NDemon Lord Leon was wise?
-Dialogue: 0,0:13:39.47,0:13:43.81,Main,,0,0,0,,Well, the top-secret merchandise\Nis hard to come by right now.
-Dialogue: 0,0:13:44.41,0:13:49.02,Main,,0,0,0,,And it's not as if failed Heroes\Ncan be obtained by just anyone.
-Dialogue: 0,0:13:50.27,0:13:53.23,Main,,0,0,0,,We can just offer to resume\Nbusiness with Demon Lord Leon
-Dialogue: 0,0:13:53.23,0:13:56.27,Main,,0,0,0,,when we need a connection with him again.
-Dialogue: 0,0:13:56.27,0:14:00.90,Main,,0,0,0,,What was yer reasonin' for havin'\Nus tell him about the kids?
-Dialogue: 0,0:14:01.45,0:14:06.03,Main,,0,0,0,,I was curious to see what he'd\Ndo if we leaked the info to him.
-Dialogue: 0,0:14:06.33,0:14:08.20,Main,,0,0,0,,Based on his reaction,
-Dialogue: 0,0:14:08.20,0:14:12.54,Main,,0,0,0,,it might be possible to speculate as\Nto why he collects those children.
-Dialogue: 0,0:14:12.54,0:14:13.79,Main,,0,0,0,,Pretty much.
-Dialogue: 0,0:14:15.34,0:14:18.80,Main,,0,0,0,,Man, I wish you woulda just told us that!
-Dialogue: 0,0:14:18.80,0:14:21.13,Main,,0,0,0,,I was sweatin' bullets when\Nhe started doubtin' me!
-Dialogue: 0,0:14:21.13,0:14:22.59,Main,,0,0,0,,Yeah, yeah, I'm sorry.
-Dialogue: 0,0:14:22.59,0:14:26.14,Main,,0,0,0,,And I was freaking out thinking\NLaplace had blown it!
-Dialogue: 0,0:14:27.64,0:14:28.77,Main,,0,0,0,,As was I.
-Dialogue: 0,0:14:28.77,0:14:31.10,Main,,0,0,0,,What?! You guys are so mean!
-Dialogue: 0,0:14:33.98,0:14:36.61,Main,,0,0,0,,Then again, come to think of it...
-Dialogue: 0,0:14:36.94,0:14:38.36,Main,,0,0,0,,Did something happen?
-Dialogue: 0,0:14:38.36,0:14:39.48,Main,,0,0,0,,Well...
-Dialogue: 0,0:14:39.48,0:14:42.74,Main,,0,0,0,,he tried to confirm the\Nnames of the children.
-Dialogue: 0,0:14:42.74,0:14:45.11,Main,,0,0,0,,When I said "Kurobe Hoeru,"
-Dialogue: 0,0:14:45.49,0:14:49.37,Main,,0,0,0,,he asked if I was sure it was\N"Kurobe" and not "Chloe."
-Dialogue: 0,0:14:50.50,0:14:52.54,Main,,0,0,0,,No use worryin' about that, Footman.
-Dialogue: 0,0:14:52.54,0:14:55.38,Main,,0,0,0,,That man's just nervous by nature.
-Dialogue: 0,0:14:55.71,0:14:57.17,Main,,0,0,0,,What do you think?
-Dialogue: 0,0:14:57.17,0:15:01.88,Main,,0,0,0,,If the wheels of karma continue\Nto turn... we can't rule it out.
-Dialogue: 0,0:15:01.88,0:15:04.84,Main,,0,0,0,,Which means... she might really be...
-Dialogue: 0,0:15:05.39,0:15:06.59,Main,,0,0,0,,Yes.
-Dialogue: 0,0:15:06.59,0:15:12.89,Main,,0,0,0,,The child named Chloe might just be\Nthe one Demon Lord Leon is after.
-Dialogue: 0,0:15:12.89,0:15:15.56,Main,,0,0,0,,Are you kidding me? Aw, damn it!
-Dialogue: 0,0:15:16.73,0:15:18.06,Main,,0,0,0,,What do you mean?
-Dialogue: 0,0:15:18.48,0:15:19.94,Main,,0,0,0,,Well, if that's true,
-Dialogue: 0,0:15:19.94,0:15:24.15,Main,,0,0,0,,it would mean we've let go of the trump\Ncard we could've used against him.
-Dialogue: 0,0:15:36.83,0:15:38.08,Main,,0,0,0,,Go, Chloe!
-Dialogue: 0,0:15:38.08,0:15:40.34,Main,,0,0,0,,You gotta avenge us!
-Dialogue: 0,0:15:40.34,0:15:43.09,Main,,0,0,0,,You'd better get a hit\Nin on Rimuru-sensei!
-Dialogue: 0,0:15:44.84,0:15:47.39,Italics,,0,0,0,,You guys have gotten too strong!
-Dialogue: 0,0:15:47.39,0:15:50.93,Italics,,0,0,0,,They're way stronger than\Nyour average Holy Knight!
-Dialogue: 0,0:15:53.02,0:15:55.89,Italics,,0,0,0,,Especially Chloe. She's on another level.
-Dialogue: 0,0:16:04.15,0:16:07.95,Italics,,0,0,0,,I might be in trouble here if\NI don't take this seriously.
-Dialogue: 0,0:16:07.95,0:16:11.41,Italics,,0,0,0,,I wouldn't want to look like a\Nloser in front of these guys!
-Dialogue: 0,0:16:18.29,0:16:19.54,Main,,0,0,0,,I lost.
-Dialogue: 0,0:16:19.54,0:16:21.69,Main,,0,0,0,,You're so strong, Sensei!
-Dialogue: 0,0:16:22.96,0:16:24.55,Main,,0,0,0,,Please teach us!
-Dialogue: 0,0:16:29.80,0:16:32.51,Main,,0,0,0,,I finally see what you meant, Hinata.
-Dialogue: 0,0:16:32.51,0:16:34.43,Main,,0,0,0,,The kids are a lot stronger now.
-Dialogue: 0,0:16:34.43,0:16:37.56,Main,,0,0,0,,But they are still young.
-Dialogue: 0,0:16:37.56,0:16:39.94,Main,,0,0,0,,I wanted you to be aware of the situation
-Dialogue: 0,0:16:40.40,0:16:43.15,Main,,0,0,0,,to ensure they don't end up\Ngrowing in the wrong direction.
-Dialogue: 0,0:16:43.94,0:16:48.07,Main,,0,0,0,,They'll be fine.\NThey have lots of senpai in this city.
-Dialogue: 0,0:16:48.56,0:16:52.91,Main,,0,0,0,,We'll all make sure they don't\Nstep onto the wrong path.
-Dialogue: 0,0:16:54.40,0:16:56.79,Main,,0,0,0,,I had a feeling you'd say that.
-Dialogue: 0,0:16:56.79,0:17:00.37,Main,,0,0,0,,So is this the only reason\Nyou came here today?
-Dialogue: 0,0:17:00.61,0:17:02.84,Main,,0,0,0,,No, there's one more.
-Dialogue: 0,0:17:02.84,0:17:05.80,Main,,0,0,0,,That one's the main reason, in fact.
-Dialogue: 0,0:17:06.41,0:17:11.09,Main,,0,0,0,,Lady Luminus keeps asking me if that\Nmusical conference is happening yet.
-Dialogue: 0,0:17:11.09,0:17:12.93,Main,,0,0,0,,Oh, that?
-Dialogue: 0,0:17:13.42,0:17:16.52,Main,,0,0,0,,It seems she was terribly fond of\Nthe performance you all put on.
-Dialogue: 0,0:17:16.52,0:17:20.02,Main,,0,0,0,,Maybe I'll pay her a visit soon, then.
-Dialogue: 0,0:17:20.02,0:17:21.52,Main,,0,0,0,,Rimuru-sensei!
-Dialogue: 0,0:17:22.06,0:17:24.69,Main,,0,0,0,,Are you going somewhere\Nwith Big Sister Hinata?
-Dialogue: 0,0:17:24.69,0:17:29.82,Main,,0,0,0,,Yeah, we were talking about holding\Na musical conference in Lubelius.
-Dialogue: 0,0:17:29.82,0:17:33.24,Main,,0,0,0,,A musical conference? I'd love to go!
-Dialogue: 0,0:17:33.24,0:17:35.03,Main,,0,0,0,,Me, too!
-Dialogue: 0,0:17:35.03,0:17:37.25,Main,,0,0,0,,If they're going, I'm going, too!
-Dialogue: 0,0:17:37.25,0:17:38.37,Main,,0,0,0,,Me, too!
-Dialogue: 0,0:17:38.37,0:17:39.83,Main,,0,0,0,,I'll go, too.
-Dialogue: 0,0:17:39.83,0:17:42.08,Main,,0,0,0,,I can't trust these guys\Nto go on their own.
-Dialogue: 0,0:17:42.08,0:17:47.84,Italics,,0,0,0,,Hmm... Yeah, it could be the perfect\Nsocial studies lesson for them.
-Dialogue: 0,0:17:50.22,0:17:52.97,Main,,0,0,0,,I would like to go, as well.
-Dialogue: 0,0:17:54.78,0:17:57.35,Main,,0,0,0,,Kumara, no need to be shy.
-Dialogue: 0,0:17:57.35,0:18:00.23,Main,,0,0,0,,A little selfishness every\Nnow and then is fine.
-Dialogue: 0,0:18:01.14,0:18:02.77,Main,,0,0,0,,Let's all go, then!
-Dialogue: 0,0:18:02.77,0:18:04.52,Main,,0,0,0,,Yay!
-Dialogue: 0,0:18:04.98,0:18:07.78,Main,,0,0,0,,You really are a softie.
-Dialogue: 0,0:18:11.28,0:18:13.67,Main,,0,0,0,,No, wait. Maybe we can use this.
-Dialogue: 0,0:18:14.40,0:18:20.21,Main,,0,0,0,,If I'm right, we can use Chloe to bring\NDemon Lord Leon up against Rimuru-san.
-Dialogue: 0,0:18:20.71,0:18:23.41,Main,,0,0,0,,Then we can use them for that other job.
-Dialogue: 0,0:18:23.83,0:18:25.95,Main,,0,0,0,,Other... job?
-Dialogue: 0,0:18:26.34,0:18:29.34,Main,,0,0,0,,Yeah. One Granville asked me to do.
-Dialogue: 0,0:18:29.34,0:18:33.47,Main,,0,0,0,,Oh, yeah. Ya did go to\Nsee Granville, didn't ya?
-Dialogue: 0,0:18:33.47,0:18:34.76,Main,,0,0,0,,Somethin' happen?
-Dialogue: 0,0:18:34.76,0:18:36.55,Main,,0,0,0,,To cut it short,
-Dialogue: 0,0:18:36.55,0:18:40.07,Main,,0,0,0,,I have one more job to\Ndo before I head east.
-Dialogue: 0,0:18:42.14,0:18:46.15,Main,,0,0,0,,I see. And that was Maribel's end...
-Dialogue: 0,0:18:46.15,0:18:48.69,Main,,0,0,0,,That was a rough time for me, too.
-Dialogue: 0,0:18:48.69,0:18:52.32,Main,,0,0,0,,She controlled me so I'd\Nfight Demon Lord Rimuru.
-Dialogue: 0,0:18:53.10,0:18:55.53,Main,,0,0,0,,And what became of Demon Lord Rimuru?
-Dialogue: 0,0:18:55.53,0:18:57.62,Main,,0,0,0,,Nothing.
-Dialogue: 0,0:18:57.62,0:19:00.25,Main,,0,0,0,,He might be suspicious of you,
-Dialogue: 0,0:19:00.25,0:19:03.79,Main,,0,0,0,,but I made sure he'd think\NMaribel was behind all of it.
-Dialogue: 0,0:19:03.79,0:19:06.63,Main,,0,0,0,,Don't think badly of me for that, okay?
-Dialogue: 0,0:19:11.30,0:19:14.30,Main,,0,0,0,,Now that humanity's hope\Nhas been destroyed,
-Dialogue: 0,0:19:14.30,0:19:19.51,Main,,0,0,0,,we must exact revenge using\NLady Luminus's hidden treasure.
-Dialogue: 0,0:19:19.97,0:19:23.89,Italics,,0,0,0,,Lady Luminus? And a hidden treasure?
-Dialogue: 0,0:19:23.89,0:19:25.40,Main,,0,0,0,,Not sure what you're talking about,
-Dialogue: 0,0:19:25.40,0:19:28.44,Main,,0,0,0,,but I'd rather you didn't\Ninvolve me in this any further.
-Dialogue: 0,0:19:30.94,0:19:33.53,Main,,0,0,0,,Surely you know already.
-Dialogue: 0,0:19:34.78,0:19:36.20,Main,,0,0,0,,Know what?
-Dialogue: 0,0:19:37.18,0:19:41.91,Main,,0,0,0,,That Lady Luminus is the god\Nworshiped by the Luminists,
-Dialogue: 0,0:19:41.91,0:19:46.17,Main,,0,0,0,,and that I am the head\Nof the Seven Days Clergy.
-Dialogue: 0,0:19:46.71,0:19:49.21,Main,,0,0,0,,Oh, so you'll admit that?
-Dialogue: 0,0:19:49.81,0:19:53.92,Main,,0,0,0,,I kinda had a hunch about\Nthe Seven Days Clergy thing.
-Dialogue: 0,0:19:54.41,0:19:59.18,Main,,0,0,0,,And? What's your grand scheme\Nin telling me that?
-Dialogue: 0,0:19:59.65,0:20:01.97,Main,,0,0,0,,I have no grand scheme.
-Dialogue: 0,0:20:01.97,0:20:04.23,Main,,0,0,0,,Now that Maribel is gone,
-Dialogue: 0,0:20:04.23,0:20:08.73,Main,,0,0,0,,there is simply no one I can\Ntrust with the Western Nations
-Dialogue: 0,0:20:08.73,0:20:11.57,Main,,0,0,0,,and humanity's future except for you.
-Dialogue: 0,0:20:11.57,0:20:15.40,Main,,0,0,0,,But I'm sure Rimuru-san will\Ndo something about that.
-Dialogue: 0,0:20:15.40,0:20:18.82,Main,,0,0,0,,The Council basically belongs to him now.
-Dialogue: 0,0:20:19.87,0:20:22.08,Main,,0,0,0,,You are still young.
-Dialogue: 0,0:20:24.29,0:20:29.21,Main,,0,0,0,,The Demon Lord called Rimuru\Ncannot be permitted to exist.
-Dialogue: 0,0:20:29.67,0:20:33.34,Main,,0,0,0,,Yuuki, I will not command you to trust me.
-Dialogue: 0,0:20:33.34,0:20:38.30,Main,,0,0,0,,But for right now, at least,\Nwhy don't we form a united front?
-Dialogue: 0,0:20:39.05,0:20:41.14,Main,,0,0,0,,And what's in it for me?
-Dialogue: 0,0:20:42.26,0:20:46.77,Main,,0,0,0,,I will entrust you with the\Ntreasure Lady Luminus is hiding.
-Dialogue: 0,0:20:51.98,0:20:53.86,Main,,0,0,0,,That's very intriguing,
-Dialogue: 0,0:20:54.53,0:20:57.36,Main,,0,0,0,,but I'm not gullible enough\Nto trust you just like that.
-Dialogue: 0,0:20:57.36,0:20:59.11,Main,,0,0,0,,I will make the first move.
-Dialogue: 0,0:21:00.24,0:21:04.24,Main,,0,0,0,,You need only act after observing\Nwhere things stand after that.
-Dialogue: 0,0:21:05.62,0:21:08.71,Main,,0,0,0,,Is there something you stand\Nto gain from all this?
-Dialogue: 0,0:21:08.71,0:21:11.25,Main,,0,0,0,,Isn't Lady Luminus your master?
-Dialogue: 0,0:21:12.21,0:21:15.05,Main,,0,0,0,,She has long since discarded me.
-Dialogue: 0,0:21:15.05,0:21:19.13,Main,,0,0,0,,Also, Lady Luminus is preparing to\Njoin forces with Demon Lord Rimuru.
-Dialogue: 0,0:21:19.83,0:21:24.39,Main,,0,0,0,,In which case...\NDemon Lord Luminus is my enemy.
-Dialogue: 0,0:21:25.60,0:21:29.14,Main,,0,0,0,,Huh... I thought you were\Njust a dried-up old man.
-Dialogue: 0,0:21:30.27,0:21:34.90,Main,,0,0,0,,But if you're willing to go that far,\Nit might not be a bad thing to explore.
-Dialogue: 0,0:21:35.53,0:21:39.99,Main,,0,0,0,,Our united front will be short-lived\Nand, most likely, our last...
-Dialogue: 0,0:21:39.99,0:21:41.70,Main,,0,0,0,,but I have high hopes in you.
-Dialogue: 0,0:21:42.45,0:21:46.79,Main,,0,0,0,,And just where is Demon Lord\NLuminus's hidden treasure?
-Dialogue: 0,0:21:46.79,0:21:48.29,Main,,0,0,0,,The hidden treasure...
-Dialogue: 0,0:21:49.41,0:21:51.67,Main,,0,0,0,,...is in Lady Luminus's castle.
-Dialogue: 0,0:21:52.08,0:21:53.21,Main,,0,0,0,,Then...
-Dialogue: 0,0:21:53.21,0:21:54.29,Main,,0,0,0,,Yep.
-Dialogue: 0,0:21:56.30,0:22:00.05,Main,,0,0,0,,The battlefield is Lubelius.
-Dialogue: 0,0:22:03.76,0:22:07.22,Main,,0,0,0,,Will Rimuru really be killed?
-Dialogue: 0,0:22:07.22,0:22:09.43,Main,,0,0,0,,Everything has changed.
-Dialogue: 0,0:22:18.03,0:22:23.82,Main,,0,0,0,,Oh, how I long to hold you\Nas soon as possible...
-Dialogue: 0,0:23:55.16,0:23:58.21,Main,,0,0,0,,Next time, "Gran, the Hero of Dawn"
+Dialogue: 0,0:00:01.94,0:00:03.69,Flashback - Top,Chronoa,0,0,0,,The only thing I vaguely remember is...
+Dialogue: 0,0:00:04.03,0:00:06.28,Flashback,Chronoa,0,0,0,,I think I went on a rampage.
+Dialogue: 0,0:00:07.11,0:00:11.37,Flashback,Chronoa,0,0,0,,And I'm pretty sure that was a\Ndifferent personality, not me.
+Dialogue: 0,0:00:12.33,0:00:14.87,Flashback,Chronoa,0,0,0,,So when the time comes...
+Dialogue: 0,0:00:15.12,0:00:16.50,Flashback,Hinata,0,0,0,,That's fine.
+Dialogue: 0,0:00:16.50,0:00:18.46,Flashback,Luminus,0,0,0,,Leave it all to me.
+Dialogue: 0,0:00:18.46,0:00:24.71,Flashback,Luminus,0,0,0,,I promise that I will lift your\Nseals when the time comes.
+Dialogue: 0,0:00:25.84,0:00:30.64,Italics,Granville INT,0,0,0,,Shortly thereafter,\Nshe faded out of the limelight.
+Dialogue: 0,0:00:32.18,0:00:36.27,Italics,Granville INT,0,0,0,,Demon Lord Luminus has kept her sealed
+Dialogue: 0,0:00:36.27,0:00:38.35,Italics,Granville INT,0,0,0,,and hidden for several centuries since.
+Dialogue: 0,0:00:39.52,0:00:41.19,Italics,Granville INT,0,0,0,,The way she fought...
+Dialogue: 0,0:00:41.73,0:00:45.28,Italics,Granville INT,0,0,0,,She was worthy of being\Ncalled the ultimate weapon.
+Dialogue: 0,0:00:45.28,0:00:47.74,Italics,Granville INT,0,0,0,,She was truly a sublime being.
+Dialogue: 0,0:00:49.99,0:00:52.45,Main,Granville,0,0,0,,Demon Lord Luminus's hidden treasure...
+Dialogue: 0,0:00:53.53,0:00:56.29,Main,Granville,0,0,0,,If I were to hide it,\NI think it would be...
+Dialogue: 0,0:01:03.42,0:01:04.25,Main,Luminus,0,0,0,,Enter.
+Dialogue: 0,0:01:07.55,0:01:09.67,Main,Hinata,0,0,0,,You called for me, Lady Luminus?
+Dialogue: 0,0:01:10.51,0:01:14.05,Main,Luminus,0,0,0,,Hinata, how are things in Tempest?
+Dialogue: 0,0:01:14.05,0:01:15.60,Main,Hinata,0,0,0,,What... do you mean?
+Dialogue: 0,0:01:16.14,0:01:19.60,Main,Luminus,0,0,0,,They formed a non-aggression\Npact with Lubelius
+Dialogue: 0,0:01:19.60,0:01:22.56,Main,Luminus,0,0,0,,and promised cultural exchange\Nbetween the two nations.
+Dialogue: 0,0:01:22.94,0:01:24.36,Main,Luminus,0,0,0,,And yet...
+Dialogue: 0,0:01:24.69,0:01:28.48,Main,Luminus,0,0,0,,I have seen no signs of any\Nsort of cultural exchange.
+Dialogue: 0,0:01:29.19,0:01:30.32,Main,Hinata,0,0,0,,Oh...
+Dialogue: 0,0:01:30.32,0:01:34.37,Main,Luminus,0,0,0,,Their country's hot spring\Nfelt quite nice.
+Dialogue: 0,0:01:34.95,0:01:37.33,Main,Luminus,0,0,0,,The sukiyaki... the tempura...
+Dialogue: 0,0:01:37.33,0:01:42.33,Main,Luminus,0,0,0,,The musical performance at their\Nfestival was wonderful, as well.
+Dialogue: 0,0:01:42.79,0:01:46.29,Main,Luminus,0,0,0,,So... you see where I'm\Ngoing with this, no?
+Dialogue: 0,0:03:18.22,0:03:20.22,Italics_Top,Rimuru NA,0,0,0,,Diablo brought back a bunch of demons.
+Dialogue: 0,0:03:20.64,0:03:25.85,Italics_Top,Rimuru NA,0,0,0,,I decided to put the three ladies\Nhe's known forever in charge of them.
+Dialogue: 0,0:03:27.56,0:03:28.65,Main,Rimuru,0,0,0,,Testarossa.
+Dialogue: 0,0:03:29.06,0:03:29.94,Main,Rimuru,0,0,0,,Ultima.
+Dialogue: 0,0:03:30.27,0:03:31.57,Main,Rimuru,0,0,0,,Carrera.
+Dialogue: 0,0:03:31.57,0:03:34.07,Main,Rimuru,0,0,0,,Since you'll be working in this country,
+Dialogue: 0,0:03:34.07,0:03:36.57,Main,Rimuru,0,0,0,,I'm going to assign you jobs.
+Dialogue: 0,0:03:37.20,0:03:40.87,Main,Rimuru,0,0,0,,Testarossa, you'll participate in\Nthe Council as our military attaché
+Dialogue: 0,0:03:40.87,0:03:43.37,Main,Rimuru,0,0,0,,and keep the Western Nations in line.
+Dialogue: 0,0:03:43.37,0:03:45.83,Main,Testarossa,0,0,0,,I humbly accept.
+Dialogue: 0,0:03:46.25,0:03:49.17,Main,Rimuru,0,0,0,,The Council will probably\Nget irritating at times,
+Dialogue: 0,0:03:49.17,0:03:52.09,Main,Rimuru,0,0,0,,but don't forget that you're\Nrepresenting our nation.
+Dialogue: 0,0:03:52.34,0:03:54.26,Main,Testarossa,0,0,0,,You can count on me.
+Dialogue: 0,0:03:54.26,0:03:55.88,Main,Testarossa,0,0,0,,Even in the worst-case scenario,
+Dialogue: 0,0:03:55.88,0:03:59.09,Main,Testarossa,0,0,0,,I will leave no evidence\Nof my involvement.
+Dialogue: 0,0:04:01.14,0:04:03.77,Main,Rimuru,0,0,0,,Ultima, you'll investigate criminal acts
+Dialogue: 0,0:04:03.77,0:04:06.23,Main,Rimuru,0,0,0,,as prosecutor general at our\NPublic Prosecutor's Office.
+Dialogue: 0,0:04:06.56,0:04:09.81,Main,Rimuru,0,0,0,,You'll be working closely\Nwith our guard force.
+Dialogue: 0,0:04:10.23,0:04:12.86,Main,Ultima,0,0,0,,I just have to find people\Nmore evil than me?
+Dialogue: 0,0:04:12.86,0:04:14.36,Main,Ultima,0,0,0,,That sounds fun!
+Dialogue: 0,0:04:14.36,0:04:16.99,Main,Rimuru,0,0,0,,That's not exactly what it means, but...
+Dialogue: 0,0:04:17.65,0:04:21.24,Main,Rimuru,0,0,0,,Carrera, you'll be the chief justice\Nof our Supreme Court.
+Dialogue: 0,0:04:21.24,0:04:24.58,Main,Rimuru,0,0,0,,You'll judge all cases fairly\Nin accordance with the law.
+Dialogue: 0,0:04:24.58,0:04:26.75,Main,Carrera,0,0,0,,My judgment is always fair.
+Dialogue: 0,0:04:26.75,0:04:30.17,Main,Carrera,0,0,0,,I will give my all in the hope of\Nliving up to your expectations.
+Dialogue: 0,0:04:30.58,0:04:34.13,Main,Rimuru,0,0,0,,You might end up a target\Nof resentment in some cases,
+Dialogue: 0,0:04:34.13,0:04:37.67,Main,Rimuru,0,0,0,,and there might be some people\Nwho try to bribe you...
+Dialogue: 0,0:04:37.67,0:04:43.18,Main,Carrera,0,0,0,,Any who attempt to do so will\Nbe granted death equally!
+Dialogue: 0,0:04:43.18,0:04:47.89,Italics,Rimuru INT,0,0,0,,I'm sure they're perfectly capable,\Nbut are they gonna be okay?
+Dialogue: 0,0:04:47.89,0:04:48.94,Italics,Rimuru INT,0,0,0,,Glance.
+Dialogue: 0,0:04:49.31,0:04:52.15,Main,Diablo,0,0,0,,I am certain they will be of use to you.
+Dialogue: 0,0:04:52.15,0:04:54.86,Main,Rimuru,0,0,0,,You just don't wanna be the\None doing any of those jobs!
+Dialogue: 0,0:04:56.48,0:05:00.11,Italics,Rimuru INT,0,0,0,,If any of them screw up,\NI'll just have Diablo take their job.
+Dialogue: 0,0:05:00.11,0:05:02.62,Main,Rimuru,0,0,0,,Okay, I'll be counting on you all.
+Dialogue: 0,0:05:03.20,0:05:04.74,Main,Three,0,0,0,,Leave it to us!
+Dialogue: 0,0:05:05.08,0:05:09.25,Italics,Rimuru NA,0,0,0,,With the biggest problems that had\Nbeen plaguing me for months resolved,
+Dialogue: 0,0:05:09.25,0:05:13.67,Italics,Rimuru NA,0,0,0,,Tempest was finally able to take a step\Ntoward becoming a constitutional state.
+Dialogue: 0,0:05:14.21,0:05:16.34,Italics,Rimuru NA,0,0,0,,There's still a lot to do,
+Dialogue: 0,0:05:16.34,0:05:19.22,Italics,Rimuru NA,0,0,0,,but now I should be able\Nto relax for a while.
+Dialogue: 0,0:05:22.93,0:05:23.76,Main,Rimuru,0,0,0,,Ow, hot!
+Dialogue: 0,0:05:24.97,0:05:28.22,Italics,Rimuru INT,0,0,0,,I'll have to be careful not\Nto get arrested myself.
+Dialogue: 0,0:05:29.81,0:05:33.94,Main,Rimuru,0,0,0,,How does it feel working in the\Nnew school building, Tiss-sensei?
+Dialogue: 0,0:05:33.94,0:05:36.65,Main,Tiss,0,0,0,,All of the teachers are thrilled with it.
+Dialogue: 0,0:05:37.15,0:05:41.91,Main,Tiss,0,0,0,,And all the students who attend\Nhere are studying diligently.
+Dialogue: 0,0:05:41.91,0:05:45.70,Main,Rimuru,0,0,0,,The lessons the adults learn are directly\Nlinked to their jobs, after all.
+Dialogue: 0,0:05:46.12,0:05:48.33,Main,Tiss,0,0,0,,We're still a bit short on teachers,
+Dialogue: 0,0:05:48.75,0:05:53.67,Main,Tiss,0,0,0,,but we have some merchants and\NCrusaders helping us, so we're managing.
+Dialogue: 0,0:05:54.25,0:05:55.84,Main,Boy1,0,0,0,,Better hurry or he'll get ya!
+Dialogue: 0,0:05:55.84,0:05:57.88,Main,Boy2,0,0,0,,Hey, wait up!
+Dialogue: 0,0:05:57.88,0:05:59.88,Main,Rimuru,0,0,0,,How about the children?
+Dialogue: 0,0:05:59.88,0:06:02.30,Main,Tiss,0,0,0,,They're all getting\Nalong and studying well.
+Dialogue: 0,0:06:02.30,0:06:04.59,Main,Tiss,0,0,0,,Still as full of energy as ever, too.
+Dialogue: 0,0:06:05.85,0:06:07.26,Main,Kumara,0,0,0,,Great Rimuru!
+Dialogue: 0,0:06:08.51,0:06:11.14,Main,Kumara,0,0,0,,How lovely it is to see you again!
+Dialogue: 0,0:06:17.94,0:06:20.74,Main,Rimuru,0,0,0,,Wait, are you... Kumara?
+Dialogue: 0,0:06:20.74,0:06:22.20,Main,Kumara,0,0,0,,Indeed I am!
+Dialogue: 0,0:06:22.53,0:06:25.53,Main,Rimuru,0,0,0,,So you can take on a human form now, huh?
+Dialogue: 0,0:06:25.53,0:06:27.16,Main,Kumara,0,0,0,,I surely can!
+Dialogue: 0,0:06:27.16,0:06:31.79,Main,Kumara,0,0,0,,Thus I have decided to attend\Nthis school with everyone else!
+Dialogue: 0,0:06:31.79,0:06:33.41,Main,Rimuru,0,0,0,,Oh, yeah? Well, do your-
+Dialogue: 0,0:06:33.41,0:06:34.04,Main,Chloe,0,0,0,,Sensei!
+Dialogue: 0,0:06:34.79,0:06:36.79,Main,Rimuru,0,0,0,,Chloe!
+Dialogue: 0,0:06:36.79,0:06:40.05,Main,Rimuru,0,0,0,,I didn't sense your presence\Nat all. Nice going!
+Dialogue: 0,0:06:41.21,0:06:43.68,Main,Rimuru,0,0,0,,So how's school? Having fun?
+Dialogue: 0,0:06:43.68,0:06:44.55,Main,Chloe,0,0,0,,Yeah!
+Dialogue: 0,0:06:45.89,0:06:47.64,Main,Kenya,0,0,0,,Rimuru-sensei!
+Dialogue: 0,0:06:47.64,0:06:49.93,Main,Kenya,0,0,0,,I didn't know you were here!
+Dialogue: 0,0:06:49.93,0:06:52.60,Main,Alice,0,0,0,,Kumara and Chloe got to\Nsee you first! No fair!
+Dialogue: 0,0:06:52.60,0:06:54.96,Main,Kenya,0,0,0,,You shoulda told us you were coming!
+Dialogue: 0,0:06:54.96,0:06:55.52,Main,Alice,0,0,0,,For real!
+Dialogue: 0,0:06:55.52,0:06:56.64,Main,Rimuru,0,0,0,,Right, sorry about that.
+Dialogue: 0,0:06:56.64,0:06:57.94,Main - Top,Gail,0,0,0,,Well, Sensei's busy, you know.
+Dialogue: 0,0:06:57.94,0:06:59.90,Main,Alice,0,0,0,,That's no excuse!
+Dialogue: 0,0:07:07.48,0:07:09.24,Main - Top,Tear,0,0,0,,We have come to ask that you
+Dialogue: 0,0:07:09.24,0:07:13.66,Main,Tear,0,0,0,,allow us to stop selling you\Nour "top-secret merchandise."
+Dialogue: 0,0:07:14.50,0:07:15.54,Main,Leon,0,0,0,,What?
+Dialogue: 0,0:07:15.54,0:07:17.96,Main,Tear,0,0,0,,A-As you are aware,
+Dialogue: 0,0:07:17.96,0:07:21.59,Main,Tear,0,0,0,,Demon Lord Rimuru is gaining\Npower in the Western Nations.
+Dialogue: 0,0:07:21.59,0:07:26.22,Main,Tear,0,0,0,,He loathes the summoning of\NOtherworlders and strictly forbids it.
+Dialogue: 0,0:07:26.22,0:07:29.51,Main,Tear,0,0,0,,For this reason,\Nwe have found it difficult
+Dialogue: 0,0:07:29.51,0:07:33.73,Main,Tear,0,0,0,,to obtain enough merchandise—that is,\Nchildren who couldn't become Heroes.
+Dialogue: 0,0:07:34.57,0:07:36.35,Main,Leon,0,0,0,,Rimuru, eh?
+Dialogue: 0,0:07:39.23,0:07:41.65,Main,Leon,0,0,0,,I'm afraid that can't be helped,
+Dialogue: 0,0:07:41.65,0:07:44.49,Main,Leon,0,0,0,,but you still have the East, do you not?
+Dialogue: 0,0:07:44.49,0:07:46.99,Main,Laplace,0,0,0,,I can answer that.
+Dialogue: 0,0:07:46.99,0:07:50.58,Main,Laplace,0,0,0,,The thing is, the East\Nis actin' shady now, too.
+Dialogue: 0,0:07:50.58,0:07:53.49,Main,Laplace,0,0,0,,Seems like they're preparin'\Nfor war behind closed doors,
+Dialogue: 0,0:07:53.49,0:07:58.12,Main,Laplace,0,0,0,,which is makin' it harder to get hold\Nof the people we need for the summoning.
+Dialogue: 0,0:07:58.12,0:08:02.00,Main,Laplace,0,0,0,,But this doesn't mean we won't\Nbe doin' business anymore.
+Dialogue: 0,0:08:02.00,0:08:05.26,Main,Laplace,0,0,0,,We'll be in touch as soon as\Nwe're able to summon again.
+Dialogue: 0,0:08:09.59,0:08:12.35,Main,Leon,0,0,0,,Why are your lips so loose?
+Dialogue: 0,0:08:13.86,0:08:16.73,Italics,Laplace INT,0,0,0,,Uh-oh... Did I screw up?
+Dialogue: 0,0:08:17.03,0:08:19.60,Main,Leon,0,0,0,,Tell me everything you're hiding from me.
+Dialogue: 0,0:08:22.86,0:08:26.19,Main,Laplace,0,0,0,,Can't put nothin' past you,\NDemon Lord Leon!
+Dialogue: 0,0:08:26.19,0:08:31.87,Main,Laplace,0,0,0,,Thing is, the kids Shizue Izawa\Ntook in are still out there.
+Dialogue: 0,0:08:31.87,0:08:32.78,Main,Leon,0,0,0,,Shizu...
+Dialogue: 0,0:08:32.78,0:08:33.87,Main,Laplace,0,0,0,,But, well...
+Dialogue: 0,0:08:33.87,0:08:36.96,Main,Laplace,0,0,0,,it's where they\Nare that's the problem...
+Dialogue: 0,0:08:36.96,0:08:38.37,Main,Leon,0,0,0,,Is it Tempest?
+Dialogue: 0,0:08:38.37,0:08:41.38,Main,Laplace,0,0,0,,Right on the money as always!
+Dialogue: 0,0:08:41.38,0:08:43.17,Main,Laplace,0,0,0,,So that's why there's nothin' we can—
+Dialogue: 0,0:08:43.17,0:08:44.57,Main,Leon,0,0,0,,These children...
+Dialogue: 0,0:08:44.57,0:08:45.13,Main,Laplace,0,0,0,,Wha?
+Dialogue: 0,0:08:45.13,0:08:47.38,Main,Leon,0,0,0,,What are their names?
+Dialogue: 0,0:08:47.80,0:08:54.76,Main,Footman,0,0,0,,Ken Mizaru, Ryozeki, Gail Ribus,\NAlison, and Kurobe Hoeru.
+Dialogue: 0,0:08:56.39,0:08:59.39,Main,Laplace,0,0,0,,Yeah! Somethin' like that!
+Dialogue: 0,0:08:59.39,0:09:03.77,Main,Laplace,0,0,0,,I doubt yer interested in merchandise\Nya can't get yer hands on, though.
+Dialogue: 0,0:09:04.94,0:09:07.03,Main,Leon,0,0,0,,Are those names accurate?
+Dialogue: 0,0:09:07.03,0:09:08.32,Main,Laplace,0,0,0,,Eh?
+Dialogue: 0,0:09:08.65,0:09:12.70,Main,Leon,0,0,0,,Is it truly Kurobe and not Chloe?
+Dialogue: 0,0:09:13.58,0:09:16.72,Italics,Laplace INT,0,0,0,,Wow, he's gettin' awful heated.
+Dialogue: 0,0:09:17.08,0:09:18.91,Main,Tear,0,0,0,,I am terribly sorry.
+Dialogue: 0,0:09:18.91,0:09:21.58,Main,Tear,0,0,0,,All of those names are inaccurate.
+Dialogue: 0,0:09:23.25,0:09:24.34,Main,Leon,0,0,0,,I see.
+Dialogue: 0,0:09:25.21,0:09:29.76,Main,Tear,0,0,0,,W-Well, then, Demon Lord Leon,\Nwe will take our leave now.
+Dialogue: 0,0:09:33.18,0:09:35.31,Main,Arlos,0,0,0,,Shall I eliminate those three?
+Dialogue: 0,0:09:35.31,0:09:37.10,Main,Leon,0,0,0,,Leave them.
+Dialogue: 0,0:09:37.10,0:09:39.68,Main,Leon,0,0,0,,I am more concerned about this war.
+Dialogue: 0,0:09:40.31,0:09:42.69,Main,Leon,0,0,0,,If enough people die, it could give rise
+Dialogue: 0,0:09:42.69,0:09:45.57,Main,Leon,0,0,0,,to the manifestation\Nof a troublesome demon.
+Dialogue: 0,0:09:45.97,0:09:48.74,Main,Leon,0,0,0,,We already have our hands full with Jaune.
+Dialogue: 0,0:09:49.94,0:09:52.49,Main,Leon,0,0,0,,Now, as for Tempest...
+Dialogue: 0,0:09:52.49,0:09:53.78,Main,Arlos,0,0,0,,Yes, sire.
+Dialogue: 0,0:09:53.78,0:09:56.24,Main,Arlos,0,0,0,,I will send the Blue Knights\Nto investigate.
+Dialogue: 0,0:09:56.24,0:09:57.62,Main,Leon,0,0,0,,Please do.
+Dialogue: 0,0:10:19.81,0:10:22.27,Main,Leon,0,0,0,,Where in the world are you,
+Dialogue: 0,0:10:23.09,0:10:24.15,Main,Leon,0,0,0,,Chloe?
+Dialogue: 0,0:10:25.73,0:10:27.61,Main,Alice,0,0,0,,Cut it out already!
+Dialogue: 0,0:10:27.61,0:10:29.07,Main,Kenya,0,0,0,,What's your problem?! Shut up!
+Dialogue: 0,0:10:29.07,0:10:32.78,Main,Alice,0,0,0,,Come on, you boys! Stop playing\Nand help us clean the classroom!
+Dialogue: 0,0:10:32.78,0:10:36.78,Main,Kenya,0,0,0,,Huh? Why should we have to do a job\Nthat's such a pain in the neck?
+Dialogue: 0,0:10:36.78,0:10:40.25,Main,Ryota,0,0,0,,Ken-chan, you don't want\Nto make Alice-chan mad.
+Dialogue: 0,0:10:40.25,0:10:41.45,Main,Kenya,0,0,0,,Shut up!
+Dialogue: 0,0:10:41.45,0:10:44.83,Main,Kenya,0,0,0,,Today's the day I beat Alice\Nand become the real boss!
+Dialogue: 0,0:10:44.83,0:10:48.80,Main,Alice,0,0,0,,Is that so?! Well, I'll show\Nyou just how scary I can be!
+Dialogue: 0,0:10:49.09,0:10:53.30,Italics,Rimuru NA,0,0,0,,Looks like Kenya's in charge\Nof the class all of a sudden.
+Dialogue: 0,0:10:53.30,0:10:55.68,Italics,Rimuru NA,0,0,0,,And Alice is the class rep, I guess?
+Dialogue: 0,0:10:55.68,0:10:58.60,Main,StudentA,0,0,0,,Hey, who do you think is gonna win today?
+Dialogue: 0,0:10:58.60,0:11:01.06,Main,StudentB,0,0,0,,It's gotta be our empress, Alice!
+Dialogue: 0,0:11:01.06,0:11:04.77,Main,Gail,0,0,0,,No way Kenya can beat Alice.\NHe's head over heels for her.
+Dialogue: 0,0:11:04.77,0:11:06.15,Italics,Rimuru NA,0,0,0,,Wait, what?! He is?!
+Dialogue: 0,0:11:06.15,0:11:08.98,Main,Kenya,0,0,0,,Hey, Gail! Who said you\Ncould run your mouth?!
+Dialogue: 0,0:11:08.98,0:11:11.69,Main,Alice,0,0,0,,Yeah! There's no way Kenya likes me!
+Dialogue: 0,0:11:11.69,0:11:13.53,Main,Alice,0,0,0,,Are you crazy?
+Dialogue: 0,0:11:13.95,0:11:17.22,Italics,Rimuru NA,0,0,0,,These kids aren't ready for romance yet.
+Dialogue: 0,0:11:17.22,0:11:18.37,Italics,Rimuru NA,0,0,0,,In any case...
+Dialogue: 0,0:11:18.37,0:11:21.87,Main,Tiss,0,0,0,,Excuse me... Could you all, um...
+Dialogue: 0,0:11:21.87,0:11:24.87,Italics,Rimuru NA,0,0,0,,They shouldn't be giving\Ntheir teacher a hard time.
+Dialogue: 0,0:11:26.54,0:11:28.29,Main,Rimuru,0,0,0,,Okay, that's enough!
+Dialogue: 0,0:11:31.55,0:11:33.97,Main,Tiss,0,0,0,,Thanks for your help, Rimuru-sensei.
+Dialogue: 0,0:11:33.97,0:11:37.64,Main,Rimuru,0,0,0,,Whew... Good work handling\Nthat class, Tiss-sensei.
+Dialogue: 0,0:11:37.64,0:11:39.93,Main,Fritz,0,0,0,,Hey! If it isn't His Majesty Rimuru!
+Dialogue: 0,0:11:39.93,0:11:41.22,Main,Fritz,0,0,0,,You're here today?
+Dialogue: 0,0:11:41.60,0:11:43.89,Main,Rimuru,0,0,0,,Hey, Fritz. Bacchus, too.
+Dialogue: 0,0:11:43.89,0:11:46.73,Main,Rimuru,0,0,0,,I really appreciate you\Nguys helping out here.
+Dialogue: 0,0:11:48.02,0:11:49.69,Main,Bacchus,0,0,0,,Please, stop.
+Dialogue: 0,0:11:49.69,0:11:54.82,Main,Bacchus,0,0,0,,This is heaven compared to our\Ntraining with the Crusaders.
+Dialogue: 0,0:11:54.82,0:11:57.49,Main,Fritz,0,0,0,,All the members have been\Nfighting for the job!
+Dialogue: 0,0:11:57.49,0:12:00.99,Main,Fritz,0,0,0,,We get meals, the kids respect us...
+Dialogue: 0,0:12:00.99,0:12:04.75,Main,Fritz,0,0,0,,It's nothing like\NLady Hinata's brutal training!
+Dialogue: 0,0:12:04.75,0:12:07.46,Main,Bacchus,0,0,0,,Uh, Fritz... You should probably stop...
+Dialogue: 0,0:12:07.46,0:12:09.00,Main,Fritz,0,0,0,,Well, it's true, ain't it?
+Dialogue: 0,0:12:09.00,0:12:12.30,Main,Fritz,0,0,0,,Lady Hinata doesn't know\Nthe meaning of restraint!
+Dialogue: 0,0:12:12.30,0:12:15.76,Main,Fritz,0,0,0,,Anyone would rather be here than go through that hellish-
+Dialogue: 0,0:12:14.24,0:12:16.01,Main - Top,Hinata,0,0,0,,Oh?
+Dialogue: 0,0:12:16.80,0:12:18.76,Main,Hinata,0,0,0,,Well, I do apologize.
+Dialogue: 0,0:12:18.76,0:12:20.97,Main,Fritz,0,0,0,,Gah! Lady Hinata!
+Dialogue: 0,0:12:20.97,0:12:25.35,Main,Hinata,0,0,0,,I was actually holding back based\Non each of your strength levels,
+Dialogue: 0,0:12:25.35,0:12:27.77,Main,Hinata,0,0,0,,but it seems I needn't have bothered.
+Dialogue: 0,0:12:29.69,0:12:31.15,Main,Fritz,0,0,0,,I blew it, huh?
+Dialogue: 0,0:12:31.15,0:12:32.27,Main,Bacchus,0,0,0,,Yep.
+Dialogue: 0,0:12:33.90,0:12:37.90,Main,Rimuru,0,0,0,,Anyway, Hinata, why'd you\Nask me to come to school?
+Dialogue: 0,0:12:38.28,0:12:40.62,Main,Hinata,0,0,0,,I apologize for taking up your time.
+Dialogue: 0,0:12:40.62,0:12:43.49,Main,Hinata,0,0,0,,We shouldn't talk here.\NCome with me to the dungeon.
+Dialogue: 0,0:12:45.66,0:12:50.00,Main,Hinata,0,0,0,,Have a good look at how\Nthese children have grown.
+Dialogue: 0,0:12:50.75,0:12:51.79,Main,Rimuru,0,0,0,,Sure...
+Dialogue: 0,0:12:52.25,0:12:53.88,Main,Hinata,0,0,0,,And...
+Dialogue: 0,0:12:53.88,0:12:57.01,Main,Hinata,0,0,0,,I'll be seeing you two later.
+Dialogue: 0,0:12:57.01,0:13:00.09,Main,Fritz/Bacchus,0,0,0,,Y-Yes, ma'am!
+Dialogue: 0,0:13:05.10,0:13:06.85,Main,Yuuki,0,0,0,,Sounds like it went well.
+Dialogue: 0,0:13:06.85,0:13:09.27,Main,Laplace,0,0,0,,Even if it was as a favor to you,
+Dialogue: 0,0:13:09.27,0:13:14.40,Main,Laplace,0,0,0,,havin' to bow to the guy who killed\NPresident Kazalim really sucked.
+Dialogue: 0,0:13:14.40,0:13:15.98,Main,Yuuki,0,0,0,,I appreciate it.
+Dialogue: 0,0:13:15.98,0:13:20.28,Main,Yuuki,0,0,0,,I wanted to get my work here sorted out\Nbefore leaving the Western Nations.
+Dialogue: 0,0:13:20.70,0:13:24.62,Main,Yuuki,0,0,0,,And Misha, sorry to do this after you\Ncame all the way here from the East...
+Dialogue: 0,0:13:24.62,0:13:27.08,Main,Yuuki,0,0,0,,as one of the bosses of Cerberus.
+Dialogue: 0,0:13:27.91,0:13:29.87,Main,Misha,0,0,0,,You can say that again.
+Dialogue: 0,0:13:29.87,0:13:33.96,Main,Misha,0,0,0,,And after I took over our base\Nin the West from Damrada, too.
+Dialogue: 0,0:13:33.96,0:13:36.55,Main,Misha,0,0,0,,Also, are you sure halting business
+Dialogue: 0,0:13:36.55,0:13:39.01,Main,Misha,0,0,0,,between Cerberus and\NDemon Lord Leon was wise?
+Dialogue: 0,0:13:39.47,0:13:43.81,Main,Yuuki,0,0,0,,Well, the top-secret merchandise\Nis hard to come by right now.
+Dialogue: 0,0:13:44.41,0:13:49.02,Main,Yuuki,0,0,0,,And it's not as if failed Heroes\Ncan be obtained by just anyone.
+Dialogue: 0,0:13:50.27,0:13:53.23,Main,Yuuki,0,0,0,,We can just offer to resume\Nbusiness with Demon Lord Leon
+Dialogue: 0,0:13:53.23,0:13:56.27,Main,Yuuki,0,0,0,,when we need a connection with him again.
+Dialogue: 0,0:13:56.27,0:14:00.90,Main,Laplace,0,0,0,,What was yer reasonin' for havin'\Nus tell him about the kids?
+Dialogue: 0,0:14:01.45,0:14:06.03,Main,Yuuki,0,0,0,,I was curious to see what he'd\Ndo if we leaked the info to him.
+Dialogue: 0,0:14:06.33,0:14:08.20,Main,Kagali,0,0,0,,Based on his reaction,
+Dialogue: 0,0:14:08.20,0:14:12.54,Main,Kagali,0,0,0,,it might be possible to speculate as\Nto why he collects those children.
+Dialogue: 0,0:14:12.54,0:14:13.79,Main,Yuuki,0,0,0,,Pretty much.
+Dialogue: 0,0:14:15.34,0:14:18.80,Main,Laplace,0,0,0,,Man, I wish you woulda just told us that!
+Dialogue: 0,0:14:18.80,0:14:21.13,Main,Laplace,0,0,0,,I was sweatin' bullets when\Nhe started doubtin' me!
+Dialogue: 0,0:14:21.13,0:14:22.59,Main,Yuuki,0,0,0,,Yeah, yeah, I'm sorry.
+Dialogue: 0,0:14:22.59,0:14:26.14,Main,Tear,0,0,0,,And I was freaking out thinking\NLaplace had blown it!
+Dialogue: 0,0:14:27.64,0:14:28.77,Main,Footman,0,0,0,,As was I.
+Dialogue: 0,0:14:28.77,0:14:31.10,Main,Laplace,0,0,0,,What?! You guys are so mean!
+Dialogue: 0,0:14:33.98,0:14:36.61,Main,Footman,0,0,0,,Then again, come to think of it...
+Dialogue: 0,0:14:36.94,0:14:38.36,Main,Kagali,0,0,0,,Did something happen?
+Dialogue: 0,0:14:38.36,0:14:39.48,Main,Footman,0,0,0,,Well...
+Dialogue: 0,0:14:39.48,0:14:42.74,Main,Footman,0,0,0,,he tried to confirm the\Nnames of the children.
+Dialogue: 0,0:14:42.74,0:14:45.11,Main,Footman,0,0,0,,When I said "Kurobe Hoeru,"
+Dialogue: 0,0:14:45.49,0:14:49.37,Main,Footman,0,0,0,,he asked if I was sure it was\N"Kurobe" and not "Chloe."
+Dialogue: 0,0:14:50.50,0:14:52.54,Main,Laplace,0,0,0,,No use worryin' about that, Footman.
+Dialogue: 0,0:14:52.54,0:14:55.38,Main,Laplace,0,0,0,,That man's just nervous by nature.
+Dialogue: 0,0:14:55.71,0:14:57.17,Main,Yuuki,0,0,0,,What do you think?
+Dialogue: 0,0:14:57.17,0:15:01.88,Main,Kagali,0,0,0,,If the wheels of karma continue\Nto turn... we can't rule it out.
+Dialogue: 0,0:15:01.88,0:15:04.84,Main,Yuuki,0,0,0,,Which means... she might really be...
+Dialogue: 0,0:15:05.39,0:15:06.59,Main,Kagali,0,0,0,,Yes.
+Dialogue: 0,0:15:06.59,0:15:12.89,Main,Kagali,0,0,0,,The child named Chloe might just be\Nthe one Demon Lord Leon is after.
+Dialogue: 0,0:15:12.89,0:15:15.56,Main,Yuuki,0,0,0,,Are you kidding me? Aw, damn it!
+Dialogue: 0,0:15:16.73,0:15:18.06,Main,Misha,0,0,0,,What do you mean?
+Dialogue: 0,0:15:18.48,0:15:19.94,Main,Yuuki,0,0,0,,Well, if that's true,
+Dialogue: 0,0:15:19.94,0:15:24.15,Main,Yuuki,0,0,0,,it would mean we've let go of the trump\Ncard we could've used against him.
+Dialogue: 0,0:15:36.83,0:15:38.08,Main,Gail/Ryota,0,0,0,,Go, Chloe!
+Dialogue: 0,0:15:38.08,0:15:40.34,Main,Kenya,0,0,0,,You gotta avenge us!
+Dialogue: 0,0:15:40.34,0:15:43.09,Main,Alice,0,0,0,,You'd better get a hit\Nin on Rimuru-sensei!
+Dialogue: 0,0:15:44.84,0:15:47.39,Italics,Rimuru NA,0,0,0,,You guys have gotten too strong!
+Dialogue: 0,0:15:47.39,0:15:50.93,Italics,Rimuru NA,0,0,0,,They're way stronger than\Nyour average Holy Knight!
+Dialogue: 0,0:15:53.02,0:15:55.89,Italics,Rimuru NA,0,0,0,,Especially Chloe. She's on another level.
+Dialogue: 0,0:16:04.15,0:16:07.95,Italics,Rimuru NA,0,0,0,,I might be in trouble here if\NI don't take this seriously.
+Dialogue: 0,0:16:07.95,0:16:11.41,Italics,Rimuru NA,0,0,0,,I wouldn't want to look like a\Nloser in front of these guys!
+Dialogue: 0,0:16:18.29,0:16:19.54,Main,Chloe,0,0,0,,I lost.
+Dialogue: 0,0:16:19.54,0:16:21.69,Main,Chloe,0,0,0,,You're so strong, Sensei!
+Dialogue: 0,0:16:22.96,0:16:24.55,Main,Kids,0,0,0,,Please teach us!
+Dialogue: 0,0:16:29.80,0:16:32.51,Main,Rimuru,0,0,0,,I finally see what you meant, Hinata.
+Dialogue: 0,0:16:32.51,0:16:34.43,Main,Rimuru,0,0,0,,The kids are a lot stronger now.
+Dialogue: 0,0:16:34.43,0:16:37.56,Main,Hinata,0,0,0,,But they are still young.
+Dialogue: 0,0:16:37.56,0:16:39.94,Main,Hinata,0,0,0,,I wanted you to be aware of the situation
+Dialogue: 0,0:16:40.40,0:16:43.15,Main,Hinata,0,0,0,,to ensure they don't end up\Ngrowing in the wrong direction.
+Dialogue: 0,0:16:43.94,0:16:48.07,Main,Rimuru,0,0,0,,They'll be fine.\NThey have lots of senpai in this city.
+Dialogue: 0,0:16:48.56,0:16:52.91,Main,Rimuru,0,0,0,,We'll all make sure they don't\Nstep onto the wrong path.
+Dialogue: 0,0:16:54.40,0:16:56.79,Main,Hinata,0,0,0,,I had a feeling you'd say that.
+Dialogue: 0,0:16:56.79,0:17:00.37,Main,Rimuru,0,0,0,,So is this the only reason\Nyou came here today?
+Dialogue: 0,0:17:00.61,0:17:02.84,Main,Hinata,0,0,0,,No, there's one more.
+Dialogue: 0,0:17:02.84,0:17:05.80,Main,Hinata,0,0,0,,That one's the main reason, in fact.
+Dialogue: 0,0:17:06.41,0:17:11.09,Main,Hinata,0,0,0,,Lady Luminus keeps asking me if that\Nmusical conference is happening yet.
+Dialogue: 0,0:17:11.09,0:17:12.93,Main,Rimuru,0,0,0,,Oh, that?
+Dialogue: 0,0:17:13.42,0:17:16.52,Main,Hinata,0,0,0,,It seems she was terribly fond of\Nthe performance you all put on.
+Dialogue: 0,0:17:16.52,0:17:20.02,Main,Rimuru,0,0,0,,Maybe I'll pay her a visit soon, then.
+Dialogue: 0,0:17:20.02,0:17:21.52,Main,Chloe,0,0,0,,Rimuru-sensei!
+Dialogue: 0,0:17:22.06,0:17:24.69,Main,Chloe,0,0,0,,Are you going somewhere\Nwith Big Sister Hinata?
+Dialogue: 0,0:17:24.69,0:17:29.82,Main,Rimuru,0,0,0,,Yeah, we were talking about holding\Na musical conference in Lubelius.
+Dialogue: 0,0:17:29.82,0:17:33.24,Main,Chloe,0,0,0,,A musical conference? I'd love to go!
+Dialogue: 0,0:17:33.24,0:17:35.03,Main,Alice,0,0,0,,Me, too!
+Dialogue: 0,0:17:35.03,0:17:37.25,Main,Kenya,0,0,0,,If they're going, I'm going, too!
+Dialogue: 0,0:17:37.25,0:17:38.37,Main,Ryota,0,0,0,,Me, too!
+Dialogue: 0,0:17:38.37,0:17:39.83,Main,Gail,0,0,0,,I'll go, too.
+Dialogue: 0,0:17:39.83,0:17:42.08,Main,Gail,0,0,0,,I can't trust these guys\Nto go on their own.
+Dialogue: 0,0:17:42.08,0:17:47.84,Italics,Rimuru INT,0,0,0,,Hmm... Yeah, it could be the perfect\Nsocial studies lesson for them.
+Dialogue: 0,0:17:50.22,0:17:52.97,Main,Kumara,0,0,0,,I would like to go, as well.
+Dialogue: 0,0:17:54.78,0:17:57.35,Main,Rimuru,0,0,0,,Kumara, no need to be shy.
+Dialogue: 0,0:17:57.35,0:18:00.23,Main,Rimuru,0,0,0,,A little selfishness every\Nnow and then is fine.
+Dialogue: 0,0:18:01.14,0:18:02.77,Main,Rimuru,0,0,0,,Let's all go, then!
+Dialogue: 0,0:18:02.77,0:18:04.52,Main,Kids,0,0,0,,Yay!
+Dialogue: 0,0:18:04.98,0:18:07.78,Main,Hinata,0,0,0,,You really are a softie.
+Dialogue: 0,0:18:11.28,0:18:13.67,Main,Yuuki,0,0,0,,No, wait. Maybe we can use this.
+Dialogue: 0,0:18:14.40,0:18:20.21,Main,Yuuki,0,0,0,,If I'm right, we can use Chloe to bring\NDemon Lord Leon up against Rimuru-san.
+Dialogue: 0,0:18:20.71,0:18:23.41,Main,Yuuki,0,0,0,,Then we can use them for that other job.
+Dialogue: 0,0:18:23.83,0:18:25.95,Main,Kagali,0,0,0,,Other... job?
+Dialogue: 0,0:18:26.34,0:18:29.34,Main,Yuuki,0,0,0,,Yeah. One Granville asked me to do.
+Dialogue: 0,0:18:29.34,0:18:33.47,Main,Laplace,0,0,0,,Oh, yeah. Ya did go to\Nsee Granville, didn't ya?
+Dialogue: 0,0:18:33.47,0:18:34.76,Main,Laplace,0,0,0,,Somethin' happen?
+Dialogue: 0,0:18:34.76,0:18:36.55,Main,Yuuki,0,0,0,,To cut it short,
+Dialogue: 0,0:18:36.55,0:18:40.07,Main,Yuuki,0,0,0,,I have one more job to\Ndo before I head east.
+Dialogue: 0,0:18:42.14,0:18:46.15,Flashback,Granville,0,0,0,,I see. And that was Maribel's end...
+Dialogue: 0,0:18:46.15,0:18:48.69,Flashback,Yuuki,0,0,0,,That was a rough time for me, too.
+Dialogue: 0,0:18:48.69,0:18:52.32,Flashback,Yuuki,0,0,0,,She controlled me so I'd\Nfight Demon Lord Rimuru.
+Dialogue: 0,0:18:53.10,0:18:55.53,Flashback,Granville,0,0,0,,And what became of Demon Lord Rimuru?
+Dialogue: 0,0:18:55.53,0:18:57.62,Flashback,Yuuki,0,0,0,,Nothing.
+Dialogue: 0,0:18:57.62,0:19:00.25,Flashback,Yuuki,0,0,0,,He might be suspicious of you,
+Dialogue: 0,0:19:00.25,0:19:03.79,Flashback,Yuuki,0,0,0,,but I made sure he'd think\NMaribel was behind all of it.
+Dialogue: 0,0:19:03.79,0:19:06.63,Flashback,Yuuki,0,0,0,,Don't think badly of me for that, okay?
+Dialogue: 0,0:19:11.30,0:19:14.30,Flashback,Granville,0,0,0,,Now that humanity's hope\Nhas been destroyed,
+Dialogue: 0,0:19:14.30,0:19:19.51,Flashback,Granville,0,0,0,,we must exact revenge using\NLady Luminus's hidden treasure.
+Dialogue: 0,0:19:19.97,0:19:23.89,Flashback_Italics,Yuuki INT,0,0,0,,Lady Luminus? And a hidden treasure?
+Dialogue: 0,0:19:23.89,0:19:25.40,Flashback,Yuuki,0,0,0,,Not sure what you're talking about,
+Dialogue: 0,0:19:25.40,0:19:28.44,Flashback,Yuuki,0,0,0,,but I'd rather you didn't\Ninvolve me in this any further.
+Dialogue: 0,0:19:30.94,0:19:33.53,Flashback,Granville,0,0,0,,Surely you know already.
+Dialogue: 0,0:19:34.78,0:19:36.20,Flashback,Yuuki,0,0,0,,Know what?
+Dialogue: 0,0:19:37.18,0:19:41.91,Flashback,Granville,0,0,0,,That Lady Luminus is the god\Nworshiped by the Luminists,
+Dialogue: 0,0:19:41.91,0:19:46.17,Flashback,Granville,0,0,0,,and that I am the head\Nof the Seven Days Clergy.
+Dialogue: 0,0:19:46.71,0:19:49.21,Flashback,Yuuki,0,0,0,,Oh, so you'll admit that?
+Dialogue: 0,0:19:49.81,0:19:53.92,Flashback,Yuuki,0,0,0,,I kinda had a hunch about\Nthe Seven Days Clergy thing.
+Dialogue: 0,0:19:54.41,0:19:59.18,Flashback,Yuuki,0,0,0,,And? What's your grand scheme\Nin telling me that?
+Dialogue: 0,0:19:59.65,0:20:01.97,Flashback,Granville,0,0,0,,I have no grand scheme.
+Dialogue: 0,0:20:01.97,0:20:04.23,Flashback,Granville,0,0,0,,Now that Maribel is gone,
+Dialogue: 0,0:20:04.23,0:20:08.73,Flashback,Granville,0,0,0,,there is simply no one I can\Ntrust with the Western Nations
+Dialogue: 0,0:20:08.73,0:20:11.57,Flashback,Granville,0,0,0,,and humanity's future except for you.
+Dialogue: 0,0:20:11.57,0:20:15.40,Flashback,Yuuki,0,0,0,,But I'm sure Rimuru-san will\Ndo something about that.
+Dialogue: 0,0:20:15.40,0:20:18.82,Flashback,Yuuki,0,0,0,,The Council basically belongs to him now.
+Dialogue: 0,0:20:19.87,0:20:22.08,Flashback,Granville,0,0,0,,You are still young.
+Dialogue: 0,0:20:24.29,0:20:29.21,Flashback,Granville,0,0,0,,The Demon Lord called Rimuru\Ncannot be permitted to exist.
+Dialogue: 0,0:20:29.67,0:20:33.34,Flashback,Granville,0,0,0,,Yuuki, I will not command you to trust me.
+Dialogue: 0,0:20:33.34,0:20:38.30,Flashback,Granville,0,0,0,,But for right now, at least,\Nwhy don't we form a united front?
+Dialogue: 0,0:20:39.05,0:20:41.14,Flashback,Yuuki,0,0,0,,And what's in it for me?
+Dialogue: 0,0:20:42.26,0:20:46.77,Flashback,Granville,0,0,0,,I will entrust you with the\Ntreasure Lady Luminus is hiding.
+Dialogue: 0,0:20:51.98,0:20:53.86,Flashback,Yuuki,0,0,0,,That's very intriguing,
+Dialogue: 0,0:20:54.53,0:20:57.36,Flashback,Yuuki,0,0,0,,but I'm not gullible enough\Nto trust you just like that.
+Dialogue: 0,0:20:57.36,0:20:59.11,Flashback,Granville,0,0,0,,I will make the first move.
+Dialogue: 0,0:21:00.24,0:21:04.24,Flashback,Granville,0,0,0,,You need only act after observing\Nwhere things stand after that.
+Dialogue: 0,0:21:05.62,0:21:08.71,Flashback,Yuuki,0,0,0,,Is there something you stand\Nto gain from all this?
+Dialogue: 0,0:21:08.71,0:21:11.25,Flashback,Yuuki,0,0,0,,Isn't Lady Luminus your master?
+Dialogue: 0,0:21:12.21,0:21:15.05,Flashback,Granville,0,0,0,,She has long since discarded me.
+Dialogue: 0,0:21:15.05,0:21:19.13,Flashback,Granville,0,0,0,,Also, Lady Luminus is preparing to\Njoin forces with Demon Lord Rimuru.
+Dialogue: 0,0:21:19.83,0:21:24.39,Flashback,Granville,0,0,0,,In which case...\NDemon Lord Luminus is my enemy.
+Dialogue: 0,0:21:25.60,0:21:29.14,Flashback,Yuuki,0,0,0,,Huh... I thought you were\Njust a dried-up old man.
+Dialogue: 0,0:21:30.27,0:21:34.90,Flashback,Yuuki,0,0,0,,But if you're willing to go that far,\Nit might not be a bad thing to explore.
+Dialogue: 0,0:21:35.53,0:21:39.99,Flashback,Granville,0,0,0,,Our united front will be short-lived\Nand, most likely, our last...
+Dialogue: 0,0:21:39.99,0:21:41.70,Flashback,Granville,0,0,0,,but I have high hopes in you.
+Dialogue: 0,0:21:42.45,0:21:46.79,Flashback,Yuuki,0,0,0,,And just where is Demon Lord\NLuminus's hidden treasure?
+Dialogue: 0,0:21:46.79,0:21:48.29,Flashback,Granville,0,0,0,,The hidden treasure...
+Dialogue: 0,0:21:49.41,0:21:51.67,Main,Yuuki,0,0,0,,...is in Lady Luminus's castle.
+Dialogue: 0,0:21:52.08,0:21:53.21,Main,Kagali,0,0,0,,Then...
+Dialogue: 0,0:21:53.21,0:21:54.29,Main,Yuuki,0,0,0,,Yep.
+Dialogue: 0,0:21:56.30,0:22:00.05,Main,Yuuki,0,0,0,,The battlefield is Lubelius.
+Dialogue: 0,0:22:03.76,0:22:07.22,Main,Luminus,0,0,0,,Will Rimuru really be killed?
+Dialogue: 0,0:22:07.22,0:22:09.43,Main,Luminus,0,0,0,,Everything has changed.
+Dialogue: 0,0:22:18.03,0:22:23.82,Main,Luminus,0,0,0,,Oh, how I long to hold you\Nas soon as possible...
+Dialogue: 0,0:23:55.16,0:23:58.21,Main,Raphael,0,0,0,,Next time, "Gran, the Hero of Dawn"
 Dialogue: 0,0:00:00.48,0:00:01.94,Main,,0,0,0,,{\an8}— 300 YEARS AGO —
 Dialogue: 0,0:03:15.43,0:03:16.97,Main,,0,0,0,,{\an8}THAT TIME I GOT REINCARNATED AS A SLIME\NSEASON 4
 Dialogue: 0,0:07:04.78,0:07:07.16,Main,,0,0,0,,{\an8}Demon Lord Leon Cromwell.

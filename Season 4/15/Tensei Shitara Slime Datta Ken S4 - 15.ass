@@ -17,8 +17,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 15.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 15_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.875000
-Video Position: 47
+Video Zoom Percent: 0.500000
+Scroll Position: 345
+Active Line: 356
+Video Position: 34410
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -142,7 +144,7 @@ Dialogue: 0,0:06:55.52,0:06:56.64,Main,Rimuru,0,0,0,,Right, sorry about that.
 Dialogue: 0,0:06:56.64,0:06:57.94,Main - Top,Gail,0,0,0,,Well, Sensei's busy, you know.
 Dialogue: 0,0:06:57.94,0:06:59.90,Main,Alice,0,0,0,,That's no excuse!
 Dialogue: 0,0:07:04.45,0:07:07.16,Main - Top,Tear,0,0,0,,Demon Lord Leon Cromwell.
-Dialogue: 0,0:07:07.48,0:07:09.24,Main - Top,Tear,0,0,0,,We have come to ask that you
+Dialogue: 0,0:07:07.48,0:07:09.24,Main,Tear,0,0,0,,We have come to ask that you
 Dialogue: 0,0:07:09.24,0:07:13.66,Main,Tear,0,0,0,,allow us to stop selling you\Nour "top-secret merchandise."
 Dialogue: 0,0:07:14.50,0:07:15.54,Main,Leon,0,0,0,,What?
 Dialogue: 0,0:07:15.54,0:07:17.96,Main,Tear,0,0,0,,A-As you are aware,
@@ -232,7 +234,7 @@ Dialogue: 0,0:12:00.99,0:12:04.75,Main,Fritz,0,0,0,,It's nothing like\NLady Hina
 Dialogue: 0,0:12:04.75,0:12:07.46,Main,Bacchus,0,0,0,,Uh, Fritz... You should probably stop...
 Dialogue: 0,0:12:07.46,0:12:09.00,Main,Fritz,0,0,0,,Well, it's true, ain't it?
 Dialogue: 0,0:12:09.00,0:12:12.30,Main,Fritz,0,0,0,,Lady Hinata doesn't know\Nthe meaning of restraint!
-Dialogue: 0,0:12:12.30,0:12:15.76,Main,Fritz,0,0,0,,Anyone would rather be here than go through that hellish-
+Dialogue: 0,0:12:12.30,0:12:16.01,Main,Fritz,0,0,0,,Anyone would rather be here than go through that hellish-
 Dialogue: 0,0:12:14.24,0:12:16.01,Main - Top,Hinata,0,0,0,,Oh?
 Dialogue: 0,0:12:16.80,0:12:18.76,Main,Hinata,0,0,0,,Well, I do apologize.
 Dialogue: 0,0:12:18.76,0:12:20.97,Main,Fritz,0,0,0,,Gah! Lady Hinata!
@@ -396,7 +398,7 @@ Dialogue: 0,0:21:56.30,0:22:00.05,Main,Yuuki,0,0,0,,The battlefield is Lubelius.
 Dialogue: 0,0:22:03.76,0:22:07.22,Main,Luminus,0,0,0,,Will Rimuru really be killed?
 Dialogue: 0,0:22:07.22,0:22:09.43,Main,Luminus,0,0,0,,Everything has changed.
 Dialogue: 0,0:22:18.03,0:22:23.82,Main,Luminus,0,0,0,,Oh, how I long to hold you\Nas soon as possible...
-Dialogue: 0,0:23:55.16,0:23:58.21,Main,Raphael,0,0,0,,Next time, "Gran, the Hero of Dawn"
+Dialogue: 0,0:23:55.16,0:23:58.21,Main - Top,Raphael,0,0,0,,Next time, "Gran, the Hero of Dawn"
 Comment: 0,0:01:47.00,0:01:49.01,OP2S4 R,,0,0,0,,{=0}OP start
 Dialogue: -2,0:01:53.64,0:01:53.68,OP2S4 R,,0,0,0,,{\pos(979.00,30.00)\an8\bord0.6\clip(-1183,25,3102,40)\c&H1B1109&\alpha&H69&\fscx107.0\fscy107.0\fax0.22\blur5.0}Trust me, Ready
 Dialogue: -2,0:01:53.64,0:01:53.68,OP2S4 R,,0,0,0,,{\pos(957.00,30.00)\an8\bord0.6\clip(-1183,31,3102,49)\c&H1B1109&\alpha&H73&\fscx107.0\fscy107.0\fax-0.04\blur5.0}Trust me, Ready

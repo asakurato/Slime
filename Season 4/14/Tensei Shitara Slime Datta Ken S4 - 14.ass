@@ -12,14 +12,12 @@ LayoutResY: 1080
 
 [Aegisub Project Garbage]
 Last Style Storage: Slime
-Audio File: Tensei Shitara Slime Datta Ken S4 - 14.mkv
-Video File: Tensei Shitara Slime Datta Ken S4 - 14.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 14_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.875000
-Scroll Position: 357
-Active Line: 32790
+Scroll Position: 363
+Active Line: 32807
 Video Position: 24495
 
 [V4+ Styles]
@@ -28,7 +26,6 @@ Style: Main,Gandhi Sans,72,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,
 Style: Italics,Gandhi Sans,72,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,2,30,30,60,1
 Style: Main - Top,Gandhi Sans,72,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,30,30,60,1
 Style: Italics_Top,Gandhi Sans,72,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,8,30,30,60,1
-Style: Next_Ep_Title,Times New Roman,78,&H00250C00,&H000000FF,&H00D3DFDE,&H00000000,-1,0,0,0,100,100,0,0,3,6,0,2,30,30,330,1
 Style: SeriesTitle,Dimbo,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 Style: Episode Title New,A-OTF Kaimin Tsuki Std H,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 Style: Skills,ConferenceD,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
@@ -32837,7 +32834,6 @@ Dialogue: 0,0:19:46.08,0:19:49.84,General Title,Text,0,0,0,,{\blur0.7\fad(425,0)
 Dialogue: 0,0:19:46.08,0:19:49.84,General Title,Text,0,0,0,,{\blur0.7\fad(425,0)\an2\fs48\c&HFFFFFF&\bord3\shad3\b1\move(1722,828,690,828)}Arch Demon\NZonda
 Dialogue: 0,0:19:46.08,0:19:49.84,General Title,Text,0,0,0,,{\blur0.7\an2\fs48\c&HFFFFFF&\bord3\shad3\b1\move(2310,753,1272,753)}Arch Demon\NCien
 Dialogue: 0,0:19:52.59,0:19:55.80,General Title,Text,0,0,0,,{\blur0.7\an2\fs60\c&HFFFFFF&\bord3\shad3\b1\fad(520,0)\pos(960,828)}Arch Demon\NVenom
-Comment: 0,0:23:55.83,0:23:59.92,Next_Ep_Title,Title,0,0,0,,{\fad(1075,0)\c&H1D2463&\3c&HC6E1E7&}An Unsettling{\bord0} {\u1\c&HC6E1E7&}Feeling
 Dialogue: 9,0:23:55.92,0:23:55.96,FormalF,Text,0,0,0,,{\pos(773.09,712.16)\fscx153\fscy134\blur0.6)\c&H091D66&\clip(455.5,604.45,881.27,750.72)}An Unsettling
 Dialogue: 9,0:23:55.96,0:23:56.00,FormalF,Text,0,0,0,,{\pos(773.09,712.16)\fscx153\fscy134\blur0.6)\c&H091D66&\clip(469.07,608.49,935.31,752.96)}An Unsettling
 Dialogue: 9,0:23:56.00,0:23:56.04,FormalF,Text,0,0,0,,{\pos(773.09,712.16)\fscx153\fscy134\blur0.6)\c&H091D66&\clip(465,606.18,967.55,752.96)}An Unsettling

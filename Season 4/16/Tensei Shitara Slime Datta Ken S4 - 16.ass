@@ -17,8 +17,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 16.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 16_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Video Position: 60
+Video Zoom Percent: 0.750000
+Scroll Position: 340
+Active Line: 345
+Video Position: 34428
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -29,31 +31,32 @@ Style: Flashback_Italics,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000
 Style: Flashback - Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
 Style: Main - Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
 Style: Italics_Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,8,225,225,60,1
-Style: Show_Title,Arial,72,&H00CD9612,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,3,6,0,8,30,30,30,1
-Style: Ep_Title,Times New Roman,54,&H00FFFFFF,&H000000FF,&H8C000000,&H8C000000,-1,0,0,0,100,100,0,0,1,3,3,3,30,120,150,1
-Style: Next_Ep_Title,Times New Roman,78,&H00250C00,&H000000FF,&H00D3DFDE,&H00000000,-1,0,0,0,100,100,0,0,3,6,0,2,30,30,330,1
-Style: Sign_Basic,Trebuchet MS,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,6,3,2,30,30,54,1
+Style: General Title 4,Noto Serif,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: SeriesTitle,Dimbo,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: Episode Title New,A-OTF Kaimin Tsuki Std H,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: FormalF,Formal436 BT,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:01.90,0:00:03.61,Main,Gunther,0,0,0,,One month ago,
 Dialogue: 0,0:00:03.61,0:00:07.70,Main,Gunther,0,0,0,,Granville and Grandmaster \NYuuki Kagurazaka made contact.
-Dialogue: 0,0:00:07.70,0:00:10.62,Main,Gunther,0,0,0,,They appear to have made \Nsome sort of agreement.
+Dialogue: 0,0:00:07.93,0:00:10.62,Main,Gunther,0,0,0,,They appear to have made \Nsome sort of agreement.
 Dialogue: 0,0:00:10.62,0:00:12.66,Main,Gunther,0,0,0,,If they're going to do anything, \Nit will likely be—
 Dialogue: 0,0:00:12.66,0:00:14.95,Main,Luminus,0,0,0,,Here in Lubelius?
-Dialogue: 0,0:00:15.95,0:00:19.25,Main,Luminus,0,0,0,,Gran was the head of the \NSeven Days Clergy for many years.
+Dialogue: 0,0:00:15.96,0:00:19.25,Main,Luminus,0,0,0,,Gran was the head of the \NSeven Days Clergy for many years.
 Dialogue: 0,0:00:19.75,0:00:23.09,Main,Luminus,0,0,0,,He knows this country \Neven better than I do.
 Dialogue: 0,0:00:23.67,0:00:25.13,Main,Luminus,0,0,0,,This could be trouble.
-Dialogue: 0,0:00:25.80,0:00:27.22,Flashback,Gran FB,0,0,0,,Demon Lord Luminus!
+Dialogue: 0,0:00:25.82,0:00:27.22,Flashback,Gran FB,0,0,0,,Demon Lord Luminus!
 Dialogue: 0,0:00:28.01,0:00:30.64,Flashback,Gran FB,0,0,0,,No, Lady Luminus!
-Dialogue: 0,0:00:30.64,0:00:34.56,Sign_Basic,Sign,0,0,0,,{\pos(945,930)\fnTimes New Roman\b1\fs54\shad0\bord3}- 1700 Years Ago, Lubelius Outskirts -
+Dialogue: 0,0:00:30.64,0:00:34.56,General Title 4,,0,0,0,,{\blur1\fscx118\fscy116\bord2.5\shad2\3c&H000000&\c&H000000&\4c&H000000&\pos(977.97,912.56)}- 1700 Years Ago, Lubelius Outskirts -
+Dialogue: 1,0:00:30.64,0:00:34.56,General Title 4,,0,0,0,,{\blur0.6\fscx118\fscy116\bord0\4c&H000000&\shad3\4a&HFF&\pos(977.97,912.56)}- 1700 Years Ago, Lubelius Outskirts -
 Dialogue: 0,0:00:31.14,0:00:32.43,Flashback - Top,Gran FB,0,0,0,,I place my faith in you.
 Dialogue: 0,0:00:32.43,0:00:34.10,Flashback - Top,Gran FB,0,0,0,,I wish to borrow your power.
 Dialogue: 0,0:00:34.56,0:00:37.06,Flashback - Top,Gran FB,0,0,0,,So that I can protect humanity
 Dialogue: 0,0:00:37.06,0:00:39.06,Flashback - Top,Gran FB,0,0,0,,and you can better rule Lubelius,
-Dialogue: 0,0:00:39.60,0:00:41.86,Flashback - Top,Gran FB,0,0,0,,I propose we join forces \Nand work together!
-Dialogue: 0,0:00:58.29,0:01:02.04,Italics,Luminus INT,0,0,0,,He was so young and filled with hope.
-Dialogue: 0,0:01:02.04,0:01:04.88,Italics,Luminus INT,0,0,0,,There's no trace of that left now.
+Dialogue: 0,0:00:39.64,0:00:41.86,Flashback - Top,Gran FB,0,0,0,,I propose we join forces \Nand work together!
+Dialogue: 0,0:00:58.29,0:01:01.71,Italics,Luminus INT,0,0,0,,He was so young and filled with hope.
+Dialogue: 0,0:01:02.02,0:01:04.88,Italics,Luminus INT,0,0,0,,There's no trace of that left now.
 Dialogue: 0,0:01:04.88,0:01:06.84,Italics,Luminus INT,0,0,0,,He has aged so...
 Dialogue: 0,0:01:08.46,0:01:10.05,Italics,Luminus INT,0,0,0,,Aged?
 Dialogue: 0,0:01:11.72,0:01:15.18,Italics,Luminus INT,0,0,0,,The former Hero and former head \Nof the Seven Days Clergy?
@@ -61,23 +64,29 @@ Dialogue: 0,0:01:15.89,0:01:19.35,Italics,Luminus INT,0,0,0,,I even gave my love
 Dialogue: 0,0:01:19.35,0:01:22.02,Italics,Luminus INT,0,0,0,,So why...
 Dialogue: 0,0:01:22.02,0:01:23.69,Main,Maid,0,0,0,,Pardon me.
 Dialogue: 0,0:01:23.69,0:01:29.36,Main,Maid,0,0,0,,Demon Lord Rimuru and his entourage \Nfrom Tempest have arrived in Lubelius.
-Dialogue: 0,0:02:59.70,0:03:00.95,Show_Title,Title,0,0,0,,{\fad(325,0)}That {\c&H471E13&}Time {\c&HCD9612&}I Got {\c&H471E13&}Reincarnated {\c&HCD9612&}as a Slime\N{\c&HFFFFFF&\3c&HCB910D&}Season {\c&H0CFFFF&}4
-Dialogue: 0,0:03:05.37,0:03:09.54,Ep_Title,Title,0,0,0,,{\fad(1325,425)}Episode 88: {\fscx90}Gran, the Hero of Dawn
+Dialogue: 5,0:02:59.78,0:03:00.95,SeriesTitle,,0,0,0,,{\c&HCF8701&\blur0.6\fscx250\fscy250\pos(965.71,442.12)}That Time I {\c&H4F240F&}Got
+Dialogue: 5,0:02:59.78,0:03:00.95,SeriesTitle,,0,0,0,,{\fscx250\fscy250\c&H4F240F&\blur0.6\pos(965.52,618.91)}Reincarnated
+Dialogue: 5,0:02:59.78,0:03:00.95,SeriesTitle,,0,0,0,,{\fscx250\fscy250\c&H4F240F&\blur0.6\pos(908.65,793.09)}as a {\c&HD08802&}Slime
+Dialogue: 5,0:02:59.78,0:03:00.95,SeriesTitle,,0,0,0,,{\blur0.6\pos(1255.9,748.92)\fscx65\fscy65}Sea\h\h\h\h\h\h\h\h\h\h\hson
+Dialogue: 0,0:02:59.78,0:03:00.95,SeriesTitle,,0,0,0,,{\blur1.5\pos(640,441.6)\p1}m 894.28 782.63 b 901.01 777.04 913.66 768.68 921.93 764.93 934.48 759.22 960.55 757.45 976.11 765.27 981.99 769.24 992.82 774.76 1000.1 780.13 l 987.75 761.04 985.55 691.82 983.27 421.26 959.27 386.97 354.7 370.97 338.7 498.97 331.84 717.26 338.7 880.69 348.99 922.97 634.7 918.4 835.84 921.83 861.45 911.6 863.23 839.01 868.58 775.77 894.28 782.63
+Dialogue: 0,0:02:59.78,0:03:00.95,SeriesTitle,,0,0,0,,{\blur1\pos(1225.09,684.11)\p1\c&HD08802&}m 78.265 79.94 l 76.535 107.62 76.105 116.27 74.595 127.51 49.935 126.87 44.965 122.76 35.225 127.51 29.385 109.78 32.195 85.13 48.425 72.58 78.265 79.94 m 129.965 81.45 l 131.905 101.13 133.635 112.16 136.015 123.84 136.665 134 165.005 132.92 177.765 124.27 180.355 107.83 177.765 88.8 173.435 83.18 158.085 83.4 143.805 78.64 129.965 81.45
+Dialogue: 0,0:03:05.37,0:03:09.54,Episode Title New,,0,0,0,,{\fad(1325,425)\an4\fscx95.5\fscy105.5\bord1.2\shad2\3c&H111213&\blur2.5\pos(78.55,978.16)}Episode 88: {\fscx90}Gran, the Hero of Dawn
+Dialogue: 1,0:03:05.37,0:03:09.54,Episode Title New,,0,0,0,,{\an4\fscx95.5\fscy105.5\fad(1325,425)\pos(78.55,978.16)}Episode 88: {\fscx90}Gran, the Hero of Dawn
 Dialogue: 0,0:03:03.62,0:03:05.54,Main - Top,Rimuru,0,0,0,,So this is Lubelius!
 Dialogue: 0,0:03:06.58,0:03:07.63,Main - Top,Ryota,0,0,0,,Wow...
 Dialogue: 0,0:03:07.63,0:03:09.54,Main - Top,Alice,0,0,0,,What a pretty city!
 Dialogue: 0,0:03:09.84,0:03:12.09,Main,Hinata,0,0,0,,Welcome. I'm glad you're here.
-Dialogue: 0,0:03:12.71,0:03:15.30,Main,Hinata,0,0,0,,So we're just waiting \Nfor the musicians now?
+Dialogue: 0,0:03:12.80,0:03:15.30,Main,Hinata,0,0,0,,So we're just waiting \Nfor the musicians now?
 Dialogue: 0,0:03:15.30,0:03:18.68,Main,Rimuru,0,0,0,,Yeah. They should all be here soon.
-Dialogue: 0,0:03:19.68,0:03:22.22,Main,Gail,0,0,0,,You can really feel the \Nhistory in this city.
-Dialogue: 0,0:03:22.89,0:03:24.89,Main,Hinata,0,0,0,,It's not like Tempest, is it?
+Dialogue: 0,0:03:19.72,0:03:22.22,Main,Gail,0,0,0,,You can really feel the \Nhistory in this city.
+Dialogue: 0,0:03:22.98,0:03:24.89,Main,Hinata,0,0,0,,It's not like Tempest, is it?
 Dialogue: 0,0:03:27.27,0:03:30.65,Main,Kenya,0,0,0,,Wh... What the heck is this?!
 Dialogue: 0,0:03:30.65,0:03:31.65,Main,Gail,0,0,0,,Wow...
 Dialogue: 0,0:03:31.65,0:03:32.94,Main,Ryota,0,0,0,,It looks so good!
-Dialogue: 0,0:03:32.94,0:03:34.82,Main,Kenya,0,0,0,,I'm diggin' in!
+Dialogue: 0,0:03:33.17,0:03:34.86,Main,Kenya,0,0,0,,I'm diggin' in!
 Dialogue: 0,0:03:35.20,0:03:36.86,Main,Alice/Chloe,0,0,0,,How pretty!
 Dialogue: 0,0:03:36.86,0:03:38.78,Main,Alice,0,0,0,,It looks like jewels!
-Dialogue: 0,0:03:38.78,0:03:41.41,Main,Kumara,0,0,0,,Never have I eaten a \Nmeal like this before!
+Dialogue: 0,0:03:38.78,0:03:41.45,Main,Kumara,0,0,0,,Never have I eaten a \Nmeal like this before!
 Dialogue: 0,0:03:43.04,0:03:43.91,Main,Gail,0,0,0,,What's wrong?
 Dialogue: 0,0:03:43.91,0:03:45.79,Main,Ryota,0,0,0,,It's gone already.
 Dialogue: 0,0:03:47.21,0:03:48.96,Main,Kenya,0,0,0,,This looks tasty, too!
@@ -86,15 +95,15 @@ Dialogue: 0,0:03:51.09,0:03:53.05,Main,Takt,0,0,0,,Um, Great Rimuru...
 Dialogue: 0,0:03:53.92,0:03:58.38,Main,Takt,0,0,0,,Is it really all right for us musicians \Nto receive such hospitality?
 Dialogue: 0,0:03:58.76,0:04:02.51,Main,Rimuru,0,0,0,,Well, that's just how much they're \Nlooking forward to your performance.
 Dialogue: 0,0:04:02.81,0:04:05.06,Main,Hinata,0,0,0,,Yes. We're expecting the best.
-Dialogue: 0,0:04:05.06,0:04:09.19,Main,Takt,0,0,0,,Of course! We will live \Nup to your expectations!
+Dialogue: 0,0:04:05.35,0:04:09.19,Main,Takt,0,0,0,,Of course! We will live \Nup to your expectations!
 Dialogue: 0,0:04:09.98,0:04:12.48,Main,Shion,0,0,0,,Well said! That's the spirit, Takt!
 Dialogue: 0,0:04:12.48,0:04:14.32,Main,Takt,0,0,0,,Hey... e-er...
 Dialogue: 0,0:04:14.32,0:04:16.49,Main,Rimuru,0,0,0,,Yep. We're counting on you.
-Dialogue: 0,0:04:18.74,0:04:21.16,Main,Kenya,0,0,0,,Night, Sensei.
+Dialogue: 0,0:04:18.99,0:04:21.16,Main,Kenya,0,0,0,,Night, Sensei.
 Dialogue: 0,0:04:21.16,0:04:23.08,Main,Kids,0,0,0,,Goodnight.
 Dialogue: 0,0:04:23.08,0:04:23.83,Main,Rimuru,0,0,0,,Night.
-Dialogue: 0,0:04:24.29,0:04:26.25,Main,Rimuru,0,0,0,,Make sure you keep your bellies covered.
-Dialogue: 0,0:04:26.25,0:04:28.04,Main,Kids,0,0,0,,Okay.
+Dialogue: 0,0:04:24.29,0:04:26.35,Main,Rimuru,0,0,0,,Make sure you keep your bellies covered.
+Dialogue: 0,0:04:26.35,0:04:28.04,Main,Kids,0,0,0,,Okay.
 Dialogue: 0,0:04:28.04,0:04:31.50,Main,Diablo,0,0,0,,Great Rimuru, what are \Nyour plans after this?
 Dialogue: 0,0:04:31.50,0:04:32.84,Main,Rimuru,0,0,0,,Well...
 Dialogue: 0,0:04:33.17,0:04:36.38,Main,Rimuru,0,0,0,,Come to think of it, \NI haven't met with Luminus yet.
@@ -105,14 +114,14 @@ Dialogue: 0,0:04:42.93,0:04:46.02,Main,Rimuru,0,0,0,,Maybe something warm to... 
 Dialogue: 0,0:04:48.10,0:04:51.98,Main,Luminus,0,0,0,,Rats. I thought you'd be more surprised.
 Dialogue: 0,0:04:51.98,0:04:54.86,Main,Rimuru,0,0,0,,Well, I kinda suspected \Nyou'd do {\i1}something{\i0}.
 Dialogue: 0,0:04:54.86,0:04:56.07,Italics,Rimuru INT,0,0,0,,Though...
-Dialogue: 0,0:04:56.07,0:04:59.28,Italics,Rimuru INT,0,0,0,,I definitely didn't expect her \Nto come out dressed as a maid.
-Dialogue: 0,0:04:59.28,0:05:03.83,Main,Luminus,0,0,0,,Still, I must commend you on \Nleaving that Evil Dragon behind.
-Dialogue: 0,0:05:07.45,0:05:09.12,Main,Rimuru,0,0,0,,Wait, where's Hinata?
+Dialogue: 0,0:04:56.07,0:04:58.92,Italics,Rimuru INT,0,0,0,,I definitely didn't expect her \Nto come out dressed as a maid.
+Dialogue: 0,0:04:59.31,0:05:03.84,Main,Luminus,0,0,0,,Still, I must commend you on \Nleaving that Evil Dragon behind.
+Dialogue: 0,0:05:07.50,0:05:09.14,Main,Rimuru,0,0,0,,Wait, where's Hinata?
 Dialogue: 0,0:05:10.54,0:05:12.63,Main,Luminus,0,0,0,,She is asleep.
 Dialogue: 0,0:05:14.29,0:05:17.59,Main,Rimuru,0,0,0,,So... what'd you bring me here for?
 Dialogue: 0,0:05:18.55,0:05:23.05,Main,Luminus,0,0,0,,I was a bit hesitant to bring \Nthis up to you, our guest...
-Dialogue: 0,0:05:23.55,0:05:27.60,Main,Luminus,0,0,0,,but that Granville seems \Nto be plotting something.
-Dialogue: 0,0:05:29.52,0:05:34.44,Main,Granville,0,0,0,,This will likely be the last \Ntime we Five Elders meet.
+Dialogue: 0,0:05:23.58,0:05:27.62,Main,Luminus,0,0,0,,but that Granville seems \Nto be plotting something.
+Dialogue: 0,0:05:29.55,0:05:34.44,Main,Granville,0,0,0,,This will likely be the last \Ntime we Five Elders meet.
 Dialogue: 0,0:05:34.44,0:05:40.70,Main,Granville,0,0,0,,We must stop Demon Lord Rimuru from\Nseizing control over humanity at any cost.
 Dialogue: 0,0:05:41.03,0:05:43.91,Main,Cidre,0,0,0,,But now that we've lost Maribel...
 Dialogue: 0,0:05:43.91,0:05:48.37,Main,Johann,0,0,0,,Should we not quietly amass strength while\Npretending to be obedient for a while?
@@ -120,16 +129,16 @@ Dialogue: 0,0:05:48.37,0:05:49.54,Main,Granville,0,0,0,,Do not be daunted.
 Dialogue: 0,0:05:51.29,0:05:53.75,Main,Granville,0,0,0,,No matter how many must be sacrificed,
 Dialogue: 0,0:05:53.75,0:05:58.05,Main,Granville,0,0,0,,it is us humans who ought \Nto rule the world of man.
 Dialogue: 0,0:05:58.34,0:05:59.42,Main,Granville,0,0,0,,Am I wrong?
-Dialogue: 0,0:06:01.63,0:06:04.01,Main,Granville,0,0,0,,I will place one final bet.
-Dialogue: 0,0:06:04.80,0:06:06.30,Main,Johann,0,0,0,,Lord Granville...
-Dialogue: 0,0:06:07.18,0:06:10.85,Main,Granville,0,0,0,,I have very little time left.
+Dialogue: 0,0:06:01.63,0:06:03.93,Main,Granville,0,0,0,,I will place one final bet.
+Dialogue: 0,0:06:04.84,0:06:06.31,Main,Johann,0,0,0,,Lord Granville...
+Dialogue: 0,0:06:07.21,0:06:10.83,Main,Granville,0,0,0,,I have very little time left.
 Dialogue: 0,0:06:16.61,0:06:20.19,Main,Doran,0,0,0,,My domain is quite far \Nremoved from the conflict.
 Dialogue: 0,0:06:20.57,0:06:23.03,Main,Doran,0,0,0,,As a survivor of the Rozzo family,
 Dialogue: 0,0:06:23.03,0:06:26.45,Main,Doran,0,0,0,,I shall serve as an observer \Nof the correct history.
 Dialogue: 0,0:06:27.28,0:06:28.24,Main,Granville,0,0,0,,Very good.
 Dialogue: 0,0:06:36.13,0:06:37.71,Main,Granville,0,0,0,,You accept this?
 Dialogue: 0,0:06:38.80,0:06:42.84,Main,Granville,0,0,0,,I am ordering the rest of you to die.
-Dialogue: 0,0:06:43.09,0:06:45.13,Main,Johann,0,0,0,,I am also a Rozzo.
+Dialogue: 0,0:06:43.12,0:06:45.13,Main,Johann,0,0,0,,I am also a Rozzo.
 Dialogue: 0,0:06:45.13,0:06:48.72,Main,Johann,0,0,0,,My spirit is with you to the very end!
 Dialogue: 0,0:06:48.72,0:06:50.35,Main,Cidre,0,0,0,,As is mine!
 Dialogue: 0,0:06:50.72,0:06:54.89,Main,Granville,0,0,0,,In that case, Johann, \Nyou will use the Disciples of Vert.
@@ -144,10 +153,10 @@ Dialogue: 0,0:07:19.09,0:07:23.67,Main,Cidre,0,0,0,,Then allow me to at least \N
 Dialogue: 0,0:07:23.67,0:07:26.38,Main,Cidre,0,0,0,,you left with me\Nto help protect the north.
 Dialogue: 0,0:07:27.26,0:07:28.55,Main,Granville,0,0,0,,Razul...
 Dialogue: 0,0:07:30.18,0:07:35.27,Main,Luminus,0,0,0,,Humans can only become Saints \Nafter living a very long time.
-Dialogue: 0,0:07:35.60,0:07:40.52,Main,Luminus,0,0,0,,Unlike monsters, even when they evolve, \Ntheir bodies do not immediately adapt.
+Dialogue: 0,0:07:35.66,0:07:40.52,Main,Luminus,0,0,0,,Unlike monsters, even when they evolve, \Ntheir bodies do not immediately adapt.
 Dialogue: 0,0:07:40.94,0:07:44.65,Main,Luminus,0,0,0,,The reason Hinata needs \Nsleep after becoming a Saint
 Dialogue: 0,0:07:44.65,0:07:47.74,Main,Luminus,0,0,0,,is because she retained her human body.
-Dialogue: 0,0:07:48.49,0:07:51.91,Main,Luminus,0,0,0,,But Granville is not a Saint.
+Dialogue: 0,0:07:48.53,0:07:51.91,Main,Luminus,0,0,0,,But Granville is not a Saint.
 Dialogue: 0,0:07:51.91,0:07:54.87,Main,Luminus,0,0,0,,He is what hatched from the Hero's Egg.
 Dialogue: 0,0:07:54.87,0:07:56.79,Main,Rimuru,0,0,0,,Hero's Egg?
 Dialogue: 0,0:07:56.79,0:07:57.71,Main,Luminus,0,0,0,,Indeed.
@@ -157,22 +166,22 @@ Dialogue: 0,0:08:05.42,0:08:08.72,Main,Rimuru,0,0,0,,Granville is a True Hero?
 Dialogue: 0,0:08:22.11,0:08:24.40,Flashback,Razul FB,0,0,0,,So this is our new land?
 Dialogue: 0,0:08:24.40,0:08:26.74,Flashback,Maria FB,0,0,0,,It's beautiful! Isn't it, Gran?
 Dialogue: 0,0:08:27.07,0:08:28.61,Flashback,Gran FB,0,0,0,,It is, Maria.
-Dialogue: 0,0:08:29.16,0:08:33.12,Flashback,Gran FB,0,0,0,,Just like the promised land \Nwe've been searching for.
-Dialogue: 0,0:08:33.91,0:08:35.83,Flashback,Gran FB,0,0,0,,We will bring these western lands together
+Dialogue: 0,0:08:29.16,0:08:32.71,Flashback,Gran FB,0,0,0,,Just like the promised land \Nwe've been searching for.
+Dialogue: 0,0:08:33.98,0:08:35.83,Flashback,Gran FB,0,0,0,,We will bring these western lands together
 Dialogue: 0,0:08:35.83,0:08:38.04,Flashback,Gran FB,0,0,0,,and make the east and west one.
 Dialogue: 0,0:08:38.04,0:08:41.75,Flashback,Gran FB,0,0,0,,Then all humans will come together \Nto take down the Demon Lords.
-Dialogue: 0,0:08:42.34,0:08:46.67,Flashback,Gran FB,0,0,0,,We will build a world where \Nall humans can live in peace.
-Dialogue: 0,0:08:46.67,0:08:49.05,Flashback,Maria FB,0,0,0,,You really love humans, don't you, Gran?
+Dialogue: 0,0:08:42.39,0:08:46.25,Flashback,Gran FB,0,0,0,,We will build a world where \Nall humans can live in peace.
+Dialogue: 0,0:08:46.68,0:08:49.05,Flashback,Maria FB,0,0,0,,You really love humans, don't you, Gran?
 Dialogue: 0,0:08:49.43,0:08:51.80,Flashback,Maria FB,0,0,0,,It's why you're able to keep fighting.
-Dialogue: 0,0:08:52.30,0:08:54.64,Flashback,Maria FB,0,0,0,,You're a bit of an odd one, though. \NAnd stubborn.
+Dialogue: 0,0:08:52.30,0:08:54.55,Flashback,Maria FB,0,0,0,,You're a bit of an odd one, though. \NAnd stubborn.
 Dialogue: 0,0:08:55.81,0:08:57.43,Flashback,Gran FB,0,0,0,,Not as much so as Razul.
 Dialogue: 0,0:08:58.06,0:09:00.10,Flashback,Gran FB,0,0,0,,You won't find many other oddballs
 Dialogue: 0,0:09:00.10,0:09:04.48,Flashback,Gran FB,0,0,0,,who would give so much for the sake \Nof humans without even being one.
 Dialogue: 0,0:09:04.48,0:09:05.78,Flashback,Maria FB,0,0,0,,You may be right.
 Dialogue: 0,0:09:06.32,0:09:08.19,Flashback,Razul FB,0,0,0,,I fight not for humans.
-Dialogue: 0,0:09:08.49,0:09:11.45,Flashback,Razul FB,0,0,0,,I fight because I have faith in you, Gran.
-Dialogue: 0,0:09:11.78,0:09:16.41,Flashback,Razul FB,0,0,0,,On the name you gave me, "Razul," \NI will realize our dream with you.
-Dialogue: 0,0:09:16.41,0:09:17.45,Flashback,Gran FB,0,0,0,,Yes.
+Dialogue: 0,0:09:08.49,0:09:11.08,Flashback,Razul FB,0,0,0,,I fight because I have faith in you, Gran.
+Dialogue: 0,0:09:11.78,0:09:15.99,Flashback,Razul FB,0,0,0,,On the name you gave me, "Razul," \NI will realize our dream with you.
+Dialogue: 0,0:09:16.42,0:09:17.45,Flashback,Gran FB,0,0,0,,Yes.
 Dialogue: 0,0:09:18.16,0:09:22.63,Flashback,Gran FB,0,0,0,,No matter what it takes, we will make a \Nworld where everyone can live in peace.
 Dialogue: 0,0:09:23.38,0:09:25.63,Flashback,Gran FB,0,0,0,,Let us enter our promised land!
 Dialogue: 0,0:09:26.80,0:09:29.17,Main,Luminus,0,0,0,,Gran, the Dawn Hero...
@@ -196,7 +205,7 @@ Dialogue: 0,0:10:49.00,0:10:51.51,Flashback,KingA FB,0,0,0,,will be given a gran
 Dialogue: 0,0:10:51.84,0:10:55.80,Flashback,KingA FB,0,0,0,,To a deeper friendship and \Ngreater prosperity! Cheers!
 Dialogue: 0,0:10:55.80,0:10:57.43,Flashback,All FB,0,0,0,,Cheers!
 Dialogue: 0,0:10:57.43,0:10:59.01,Flashback,Gran FB,0,0,0,,Thank you, as well, Minister.
-Dialogue: 0,0:10:59.31,0:11:01.85,Flashback,Minister FB,0,0,0,,The wedding day cannot come soon enough!
+Dialogue: 0,0:10:59.34,0:11:01.85,Flashback,Minister FB,0,0,0,,The wedding day cannot come soon enough!
 Dialogue: 0,0:11:05.65,0:11:07.27,Flashback,Minister FB,0,0,0,,Those pests!
 Dialogue: 0,0:11:07.27,0:11:12.49,Flashback,Minister FB,0,0,0,,If they hadn't shown up, \NI could take over this—
 Dialogue: 0,0:11:10.23,0:11:12.49,Flashback - Top,Majin FB,0,0,0,,Shall I lend you my aid?
@@ -213,8 +222,8 @@ Dialogue: 0,0:12:12.92,0:12:16.55,Flashback,Minister FB,0,0,0,,Th-This isn't wha
 Dialogue: 0,0:12:17.51,0:12:19.64,Flashback,Maria FB,0,0,0,,Minister, don't tell me you...
 Dialogue: 0,0:12:31.31,0:12:33.86,Flashback,Minister FB,0,0,0,,Lady Maria, please help me...
 Dialogue: 0,0:12:44.12,0:12:47.79,Flashback_Italics,Minister FB INT,0,0,0,,Damn it! I'm done for at this rate!
-Dialogue: 0,0:12:47.79,0:12:51.79,Flashback,Maria FB,0,0,0,,I'll join the guards. \NWe'll hold the line until Gran arrives.
-Dialogue: 0,0:12:51.79,0:12:53.63,Flashback,Maria FB,0,0,0,,You evacuate the people.
+Dialogue: 0,0:12:47.79,0:12:51.29,Flashback,Maria FB,0,0,0,,I'll join the guards. \NWe'll hold the line until Gran arrives.
+Dialogue: 0,0:12:51.82,0:12:53.63,Flashback,Maria FB,0,0,0,,You evacuate the people.
 Dialogue: 0,0:12:55.34,0:12:56.76,Flashback_Italics,Minister FB INT,0,0,0,,That's right.
 Dialogue: 0,0:12:57.72,0:13:01.09,Flashback_Italics,Minister FB INT,0,0,0,,This woman is the only one \Nwho knows about my betrayal.
 Dialogue: 0,0:13:02.51,0:13:04.10,Flashback_Italics,Minister FB INT,0,0,0,,If I act now...
@@ -257,11 +266,11 @@ Dialogue: 0,0:15:31.70,0:15:34.46,Main,Luminus,0,0,0,,A goal, eh? That would mos
 Dialogue: 0,0:15:37.63,0:15:40.38,Main,Luminus,0,0,0,,I have an idea as to \Nwhat his motive may be.
 Dialogue: 0,0:15:40.92,0:15:42.84,Main,Luminus,0,0,0,,Yuuki Kagurazaka.
 Dialogue: 0,0:15:43.46,0:15:46.97,Main,Luminus,0,0,0,,It seems he formed some sort \Nof pact with Granville.
-Dialogue: 0,0:15:48.80,0:15:51.93,Main,Rimuru,0,0,0,,Yuuki... Not him again...
-Dialogue: 0,0:15:51.93,0:15:53.10,Main,Luminus,0,0,0,,Rimuru...
+Dialogue: 0,0:15:48.80,0:15:51.57,Main,Rimuru,0,0,0,,Yuuki... Not him again...
+Dialogue: 0,0:15:51.97,0:15:53.10,Main,Luminus,0,0,0,,Rimuru...
 Dialogue: 0,0:15:53.10,0:15:56.85,Main,Luminus,0,0,0,,I believe you are likely \Nto be one of their targets.
-Dialogue: 0,0:15:56.85,0:15:58.48,Main,Rimuru,0,0,0,,Yeah, probably.
-Dialogue: 0,0:15:58.48,0:16:01.69,Main,Rimuru,0,0,0,,It's about time I settled \Nthe score with him.
+Dialogue: 0,0:15:56.85,0:15:58.12,Main,Rimuru,0,0,0,,Yeah, probably.
+Dialogue: 0,0:15:58.54,0:16:01.69,Main,Rimuru,0,0,0,,It's about time I settled \Nthe score with him.
 Dialogue: 0,0:16:02.36,0:16:06.15,Main,Luminus,0,0,0,,But my Lubelius is impregnable.
 Dialogue: 0,0:16:06.70,0:16:08.07,Main,Luminus,0,0,0,,So long as we can
 Dialogue: 0,0:16:08.07,0:16:12.49,Main,Luminus,0,0,0,,enjoy the musical performance in\Nthree days, I will be content.
@@ -295,7 +304,7 @@ Dialogue: 0,0:17:54.43,0:17:57.68,Italics,Leon INT,0,0,0,,You should have come \
 Dialogue: 0,0:17:58.47,0:18:01.39,Italics,Leon INT,0,0,0,,I know that. But you're \Nnowhere to be found.
 Dialogue: 0,0:18:02.35,0:18:05.02,Italics,Leon INT,0,0,0,,Even though I've been trying \Nso hard to find you...
 Dialogue: 0,0:18:07.90,0:18:10.40,Main,Arlos,0,0,0,,Pardon me. I bring an urgent report.
-Dialogue: 0,0:18:10.82,0:18:14.20,Main,Arlos,0,0,0,,The Primordial Demon \NJaune has disappeared.
+Dialogue: 0,0:18:10.86,0:18:14.14,Main,Arlos,0,0,0,,The Primordial Demon \NJaune has disappeared.
 Dialogue: 0,0:18:18.04,0:18:19.20,Main,Claude,0,0,0,,It can't be...
 Dialogue: 0,0:18:19.20,0:18:22.58,Main,Claude,0,0,0,,Someone destroyed Jaune's \NUnderworld Gate?!
 Dialogue: 0,0:18:22.58,0:18:24.08,Main,Leon,0,0,0,,I can't believe it.
@@ -341,23 +350,23 @@ Dialogue: 0,0:20:23.20,0:20:26.08,Main,Kagali,0,0,0,,I'm certain he suspects Cer
 Dialogue: 0,0:20:26.08,0:20:27.50,Main,Yuuki,0,0,0,,Not a problem!
 Dialogue: 0,0:20:27.50,0:20:31.92,Main,Yuuki,0,0,0,,I intend to make sure the supplier of \Nthe merchandise assumes responsibility.
 Dialogue: 0,0:20:31.92,0:20:33.84,Main,Laplace,0,0,0,,By "supplier," ya mean...
-Dialogue: 0,0:20:34.46,0:20:36.76,Main,Kagali,0,0,0,,The Rosso family, yes?
+Dialogue: 0,0:20:34.46,0:20:36.76,Main,Kagali,0,0,0,,The Rozzo family, yes?
 Dialogue: 0,0:20:36.76,0:20:38.22,Main,Yuuki,0,0,0,,Exactly!
 Dialogue: 0,0:20:38.22,0:20:41.97,Main,Yuuki,0,0,0,,In any case, now we've got Demon \NLord Leon involved in the plan.
 Dialogue: 0,0:20:42.60,0:20:45.10,Main,Yuuki,0,0,0,,If Demon Lord Leon and \NRimuru go head to head,
 Dialogue: 0,0:20:45.10,0:20:47.48,Main,Yuuki,0,0,0,,Lubelius will experience even more chaos.
-Dialogue: 0,0:20:47.85,0:20:49.35,Main,Yuuki,0,0,0,,And we'll use that opportunity...
+Dialogue: 0,0:20:47.90,0:20:49.35,Main,Yuuki,0,0,0,,And we'll use that opportunity...
 Dialogue: 0,0:20:49.35,0:20:52.19,Main,Kagali,0,0,0,,...to acquire Demon Lord \NLuminus's hidden treasure.
 Dialogue: 0,0:20:52.19,0:20:53.27,Main,Yuuki,0,0,0,,Right.
 Dialogue: 0,0:20:53.27,0:20:57.82,Main,Yuuki,0,0,0,,Granville himself said it was worthy \Nof being called an ultimate weapon.
-Dialogue: 0,0:20:57.82,0:21:00.16,Main,Yuuki,0,0,0,,I want it, whatever it takes.
-Dialogue: 0,0:21:00.16,0:21:01.28,Main,Yuuki,0,0,0,,Which is why...
+Dialogue: 0,0:20:57.82,0:20:59.61,Main,Yuuki,0,0,0,,I want it, whatever it takes.
+Dialogue: 0,0:21:00.15,0:21:01.28,Main,Yuuki,0,0,0,,Which is why...
 Dialogue: 0,0:21:01.28,0:21:03.74,Main,Yuuki,0,0,0,,I'll be joining you as support this time!
 Dialogue: 0,0:21:03.74,0:21:05.50,Main,Three,0,0,0,,What?!
 Dialogue: 0,0:21:05.50,0:21:07.46,Main,Footman,0,0,0,,You don't trust us?
 Dialogue: 0,0:21:07.46,0:21:09.50,Main,Laplace,0,0,0,,Well, that kinda hurts.
-Dialogue: 0,0:21:09.50,0:21:11.71,Main,Yuuki,0,0,0,,Don't be silly. It's just in case.
-Dialogue: 0,0:21:11.71,0:21:14.55,Main,Yuuki,0,0,0,,You guys will still play the \Ncentral role in the job.
+Dialogue: 0,0:21:09.50,0:21:11.90,Main,Yuuki,0,0,0,,Don't be silly. It's just in case.
+Dialogue: 0,0:21:11.90,0:21:14.55,Main,Yuuki,0,0,0,,You guys will still play the \Ncentral role in the job.
 Dialogue: 0,0:21:14.55,0:21:16.38,Main,Yuuki,0,0,0,,There's something I want \Nto ask of you, anyway.
 Dialogue: 0,0:21:16.38,0:21:18.13,Main,Yuuki,0,0,0,,Of you in particular, Tear.
 Dialogue: 0,0:21:18.47,0:21:19.93,Main,Tear,0,0,0,,Me?
@@ -365,13 +374,40 @@ Dialogue: 0,0:21:19.93,0:21:21.14,Main,Tear,0,0,0,,I'm on it!
 Dialogue: 0,0:21:21.55,0:21:23.68,Main,Laplace,0,0,0,,This'll be our last big job in the west.
 Dialogue: 0,0:21:23.68,0:21:24.60,Main,Tear,0,0,0,,Yep, yep!
 Dialogue: 0,0:21:25.60,0:21:30.14,Main,Yuuki,0,0,0,,That old man gave us a pretty \Ngood one for our last job.
-Dialogue: 0,0:21:31.15,0:21:32.65,Main,Granville,0,0,0,,That damn brat,
+Dialogue: 0,0:21:31.18,0:21:32.65,Main,Granville,0,0,0,,That damn brat,
 Dialogue: 0,0:21:33.52,0:21:36.40,Main,Granville,0,0,0,,clinging to his senseless ambitions...
 Dialogue: 0,0:21:37.19,0:21:40.99,Main,Granville,0,0,0,,It goes without saying that we \Nwill strike Demon Lord Rimuru.
 Dialogue: 0,0:21:40.99,0:21:44.74,Main,Granville,0,0,0,,Demon Lord Leon and \NDemon Lord Luminus, as well.
 Dialogue: 0,0:21:45.49,0:21:48.91,Main,Granville,0,0,0,,I have long protected humanity from \Nthe threat of the Demon Lords.
 Dialogue: 0,0:21:51.12,0:21:56.84,Main,Granville,0,0,0,,Even after you were killed as a \Nsacrifice to human greed...
 Dialogue: 0,0:21:58.01,0:21:59.42,Main,Granville,0,0,0,,Maria.
-Dialogue: 0,0:22:17.15,0:22:23.78,Main,Granville,0,0,0,,This world that exists to take \Neverything from me can just perish.
-Dialogue: 0,0:23:55.16,0:23:58.79,Italics_Top,Raphael,0,0,0,,Next time, "Lubelius, \Nthe Point of Convergence."
-Dialogue: 0,0:23:55.83,0:23:59.92,Next_Ep_Title,Title,0,0,0,,{\fad(1075,0)\c&H1D2463&\3c&HC6E1E7&}Lubelius,{\bord0} {\u1\c&HC6E1E7&}the Point of Convergence
+Dialogue: 0,0:22:17.15,0:22:23.74,Main,Granville,0,0,0,,This world that exists to take \Neverything from me can just perish.
+Dialogue: 0,0:23:55.16,0:23:58.58,Italics_Top,Raphael,0,0,0,,Next time, "Lubelius, \Nthe Point of Convergence."
+Dialogue: 9,0:23:55.92,0:23:55.96,FormalF,Text,0,0,0,,{\pos(773.09,712.16)\fscx153\fscy134\blur0.6)\c&H091D66&\clip(398.5,612.24,705.2,750.72)}Lubelius,
+Dialogue: 9,0:23:55.96,0:23:56.00,FormalF,Text,0,0,0,,{\pos(773.09,712.16)\fscx153\fscy134\blur0.6)\c&H091D66&\clip(412.07,614.98,800.77,752.96)}Lubelius,
+Dialogue: 9,0:23:56.00,0:23:56.04,FormalF,Text,0,0,0,,{\pos(773.09,712.16)\fscx153\fscy134\blur0.6)\c&H091D66&\clip(408,608.45,857.99,752.96)}Lubelius,
+Dialogue: 9,0:23:56.04,0:23:56.08,FormalF,Text,0,0,0,,{\pos(773.09,712.16)\fscx153\fscy134\blur0.6)\c&H091D66&\clip(417.51,604.49,897.32,739.16)}Lubelius,
+Dialogue: 9,0:23:56.08,0:23:56.12,FormalF,Text,0,0,0,,{\pos(773.09,712.16)\fscx153\fscy134\blur0.6)\c&H091D66&\clip(431.08,613.54,924.3,750.63)}Lubelius,
+Dialogue: 9,0:23:56.12,0:23:56.17,FormalF,Text,0,0,0,,{\pos(773.09,712.16)\fscx153\fscy134\blur0.6)\c&H091D66&}Lubelius,
+Dialogue: 9,0:23:56.17,0:23:59.92,FormalF,Text,0,0,0,,{\pos(773.09,712.16)\fscx153\fscy134\blur0.6\c&H091D66&}Lubelius,
+Comment: 4,0:23:55.83,0:23:55.87,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx530\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(m 513.2 626.77 l 536.01 626.77 536.52 692.91 531.14 698.3 526.27 702.65 519.35 707.78 516.02 710.34 510.89 715.73 502.94 720.85 493.46 728.54 487.82 732.65 481.92 735.98 420.91 733.16 389.64 719.32 390.66 682.66 393.74 661.64 439.88 653.18 445.52 668.05 450.91 682.4 452.7 683.68 458.08 681.63 465.77 670.61)}m 0 0 l 100 0 100 100 0 100
+Comment: 4,0:23:55.87,0:23:55.92,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx530\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(398.43,605.42,573.25,743.17)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:55.92,0:23:55.96,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(398.5,612.24,705.2,750.72)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:55.96,0:23:56.00,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(412.07,614.98,800.77,752.96)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.00,0:23:56.04,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(408,608.45,857.99,752.96)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.04,0:23:56.08,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(417.51,604.49,897.32,739.16)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.08,0:23:56.12,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(431.08,613.54,924.3,750.63)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.12,0:23:56.17,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(416.83,607.37,944.42,752.27)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.17,0:23:56.21,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(419.54,604.56,958.29,749.88)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.21,0:23:56.25,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(419.54,605.23,968.12,749.88)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.25,0:23:56.29,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(419.54,606.24,975.01,749.88)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.29,0:23:56.33,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(419.54,603.06,978.81,749.88)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Box,0,0,0,,{\an6\pos(978.59,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1}m 0 0 l 100 0 100 100 0 100
+Comment: 9,0:23:56.25,0:23:56.46,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the Point of Convergence
+Dialogue: 9,0:23:56.25,0:23:56.29,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the X{\alpha&HFF&}oint of Convergence
+Dialogue: 9,0:23:56.29,0:23:56.33,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the Po{\c&H94B7C3&}int {\alpha&HFF&}of Convergence
+Dialogue: 9,0:23:56.33,0:23:56.37,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the Point of {\c&H7A88A5&}Cz{\alpha&HFF&}nvergence
+Dialogue: 9,0:23:56.37,0:23:56.42,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the Point of Conv{\c&H375B7C&}erd{\alpha&HFF&}ence
+Dialogue: 9,0:23:56.42,0:23:56.46,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the Point of Convergencj
+Dialogue: 9,0:23:56.46,0:23:59.92,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the Point of Convergence
+Comment: 4,0:23:56.33,0:23:59.92,FormalF,Line,0,0,0,,{\an4\pos(1063.26,721.59)\fscx340\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1053.13,612.8,1078.86,757.23)\t(0,649,1\clip(1053.13,612.8,1305.07,774.77))}m 0 0 l 100 0 100 100 0 100

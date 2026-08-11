@@ -17,10 +17,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 16.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 16_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Scroll Position: 12
-Active Line: 26
-Video Position: 4311
+Video Zoom Percent: 0.750000
+Scroll Position: 408
+Active Line: 424
+Video Position: 34464
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -462,4 +462,4 @@ Dialogue: 9,0:23:56.33,0:23:56.37,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\
 Dialogue: 9,0:23:56.37,0:23:56.42,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the Point of Conv{\c&H375B7C&}erd{\alpha&HFF&}ence
 Dialogue: 9,0:23:56.42,0:23:56.46,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the Point of Convergencj
 Dialogue: 9,0:23:56.46,0:23:59.92,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the Point of Convergence
-Comment: 4,0:23:56.33,0:23:59.92,FormalF,Line,0,0,0,,{\an4\pos(1063.26,721.59)\fscx340\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1053.13,612.8,1078.86,757.23)\t(0,649,1\clip(1053.13,612.8,1305.07,774.77))}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Line,0,0,0,,{\an4\pos(990.26,721.59)\fscx920\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(980.13,612.8,1005.86,757.23)\t(0,649,1\clip(980.13,612.8,1932.07,774.77))}m 0 0 l 100 0 100 100 0 100

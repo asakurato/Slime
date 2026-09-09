@@ -18,10 +18,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 19.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 19_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.875000
-Scroll Position: 303
-Active Line: 32778
-Video Position: 3047
+Video Zoom Percent: 0.500000
+Scroll Position: 249
+Active Line: 265
+Video Position: 29427
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -305,7 +305,7 @@ Dialogue: 0,0:20:05.85,0:20:08.65,Italics,Rimuru,0,0,0,,Diablo? I'm so glad you 
 Dialogue: 0,0:20:08.65,0:20:10.61,Italics,Rimuru,0,0,0,,Take care of everyone else!
 Dialogue: 0,0:20:10.61,0:20:12.32,Italics,Diablo,0,0,0,,Understood.
 Dialogue: 0,0:20:14.61,0:20:15.82,Main,Luminus,0,0,0,,It can't be...
-Dialogue: 0,0:20:27.33,0:20:29.83,Main,Rimuru INT,0,0,0,,What is this aura?
+Dialogue: 0,0:20:27.33,0:20:29.83,Italics,Rimuru INT,0,0,0,,What is this aura?
 Dialogue: 0,0:20:29.83,0:20:30.71,Italics_Top,Raphael,0,0,0,,Notice.
 Dialogue: 0,0:20:30.71,0:20:32.84,Italics_Top,Raphael,0,0,0,,The subject is a material body.
 Dialogue: 0,0:20:33.30,0:20:35.55,Italics_Top,Raphael,0,0,0,,Abnormal energy levels detected.
@@ -32842,6 +32842,73 @@ Dialogue: 1,0:02:38.39,0:02:38.43,Skills,Text,0,0,0,,{\blur0.7\an4\c&HD3E2E9&\bo
 Dialogue: 1,0:02:38.43,0:02:38.47,Skills,Text,0,0,0,,{\blur0.7\an4\c&HD3E2E9&\bord0\shad0\1a&H22&\fscx200\fscy200\pos(568.721,940.67)\4a&HFF&}Predict Future Att{\c&H7D7F7F&}aco
 Dialogue: 0,0:02:38.47,0:02:41.81,Skills,Text,0,0,0,,{\blur10\an4\bord7\shad0\1a&H22&\fscx200\fscy200\pos(568.721,940.67)\3c&H000000&\c&H000000&\t(189,272,1,\alpha&HFF&)}Predict Future Attack
 Dialogue: 1,0:02:38.47,0:02:41.81,Skills,Text,0,0,0,,{=5}{\blur0.7\an4\c&HD3E2E9&\bord0\shad0\1a&H22&\fscx200\fscy200\pos(568.721,940.67)\4a&HFF&}Predict Future Attack
+Comment: 0,0:03:08.96,0:03:09.21,Skills,Text,0,0,0,,{=78}Appraisal Target
+Comment: 0,0:03:08.96,0:03:09.21,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Appraisal Target
+Dialogue: 0,0:03:08.96,0:03:09.00,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Apk{\alpha&HFF&}raisal Target
+Dialogue: 0,0:03:09.00,0:03:09.04,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Appraq{\alpha&HFF&}sal Target
+Dialogue: 0,0:03:09.04,0:03:09.09,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Appraism{\alpha&HFF&}l Target
+Dialogue: 0,0:03:09.09,0:03:09.13,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Appraisal Z{\alpha&HFF&}arget
+Dialogue: 0,0:03:09.13,0:03:09.17,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Appraisal Tard{\alpha&HFF&}et
+Dialogue: 0,0:03:09.17,0:03:09.21,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Appraisal Targee
+Comment: 1,0:03:08.96,0:03:09.21,Skills,Text,0,0,0,,{\an4\blur0.7\c&HDCEBEC&\bord0\4a&HFF&\pos(790.57,694.86)}Appraisal Target
+Dialogue: 1,0:03:08.96,0:03:09.00,Skills,Text,0,0,0,,{\an4\blur0.7\c&H868E8D&\bord0\4a&HFF&\pos(790.57,694.86)}Apk{\alpha&HFF&}raisal Target
+Dialogue: 1,0:03:09.00,0:03:09.04,Skills,Text,0,0,0,,{\an4\blur0.7\c&HDCEBEC&\bord0\4a&HFF&\pos(790.57,694.86)}App{\c&H868E8D&}raq{\alpha&HFF&}sal Target
+Dialogue: 1,0:03:09.04,0:03:09.09,Skills,Text,0,0,0,,{\an4\blur0.7\c&HDCEBEC&\bord0\4a&HFF&\pos(790.57,694.86)}Apprai{\c&HB8C7C8&}sm{\alpha&HFF&}l Target
+Dialogue: 1,0:03:09.09,0:03:09.13,Skills,Text,0,0,0,,{\an4\blur0.7\c&HDCEBEC&\bord0\4a&HFF&\pos(790.57,694.86)}Appraisal {\c&HB8C7C8&}Z{\alpha&HFF&}arget
+Dialogue: 1,0:03:09.13,0:03:09.17,Skills,Text,0,0,0,,{\an4\blur0.7\c&HDCEBEC&\bord0\4a&HFF&\pos(790.57,694.86)}Appraisal {\c&H161616&}Tard{\alpha&HFF&}et
+Dialogue: 1,0:03:09.17,0:03:09.21,Skills,Text,0,0,0,,{\an4\blur0.7\c&HDCEBEC&\bord0\4a&HFF&\pos(790.57,694.86)}Appraisal Targ{\c&H9DA8AA&}ee
+Comment: 0,0:03:09.21,0:03:09.59,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran the Sunday Priest
+Dialogue: 0,0:03:09.21,0:03:09.25,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Grd{\alpha&HFF&}n the Sunday Priest
+Dialogue: 0,0:03:09.25,0:03:09.29,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran {\alpha&HFF&}the Sunday Priest
+Dialogue: 0,0:03:09.29,0:03:09.34,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran tho{\alpha&HFF&} Sunday Priest
+Dialogue: 0,0:03:09.34,0:03:09.38,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran the Q{\alpha&HFF&}unday Priest
+Dialogue: 0,0:03:09.38,0:03:09.42,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran the Sunj{\alpha&HFF&}ay Priest
+Dialogue: 0,0:03:09.42,0:03:09.46,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran the Sundab{\alpha&HFF&} Priest
+Dialogue: 0,0:03:09.46,0:03:09.50,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran the Sunday Pq{\alpha&HFF&}iest
+Dialogue: 0,0:03:09.50,0:03:09.54,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran the Sunday Prin{\alpha&HFF&}st
+Dialogue: 0,0:03:09.54,0:03:09.59,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran the Sunday Priesm
+Comment: 1,0:03:09.21,0:03:09.59,Skills,Text,0,0,0,,{\blur0.7\an4\pos(712.4,1026.31)\c&HD2E5E1&\bord0\4a&HFF&\fscy101.28\fscx101.28}Gran the Sunday Priest
+Dialogue: 1,0:03:09.21,0:03:09.25,Skills,Text,0,0,0,,{\blur0.7\an4\pos(712.4,1026.31)\c&H4F5557&\bord0\4a&HFF&\fscy101.28\fscx101.28}Grd{\alpha&HFF&}n the Sunday Priest
+Dialogue: 1,0:03:09.25,0:03:09.29,Skills,Text,0,0,0,,{\blur0.7\an4\pos(712.4,1026.31)\c&HD2E5E1&\bord0\4a&HFF&\fscy101.28\fscx101.28}Gran {\alpha&HFF&}the Sunday Priest
+Dialogue: 1,0:03:09.29,0:03:09.34,Skills,Text,0,0,0,,{\blur0.7\an4\pos(712.4,1026.31)\c&HD2E5E1&\bord0\4a&HFF&\fscy101.28\fscx101.28}Gran {\c&H879392&}tho{\alpha&HFF&} Sunday Priest
+Dialogue: 1,0:03:09.34,0:03:09.38,Skills,Text,0,0,0,,{\blur0.7\an4\pos(712.4,1026.31)\c&HD2E5E1&\bord0\4a&HFF&\fscy101.28\fscx101.28}Gran the {\c&H323534&}Q{\alpha&HFF&}unday Priest
+Dialogue: 1,0:03:09.38,0:03:09.42,Skills,Text,0,0,0,,{\blur0.7\an4\pos(712.4,1026.31)\c&HD2E5E1&\bord0\4a&HFF&\fscy101.28\fscx101.28}Gran the {\c&HBAC8C9&}Sunj{\alpha&HFF&}ay Priest
+Dialogue: 1,0:03:09.42,0:03:09.46,Skills,Text,0,0,0,,{\blur0.7\an4\pos(712.4,1026.31)\c&HD2E5E1&\bord0\4a&HFF&\fscy101.28\fscx101.28}Gran the Sun{\c&HBAC8C9&}dab{\alpha&HFF&} Priest
+Dialogue: 1,0:03:09.46,0:03:09.50,Skills,Text,0,0,0,,{\blur0.7\an4\pos(712.4,1026.31)\c&HD2E5E1&\bord0\4a&HFF&\fscy101.28\fscx101.28}Gran the Sunday {\c&H323534&}Pq{\alpha&HFF&}iest
+Dialogue: 1,0:03:09.50,0:03:09.54,Skills,Text,0,0,0,,{\blur0.7\an4\pos(712.4,1026.31)\c&HD2E5E1&\bord0\4a&HFF&\fscy101.28\fscx101.28}Gran the Sunday {\c&HBAC8C9&}Prin{\alpha&HFF&}st
+Dialogue: 1,0:03:09.54,0:03:09.59,Skills,Text,0,0,0,,{\blur0.7\an4\pos(712.4,1026.31)\c&HD2E5E1&\bord0\4a&HFF&\fscy101.28\fscx101.28}Gran the Sunday Pri{\c&H505555&}esm
+Dialogue: 0,0:03:09.21,0:03:09.66,Skills,Text,0,0,0,,{=16}{\fscy100\fscx100\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Appraisal Target
+Dialogue: 1,0:03:09.21,0:03:09.66,Skills,Text,0,0,0,,{=15}{\fscy100\fscx100\an4\blur0.7\c&HDCEBEC&\bord0\4a&HFF&\pos(790.57,694.86)}Appraisal Target
+Dialogue: 0,0:03:09.58,0:03:09.66,Skills,Text,0,0,0,,{=31}{\fscy101.28\fscx101.28\blur8.1\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&}Gran the Sunday Priest
+Dialogue: 1,0:03:09.58,0:03:09.66,Skills,Text,0,0,0,,{=30}{\fscy101.28\fscx101.28\blur0.71\an4\pos(712.4,1026.31)\c&HD2E5E1&\bord0\4a&HFF&}Gran the Sunday Priest
+Dialogue: 0,0:03:09.66,0:03:09.71,Skills,Text,0,0,0,,{=16}{\fscy98.92\fscx98.92\an4\blur7.91\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(792.41,693.23)}Appraisal Target
+Dialogue: 1,0:03:09.66,0:03:09.71,Skills,Text,0,0,0,,{=15}{\fscy98.92\fscx98.92\an4\blur0.69\c&HDCEBEC&\bord0\4a&HFF&\pos(792.41,693.23)}Appraisal Target
+Dialogue: 0,0:03:09.66,0:03:09.71,Skills,Text,0,0,0,,{=31}{\fscy100.19\fscx100.19\blur8.01\an4\pos(715.08,1021.1)\bord5\3c&H000000&\c&H000000&\1a&HFF&}Gran the Sunday Priest
+Dialogue: 1,0:03:09.66,0:03:09.71,Skills,Text,0,0,0,,{=30}{\fscy100.19\fscx100.19\blur0.7\an4\pos(715.08,1021.1)\c&HD2E5E1&\bord0\4a&HFF&}Gran the Sunday Priest
+Dialogue: 0,0:03:09.71,0:03:09.75,Skills,Text,0,0,0,,{=16}{\fscy98.82\fscx98.82\an4\blur7.91\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(792.58,692.95)}Appraisal Target
+Dialogue: 1,0:03:09.71,0:03:09.75,Skills,Text,0,0,0,,{=15}{\fscy98.82\fscx98.82\an4\blur0.69\c&HDCEBEC&\bord0\4a&HFF&\pos(792.58,692.95)}Appraisal Target
+Dialogue: 0,0:03:09.71,0:03:09.75,Skills,Text,0,0,0,,{=31}{\fscy100.08\fscx100.08\blur8\an4\pos(715.34,1020.48)\bord5\3c&H000000&\c&H000000&\1a&HFF&}Gran the Sunday Priest
+Dialogue: 1,0:03:09.71,0:03:09.75,Skills,Text,0,0,0,,{=30}{\fscy100.08\fscx100.08\blur0.7\an4\pos(715.34,1020.48)\c&HD2E5E1&\bord0\4a&HFF&}Gran the Sunday Priest
+Dialogue: 0,0:03:09.75,0:03:09.79,Skills,Text,0,0,0,,{=16}{\fscy98.41\fscx98.41\an4\blur7.87\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(793.3,692.33)}Appraisal Target
+Dialogue: 1,0:03:09.75,0:03:09.79,Skills,Text,0,0,0,,{=15}{\fscy98.41\fscx98.41\an4\blur0.69\c&HDCEBEC&\bord0\4a&HFF&\pos(793.3,692.33)}Appraisal Target
+Dialogue: 0,0:03:09.75,0:03:09.79,Skills,Text,0,0,0,,{=31}{\fscy99.67\fscx99.67\blur7.97\an4\pos(716.37,1018.51)\bord5\3c&H000000&\c&H000000&\1a&HFF&}Gran the Sunday Priest
+Dialogue: 1,0:03:09.75,0:03:09.79,Skills,Text,0,0,0,,{=30}{\fscy99.67\fscx99.67\blur0.7\an4\pos(716.37,1018.51)\c&HD2E5E1&\bord0\4a&HFF&}Gran the Sunday Priest
+Dialogue: 0,0:03:09.87,0:03:09.91,Skills,Text,0,0,0,,{=16}{\fscy98.41\fscx98.41\an4\blur7.87\bord5\3c&H000000&\c&H000000&\pos(793.3,689.33)\alpha&H3A&}Appraisal Target
+Dialogue: 0,0:03:09.91,0:03:09.96,Skills,Text,0,0,0,,{=16}{\fscy98.01\fscx98.01\an4\blur7.84\bord5\3c&H000000&\c&H000000&\pos(793.97,688.66)\alpha&HAA&}Appraisal Target
+Dialogue: 0,0:03:09.96,0:03:10.00,Skills,Text,0,0,0,,{=16}{\fscy97.67\fscx97.67\an4\blur7.81\bord5\3c&H000000&\c&H000000&\pos(794.54,688.19)\alpha&HFF&}Appraisal Target
+Dialogue: 0,0:03:10.00,0:03:10.04,Skills,Text,0,0,0,,{=16}{\fscy97.5\fscx97.5\an4\blur7.8\bord5\3c&H000000&\c&H000000&\pos(794.86,688.19)\alpha&HFF&}Appraisal Target
+Dialogue: 1,0:03:09.87,0:03:09.91,Skills,Text,0,0,0,,{=15}{\alpha&H00&\fscy98.41\fscx98.41\an4\blur0.69\c&HDCEBEC&\bord0\4a&HFF&\pos(793.3,689.33)}Appraisal Target
+Dialogue: 1,0:03:09.91,0:03:09.96,Skills,Text,0,0,0,,{=15}{\alpha&H00&\fscy98.01\fscx98.01\an4\blur0.69\c&HDCEBEC&\bord0\4a&HFF&\pos(793.97,688.66)}Appraisal Target
+Dialogue: 1,0:03:09.96,0:03:10.00,Skills,Text,0,0,0,,{=15}{\alpha&H4D&\fscy97.67\fscx97.67\an4\blur0.68\c&HDCEBEC&\bord0\4a&HFF&\pos(794.54,688.19)}Appraisal Target
+Dialogue: 1,0:03:10.00,0:03:10.04,Skills,Text,0,0,0,,{=15}{\alpha&HB3&\fscy97.5\fscx97.5\an4\blur0.68\c&HDCEBEC&\bord0\4a&HFF&\pos(794.86,688.19)}Appraisal Target
+Dialogue: 0,0:03:09.87,0:03:09.91,Skills,Text,0,0,0,,{=31}{\fscy99.67\fscx99.67\blur7.97\an4\pos(716.37,1015.51)\bord5\3c&H000000&\c&H000000&\1a&HFF&\alpha&H1E&}Gran the Sunday Priest
+Dialogue: 0,0:03:09.91,0:03:09.96,Skills,Text,0,0,0,,{=31}{\fscy99.26\fscx99.26\blur7.94\an4\pos(717.35,1013.51)\bord5\3c&H000000&\c&H000000&\1a&HFF&\alpha&H9D&}Gran the Sunday Priest
+Dialogue: 0,0:03:09.96,0:03:10.00,Skills,Text,0,0,0,,{=31}{\fscy98.92\fscx98.92\blur7.91\an4\pos(718.18,1011.92)\bord5\3c&H000000&\c&H000000&\1a&HFF&\alpha&HFF&}Gran the Sunday Priest
+Dialogue: 0,0:03:10.00,0:03:10.04,Skills,Text,0,0,0,,{=31}{\fscy98.75\fscx98.75\blur7.9\an4\pos(718.64,1011.35)\bord5\3c&H000000&\c&H000000&\1a&HFF&\alpha&HFF&}Gran the Sunday Priest
+Dialogue: 1,0:03:09.87,0:03:09.91,Skills,Text,0,0,0,,{=30}{\alpha&H00&\fscy99.67\fscx99.67\blur0.7\an4\pos(716.37,1015.51)\c&HD2E5E1&\bord0\4a&HFF&}Gran the Sunday Priest
+Dialogue: 1,0:03:09.91,0:03:09.96,Skills,Text,0,0,0,,{=30}{\alpha&H00&\fscy99.26\fscx99.26\blur0.7\an4\pos(717.35,1013.51)\c&HD2E5E1&\bord0\4a&HFF&}Gran the Sunday Priest
+Dialogue: 1,0:03:09.96,0:03:10.00,Skills,Text,0,0,0,,{=30}{\alpha&H4D&\fscy98.92\fscx98.92\blur0.69\an4\pos(718.18,1011.92)\c&HD2E5E1&\bord0\4a&HFF&}Gran the Sunday Priest
+Dialogue: 1,0:03:10.00,0:03:10.04,Skills,Text,0,0,0,,{=30=79}{\alpha&HB3&\fscy98.75\fscx98.75\blur0.69\an4\pos(718.64,1011.35)\c&HD2E5E1&\bord0\4a&HFF&}Gran the Sunday Priest
 Comment: 0,0:02:54.70,0:02:54.78,Skills,Text,0,0,0,,{=6}Commencing
 Comment: 0,0:02:54.70,0:02:54.78,Skills,Text,0,0,0,,{\blur0.5\an4\c&HDAEAE9&\pos(473.635,701.93)\fscx125\fscy125}Commencing
 Dialogue: 0,0:02:54.70,0:02:54.74,Skills,Text,0,0,0,,{\blur0.7\an4\c&HB4C3C4&\pos(473.635,701.93)\fscx125\fscy125}Commb{\alpha&HFF&}ncing
@@ -32946,7 +33013,7 @@ Dialogue: 0,0:03:12.42,0:03:12.46,Skills,Text,0,0,0,,{=3}{\an4\fscx190.97\fscy19
 Dialogue: 0,0:03:12.46,0:03:12.50,Skills,Text,0,0,0,,{=3}{\an4\fscx191.01\fscy191.01\pos(1263.76,743.31)\c&HA78F01&}Successfully
 Dialogue: 0,0:03:12.50,0:03:12.54,Skills,Text,0,0,0,,{=3}{\an4\fscx191.06\fscy191.06\pos(1263.89,743.36)\c&HA78F01&}Successfully
 Dialogue: 0,0:03:12.54,0:03:12.58,Skills,Text,0,0,0,,{=3=11}{\an4\fscx191.1\fscy191.1\pos(1264.03,743.4)\c&HA78F01&}Successfully
-Comment: 0,0:04:09.65,0:04:09.90,Skills,Text,0,0,0,,{=17}Appraisal Target
+Comment: 0,0:04:09.65,0:04:09.90,Skills,Text,0,0,0,,{=72}Appraisal Target
 Comment: 0,0:04:09.65,0:04:09.90,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Appraisal Target
 Dialogue: 0,0:04:09.65,0:04:09.69,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Apk{\alpha&HFF&}raisal Target
 Dialogue: 0,0:04:09.69,0:04:09.73,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Appraq{\alpha&HFF&}sal Target
@@ -32978,8 +33045,8 @@ Dialogue: 1,0:04:10.60,0:04:10.64,Skills,Text,0,0,0,,{=15}{\fscy99.07\fscx99.07\
 Dialogue: 0,0:04:10.64,0:04:10.68,Skills,Text,0,0,0,,{=16}{\fscy98.77\fscx98.77\an4\blur7.9\bord5\3c&H000000&\c&H000000&\alpha&H90&\pos(794.61,685.12)\1a&HFF&}Appraisal Target
 Dialogue: 1,0:04:10.64,0:04:10.68,Skills,Text,0,0,0,,{=15}{\fscy98.77\fscx98.77\an4\blur0.7\c&HB0C2FA&\bord0\pos(794.61,685.12)\alpha&H90&\4a&HFF&}Appraisal Target
 Dialogue: 0,0:04:10.68,0:04:10.73,Skills,Text,0,0,0,,{=16}{\fscy98.52\fscx98.52\an4\blur7.88\bord5\3c&H000000&\c&H000000&\alpha&HC0&\pos(795.03,684.65)\1a&HFF&}Appraisal Target
-Dialogue: 1,0:04:10.68,0:04:10.73,Skills,Text,0,0,0,,{=15=18}{\fscy98.52\fscx98.52\an4\blur0.69\c&HB0C2FA&\bord0\pos(795.03,684.65)\alpha&HC0&\4a&HFF&}Appraisal Target
-Comment: 0,0:04:09.90,0:04:10.27,Skills,Text,0,0,0,,{=42}Gran the Sunday Priest
+Dialogue: 1,0:04:10.68,0:04:10.73,Skills,Text,0,0,0,,{=15=73}{\fscy98.52\fscx98.52\an4\blur0.69\c&HB0C2FA&\bord0\pos(795.03,684.65)\alpha&HC0&\4a&HFF&}Appraisal Target
+Comment: 0,0:04:09.90,0:04:10.27,Skills,Text,0,0,0,,{=76}Gran the Sunday Priest
 Comment: 0,0:04:09.90,0:04:10.27,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran the Sunday Priest
 Dialogue: 0,0:04:09.90,0:04:09.94,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Grd{\alpha&HFF&}n the Sunday Priest
 Dialogue: 0,0:04:09.94,0:04:09.98,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran {\alpha&HFF&}the Sunday Priest
@@ -33017,7 +33084,7 @@ Dialogue: 1,0:04:10.60,0:04:10.64,Skills,Text,0,0,0,,{=30}{\fscy100.33\fscx100.3
 Dialogue: 0,0:04:10.64,0:04:10.68,Skills,Text,0,0,0,,{=31}{\fscy100.04\fscx100.04\blur8\an4\pos(717.4,1012.52)\bord5\3c&H000000&\c&H000000&\alpha&H90&\1a&HFF&}Gran the Sunday Priest
 Dialogue: 1,0:04:10.64,0:04:10.68,Skills,Text,0,0,0,,{=30}{\fscy100.04\fscx100.04\blur0.7\an4\pos(717.4,1012.52)\c&HD2E5E1&\bord0\alpha&H90&\4a&HFF&}Gran the Sunday Priest
 Dialogue: 0,0:04:10.68,0:04:10.73,Skills,Text,0,0,0,,{=31}{\fscy99.78\fscx99.78\blur7.98\an4\pos(718.02,1011.21)\bord5\3c&H000000&\c&H000000&\alpha&HC0&\1a&HFF&}Gran the Sunday Priest
-Dialogue: 1,0:04:10.68,0:04:10.73,Skills,Text,0,0,0,,{=30=43}{\fscy99.78\fscx99.78\blur0.7\an4\pos(718.02,1011.21)\c&HD2E5E1&\bord0\alpha&HC0&\4a&HFF&}Gran the Sunday Priest
+Dialogue: 1,0:04:10.68,0:04:10.73,Skills,Text,0,0,0,,{=30=77}{\fscy99.78\fscx99.78\blur0.7\an4\pos(718.02,1011.21)\c&HD2E5E1&\bord0\alpha&HC0&\4a&HFF&}Gran the Sunday Priest
 Comment: 0,0:04:10.69,0:04:11.02,Skills,Text,0,0,0,,{=46}Force Takeover
 Comment: 0,0:04:10.69,0:04:11.02,Skills,Text,0,0,0,,{\an4\blur8\pos(804.625,262.57)\bord5\3c&H000000&\c&H000000&}Force Takeover
 Dialogue: 0,0:04:10.69,0:04:10.73,Skills,Text,0,0,0,,{\an4\blur8\pos(804.625,262.57)\bord5\3c&H000000&\c&H000000&}Fd{\alpha&HFF&}rce Takeover
@@ -33142,12 +33209,8 @@ Data: 10,_aegi_folddata,e0;1;4
 Data: 11,_aegi_folddata,e1;1;4
 Data: 15,a-mo,e{"uuid"#3A"342adec9-a7f5-4e2e-9e7b-0ab6c7f88af7"#2C"originalText"#3A"{\\an4\\blur0.7\\c&HDCEBEC&\\bord0\\4a&HFF&\\pos(790.57#2C694.86)}Appraisal Target"}
 Data: 16,a-mo,e{"uuid"#3A"262232cf-8ae4-4f93-9426-1476c50c2680"#2C"originalText"#3A"{\\an4\\blur8\\bord5\\3c&H000000&\\c&H000000&\\alpha&H20&\\pos(790.57#2C694.86)}Appraisal Target"}
-Data: 17,_aegi_folddata,e0;1;5
-Data: 18,_aegi_folddata,e1;1;5
 Data: 30,a-mo,e{"uuid"#3A"69e397d0-b59b-400b-802b-6a8a8749face"#2C"originalText"#3A"{\\blur0.7\\an4\\pos(715.57#2C1020)\\c&HD2E5E1&\\bord0\\4a&HFF&}Gran the Sunday Priest"}
 Data: 31,a-mo,e{"uuid"#3A"84241cbd-1221-46c5-b0bd-cc2a907c5d5f"#2C"originalText"#3A"{\\blur8\\an4\\pos(715.57#2C1020)\\bord5\\3c&H000000&\\c&H000000&\\1a&HFF&}Gran the Sunday Priest"}
-Data: 42,_aegi_folddata,e0;1;25
-Data: 43,_aegi_folddata,e1;1;25
 Data: 46,_aegi_folddata,e0;1;26
 Data: 47,_aegi_folddata,e1;1;26
 Data: 48,_aegi_folddata,e0;1;27
@@ -33162,3 +33225,13 @@ Data: 60,_aegi_folddata,e0;1;31
 Data: 61,_aegi_folddata,e1;1;31
 Data: 64,_aegi_folddata,e0;1;32
 Data: 65,_aegi_folddata,e1;1;32
+Data: 66,_aegi_folddata,e0;0;5
+Data: 67,_aegi_folddata,e1;0;5
+Data: 72,_aegi_folddata,e0;0;33
+Data: 73,_aegi_folddata,e1;0;33
+Data: 74,_aegi_folddata,e0;0;25
+Data: 75,_aegi_folddata,e1;0;25
+Data: 76,_aegi_folddata,e0;0;34
+Data: 77,_aegi_folddata,e1;0;34
+Data: 78,_aegi_folddata,e0;1;35
+Data: 79,_aegi_folddata,e1;1;35

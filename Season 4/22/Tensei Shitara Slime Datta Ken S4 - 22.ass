@@ -17,8 +17,10 @@ Video File: Tensei Shitara Slime Datta Ken S4 - 22.mkv
 Keyframes File: Tensei Shitara Slime Datta Ken S4 - 22_keyframes.txt
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.625000
-Video Position: 20
+Video Zoom Percent: 0.750000
+Scroll Position: 423
+Active Line: 33179
+Video Position: 34454
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -33218,11 +33220,7 @@ Dialogue: 4,0:23:56.25,0:23:56.29,FormalF,Box,0,0,0,,{\an6\pos(1236.09,678.06)\f
 Dialogue: 4,0:23:56.29,0:23:56.33,FormalF,Box,0,0,0,,{\an6\pos(1236.09,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(798.66,617.92,1229.13,725.13)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 4,0:23:56.33,0:23:56.37,FormalF,Box,0,0,0,,{\an6\pos(1236.09,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(798.66,617.92,1234.14,732.22)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 4,0:23:56.37,0:23:59.96,FormalF,Box,0,0,0,,{\an6\pos(1236.09,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1}m 0 0 l 100 0 100 100 0 100
-Comment: 9,0:23:56.37,0:23:56.50,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HBDD9E2&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&\ko2.7\pos(1249.62,671.92)}Resides
-Dialogue: 9,0:23:56.37,0:23:56.42,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HBDD9E2&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&\ko2.7\pos(1249.62,671.92)}Rex{\alpha&HFF&}ides
-Dialogue: 9,0:23:56.42,0:23:56.46,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HBDD9E2&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&\ko2.7\pos(1249.62,671.92)}Res{\alpha&HA0&}iqes
-Dialogue: 9,0:23:56.46,0:23:56.50,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HBDD9E2&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&\ko2.7\pos(1249.62,671.92)}Res
-Dialogue: 9,0:23:56.50,0:23:59.96,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HBDD9E2&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&\ko2.7\pos(1249.62,671.92)}Resides
+Dialogue: 9,0:23:56.37,0:23:59.96,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HBFD9E2&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8.7\pos(1249.62,671.92)\2a&HFF&\ko3.8}H{\ko3.8}o{\ko3.8}p{\ko3.8}e
 Dialogue: 4,0:23:56.37,0:23:59.96,FormalF,Line,0,0,0,,{\an4\pos(1259.26,721.59)\fscx320\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1254.12,617.61,1275.47,744.91)\t(20,729,0.5\clip(1254.12,617.61,1535.65,757.2)}m 0 0 l 100 0 100 100 0 100
 
 [Aegisub Extradata]

@@ -13,15 +13,14 @@ LayoutResY: 1080
 
 [Aegisub Project Garbage]
 Last Style Storage: Slime
-Audio File: Tensei Shitara Slime Datta Ken S4 - 19.mkv
-Video File: Tensei Shitara Slime Datta Ken S4 - 19.mkv
-Keyframes File: Tensei Shitara Slime Datta Ken S4 - 19_keyframes.txt
+Audio File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 19 [1080p WEB AAC x264] [4A1A691E].mkv
+Video File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 19 [1080p WEB AAC x264] [4A1A691E].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Scroll Position: 249
-Active Line: 265
-Video Position: 29427
+Video Zoom Percent: 0.750000
+Scroll Position: 297
+Active Line: 32780
+Video Position: 3074
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -300,7 +299,7 @@ Dialogue: 0,0:19:52.96,0:19:54.76,Italics,Rimuru INT,0,0,0,,What is this energy?
 Dialogue: 0,0:19:55.63,0:19:56.76,Italics,Rimuru,0,0,0,,You guys okay?!
 Dialogue: 0,0:19:58.26,0:20:00.01,Italics,Venom,0,0,0,,Yep, we're good!
 Dialogue: 0,0:20:00.01,0:20:01.81,Italics,Shion,0,0,0,,No problems here, either!
-Dialogue: 0,0:20:03.56,0:20:05.85,Italics,Diablo,0,0,0,,What took so long, Great Rimuru?
+Dialogue: 0,0:20:03.56,0:20:05.85,Italics,Diablo,0,0,0,,Apologies for taking this long, Great Rimuru?
 Dialogue: 0,0:20:05.85,0:20:08.65,Italics,Rimuru,0,0,0,,Diablo? I'm so glad you got back in time!
 Dialogue: 0,0:20:08.65,0:20:10.61,Italics,Rimuru,0,0,0,,Take care of everyone else!
 Dialogue: 0,0:20:10.61,0:20:12.32,Italics,Diablo,0,0,0,,Understood.
@@ -33225,12 +33224,8 @@ Data: 60,_aegi_folddata,e0;1;31
 Data: 61,_aegi_folddata,e1;1;31
 Data: 64,_aegi_folddata,e0;1;32
 Data: 65,_aegi_folddata,e1;1;32
-Data: 66,_aegi_folddata,e0;0;5
-Data: 67,_aegi_folddata,e1;0;5
 Data: 72,_aegi_folddata,e0;0;33
 Data: 73,_aegi_folddata,e1;0;33
-Data: 74,_aegi_folddata,e0;0;25
-Data: 75,_aegi_folddata,e1;0;25
 Data: 76,_aegi_folddata,e0;0;34
 Data: 77,_aegi_folddata,e1;0;34
 Data: 78,_aegi_folddata,e0;1;35

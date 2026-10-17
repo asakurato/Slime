@@ -17,10 +17,10 @@ Audio File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 19 [1080p WEB 
 Video File: [Asakura] Tensei Shitara Slime Datta Ken 4th Season - 19 [1080p WEB AAC x264] [4A1A691E].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.750000
-Scroll Position: 297
-Active Line: 32780
-Video Position: 3074
+Video Zoom Percent: 0.500000
+Scroll Position: 306
+Active Line: 33125
+Video Position: 34439
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -33012,7 +33012,7 @@ Dialogue: 0,0:03:12.42,0:03:12.46,Skills,Text,0,0,0,,{=3}{\an4\fscx190.97\fscy19
 Dialogue: 0,0:03:12.46,0:03:12.50,Skills,Text,0,0,0,,{=3}{\an4\fscx191.01\fscy191.01\pos(1263.76,743.31)\c&HA78F01&}Successfully
 Dialogue: 0,0:03:12.50,0:03:12.54,Skills,Text,0,0,0,,{=3}{\an4\fscx191.06\fscy191.06\pos(1263.89,743.36)\c&HA78F01&}Successfully
 Dialogue: 0,0:03:12.54,0:03:12.58,Skills,Text,0,0,0,,{=3=11}{\an4\fscx191.1\fscy191.1\pos(1264.03,743.4)\c&HA78F01&}Successfully
-Comment: 0,0:04:09.65,0:04:09.90,Skills,Text,0,0,0,,{=72}Appraisal Target
+Comment: 0,0:04:09.65,0:04:09.90,Skills,Text,0,0,0,,{=82}Appraisal Target
 Comment: 0,0:04:09.65,0:04:09.90,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Appraisal Target
 Dialogue: 0,0:04:09.65,0:04:09.69,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Apk{\alpha&HFF&}raisal Target
 Dialogue: 0,0:04:09.69,0:04:09.73,Skills,Text,0,0,0,,{\an4\blur8\bord5\3c&H000000&\c&H000000&\alpha&H20&\pos(790.57,694.86)}Appraq{\alpha&HFF&}sal Target
@@ -33044,8 +33044,8 @@ Dialogue: 1,0:04:10.60,0:04:10.64,Skills,Text,0,0,0,,{=15}{\fscy99.07\fscx99.07\
 Dialogue: 0,0:04:10.64,0:04:10.68,Skills,Text,0,0,0,,{=16}{\fscy98.77\fscx98.77\an4\blur7.9\bord5\3c&H000000&\c&H000000&\alpha&H90&\pos(794.61,685.12)\1a&HFF&}Appraisal Target
 Dialogue: 1,0:04:10.64,0:04:10.68,Skills,Text,0,0,0,,{=15}{\fscy98.77\fscx98.77\an4\blur0.7\c&HB0C2FA&\bord0\pos(794.61,685.12)\alpha&H90&\4a&HFF&}Appraisal Target
 Dialogue: 0,0:04:10.68,0:04:10.73,Skills,Text,0,0,0,,{=16}{\fscy98.52\fscx98.52\an4\blur7.88\bord5\3c&H000000&\c&H000000&\alpha&HC0&\pos(795.03,684.65)\1a&HFF&}Appraisal Target
-Dialogue: 1,0:04:10.68,0:04:10.73,Skills,Text,0,0,0,,{=15=73}{\fscy98.52\fscx98.52\an4\blur0.69\c&HB0C2FA&\bord0\pos(795.03,684.65)\alpha&HC0&\4a&HFF&}Appraisal Target
-Comment: 0,0:04:09.90,0:04:10.27,Skills,Text,0,0,0,,{=76}Gran the Sunday Priest
+Dialogue: 1,0:04:10.68,0:04:10.73,Skills,Text,0,0,0,,{=15=83}{\fscy98.52\fscx98.52\an4\blur0.69\c&HB0C2FA&\bord0\pos(795.03,684.65)\alpha&HC0&\4a&HFF&}Appraisal Target
+Comment: 0,0:04:09.90,0:04:10.27,Skills,Text,0,0,0,,{=80}Gran the Sunday Priest
 Comment: 0,0:04:09.90,0:04:10.27,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran the Sunday Priest
 Dialogue: 0,0:04:09.90,0:04:09.94,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Grd{\alpha&HFF&}n the Sunday Priest
 Dialogue: 0,0:04:09.94,0:04:09.98,Skills,Text,0,0,0,,{\blur8\an4\pos(712.4,1026.31)\bord5\3c&H000000&\c&H000000&\1a&HFF&\fscy101.28\fscx101.28}Gran {\alpha&HFF&}the Sunday Priest
@@ -33083,7 +33083,7 @@ Dialogue: 1,0:04:10.60,0:04:10.64,Skills,Text,0,0,0,,{=30}{\fscy100.33\fscx100.3
 Dialogue: 0,0:04:10.64,0:04:10.68,Skills,Text,0,0,0,,{=31}{\fscy100.04\fscx100.04\blur8\an4\pos(717.4,1012.52)\bord5\3c&H000000&\c&H000000&\alpha&H90&\1a&HFF&}Gran the Sunday Priest
 Dialogue: 1,0:04:10.64,0:04:10.68,Skills,Text,0,0,0,,{=30}{\fscy100.04\fscx100.04\blur0.7\an4\pos(717.4,1012.52)\c&HD2E5E1&\bord0\alpha&H90&\4a&HFF&}Gran the Sunday Priest
 Dialogue: 0,0:04:10.68,0:04:10.73,Skills,Text,0,0,0,,{=31}{\fscy99.78\fscx99.78\blur7.98\an4\pos(718.02,1011.21)\bord5\3c&H000000&\c&H000000&\alpha&HC0&\1a&HFF&}Gran the Sunday Priest
-Dialogue: 1,0:04:10.68,0:04:10.73,Skills,Text,0,0,0,,{=30=77}{\fscy99.78\fscx99.78\blur0.7\an4\pos(718.02,1011.21)\c&HD2E5E1&\bord0\alpha&HC0&\4a&HFF&}Gran the Sunday Priest
+Dialogue: 1,0:04:10.68,0:04:10.73,Skills,Text,0,0,0,,{=30=81}{\fscy99.78\fscx99.78\blur0.7\an4\pos(718.02,1011.21)\c&HD2E5E1&\bord0\alpha&HC0&\4a&HFF&}Gran the Sunday Priest
 Comment: 0,0:04:10.69,0:04:11.02,Skills,Text,0,0,0,,{=46}Force Takeover
 Comment: 0,0:04:10.69,0:04:11.02,Skills,Text,0,0,0,,{\an4\blur8\pos(804.625,262.57)\bord5\3c&H000000&\c&H000000&}Force Takeover
 Dialogue: 0,0:04:10.69,0:04:10.73,Skills,Text,0,0,0,,{\an4\blur8\pos(804.625,262.57)\bord5\3c&H000000&\c&H000000&}Fd{\alpha&HFF&}rce Takeover
@@ -33224,9 +33224,9 @@ Data: 60,_aegi_folddata,e0;1;31
 Data: 61,_aegi_folddata,e1;1;31
 Data: 64,_aegi_folddata,e0;1;32
 Data: 65,_aegi_folddata,e1;1;32
-Data: 72,_aegi_folddata,e0;0;33
-Data: 73,_aegi_folddata,e1;0;33
-Data: 76,_aegi_folddata,e0;0;34
-Data: 77,_aegi_folddata,e1;0;34
 Data: 78,_aegi_folddata,e0;1;35
 Data: 79,_aegi_folddata,e1;1;35
+Data: 80,_aegi_folddata,e0;1;34
+Data: 81,_aegi_folddata,e1;1;34
+Data: 82,_aegi_folddata,e0;1;33
+Data: 83,_aegi_folddata,e1;1;33

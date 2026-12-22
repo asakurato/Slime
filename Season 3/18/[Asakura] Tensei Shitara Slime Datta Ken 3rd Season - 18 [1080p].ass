@@ -71,7 +71,7 @@ Dialogue: 0,0:01:41.00,0:01:43.67,Italics,Rimuru,0,0,0,,my schedule was pretty p
 Dialogue: 0,0:01:51.30,0:01:52.93,Italics_Top,Rimuru,0,0,0,,King Blumund, huh?
 Dialogue: 0,0:01:53.72,0:01:57.42,Italics,Rimuru,0,0,0,,He always looks like the kind of \Nking you see in picture books.
 Dialogue: 0,0:01:59.15,0:02:01.10,Main,Rimuru,0,0,0,,Sorry I was late expressing my gratitude.
-Dialogue: 0,0:02:01.52,0:02:06.16,Main,Rimuru,0,0,0,,I really appreciate all \Nof your help against Falmuth.
+Dialogue: 0,0:02:01.52,0:02:06.16,Main,Rimuru,0,0,0,,I really appreciate all \Nof your help against Farmus.
 Dialogue: 0,0:02:07.04,0:02:09.32,Main,Blumund,0,0,0,,Now, now, Rimuru!
 Dialogue: 0,0:02:09.32,0:02:11.46,Main,Blumund,0,0,0,,There's no need for thanks!
 Dialogue: 0,0:02:11.46,0:02:14.57,Main,Blumund,0,0,0,,I merely upheld my agreement \Nwith your country.
@@ -144,17 +144,17 @@ Dialogue: 0,0:06:16.15,0:06:19.69,Main,Gazel,0,0,0,,Very well. I'll inform \Nmy 
 Dialogue: 0,0:06:20.01,0:06:21.82,Main,Gazel,0,0,0,,Bet it'll spook them silly.
 Dialogue: 0,0:06:26.66,0:06:28.37,Main,Youm,0,0,0,,Long time no see, Master.
 Dialogue: 0,0:06:28.37,0:06:30.95,Main,Youm,0,0,0,,I became king, just like I promised.
-Dialogue: 0,0:06:30.95,0:06:34.17,Main,Rimuru,0,0,0,,You sure do clean up nice, Youm-kun.
+Dialogue: 0,0:06:30.95,0:06:34.17,Main,Rimuru,0,0,0,,You sure do clean up nice, Yohm-kun.
 Dialogue: 0,0:06:34.17,0:06:35.96,Main,Rimuru,0,0,0,,I'll be counting on you for a while yet.
 Dialogue: 0,0:06:37.21,0:06:39.13,Main,Youm,0,0,0,,I could say the same to you.
 Dialogue: 0,0:06:39.50,0:06:43.13,Main,Youm,0,0,0,,You're the one who made \Na king out of a guy like me.
 Dialogue: 0,0:06:43.68,0:06:46.14,Main,Youm,0,0,0,,Better keep an eye on \Nme until the very end.
-Dialogue: 0,0:06:47.35,0:06:50.35,Italics,Rimuru,0,0,0,,The Kingdom of Falmuth, \Nwith its long history, has fallen.
-Dialogue: 0,0:06:51.64,0:06:55.69,Italics_Top,Rimuru,0,0,0,,It was renamed "Falmenace," inspired by
+Dialogue: 0,0:06:47.35,0:06:50.35,Italics,Rimuru,0,0,0,,The Kingdom of Farmus, \Nwith its long history, has fallen.
+Dialogue: 0,0:06:51.64,0:06:55.69,Italics_Top,Rimuru,0,0,0,,It was renamed "Farminus," inspired by
 Dialogue: 0,0:06:55.69,0:06:57.98,Italics_Top,Rimuru,0,0,0,,the menace that led to its birth,
-Dialogue: 0,0:06:57.98,0:07:02.32,Italics_Top,Rimuru,0,0,0,,and as its king, Youm decided \Nto take the name "Youm Falmenace."
+Dialogue: 0,0:06:57.98,0:07:02.32,Italics_Top,Rimuru,0,0,0,,and as its king, Yohm decided \Nto take the name "Yohm Farminus."
 Dialogue: 0,0:07:03.99,0:07:06.07,Main,Mjur,0,0,0,,Forgive my delayed introduction.
-Dialogue: 0,0:07:06.51,0:07:10.58,Main - Top,Mjur,0,0,0,,I am Mjur Falmenace, \Nwife of King Youm of Falmenace.
+Dialogue: 0,0:07:06.51,0:07:10.58,Main - Top,Mjur,0,0,0,,I am Mjur Farminus, \Nwife of King Yohm of Farminus.
 Dialogue: 0,0:07:10.95,0:07:13.30,Main,Mjur,0,0,0,,It's a pleasure to make your acquaintance.
 Dialogue: 0,0:07:13.55,0:07:16.46,Main,Rimuru,0,0,0,,Being a queen suits you, Mjurran!
 Dialogue: 0,0:07:16.46,0:07:20.09,Main,Youm,0,0,0,,Doesn't it? \NShe's the cultured type, unlike me.
@@ -170,28 +170,28 @@ Dialogue: 0,0:07:48.57,0:07:53.16,Main,Youm,0,0,0,,I dunno what I'm gonna do abo
 Dialogue: 0,0:07:53.62,0:07:56.46,Main,Rimuru,0,0,0,,And that's why you became \Nthe knight captain?
 Dialogue: 0,0:07:56.83,0:07:59.04,Main,Grucius,0,0,0,,I turned him down, actually.
 Dialogue: 0,0:07:59.04,0:08:01.54,Main,Grucius,0,0,0,,But he just wouldn't shut up about it.
-Dialogue: 0,0:08:01.92,0:08:06.80,Main - Top,Grucius,0,0,0,,I still consider myself one of Lord \NCarrion's Animal King's Brigade.
+Dialogue: 0,0:08:01.92,0:08:06.80,Main - Top,Grucius,0,0,0,,I still consider myself one of Lord \NCarillon's Animal King's Brigade.
 Dialogue: 0,0:08:07.12,0:08:11.14,Main,Grucius,0,0,0,,I'll keep looking out for this \Ndoofus for a while, though.
 Dialogue: 0,0:08:11.14,0:08:13.06,Main,Youm,0,0,0,,Shut up! You're the doofus!
-Dialogue: 0,0:08:13.06,0:08:14.52,Main,Grucius,0,0,0,,Excuse me, Youm the Idiot?!
+Dialogue: 0,0:08:13.06,0:08:14.52,Main,Grucius,0,0,0,,Excuse me, Yohm the Idiot?!
 Dialogue: 0,0:08:14.52,0:08:16.77,Main,Youm,0,0,0,,You're the idiot!
 Dialogue: 0,0:08:16.10,0:08:16.77,Main,Grucius,0,0,0,,What?!
-Dialogue: 0,0:08:16.77,0:08:19.65,Main,Edgar,0,0,0,,Please, King Youm and Captain Grucius!
+Dialogue: 0,0:08:16.77,0:08:19.65,Main,Edgar,0,0,0,,Please, King Yohm and Captain Gruecith!
 Dialogue: 0,0:08:19.65,0:08:21.86,Main - Top,Edgar,0,0,0,,You're being rude to Demon Lord Rimuru!
 Dialogue: 0,0:08:22.52,0:08:23.69,Main - Top,Youm,0,0,0,,Edgar...
 Dialogue: 0,0:08:23.90,0:08:25.69,Main,Youm,0,0,0,,You're such a stick in the mud.
 Dialogue: 0,0:08:26.82,0:08:28.24,Main,Grucius,0,0,0,,Aw, he's fine.
 Dialogue: 0,0:08:28.24,0:08:30.17,Main,Grucius,0,0,0,,He's got a better head \Non his shoulders than you.
 Dialogue: 0,0:08:30.17,0:08:32.49,Main,Grucius,0,0,0,,He's the perfect candidate \Nto be your successor.
-Dialogue: 0,0:08:32.49,0:08:34.20,Main,Edgar,0,0,0,,Captain Grucius!
+Dialogue: 0,0:08:32.49,0:08:34.20,Main,Edgar,0,0,0,,Captain Gruecith!
 Dialogue: 0,0:08:34.20,0:08:36.62,Main,Edgar,0,0,0,,You mustn't make such jokes!
-Dialogue: 0,0:08:36.62,0:08:38.87,Main,Edgar,0,0,0,,I'm working my hardest as King Youm's aide
+Dialogue: 0,0:08:36.62,0:08:38.87,Main,Edgar,0,0,0,,I'm working my hardest as King Yohm's aide
 Dialogue: 0,0:08:38.87,0:08:42.54,Main,Edgar,0,0,0,,to ensure that he becomes a fine king!
 Dialogue: 0,0:08:42.82,0:08:44.63,Main,Rimuru,0,0,0,,So you're Edgar-kun?
 Dialogue: 0,0:08:45.34,0:08:48.01,Main,Rimuru,0,0,0,,You're King Edmaris's son, right?
 Dialogue: 0,0:08:48.01,0:08:51.14,Main,Edgar,0,0,0,,Y-Yes... though he's the former king.
 Dialogue: 0,0:08:51.56,0:08:53.82,Main,Rimuru,0,0,0,,Your job's tough, but keep at it, okay?
-Dialogue: 0,0:08:57.06,0:09:01.44,Main,Rimuru,0,0,0,,Now, since you kept your promise to me, \NYoum-kun, I have a present for you.
+Dialogue: 0,0:08:57.06,0:09:01.44,Main,Rimuru,0,0,0,,Now, since you kept your promise to me, \NYohm-kun, I have a present for you.
 Dialogue: 0,0:09:01.98,0:09:02.73,Main,Rimuru,0,0,0,,Diablo.
 Dialogue: 0,0:09:03.07,0:09:04.44,Main,Diablo,0,0,0,,At once, Great Rimuru.
 Dialogue: 0,0:09:05.02,0:09:06.07,Main,Diablo,0,0,0,,Here it is.
@@ -199,22 +199,22 @@ Dialogue: 0,0:09:11.95,0:09:13.87,Main,Youm,0,0,0,,What's this, Master?
 Dialogue: 0,0:09:13.87,0:09:14.58,Main,Edgar,0,0,0,,Y...
 Dialogue: 0,0:09:14.99,0:09:18.04,Main,Edgar,0,0,0,,You're going to cancel what remains \Nof the reparations we owe?!
 Dialogue: 0,0:09:18.25,0:09:19.12,Main,Rimuru,0,0,0,,Yeah.
-Dialogue: 0,0:09:19.12,0:09:22.54,Main,Rimuru,0,0,0,,Now that Youm is king, \Nit's no longer necessary.
+Dialogue: 0,0:09:19.12,0:09:22.54,Main,Rimuru,0,0,0,,Now that Yohm is king, \Nit's no longer necessary.
 Dialogue: 0,0:09:22.96,0:09:26.30,Main,Rimuru,0,0,0,,We've already gotten 1,500 \Nstellar gold coins of it.
 Dialogue: 0,0:09:26.59,0:09:27.67,Main,Edgar,0,0,0,,Wait a moment!
-Dialogue: 0,0:09:27.67,0:09:29.76,Main,Edgar,0,0,0,,That would make King Youm the king
+Dialogue: 0,0:09:27.67,0:09:29.76,Main,Edgar,0,0,0,,That would make King Yohm the king
 Dialogue: 0,0:09:29.76,0:09:32.89,Main,Edgar,0,0,0,,who bargained with a Demon Lord \Nto lower his reparations!
-Dialogue: 0,0:09:34.18,0:09:37.31,Main,Rimuru,0,0,0,,Which will boost your \Nreputation even more, Youm-kun.
+Dialogue: 0,0:09:34.18,0:09:37.31,Main,Rimuru,0,0,0,,Which will boost your \Nreputation even more, Yohm-kun.
 Dialogue: 0,0:09:38.93,0:09:40.98,Main,Youm,0,0,0,,I don't really get it,
 Dialogue: 0,0:09:40.98,0:09:43.77,Main,Youm,0,0,0,,but if you say so, it must be correct.
 Dialogue: 0,0:09:44.77,0:09:47.32,Main,Youm,0,0,0,,Anyway, let's get together \Nfor drinks later.
 Dialogue: 0,0:09:47.82,0:09:48.90,Main,Youm,0,0,0,,Let's go, people!
 Dialogue: 0,0:09:54.70,0:09:56.62,Italics,Rimuru,0,0,0,,I finally got some free time,
-Dialogue: 0,0:09:56.62,0:09:58.83,Italics,Rimuru,0,0,0,,so I paid a visit to Engrassia.
+Dialogue: 0,0:09:56.62,0:09:58.83,Italics,Rimuru,0,0,0,,so I paid a visit to Englesia.
 Dialogue: 0,0:10:00.54,0:10:02.58,Main,Yuuki,0,0,0,,Rimuru-san! Long time no see!
 Dialogue: 0,0:10:02.58,0:10:04.33,Main,Yuuki,0,0,0,,I hear you've been quite busy.
 Dialogue: 0,0:10:04.71,0:10:06.84,Main,Rimuru,0,0,0,,"Busy" doesn't even cover it.
-Dialogue: 0,0:10:06.84,0:10:10.80,Main,Rimuru,0,0,0,,Hinata attacked me, \NFalmuth's army attacked us,
+Dialogue: 0,0:10:06.84,0:10:10.80,Main,Rimuru,0,0,0,,Hinata attacked me, \NFarmus's army attacked us,
 Dialogue: 0,0:10:10.80,0:10:13.68,Main,Rimuru,0,0,0,,and then the Demon Lords called me out.
 Dialogue: 0,0:10:14.02,0:10:16.68,Main,Rimuru,0,0,0,,I've been through more \Nthat you would believe.
 Dialogue: 0,0:10:16.68,0:10:20.18,Main,Rimuru,0,0,0,,That can't be summed up as just "busy."
@@ -235,14 +235,14 @@ Dialogue: 0,0:11:02.56,0:11:04.27,Main,Yuuki,0,0,0,,Of course I'm going!
 Dialogue: 0,0:11:04.27,0:11:07.19,Main,Yuuki,0,0,0,,That's why I busted my \Nbutt finishing all my work!
 Dialogue: 0,0:11:08.40,0:11:13.49,Main,Yuuki,0,0,0,,And I have a reliable subordinate I can \Ntrust to handle things while I'm gone.
 Dialogue: 0,0:11:14.70,0:11:16.05,Main,Yuuki,0,0,0,,Let me introduce you.
-Dialogue: 0,0:11:16.05,0:11:19.74,Main,Yuuki,0,0,0,,This is Kagali, \Nthe submaster of the Free Union.
+Dialogue: 0,0:11:16.05,0:11:19.74,Main,Yuuki,0,0,0,,This is Kagali, \Nthe submaster of the Free Guild.
 Dialogue: 0,0:11:20.16,0:11:22.45,Main,Kagali,0,0,0,,Greetings, Demon Lord Rimuru.
 Dialogue: 0,0:11:22.79,0:11:24.58,Main,Kagali,0,0,0,,It's an honor to meet you.
 Dialogue: 0,0:11:25.25,0:11:28.96,Main,Rimuru,0,0,0,,Nice to meet you. \NI don't remember seeing you before.
 Dialogue: 0,0:11:30.04,0:11:32.01,Main,Kagali,0,0,0,,That's to be expected.
 Dialogue: 0,0:11:32.01,0:11:35.24,Main,Kagali,0,0,0,,I only just returned here.
 Dialogue: 0,0:11:37.22,0:11:39.39,Main,Kagali,0,0,0,,I make a living exploring ruins.
-Dialogue: 0,0:11:39.68,0:11:44.10,Main,Kagali,0,0,0,,Just days ago, I was in the \NWestern Provinces traversing Soma,
+Dialogue: 0,0:11:39.68,0:11:44.10,Main,Kagali,0,0,0,,Just days ago, I was in the \NWestern Nations traversing Soma,
 Dialogue: 0,0:11:44.10,0:11:46.35,Main,Kagali,0,0,0,,the largest ancient ruin in the world.
 Dialogue: 0,0:11:47.19,0:11:50.15,Main,Yuuki,0,0,0,,Part of the profits made from the sale \Nof the artifacts she finds in ruins
 Dialogue: 0,0:11:50.15,0:11:52.73,Main,Yuuki,0,0,0,,is set aside as her pay.
@@ -254,7 +254,7 @@ Dialogue: 0,0:12:05.70,0:12:07.75,Main,Rimuru,0,0,0,,Can I ask you one thing?
 Dialogue: 0,0:12:07.75,0:12:10.63,Main,Rimuru,0,0,0,,Who gets to claim ownership of the ruins?
 Dialogue: 0,0:12:11.02,0:12:14.09,Main,Rimuru,0,0,0,,Are they managed \Nby the country they're found in?
 Dialogue: 0,0:12:14.09,0:12:16.76,Main,Yuuki,0,0,0,,Well, that's difficult to say.
-Dialogue: 0,0:12:17.51,0:12:22.18,Main,Yuuki,0,0,0,,In the case of Soma, \Nthe Free Union is in charge,
+Dialogue: 0,0:12:17.51,0:12:22.18,Main,Yuuki,0,0,0,,In the case of Soma, \Nthe Free Guild is in charge,
 Dialogue: 0,0:12:22.18,0:12:23.64,Main,Yuuki,0,0,0,,but the location is...
 Dialogue: 0,0:12:23.64,0:12:23.68,Map,Text,0,0,0,,{=21}{\pos(1258,632)\fscx90\fscy90\frz18.16\b1\bord2\c&H5AABC3&\3c&H78B8CD&\blur2}Jura Tempest Federation
 Dialogue: 0,0:12:23.68,0:12:23.72,Map,Text,0,0,0,,{=21}{\pos(1261.63,632.2)\fscx90.26\fscy90.26\frz18.16\b1\bord2\c&H5AABC3&\3c&H78B8CD&\blur2}Jura Tempest Federation
@@ -658,402 +658,402 @@ Dialogue: 1,0:12:31.85,0:12:31.89,Map,Text,0,0,0,,{=20}{\pos(2049.61,675.14)\fsc
 Dialogue: 1,0:12:31.89,0:12:31.94,Map,Text,0,0,0,,{=20}{\pos(2049.61,675.14)\fscx148.14\fscy148.14\frz18.16\b1\1c&H061223&\4a&HFF&\blur0.6}Jura Tempest Federation
 Dialogue: 1,0:12:31.94,0:12:31.98,Map,Text,0,0,0,,{=20}{\pos(2049.61,675.14)\fscx148.14\fscy148.14\frz18.16\b1\1c&H051121&\4a&HFF&\blur0.6}Jura Tempest Federation
 Dialogue: 1,0:12:31.98,0:12:41.65,Map,Text,0,0,0,,{=20}{\pos(2049.61,675.14)\fscx148.14\fscy148.14\frz18.16\b1\1c&H051020&\4a&HFF&\blur0.6}Jura Tempest Federation
-Dialogue: 0,0:12:23.64,0:12:23.68,Map,Text,0,0,0,,{=29}{\pos(880,646)\fscx70\fscy70\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:23.68,0:12:23.72,Map,Text,0,0,0,,{=29}{\pos(882.51,646.24)\fscx70.18\fscy70.18\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:23.72,0:12:23.76,Map,Text,0,0,0,,{=29}{\pos(885.03,646.48)\fscx70.42\fscy70.42\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:23.76,0:12:23.80,Map,Text,0,0,0,,{=29}{\pos(887.56,646.71)\fscx70.65\fscy70.65\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:23.80,0:12:23.84,Map,Text,0,0,0,,{=29}{\pos(890.1,646.96)\fscx70.84\fscy70.84\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:23.84,0:12:23.89,Map,Text,0,0,0,,{=29}{\pos(892.68,647.21)\fscx71.05\fscy71.05\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:23.89,0:12:23.93,Map,Text,0,0,0,,{=29}{\pos(895.24,647.47)\fscx71.25\fscy71.25\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:23.93,0:12:23.97,Map,Text,0,0,0,,{=29}{\pos(897.84,647.71)\fscx71.45\fscy71.45\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:23.97,0:12:24.01,Map,Text,0,0,0,,{=29}{\pos(900.43,647.95)\fscx71.67\fscy71.67\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.01,0:12:24.05,Map,Text,0,0,0,,{=29}{\pos(903.07,648.19)\fscx71.89\fscy71.89\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.05,0:12:24.09,Map,Text,0,0,0,,{=29}{\pos(905.71,648.46)\fscx72.1\fscy72.1\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.09,0:12:24.14,Map,Text,0,0,0,,{=29}{\pos(908.36,648.71)\fscx72.33\fscy72.33\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.14,0:12:24.18,Map,Text,0,0,0,,{=29}{\pos(911.02,648.97)\fscx72.54\fscy72.54\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.18,0:12:24.22,Map,Text,0,0,0,,{=29}{\pos(913.71,649.23)\fscx72.77\fscy72.77\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.22,0:12:24.26,Map,Text,0,0,0,,{=29}{\pos(916.42,649.49)\fscx72.99\fscy72.99\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.26,0:12:24.30,Map,Text,0,0,0,,{=29}{\pos(919.14,649.74)\fscx73.23\fscy73.23\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.30,0:12:24.34,Map,Text,0,0,0,,{=29}{\pos(921.85,650)\fscx73.45\fscy73.45\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.34,0:12:24.39,Map,Text,0,0,0,,{=29}{\pos(924.6,650.25)\fscx73.67\fscy73.67\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.39,0:12:24.43,Map,Text,0,0,0,,{=29}{\pos(927.37,650.52)\fscx73.91\fscy73.91\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.43,0:12:24.47,Map,Text,0,0,0,,{=29}{\pos(930.15,650.79)\fscx74.13\fscy74.13\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.47,0:12:24.51,Map,Text,0,0,0,,{=29}{\pos(932.95,651.05)\fscx74.37\fscy74.37\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.51,0:12:24.55,Map,Text,0,0,0,,{=29}{\pos(935.77,651.31)\fscx74.61\fscy74.61\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.55,0:12:24.59,Map,Text,0,0,0,,{=29}{\pos(938.6,651.59)\fscx74.83\fscy74.83\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.59,0:12:24.64,Map,Text,0,0,0,,{=29}{\pos(941.45,651.86)\fscx75.08\fscy75.08\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.64,0:12:24.68,Map,Text,0,0,0,,{=29}{\pos(944.31,652.13)\fscx75.31\fscy75.31\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.68,0:12:24.72,Map,Text,0,0,0,,{=29}{\pos(947.19,652.4)\fscx75.54\fscy75.54\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.72,0:12:24.76,Map,Text,0,0,0,,{=29}{\pos(950.08,652.69)\fscx75.77\fscy75.77\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.76,0:12:24.80,Map,Text,0,0,0,,{=29}{\pos(952.99,652.97)\fscx76.01\fscy76.01\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.80,0:12:24.84,Map,Text,0,0,0,,{=29}{\pos(955.91,653.24)\fscx76.26\fscy76.26\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.84,0:12:24.89,Map,Text,0,0,0,,{=29}{\pos(958.86,653.53)\fscx76.5\fscy76.5\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.89,0:12:24.93,Map,Text,0,0,0,,{=29}{\pos(961.82,653.8)\fscx76.75\fscy76.75\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.93,0:12:24.97,Map,Text,0,0,0,,{=29}{\pos(964.81,654.08)\fscx77\fscy77\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:24.97,0:12:25.01,Map,Text,0,0,0,,{=29}{\pos(967.79,654.36)\fscx77.25\fscy77.25\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.01,0:12:25.05,Map,Text,0,0,0,,{=29}{\pos(970.81,654.66)\fscx77.51\fscy77.51\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.05,0:12:25.09,Map,Text,0,0,0,,{=29}{\pos(973.85,654.95)\fscx77.76\fscy77.76\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.09,0:12:25.14,Map,Text,0,0,0,,{=29}{\pos(976.89,655.24)\fscx78.01\fscy78.01\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.14,0:12:25.18,Map,Text,0,0,0,,{=29}{\pos(979.95,655.53)\fscx78.26\fscy78.26\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.18,0:12:25.22,Map,Text,0,0,0,,{=29}{\pos(983.03,655.83)\fscx78.5\fscy78.5\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.22,0:12:25.26,Map,Text,0,0,0,,{=29}{\pos(986.14,656.12)\fscx78.77\fscy78.77\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.26,0:12:25.30,Map,Text,0,0,0,,{=29}{\pos(989.24,656.4)\fscx79.03\fscy79.03\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.30,0:12:25.35,Map,Text,0,0,0,,{=29}{\pos(992.37,656.7)\fscx79.31\fscy79.31\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.35,0:12:25.39,Map,Text,0,0,0,,{=29}{\pos(995.53,657.01)\fscx79.55\fscy79.55\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.39,0:12:25.43,Map,Text,0,0,0,,{=29}{\pos(998.69,657.32)\fscx79.81\fscy79.81\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.43,0:12:25.47,Map,Text,0,0,0,,{=29}{\pos(1001.86,657.62)\fscx80.07\fscy80.07\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.47,0:12:25.51,Map,Text,0,0,0,,{=29}{\pos(1005.06,657.91)\fscx80.36\fscy80.36\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.51,0:12:25.55,Map,Text,0,0,0,,{=29}{\pos(1008.28,658.22)\fscx80.61\fscy80.61\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.55,0:12:25.60,Map,Text,0,0,0,,{=29}{\pos(1011.51,658.51)\fscx80.92\fscy80.92\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.60,0:12:25.64,Map,Text,0,0,0,,{=29}{\pos(1014.75,658.83)\fscx81.19\fscy81.19\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.64,0:12:25.68,Map,Text,0,0,0,,{=29}{\pos(1018.03,659.14)\fscx81.46\fscy81.46\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.68,0:12:25.72,Map,Text,0,0,0,,{=29}{\pos(1021.31,659.44)\fscx81.73\fscy81.73\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.72,0:12:25.76,Map,Text,0,0,0,,{=29}{\pos(1024.61,659.78)\fscx81.98\fscy81.98\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.76,0:12:25.80,Map,Text,0,0,0,,{=29}{\pos(1027.92,660.09)\fscx82.26\fscy82.26\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.80,0:12:25.85,Map,Text,0,0,0,,{=29}{\pos(1031.26,660.4)\fscx82.54\fscy82.54\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.85,0:12:25.89,Map,Text,0,0,0,,{=29}{\pos(1034.61,660.72)\fscx82.83\fscy82.83\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.89,0:12:25.93,Map,Text,0,0,0,,{=29}{\pos(1037.96,661.07)\fscx83.08\fscy83.08\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.93,0:12:25.97,Map,Text,0,0,0,,{=29}{\pos(1041.34,661.37)\fscx83.37\fscy83.37\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:25.97,0:12:26.01,Map,Text,0,0,0,,{=29}{\pos(1044.76,661.7)\fscx83.63\fscy83.63\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.01,0:12:26.05,Map,Text,0,0,0,,{=29}{\pos(1048.17,662.04)\fscx83.93\fscy83.93\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.05,0:12:26.10,Map,Text,0,0,0,,{=29}{\pos(1051.58,662.37)\fscx84.2\fscy84.2\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.10,0:12:26.14,Map,Text,0,0,0,,{=29}{\pos(1055.03,662.71)\fscx84.47\fscy84.47\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.14,0:12:26.18,Map,Text,0,0,0,,{=29}{\pos(1058.51,663.02)\fscx84.78\fscy84.78\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.18,0:12:26.22,Map,Text,0,0,0,,{=29}{\pos(1061.99,663.37)\fscx85.06\fscy85.06\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.22,0:12:26.26,Map,Text,0,0,0,,{=29}{\pos(1065.48,663.7)\fscx85.35\fscy85.35\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.26,0:12:26.30,Map,Text,0,0,0,,{=29}{\pos(1068.97,664.03)\fscx85.64\fscy85.64\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.30,0:12:26.35,Map,Text,0,0,0,,{=29}{\pos(1072.52,664.38)\fscx85.91\fscy85.91\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.35,0:12:26.39,Map,Text,0,0,0,,{=29}{\pos(1076.07,664.7)\fscx86.22\fscy86.22\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.39,0:12:26.43,Map,Text,0,0,0,,{=29}{\pos(1079.63,665.04)\fscx86.51\fscy86.51\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.43,0:12:26.47,Map,Text,0,0,0,,{=29}{\pos(1083.2,665.39)\fscx86.81\fscy86.81\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.47,0:12:26.51,Map,Text,0,0,0,,{=29}{\pos(1086.78,665.74)\fscx87.1\fscy87.1\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.51,0:12:26.55,Map,Text,0,0,0,,{=29}{\pos(1090.4,666.08)\fscx87.4\fscy87.4\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.55,0:12:26.60,Map,Text,0,0,0,,{=29}{\pos(1094.01,666.42)\fscx87.71\fscy87.71\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.60,0:12:26.64,Map,Text,0,0,0,,{=29}{\pos(1097.65,666.75)\fscx88.02\fscy88.02\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.64,0:12:26.68,Map,Text,0,0,0,,{=29}{\pos(1101.29,667.11)\fscx88.31\fscy88.31\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.68,0:12:26.72,Map,Text,0,0,0,,{=29}{\pos(1104.95,667.45)\fscx88.6\fscy88.6\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.72,0:12:26.76,Map,Text,0,0,0,,{=29}{\pos(1108.61,667.82)\fscx88.91\fscy88.91\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.76,0:12:26.80,Map,Text,0,0,0,,{=29}{\pos(1112.32,668.17)\fscx89.22\fscy89.22\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.80,0:12:26.85,Map,Text,0,0,0,,{=29}{\pos(1116.02,668.51)\fscx89.5\fscy89.5\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.85,0:12:26.89,Map,Text,0,0,0,,{=29}{\pos(1119.74,668.88)\fscx89.82\fscy89.82\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.89,0:12:26.93,Map,Text,0,0,0,,{=29}{\pos(1123.48,669.23)\fscx90.13\fscy90.13\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.93,0:12:26.97,Map,Text,0,0,0,,{=29}{\pos(1127.23,669.58)\fscx90.43\fscy90.43\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:26.97,0:12:27.01,Map,Text,0,0,0,,{=29}{\pos(1130.98,669.95)\fscx90.74\fscy90.74\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.01,0:12:27.06,Map,Text,0,0,0,,{=29}{\pos(1134.77,670.31)\fscx91.06\fscy91.06\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.06,0:12:27.10,Map,Text,0,0,0,,{=29}{\pos(1138.56,670.65)\fscx91.39\fscy91.39\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.10,0:12:27.14,Map,Text,0,0,0,,{=29}{\pos(1142.34,671.03)\fscx91.68\fscy91.68\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.14,0:12:27.18,Map,Text,0,0,0,,{=29}{\pos(1146.13,671.41)\fscx91.98\fscy91.98\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.18,0:12:27.22,Map,Text,0,0,0,,{=29}{\pos(1149.93,671.75)\fscx92.31\fscy92.31\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.22,0:12:27.26,Map,Text,0,0,0,,{=29}{\pos(1153.74,672.14)\fscx92.6\fscy92.6\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.26,0:12:27.31,Map,Text,0,0,0,,{=29}{\pos(1157.6,672.51)\fscx92.94\fscy92.94\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.31,0:12:27.35,Map,Text,0,0,0,,{=29}{\pos(1161.43,672.85)\fscx93.23\fscy93.23\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.35,0:12:27.39,Map,Text,0,0,0,,{=29}{\pos(1165.28,673.24)\fscx93.58\fscy93.58\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.39,0:12:27.43,Map,Text,0,0,0,,{=29}{\pos(1169.12,673.6)\fscx93.89\fscy93.89\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.43,0:12:27.47,Map,Text,0,0,0,,{=29}{\pos(1173,673.93)\fscx94.22\fscy94.22\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.47,0:12:27.51,Map,Text,0,0,0,,{=29}{\pos(1176.89,674.34)\fscx94.54\fscy94.54\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.51,0:12:27.56,Map,Text,0,0,0,,{=29}{\pos(1180.77,674.7)\fscx94.86\fscy94.86\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.56,0:12:27.60,Map,Text,0,0,0,,{=29}{\pos(1184.67,675.07)\fscx95.2\fscy95.2\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.60,0:12:27.64,Map,Text,0,0,0,,{=29}{\pos(1188.55,675.45)\fscx95.51\fscy95.51\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.64,0:12:27.68,Map,Text,0,0,0,,{=29}{\pos(1192.45,675.81)\fscx95.82\fscy95.82\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.68,0:12:27.72,Map,Text,0,0,0,,{=29}{\pos(1196.35,676.18)\fscx96.15\fscy96.15\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.72,0:12:27.76,Map,Text,0,0,0,,{=29}{\pos(1200.27,676.56)\fscx96.47\fscy96.47\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.76,0:12:27.81,Map,Text,0,0,0,,{=29}{\pos(1204.19,676.93)\fscx96.79\fscy96.79\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.81,0:12:27.85,Map,Text,0,0,0,,{=29}{\pos(1208.1,677.31)\fscx97.12\fscy97.12\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.85,0:12:27.89,Map,Text,0,0,0,,{=29}{\pos(1212.02,677.69)\fscx97.44\fscy97.44\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.89,0:12:27.93,Map,Text,0,0,0,,{=29}{\pos(1215.95,678.05)\fscx97.78\fscy97.78\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.93,0:12:27.97,Map,Text,0,0,0,,{=29}{\pos(1219.87,678.42)\fscx98.1\fscy98.1\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:27.97,0:12:28.01,Map,Text,0,0,0,,{=29}{\pos(1223.79,678.8)\fscx98.42\fscy98.42\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.01,0:12:28.06,Map,Text,0,0,0,,{=29}{\pos(1227.71,679.18)\fscx98.74\fscy98.74\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.06,0:12:28.10,Map,Text,0,0,0,,{=29}{\pos(1231.63,679.56)\fscx99.06\fscy99.06\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.10,0:12:28.14,Map,Text,0,0,0,,{=29}{\pos(1235.54,679.93)\fscx99.39\fscy99.39\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.14,0:12:28.18,Map,Text,0,0,0,,{=29}{\pos(1239.47,680.3)\fscx99.71\fscy99.71\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.18,0:12:28.22,Map,Text,0,0,0,,{=29}{\pos(1243.38,680.68)\fscx100.05\fscy100.05\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.22,0:12:28.26,Map,Text,0,0,0,,{=29}{\pos(1247.27,681.05)\fscx100.36\fscy100.36\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.26,0:12:28.31,Map,Text,0,0,0,,{=29}{\pos(1251.16,681.43)\fscx100.67\fscy100.67\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.31,0:12:28.35,Map,Text,0,0,0,,{=29}{\pos(1255.07,681.8)\fscx101\fscy101\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.35,0:12:28.39,Map,Text,0,0,0,,{=29}{\pos(1258.96,682.18)\fscx101.31\fscy101.31\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.39,0:12:28.43,Map,Text,0,0,0,,{=29}{\pos(1262.83,682.54)\fscx101.63\fscy101.63\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.43,0:12:28.47,Map,Text,0,0,0,,{=29}{\pos(1266.7,682.92)\fscx101.97\fscy101.97\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.47,0:12:28.52,Map,Text,0,0,0,,{=29}{\pos(1270.56,683.27)\fscx102.28\fscy102.28\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.52,0:12:28.56,Map,Text,0,0,0,,{=29}{\pos(1274.41,683.65)\fscx102.6\fscy102.6\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.56,0:12:28.60,Map,Text,0,0,0,,{=29}{\pos(1278.24,684.01)\fscx102.92\fscy102.92\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.60,0:12:28.64,Map,Text,0,0,0,,{=29}{\pos(1282.06,684.37)\fscx103.24\fscy103.24\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.64,0:12:28.68,Map,Text,0,0,0,,{=29}{\pos(1285.87,684.74)\fscx103.54\fscy103.54\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.68,0:12:28.72,Map,Text,0,0,0,,{=29}{\pos(1289.66,685.09)\fscx103.86\fscy103.86\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.72,0:12:28.77,Map,Text,0,0,0,,{=29}{\pos(1293.44,685.47)\fscx104.17\fscy104.17\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.77,0:12:28.81,Map,Text,0,0,0,,{=29}{\pos(1297.19,685.83)\fscx104.45\fscy104.45\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.81,0:12:28.85,Map,Text,0,0,0,,{=29}{\pos(1300.92,686.18)\fscx104.78\fscy104.78\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.85,0:12:28.89,Map,Text,0,0,0,,{=29}{\pos(1304.61,686.54)\fscx105.08\fscy105.08\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.89,0:12:28.93,Map,Text,0,0,0,,{=29}{\pos(1308.31,686.89)\fscx105.39\fscy105.39\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.93,0:12:28.97,Map,Text,0,0,0,,{=29}{\pos(1311.96,687.25)\fscx105.68\fscy105.68\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:28.97,0:12:29.02,Map,Text,0,0,0,,{=29}{\pos(1315.61,687.59)\fscx105.98\fscy105.98\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.02,0:12:29.06,Map,Text,0,0,0,,{=29}{\pos(1319.21,687.93)\fscx106.29\fscy106.29\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.06,0:12:29.10,Map,Text,0,0,0,,{=29}{\pos(1322.82,688.27)\fscx106.6\fscy106.6\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.10,0:12:29.14,Map,Text,0,0,0,,{=29}{\pos(1326.37,688.62)\fscx106.87\fscy106.87\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.14,0:12:29.18,Map,Text,0,0,0,,{=29}{\pos(1329.89,688.96)\fscx107.17\fscy107.17\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.18,0:12:29.22,Map,Text,0,0,0,,{=29}{\pos(1333.37,689.28)\fscx107.45\fscy107.45\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.22,0:12:29.27,Map,Text,0,0,0,,{=29}{\pos(1336.84,689.6)\fscx107.77\fscy107.77\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.27,0:12:29.31,Map,Text,0,0,0,,{=29}{\pos(1340.25,689.94)\fscx108.04\fscy108.04\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.31,0:12:29.35,Map,Text,0,0,0,,{=29}{\pos(1343.64,690.24)\fscx108.32\fscy108.32\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.35,0:12:29.39,Map,Text,0,0,0,,{=29}{\pos(1346.98,690.58)\fscx108.59\fscy108.59\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.39,0:12:29.43,Map,Text,0,0,0,,{=29}{\pos(1350.3,690.9)\fscx108.87\fscy108.87\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.43,0:12:29.47,Map,Text,0,0,0,,{=29}{\pos(1353.54,691.2)\fscx109.12\fscy109.12\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.47,0:12:29.52,Map,Text,0,0,0,,{=29}{\pos(1356.77,691.5)\fscx109.4\fscy109.4\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.52,0:12:29.56,Map,Text,0,0,0,,{=29}{\pos(1359.93,691.81)\fscx109.65\fscy109.65\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.56,0:12:29.60,Map,Text,0,0,0,,{=29}{\pos(1363.06,692.11)\fscx109.89\fscy109.89\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.60,0:12:29.64,Map,Text,0,0,0,,{=29}{\pos(1366.14,692.4)\fscx110.17\fscy110.17\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.64,0:12:29.68,Map,Text,0,0,0,,{=29}{\pos(1369.16,692.7)\fscx110.43\fscy110.43\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.68,0:12:29.72,Map,Text,0,0,0,,{=29}{\pos(1372.14,692.97)\fscx110.66\fscy110.66\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.72,0:12:29.77,Map,Text,0,0,0,,{=29}{\pos(1375.06,693.25)\fscx110.91\fscy110.91\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.77,0:12:29.81,Map,Text,0,0,0,,{=29}{\pos(1377.92,693.52)\fscx111.16\fscy111.16\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.81,0:12:29.85,Map,Text,0,0,0,,{=29}{\pos(1380.72,693.79)\fscx111.37\fscy111.37\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.85,0:12:29.89,Map,Text,0,0,0,,{=29}{\pos(1383.44,694.04)\fscx111.61\fscy111.61\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.89,0:12:29.93,Map,Text,0,0,0,,{=29}{\pos(1386.13,694.31)\fscx111.82\fscy111.82\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.93,0:12:29.97,Map,Text,0,0,0,,{=29}{\pos(1388.72,694.56)\fscx112.04\fscy112.04\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:29.97,0:12:30.02,Map,Text,0,0,0,,{=29}{\pos(1391.29,694.81)\fscx112.25\fscy112.25\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.02,0:12:30.06,Map,Text,0,0,0,,{=29}{\pos(1393.74,695.03)\fscx112.44\fscy112.44\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.06,0:12:30.10,Map,Text,0,0,0,,{=29}{\pos(1396.17,695.27)\fscx112.62\fscy112.62\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.10,0:12:30.14,Map,Text,0,0,0,,{=29}{\pos(1398.51,695.48)\fscx112.85\fscy112.85\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.14,0:12:30.18,Map,Text,0,0,0,,{=29}{\pos(1400.76,695.71)\fscx113.02\fscy113.02\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.18,0:12:30.23,Map,Text,0,0,0,,{=29}{\pos(1402.94,695.9)\fscx113.21\fscy113.21\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.23,0:12:30.27,Map,Text,0,0,0,,{=29}{\pos(1405.06,696.11)\fscx113.39\fscy113.39\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.27,0:12:30.31,Map,Text,0,0,0,,{=29}{\pos(1407.11,696.3)\fscx113.56\fscy113.56\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.31,0:12:30.35,Map,Text,0,0,0,,{=29}{\pos(1409.04,696.49)\fscx113.73\fscy113.73\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.35,0:12:30.39,Map,Text,0,0,0,,{=29}{\pos(1410.91,696.68)\fscx113.88\fscy113.88\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.39,0:12:30.43,Map,Text,0,0,0,,{=29}{\pos(1412.69,696.85)\fscx114.02\fscy114.02\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.43,0:12:30.48,Map,Text,0,0,0,,{=29}{\pos(1414.35,697.01)\fscx114.14\fscy114.14\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.48,0:12:30.52,Map,Text,0,0,0,,{=29}{\pos(1415.98,697.15)\fscx114.29\fscy114.29\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.52,0:12:30.56,Map,Text,0,0,0,,{=29}{\pos(1417.47,697.31)\fscx114.41\fscy114.41\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.56,0:12:30.60,Map,Text,0,0,0,,{=29}{\pos(1418.89,697.43)\fscx114.55\fscy114.55\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.60,0:12:30.64,Map,Text,0,0,0,,{=29}{\pos(1420.2,697.55)\fscx114.66\fscy114.66\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.64,0:12:30.68,Map,Text,0,0,0,,{=29}{\pos(1421.43,697.68)\fscx114.73\fscy114.73\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.68,0:12:30.73,Map,Text,0,0,0,,{=29}{\pos(1422.54,697.76)\fscx114.86\fscy114.86\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.73,0:12:30.77,Map,Text,0,0,0,,{=29}{\pos(1423.58,697.86)\fscx114.93\fscy114.93\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.77,0:12:30.81,Map,Text,0,0,0,,{=29}{\pos(1424.51,697.94)\fscx115.01\fscy115.01\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.81,0:12:30.85,Map,Text,0,0,0,,{=29}{\pos(1425.31,698.05)\fscx115.07\fscy115.07\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.85,0:12:30.89,Map,Text,0,0,0,,{=29}{\pos(1426.05,698.09)\fscx115.13\fscy115.13\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.89,0:12:30.93,Map,Text,0,0,0,,{=29}{\pos(1426.64,698.15)\fscx115.17\fscy115.17\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.93,0:12:30.98,Map,Text,0,0,0,,{=29}{\pos(1427.13,698.2)\fscx115.23\fscy115.23\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:30.98,0:12:31.02,Map,Text,0,0,0,,{=29}{\pos(1427.49,698.24)\fscx115.26\fscy115.26\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:31.02,0:12:31.06,Map,Text,0,0,0,,{=29}{\pos(1427.7,698.26)\fscx115.28\fscy115.28\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:31.06,0:12:31.23,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Provinces
-Dialogue: 0,0:12:31.23,0:12:31.27,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H74B4C9&\blur2}Western Provinces
-Dialogue: 0,0:12:31.27,0:12:31.31,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H70B0C5&\blur2}Western Provinces
-Dialogue: 0,0:12:31.31,0:12:31.35,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H6CACC1&\blur2}Western Provinces
-Dialogue: 0,0:12:31.35,0:12:31.39,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H68A9BD&\blur2}Western Provinces
-Dialogue: 0,0:12:31.39,0:12:31.43,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H64A5B9&\blur2}Western Provinces
-Dialogue: 0,0:12:31.43,0:12:31.48,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H60A1B5&\blur2}Western Provinces
-Dialogue: 0,0:12:31.48,0:12:31.52,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H5D9DB1&\blur2}Western Provinces
-Dialogue: 0,0:12:31.52,0:12:31.56,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H599AAD&\blur2}Western Provinces
-Dialogue: 0,0:12:31.56,0:12:31.60,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H5596A9&\blur2}Western Provinces
-Dialogue: 0,0:12:31.60,0:12:31.64,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H5192A5&\blur2}Western Provinces
-Dialogue: 0,0:12:31.64,0:12:31.68,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H4D8EA1&\blur2}Western Provinces
-Dialogue: 0,0:12:31.68,0:12:31.73,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H498B9D&\blur2}Western Provinces
-Dialogue: 0,0:12:31.73,0:12:31.77,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H468799&\blur2}Western Provinces
-Dialogue: 0,0:12:31.77,0:12:31.81,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H428395&\blur2}Western Provinces
-Dialogue: 0,0:12:31.81,0:12:31.85,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H3E7F91&\blur2}Western Provinces
-Dialogue: 0,0:12:31.85,0:12:31.89,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H3A7C8D&\blur2}Western Provinces
-Dialogue: 0,0:12:31.89,0:12:31.94,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H367889&\blur2}Western Provinces
-Dialogue: 0,0:12:31.94,0:12:31.98,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H327485&\blur2}Western Provinces
-Dialogue: 0,0:12:31.98,0:12:41.65,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H2F7182&\blur2}Western Provinces
-Dialogue: 1,0:12:23.64,0:12:23.68,Map,Text,0,0,0,,{=28}{\pos(880,646)\fscx70\fscy70\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:23.68,0:12:23.72,Map,Text,0,0,0,,{=28}{\pos(882.51,646.24)\fscx70.18\fscy70.18\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:23.72,0:12:23.76,Map,Text,0,0,0,,{=28}{\pos(885.03,646.48)\fscx70.42\fscy70.42\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:23.76,0:12:23.80,Map,Text,0,0,0,,{=28}{\pos(887.56,646.71)\fscx70.65\fscy70.65\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:23.80,0:12:23.84,Map,Text,0,0,0,,{=28}{\pos(890.1,646.96)\fscx70.84\fscy70.84\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:23.84,0:12:23.89,Map,Text,0,0,0,,{=28}{\pos(892.68,647.21)\fscx71.05\fscy71.05\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:23.89,0:12:23.93,Map,Text,0,0,0,,{=28}{\pos(895.24,647.47)\fscx71.25\fscy71.25\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:23.93,0:12:23.97,Map,Text,0,0,0,,{=28}{\pos(897.84,647.71)\fscx71.45\fscy71.45\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:23.97,0:12:24.01,Map,Text,0,0,0,,{=28}{\pos(900.43,647.95)\fscx71.67\fscy71.67\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.01,0:12:24.05,Map,Text,0,0,0,,{=28}{\pos(903.07,648.19)\fscx71.89\fscy71.89\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.05,0:12:24.09,Map,Text,0,0,0,,{=28}{\pos(905.71,648.46)\fscx72.1\fscy72.1\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.09,0:12:24.14,Map,Text,0,0,0,,{=28}{\pos(908.36,648.71)\fscx72.33\fscy72.33\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.14,0:12:24.18,Map,Text,0,0,0,,{=28}{\pos(911.02,648.97)\fscx72.54\fscy72.54\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.18,0:12:24.22,Map,Text,0,0,0,,{=28}{\pos(913.71,649.23)\fscx72.77\fscy72.77\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.22,0:12:24.26,Map,Text,0,0,0,,{=28}{\pos(916.42,649.49)\fscx72.99\fscy72.99\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.26,0:12:24.30,Map,Text,0,0,0,,{=28}{\pos(919.14,649.74)\fscx73.23\fscy73.23\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.30,0:12:24.34,Map,Text,0,0,0,,{=28}{\pos(921.85,650)\fscx73.45\fscy73.45\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.34,0:12:24.39,Map,Text,0,0,0,,{=28}{\pos(924.6,650.25)\fscx73.67\fscy73.67\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.39,0:12:24.43,Map,Text,0,0,0,,{=28}{\pos(927.37,650.52)\fscx73.91\fscy73.91\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.43,0:12:24.47,Map,Text,0,0,0,,{=28}{\pos(930.15,650.79)\fscx74.13\fscy74.13\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.47,0:12:24.51,Map,Text,0,0,0,,{=28}{\pos(932.95,651.05)\fscx74.37\fscy74.37\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.51,0:12:24.55,Map,Text,0,0,0,,{=28}{\pos(935.77,651.31)\fscx74.61\fscy74.61\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.55,0:12:24.59,Map,Text,0,0,0,,{=28}{\pos(938.6,651.59)\fscx74.83\fscy74.83\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.59,0:12:24.64,Map,Text,0,0,0,,{=28}{\pos(941.45,651.86)\fscx75.08\fscy75.08\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.64,0:12:24.68,Map,Text,0,0,0,,{=28}{\pos(944.31,652.13)\fscx75.31\fscy75.31\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.68,0:12:24.72,Map,Text,0,0,0,,{=28}{\pos(947.19,652.4)\fscx75.54\fscy75.54\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.72,0:12:24.76,Map,Text,0,0,0,,{=28}{\pos(950.08,652.69)\fscx75.77\fscy75.77\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.76,0:12:24.80,Map,Text,0,0,0,,{=28}{\pos(952.99,652.97)\fscx76.01\fscy76.01\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.80,0:12:24.84,Map,Text,0,0,0,,{=28}{\pos(955.91,653.24)\fscx76.26\fscy76.26\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.84,0:12:24.89,Map,Text,0,0,0,,{=28}{\pos(958.86,653.53)\fscx76.5\fscy76.5\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.89,0:12:24.93,Map,Text,0,0,0,,{=28}{\pos(961.82,653.8)\fscx76.75\fscy76.75\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.93,0:12:24.97,Map,Text,0,0,0,,{=28}{\pos(964.81,654.08)\fscx77\fscy77\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:24.97,0:12:25.01,Map,Text,0,0,0,,{=28}{\pos(967.79,654.36)\fscx77.25\fscy77.25\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.01,0:12:25.05,Map,Text,0,0,0,,{=28}{\pos(970.81,654.66)\fscx77.51\fscy77.51\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.05,0:12:25.09,Map,Text,0,0,0,,{=28}{\pos(973.85,654.95)\fscx77.76\fscy77.76\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.09,0:12:25.14,Map,Text,0,0,0,,{=28}{\pos(976.89,655.24)\fscx78.01\fscy78.01\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.14,0:12:25.18,Map,Text,0,0,0,,{=28}{\pos(979.95,655.53)\fscx78.26\fscy78.26\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.18,0:12:25.22,Map,Text,0,0,0,,{=28}{\pos(983.03,655.83)\fscx78.5\fscy78.5\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.22,0:12:25.26,Map,Text,0,0,0,,{=28}{\pos(986.14,656.12)\fscx78.77\fscy78.77\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.26,0:12:25.30,Map,Text,0,0,0,,{=28}{\pos(989.24,656.4)\fscx79.03\fscy79.03\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.30,0:12:25.35,Map,Text,0,0,0,,{=28}{\pos(992.37,656.7)\fscx79.31\fscy79.31\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.35,0:12:25.39,Map,Text,0,0,0,,{=28}{\pos(995.53,657.01)\fscx79.55\fscy79.55\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.39,0:12:25.43,Map,Text,0,0,0,,{=28}{\pos(998.69,657.32)\fscx79.81\fscy79.81\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.43,0:12:25.47,Map,Text,0,0,0,,{=28}{\pos(1001.86,657.62)\fscx80.07\fscy80.07\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.47,0:12:25.51,Map,Text,0,0,0,,{=28}{\pos(1005.06,657.91)\fscx80.36\fscy80.36\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.51,0:12:25.55,Map,Text,0,0,0,,{=28}{\pos(1008.28,658.22)\fscx80.61\fscy80.61\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.55,0:12:25.60,Map,Text,0,0,0,,{=28}{\pos(1011.51,658.51)\fscx80.92\fscy80.92\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.60,0:12:25.64,Map,Text,0,0,0,,{=28}{\pos(1014.75,658.83)\fscx81.19\fscy81.19\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.64,0:12:25.68,Map,Text,0,0,0,,{=28}{\pos(1018.03,659.14)\fscx81.46\fscy81.46\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.68,0:12:25.72,Map,Text,0,0,0,,{=28}{\pos(1021.31,659.44)\fscx81.73\fscy81.73\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.72,0:12:25.76,Map,Text,0,0,0,,{=28}{\pos(1024.61,659.78)\fscx81.98\fscy81.98\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.76,0:12:25.80,Map,Text,0,0,0,,{=28}{\pos(1027.92,660.09)\fscx82.26\fscy82.26\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.80,0:12:25.85,Map,Text,0,0,0,,{=28}{\pos(1031.26,660.4)\fscx82.54\fscy82.54\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.85,0:12:25.89,Map,Text,0,0,0,,{=28}{\pos(1034.61,660.72)\fscx82.83\fscy82.83\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.89,0:12:25.93,Map,Text,0,0,0,,{=28}{\pos(1037.96,661.07)\fscx83.08\fscy83.08\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.93,0:12:25.97,Map,Text,0,0,0,,{=28}{\pos(1041.34,661.37)\fscx83.37\fscy83.37\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:25.97,0:12:26.01,Map,Text,0,0,0,,{=28}{\pos(1044.76,661.7)\fscx83.63\fscy83.63\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.01,0:12:26.05,Map,Text,0,0,0,,{=28}{\pos(1048.17,662.04)\fscx83.93\fscy83.93\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.05,0:12:26.10,Map,Text,0,0,0,,{=28}{\pos(1051.58,662.37)\fscx84.2\fscy84.2\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.10,0:12:26.14,Map,Text,0,0,0,,{=28}{\pos(1055.03,662.71)\fscx84.47\fscy84.47\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.14,0:12:26.18,Map,Text,0,0,0,,{=28}{\pos(1058.51,663.02)\fscx84.78\fscy84.78\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.18,0:12:26.22,Map,Text,0,0,0,,{=28}{\pos(1061.99,663.37)\fscx85.06\fscy85.06\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.22,0:12:26.26,Map,Text,0,0,0,,{=28}{\pos(1065.48,663.7)\fscx85.35\fscy85.35\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.26,0:12:26.30,Map,Text,0,0,0,,{=28}{\pos(1068.97,664.03)\fscx85.64\fscy85.64\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.30,0:12:26.35,Map,Text,0,0,0,,{=28}{\pos(1072.52,664.38)\fscx85.91\fscy85.91\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.35,0:12:26.39,Map,Text,0,0,0,,{=28}{\pos(1076.07,664.7)\fscx86.22\fscy86.22\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.39,0:12:26.43,Map,Text,0,0,0,,{=28}{\pos(1079.63,665.04)\fscx86.51\fscy86.51\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.43,0:12:26.47,Map,Text,0,0,0,,{=28}{\pos(1083.2,665.39)\fscx86.81\fscy86.81\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.47,0:12:26.51,Map,Text,0,0,0,,{=28}{\pos(1086.78,665.74)\fscx87.1\fscy87.1\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.51,0:12:26.55,Map,Text,0,0,0,,{=28}{\pos(1090.4,666.08)\fscx87.4\fscy87.4\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.55,0:12:26.60,Map,Text,0,0,0,,{=28}{\pos(1094.01,666.42)\fscx87.71\fscy87.71\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.60,0:12:26.64,Map,Text,0,0,0,,{=28}{\pos(1097.65,666.75)\fscx88.02\fscy88.02\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.64,0:12:26.68,Map,Text,0,0,0,,{=28}{\pos(1101.29,667.11)\fscx88.31\fscy88.31\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.68,0:12:26.72,Map,Text,0,0,0,,{=28}{\pos(1104.95,667.45)\fscx88.6\fscy88.6\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.72,0:12:26.76,Map,Text,0,0,0,,{=28}{\pos(1108.61,667.82)\fscx88.91\fscy88.91\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.76,0:12:26.80,Map,Text,0,0,0,,{=28}{\pos(1112.32,668.17)\fscx89.22\fscy89.22\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.80,0:12:26.85,Map,Text,0,0,0,,{=28}{\pos(1116.02,668.51)\fscx89.5\fscy89.5\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.85,0:12:26.89,Map,Text,0,0,0,,{=28}{\pos(1119.74,668.88)\fscx89.82\fscy89.82\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.89,0:12:26.93,Map,Text,0,0,0,,{=28}{\pos(1123.48,669.23)\fscx90.13\fscy90.13\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.93,0:12:26.97,Map,Text,0,0,0,,{=28}{\pos(1127.23,669.58)\fscx90.43\fscy90.43\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:26.97,0:12:27.01,Map,Text,0,0,0,,{=28}{\pos(1130.98,669.95)\fscx90.74\fscy90.74\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.01,0:12:27.06,Map,Text,0,0,0,,{=28}{\pos(1134.77,670.31)\fscx91.06\fscy91.06\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.06,0:12:27.10,Map,Text,0,0,0,,{=28}{\pos(1138.56,670.65)\fscx91.39\fscy91.39\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.10,0:12:27.14,Map,Text,0,0,0,,{=28}{\pos(1142.34,671.03)\fscx91.68\fscy91.68\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.14,0:12:27.18,Map,Text,0,0,0,,{=28}{\pos(1146.13,671.41)\fscx91.98\fscy91.98\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.18,0:12:27.22,Map,Text,0,0,0,,{=28}{\pos(1149.93,671.75)\fscx92.31\fscy92.31\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.22,0:12:27.26,Map,Text,0,0,0,,{=28}{\pos(1153.74,672.14)\fscx92.6\fscy92.6\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.26,0:12:27.31,Map,Text,0,0,0,,{=28}{\pos(1157.6,672.51)\fscx92.94\fscy92.94\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.31,0:12:27.35,Map,Text,0,0,0,,{=28}{\pos(1161.43,672.85)\fscx93.23\fscy93.23\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.35,0:12:27.39,Map,Text,0,0,0,,{=28}{\pos(1165.28,673.24)\fscx93.58\fscy93.58\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.39,0:12:27.43,Map,Text,0,0,0,,{=28}{\pos(1169.12,673.6)\fscx93.89\fscy93.89\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.43,0:12:27.47,Map,Text,0,0,0,,{=28}{\pos(1173,673.93)\fscx94.22\fscy94.22\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.47,0:12:27.51,Map,Text,0,0,0,,{=28}{\pos(1176.89,674.34)\fscx94.54\fscy94.54\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.51,0:12:27.56,Map,Text,0,0,0,,{=28}{\pos(1180.77,674.7)\fscx94.86\fscy94.86\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.56,0:12:27.60,Map,Text,0,0,0,,{=28}{\pos(1184.67,675.07)\fscx95.2\fscy95.2\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.60,0:12:27.64,Map,Text,0,0,0,,{=28}{\pos(1188.55,675.45)\fscx95.51\fscy95.51\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.64,0:12:27.68,Map,Text,0,0,0,,{=28}{\pos(1192.45,675.81)\fscx95.82\fscy95.82\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.68,0:12:27.72,Map,Text,0,0,0,,{=28}{\pos(1196.35,676.18)\fscx96.15\fscy96.15\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.72,0:12:27.76,Map,Text,0,0,0,,{=28}{\pos(1200.27,676.56)\fscx96.47\fscy96.47\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.76,0:12:27.81,Map,Text,0,0,0,,{=28}{\pos(1204.19,676.93)\fscx96.79\fscy96.79\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.81,0:12:27.85,Map,Text,0,0,0,,{=28}{\pos(1208.1,677.31)\fscx97.12\fscy97.12\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.85,0:12:27.89,Map,Text,0,0,0,,{=28}{\pos(1212.02,677.69)\fscx97.44\fscy97.44\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.89,0:12:27.93,Map,Text,0,0,0,,{=28}{\pos(1215.95,678.05)\fscx97.78\fscy97.78\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.93,0:12:27.97,Map,Text,0,0,0,,{=28}{\pos(1219.87,678.42)\fscx98.1\fscy98.1\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:27.97,0:12:28.01,Map,Text,0,0,0,,{=28}{\pos(1223.79,678.8)\fscx98.42\fscy98.42\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.01,0:12:28.06,Map,Text,0,0,0,,{=28}{\pos(1227.71,679.18)\fscx98.74\fscy98.74\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.06,0:12:28.10,Map,Text,0,0,0,,{=28}{\pos(1231.63,679.56)\fscx99.06\fscy99.06\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.10,0:12:28.14,Map,Text,0,0,0,,{=28}{\pos(1235.54,679.93)\fscx99.39\fscy99.39\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.14,0:12:28.18,Map,Text,0,0,0,,{=28}{\pos(1239.47,680.3)\fscx99.71\fscy99.71\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.18,0:12:28.22,Map,Text,0,0,0,,{=28}{\pos(1243.38,680.68)\fscx100.05\fscy100.05\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.22,0:12:28.26,Map,Text,0,0,0,,{=28}{\pos(1247.27,681.05)\fscx100.36\fscy100.36\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.26,0:12:28.31,Map,Text,0,0,0,,{=28}{\pos(1251.16,681.43)\fscx100.67\fscy100.67\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.31,0:12:28.35,Map,Text,0,0,0,,{=28}{\pos(1255.07,681.8)\fscx101\fscy101\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.35,0:12:28.39,Map,Text,0,0,0,,{=28}{\pos(1258.96,682.18)\fscx101.31\fscy101.31\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.39,0:12:28.43,Map,Text,0,0,0,,{=28}{\pos(1262.83,682.54)\fscx101.63\fscy101.63\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.43,0:12:28.47,Map,Text,0,0,0,,{=28}{\pos(1266.7,682.92)\fscx101.97\fscy101.97\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.47,0:12:28.52,Map,Text,0,0,0,,{=28}{\pos(1270.56,683.27)\fscx102.28\fscy102.28\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.52,0:12:28.56,Map,Text,0,0,0,,{=28}{\pos(1274.41,683.65)\fscx102.6\fscy102.6\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.56,0:12:28.60,Map,Text,0,0,0,,{=28}{\pos(1278.24,684.01)\fscx102.92\fscy102.92\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.60,0:12:28.64,Map,Text,0,0,0,,{=28}{\pos(1282.06,684.37)\fscx103.24\fscy103.24\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.64,0:12:28.68,Map,Text,0,0,0,,{=28}{\pos(1285.87,684.74)\fscx103.54\fscy103.54\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.68,0:12:28.72,Map,Text,0,0,0,,{=28}{\pos(1289.66,685.09)\fscx103.86\fscy103.86\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.72,0:12:28.77,Map,Text,0,0,0,,{=28}{\pos(1293.44,685.47)\fscx104.17\fscy104.17\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.77,0:12:28.81,Map,Text,0,0,0,,{=28}{\pos(1297.19,685.83)\fscx104.45\fscy104.45\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.81,0:12:28.85,Map,Text,0,0,0,,{=28}{\pos(1300.92,686.18)\fscx104.78\fscy104.78\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.85,0:12:28.89,Map,Text,0,0,0,,{=28}{\pos(1304.61,686.54)\fscx105.08\fscy105.08\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.89,0:12:28.93,Map,Text,0,0,0,,{=28}{\pos(1308.31,686.89)\fscx105.39\fscy105.39\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.93,0:12:28.97,Map,Text,0,0,0,,{=28}{\pos(1311.96,687.25)\fscx105.68\fscy105.68\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:28.97,0:12:29.02,Map,Text,0,0,0,,{=28}{\pos(1315.61,687.59)\fscx105.98\fscy105.98\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.02,0:12:29.06,Map,Text,0,0,0,,{=28}{\pos(1319.21,687.93)\fscx106.29\fscy106.29\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.06,0:12:29.10,Map,Text,0,0,0,,{=28}{\pos(1322.82,688.27)\fscx106.6\fscy106.6\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.10,0:12:29.14,Map,Text,0,0,0,,{=28}{\pos(1326.37,688.62)\fscx106.87\fscy106.87\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.14,0:12:29.18,Map,Text,0,0,0,,{=28}{\pos(1329.89,688.96)\fscx107.17\fscy107.17\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.18,0:12:29.22,Map,Text,0,0,0,,{=28}{\pos(1333.37,689.28)\fscx107.45\fscy107.45\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.22,0:12:29.27,Map,Text,0,0,0,,{=28}{\pos(1336.84,689.6)\fscx107.77\fscy107.77\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.27,0:12:29.31,Map,Text,0,0,0,,{=28}{\pos(1340.25,689.94)\fscx108.04\fscy108.04\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.31,0:12:29.35,Map,Text,0,0,0,,{=28}{\pos(1343.64,690.24)\fscx108.32\fscy108.32\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.35,0:12:29.39,Map,Text,0,0,0,,{=28}{\pos(1346.98,690.58)\fscx108.59\fscy108.59\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.39,0:12:29.43,Map,Text,0,0,0,,{=28}{\pos(1350.3,690.9)\fscx108.87\fscy108.87\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.43,0:12:29.47,Map,Text,0,0,0,,{=28}{\pos(1353.54,691.2)\fscx109.12\fscy109.12\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.47,0:12:29.52,Map,Text,0,0,0,,{=28}{\pos(1356.77,691.5)\fscx109.4\fscy109.4\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.52,0:12:29.56,Map,Text,0,0,0,,{=28}{\pos(1359.93,691.81)\fscx109.65\fscy109.65\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.56,0:12:29.60,Map,Text,0,0,0,,{=28}{\pos(1363.06,692.11)\fscx109.89\fscy109.89\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.60,0:12:29.64,Map,Text,0,0,0,,{=28}{\pos(1366.14,692.4)\fscx110.17\fscy110.17\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.64,0:12:29.68,Map,Text,0,0,0,,{=28}{\pos(1369.16,692.7)\fscx110.43\fscy110.43\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.68,0:12:29.72,Map,Text,0,0,0,,{=28}{\pos(1372.14,692.97)\fscx110.66\fscy110.66\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.72,0:12:29.77,Map,Text,0,0,0,,{=28}{\pos(1375.06,693.25)\fscx110.91\fscy110.91\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.77,0:12:29.81,Map,Text,0,0,0,,{=28}{\pos(1377.92,693.52)\fscx111.16\fscy111.16\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.81,0:12:29.85,Map,Text,0,0,0,,{=28}{\pos(1380.72,693.79)\fscx111.37\fscy111.37\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.85,0:12:29.89,Map,Text,0,0,0,,{=28}{\pos(1383.44,694.04)\fscx111.61\fscy111.61\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.89,0:12:29.93,Map,Text,0,0,0,,{=28}{\pos(1386.13,694.31)\fscx111.82\fscy111.82\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.93,0:12:29.97,Map,Text,0,0,0,,{=28}{\pos(1388.72,694.56)\fscx112.04\fscy112.04\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:29.97,0:12:30.02,Map,Text,0,0,0,,{=28}{\pos(1391.29,694.81)\fscx112.25\fscy112.25\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.02,0:12:30.06,Map,Text,0,0,0,,{=28}{\pos(1393.74,695.03)\fscx112.44\fscy112.44\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.06,0:12:30.10,Map,Text,0,0,0,,{=28}{\pos(1396.17,695.27)\fscx112.62\fscy112.62\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.10,0:12:30.14,Map,Text,0,0,0,,{=28}{\pos(1398.51,695.48)\fscx112.85\fscy112.85\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.14,0:12:30.18,Map,Text,0,0,0,,{=28}{\pos(1400.76,695.71)\fscx113.02\fscy113.02\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.18,0:12:30.23,Map,Text,0,0,0,,{=28}{\pos(1402.94,695.9)\fscx113.21\fscy113.21\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.23,0:12:30.27,Map,Text,0,0,0,,{=28}{\pos(1405.06,696.11)\fscx113.39\fscy113.39\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.27,0:12:30.31,Map,Text,0,0,0,,{=28}{\pos(1407.11,696.3)\fscx113.56\fscy113.56\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.31,0:12:30.35,Map,Text,0,0,0,,{=28}{\pos(1409.04,696.49)\fscx113.73\fscy113.73\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.35,0:12:30.39,Map,Text,0,0,0,,{=28}{\pos(1410.91,696.68)\fscx113.88\fscy113.88\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.39,0:12:30.43,Map,Text,0,0,0,,{=28}{\pos(1412.69,696.85)\fscx114.02\fscy114.02\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.43,0:12:30.48,Map,Text,0,0,0,,{=28}{\pos(1414.35,697.01)\fscx114.14\fscy114.14\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.48,0:12:30.52,Map,Text,0,0,0,,{=28}{\pos(1415.98,697.15)\fscx114.29\fscy114.29\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.52,0:12:30.56,Map,Text,0,0,0,,{=28}{\pos(1417.47,697.31)\fscx114.41\fscy114.41\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.56,0:12:30.60,Map,Text,0,0,0,,{=28}{\pos(1418.89,697.43)\fscx114.55\fscy114.55\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.60,0:12:30.64,Map,Text,0,0,0,,{=28}{\pos(1420.2,697.55)\fscx114.66\fscy114.66\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.64,0:12:30.68,Map,Text,0,0,0,,{=28}{\pos(1421.43,697.68)\fscx114.73\fscy114.73\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.68,0:12:30.73,Map,Text,0,0,0,,{=28}{\pos(1422.54,697.76)\fscx114.86\fscy114.86\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.73,0:12:30.77,Map,Text,0,0,0,,{=28}{\pos(1423.58,697.86)\fscx114.93\fscy114.93\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.77,0:12:30.81,Map,Text,0,0,0,,{=28}{\pos(1424.51,697.94)\fscx115.01\fscy115.01\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.81,0:12:30.85,Map,Text,0,0,0,,{=28}{\pos(1425.31,698.05)\fscx115.07\fscy115.07\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.85,0:12:30.89,Map,Text,0,0,0,,{=28}{\pos(1426.05,698.09)\fscx115.13\fscy115.13\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.89,0:12:30.93,Map,Text,0,0,0,,{=28}{\pos(1426.64,698.15)\fscx115.17\fscy115.17\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.93,0:12:30.98,Map,Text,0,0,0,,{=28}{\pos(1427.13,698.2)\fscx115.23\fscy115.23\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:30.98,0:12:31.02,Map,Text,0,0,0,,{=28}{\pos(1427.49,698.24)\fscx115.26\fscy115.26\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.02,0:12:31.06,Map,Text,0,0,0,,{=28}{\pos(1427.7,698.26)\fscx115.28\fscy115.28\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.06,0:12:31.23,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H072845&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.23,0:12:31.27,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H062643&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.27,0:12:31.31,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H062541&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.31,0:12:31.35,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H06243F&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.35,0:12:31.39,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H06223D&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.39,0:12:31.43,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H06213B&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.43,0:12:31.48,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H062039&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.48,0:12:31.52,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H061F37&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.52,0:12:31.56,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H061D35&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.56,0:12:31.60,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H061C33&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.60,0:12:31.64,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051B31&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.64,0:12:31.68,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051A2F&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.68,0:12:31.73,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H05182D&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.73,0:12:31.77,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H05172B&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.77,0:12:31.81,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051629&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.81,0:12:31.85,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051527&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.85,0:12:31.89,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051325&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.89,0:12:31.94,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051223&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.94,0:12:31.98,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051121&\4a&HFF&\blur0.8}Western Provinces
-Dialogue: 1,0:12:31.98,0:12:41.65,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051020&\4a&HFF&\blur0.8}Western Provinces
+Dialogue: 0,0:12:23.64,0:12:23.68,Map,Text,0,0,0,,{=29}{\pos(880,646)\fscx70\fscy70\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:23.68,0:12:23.72,Map,Text,0,0,0,,{=29}{\pos(882.51,646.24)\fscx70.18\fscy70.18\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:23.72,0:12:23.76,Map,Text,0,0,0,,{=29}{\pos(885.03,646.48)\fscx70.42\fscy70.42\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:23.76,0:12:23.80,Map,Text,0,0,0,,{=29}{\pos(887.56,646.71)\fscx70.65\fscy70.65\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:23.80,0:12:23.84,Map,Text,0,0,0,,{=29}{\pos(890.1,646.96)\fscx70.84\fscy70.84\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:23.84,0:12:23.89,Map,Text,0,0,0,,{=29}{\pos(892.68,647.21)\fscx71.05\fscy71.05\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:23.89,0:12:23.93,Map,Text,0,0,0,,{=29}{\pos(895.24,647.47)\fscx71.25\fscy71.25\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:23.93,0:12:23.97,Map,Text,0,0,0,,{=29}{\pos(897.84,647.71)\fscx71.45\fscy71.45\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:23.97,0:12:24.01,Map,Text,0,0,0,,{=29}{\pos(900.43,647.95)\fscx71.67\fscy71.67\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.01,0:12:24.05,Map,Text,0,0,0,,{=29}{\pos(903.07,648.19)\fscx71.89\fscy71.89\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.05,0:12:24.09,Map,Text,0,0,0,,{=29}{\pos(905.71,648.46)\fscx72.1\fscy72.1\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.09,0:12:24.14,Map,Text,0,0,0,,{=29}{\pos(908.36,648.71)\fscx72.33\fscy72.33\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.14,0:12:24.18,Map,Text,0,0,0,,{=29}{\pos(911.02,648.97)\fscx72.54\fscy72.54\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.18,0:12:24.22,Map,Text,0,0,0,,{=29}{\pos(913.71,649.23)\fscx72.77\fscy72.77\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.22,0:12:24.26,Map,Text,0,0,0,,{=29}{\pos(916.42,649.49)\fscx72.99\fscy72.99\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.26,0:12:24.30,Map,Text,0,0,0,,{=29}{\pos(919.14,649.74)\fscx73.23\fscy73.23\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.30,0:12:24.34,Map,Text,0,0,0,,{=29}{\pos(921.85,650)\fscx73.45\fscy73.45\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.34,0:12:24.39,Map,Text,0,0,0,,{=29}{\pos(924.6,650.25)\fscx73.67\fscy73.67\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.39,0:12:24.43,Map,Text,0,0,0,,{=29}{\pos(927.37,650.52)\fscx73.91\fscy73.91\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.43,0:12:24.47,Map,Text,0,0,0,,{=29}{\pos(930.15,650.79)\fscx74.13\fscy74.13\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.47,0:12:24.51,Map,Text,0,0,0,,{=29}{\pos(932.95,651.05)\fscx74.37\fscy74.37\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.51,0:12:24.55,Map,Text,0,0,0,,{=29}{\pos(935.77,651.31)\fscx74.61\fscy74.61\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.55,0:12:24.59,Map,Text,0,0,0,,{=29}{\pos(938.6,651.59)\fscx74.83\fscy74.83\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.59,0:12:24.64,Map,Text,0,0,0,,{=29}{\pos(941.45,651.86)\fscx75.08\fscy75.08\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.64,0:12:24.68,Map,Text,0,0,0,,{=29}{\pos(944.31,652.13)\fscx75.31\fscy75.31\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.68,0:12:24.72,Map,Text,0,0,0,,{=29}{\pos(947.19,652.4)\fscx75.54\fscy75.54\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.72,0:12:24.76,Map,Text,0,0,0,,{=29}{\pos(950.08,652.69)\fscx75.77\fscy75.77\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.76,0:12:24.80,Map,Text,0,0,0,,{=29}{\pos(952.99,652.97)\fscx76.01\fscy76.01\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.80,0:12:24.84,Map,Text,0,0,0,,{=29}{\pos(955.91,653.24)\fscx76.26\fscy76.26\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.84,0:12:24.89,Map,Text,0,0,0,,{=29}{\pos(958.86,653.53)\fscx76.5\fscy76.5\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.89,0:12:24.93,Map,Text,0,0,0,,{=29}{\pos(961.82,653.8)\fscx76.75\fscy76.75\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.93,0:12:24.97,Map,Text,0,0,0,,{=29}{\pos(964.81,654.08)\fscx77\fscy77\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:24.97,0:12:25.01,Map,Text,0,0,0,,{=29}{\pos(967.79,654.36)\fscx77.25\fscy77.25\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.01,0:12:25.05,Map,Text,0,0,0,,{=29}{\pos(970.81,654.66)\fscx77.51\fscy77.51\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.05,0:12:25.09,Map,Text,0,0,0,,{=29}{\pos(973.85,654.95)\fscx77.76\fscy77.76\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.09,0:12:25.14,Map,Text,0,0,0,,{=29}{\pos(976.89,655.24)\fscx78.01\fscy78.01\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.14,0:12:25.18,Map,Text,0,0,0,,{=29}{\pos(979.95,655.53)\fscx78.26\fscy78.26\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.18,0:12:25.22,Map,Text,0,0,0,,{=29}{\pos(983.03,655.83)\fscx78.5\fscy78.5\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.22,0:12:25.26,Map,Text,0,0,0,,{=29}{\pos(986.14,656.12)\fscx78.77\fscy78.77\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.26,0:12:25.30,Map,Text,0,0,0,,{=29}{\pos(989.24,656.4)\fscx79.03\fscy79.03\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.30,0:12:25.35,Map,Text,0,0,0,,{=29}{\pos(992.37,656.7)\fscx79.31\fscy79.31\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.35,0:12:25.39,Map,Text,0,0,0,,{=29}{\pos(995.53,657.01)\fscx79.55\fscy79.55\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.39,0:12:25.43,Map,Text,0,0,0,,{=29}{\pos(998.69,657.32)\fscx79.81\fscy79.81\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.43,0:12:25.47,Map,Text,0,0,0,,{=29}{\pos(1001.86,657.62)\fscx80.07\fscy80.07\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.47,0:12:25.51,Map,Text,0,0,0,,{=29}{\pos(1005.06,657.91)\fscx80.36\fscy80.36\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.51,0:12:25.55,Map,Text,0,0,0,,{=29}{\pos(1008.28,658.22)\fscx80.61\fscy80.61\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.55,0:12:25.60,Map,Text,0,0,0,,{=29}{\pos(1011.51,658.51)\fscx80.92\fscy80.92\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.60,0:12:25.64,Map,Text,0,0,0,,{=29}{\pos(1014.75,658.83)\fscx81.19\fscy81.19\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.64,0:12:25.68,Map,Text,0,0,0,,{=29}{\pos(1018.03,659.14)\fscx81.46\fscy81.46\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.68,0:12:25.72,Map,Text,0,0,0,,{=29}{\pos(1021.31,659.44)\fscx81.73\fscy81.73\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.72,0:12:25.76,Map,Text,0,0,0,,{=29}{\pos(1024.61,659.78)\fscx81.98\fscy81.98\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.76,0:12:25.80,Map,Text,0,0,0,,{=29}{\pos(1027.92,660.09)\fscx82.26\fscy82.26\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.80,0:12:25.85,Map,Text,0,0,0,,{=29}{\pos(1031.26,660.4)\fscx82.54\fscy82.54\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.85,0:12:25.89,Map,Text,0,0,0,,{=29}{\pos(1034.61,660.72)\fscx82.83\fscy82.83\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.89,0:12:25.93,Map,Text,0,0,0,,{=29}{\pos(1037.96,661.07)\fscx83.08\fscy83.08\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.93,0:12:25.97,Map,Text,0,0,0,,{=29}{\pos(1041.34,661.37)\fscx83.37\fscy83.37\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:25.97,0:12:26.01,Map,Text,0,0,0,,{=29}{\pos(1044.76,661.7)\fscx83.63\fscy83.63\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.01,0:12:26.05,Map,Text,0,0,0,,{=29}{\pos(1048.17,662.04)\fscx83.93\fscy83.93\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.05,0:12:26.10,Map,Text,0,0,0,,{=29}{\pos(1051.58,662.37)\fscx84.2\fscy84.2\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.10,0:12:26.14,Map,Text,0,0,0,,{=29}{\pos(1055.03,662.71)\fscx84.47\fscy84.47\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.14,0:12:26.18,Map,Text,0,0,0,,{=29}{\pos(1058.51,663.02)\fscx84.78\fscy84.78\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.18,0:12:26.22,Map,Text,0,0,0,,{=29}{\pos(1061.99,663.37)\fscx85.06\fscy85.06\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.22,0:12:26.26,Map,Text,0,0,0,,{=29}{\pos(1065.48,663.7)\fscx85.35\fscy85.35\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.26,0:12:26.30,Map,Text,0,0,0,,{=29}{\pos(1068.97,664.03)\fscx85.64\fscy85.64\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.30,0:12:26.35,Map,Text,0,0,0,,{=29}{\pos(1072.52,664.38)\fscx85.91\fscy85.91\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.35,0:12:26.39,Map,Text,0,0,0,,{=29}{\pos(1076.07,664.7)\fscx86.22\fscy86.22\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.39,0:12:26.43,Map,Text,0,0,0,,{=29}{\pos(1079.63,665.04)\fscx86.51\fscy86.51\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.43,0:12:26.47,Map,Text,0,0,0,,{=29}{\pos(1083.2,665.39)\fscx86.81\fscy86.81\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.47,0:12:26.51,Map,Text,0,0,0,,{=29}{\pos(1086.78,665.74)\fscx87.1\fscy87.1\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.51,0:12:26.55,Map,Text,0,0,0,,{=29}{\pos(1090.4,666.08)\fscx87.4\fscy87.4\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.55,0:12:26.60,Map,Text,0,0,0,,{=29}{\pos(1094.01,666.42)\fscx87.71\fscy87.71\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.60,0:12:26.64,Map,Text,0,0,0,,{=29}{\pos(1097.65,666.75)\fscx88.02\fscy88.02\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.64,0:12:26.68,Map,Text,0,0,0,,{=29}{\pos(1101.29,667.11)\fscx88.31\fscy88.31\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.68,0:12:26.72,Map,Text,0,0,0,,{=29}{\pos(1104.95,667.45)\fscx88.6\fscy88.6\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.72,0:12:26.76,Map,Text,0,0,0,,{=29}{\pos(1108.61,667.82)\fscx88.91\fscy88.91\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.76,0:12:26.80,Map,Text,0,0,0,,{=29}{\pos(1112.32,668.17)\fscx89.22\fscy89.22\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.80,0:12:26.85,Map,Text,0,0,0,,{=29}{\pos(1116.02,668.51)\fscx89.5\fscy89.5\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.85,0:12:26.89,Map,Text,0,0,0,,{=29}{\pos(1119.74,668.88)\fscx89.82\fscy89.82\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.89,0:12:26.93,Map,Text,0,0,0,,{=29}{\pos(1123.48,669.23)\fscx90.13\fscy90.13\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.93,0:12:26.97,Map,Text,0,0,0,,{=29}{\pos(1127.23,669.58)\fscx90.43\fscy90.43\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:26.97,0:12:27.01,Map,Text,0,0,0,,{=29}{\pos(1130.98,669.95)\fscx90.74\fscy90.74\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.01,0:12:27.06,Map,Text,0,0,0,,{=29}{\pos(1134.77,670.31)\fscx91.06\fscy91.06\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.06,0:12:27.10,Map,Text,0,0,0,,{=29}{\pos(1138.56,670.65)\fscx91.39\fscy91.39\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.10,0:12:27.14,Map,Text,0,0,0,,{=29}{\pos(1142.34,671.03)\fscx91.68\fscy91.68\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.14,0:12:27.18,Map,Text,0,0,0,,{=29}{\pos(1146.13,671.41)\fscx91.98\fscy91.98\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.18,0:12:27.22,Map,Text,0,0,0,,{=29}{\pos(1149.93,671.75)\fscx92.31\fscy92.31\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.22,0:12:27.26,Map,Text,0,0,0,,{=29}{\pos(1153.74,672.14)\fscx92.6\fscy92.6\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.26,0:12:27.31,Map,Text,0,0,0,,{=29}{\pos(1157.6,672.51)\fscx92.94\fscy92.94\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.31,0:12:27.35,Map,Text,0,0,0,,{=29}{\pos(1161.43,672.85)\fscx93.23\fscy93.23\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.35,0:12:27.39,Map,Text,0,0,0,,{=29}{\pos(1165.28,673.24)\fscx93.58\fscy93.58\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.39,0:12:27.43,Map,Text,0,0,0,,{=29}{\pos(1169.12,673.6)\fscx93.89\fscy93.89\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.43,0:12:27.47,Map,Text,0,0,0,,{=29}{\pos(1173,673.93)\fscx94.22\fscy94.22\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.47,0:12:27.51,Map,Text,0,0,0,,{=29}{\pos(1176.89,674.34)\fscx94.54\fscy94.54\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.51,0:12:27.56,Map,Text,0,0,0,,{=29}{\pos(1180.77,674.7)\fscx94.86\fscy94.86\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.56,0:12:27.60,Map,Text,0,0,0,,{=29}{\pos(1184.67,675.07)\fscx95.2\fscy95.2\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.60,0:12:27.64,Map,Text,0,0,0,,{=29}{\pos(1188.55,675.45)\fscx95.51\fscy95.51\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.64,0:12:27.68,Map,Text,0,0,0,,{=29}{\pos(1192.45,675.81)\fscx95.82\fscy95.82\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.68,0:12:27.72,Map,Text,0,0,0,,{=29}{\pos(1196.35,676.18)\fscx96.15\fscy96.15\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.72,0:12:27.76,Map,Text,0,0,0,,{=29}{\pos(1200.27,676.56)\fscx96.47\fscy96.47\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.76,0:12:27.81,Map,Text,0,0,0,,{=29}{\pos(1204.19,676.93)\fscx96.79\fscy96.79\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.81,0:12:27.85,Map,Text,0,0,0,,{=29}{\pos(1208.1,677.31)\fscx97.12\fscy97.12\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.85,0:12:27.89,Map,Text,0,0,0,,{=29}{\pos(1212.02,677.69)\fscx97.44\fscy97.44\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.89,0:12:27.93,Map,Text,0,0,0,,{=29}{\pos(1215.95,678.05)\fscx97.78\fscy97.78\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.93,0:12:27.97,Map,Text,0,0,0,,{=29}{\pos(1219.87,678.42)\fscx98.1\fscy98.1\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:27.97,0:12:28.01,Map,Text,0,0,0,,{=29}{\pos(1223.79,678.8)\fscx98.42\fscy98.42\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.01,0:12:28.06,Map,Text,0,0,0,,{=29}{\pos(1227.71,679.18)\fscx98.74\fscy98.74\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.06,0:12:28.10,Map,Text,0,0,0,,{=29}{\pos(1231.63,679.56)\fscx99.06\fscy99.06\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.10,0:12:28.14,Map,Text,0,0,0,,{=29}{\pos(1235.54,679.93)\fscx99.39\fscy99.39\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.14,0:12:28.18,Map,Text,0,0,0,,{=29}{\pos(1239.47,680.3)\fscx99.71\fscy99.71\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.18,0:12:28.22,Map,Text,0,0,0,,{=29}{\pos(1243.38,680.68)\fscx100.05\fscy100.05\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.22,0:12:28.26,Map,Text,0,0,0,,{=29}{\pos(1247.27,681.05)\fscx100.36\fscy100.36\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.26,0:12:28.31,Map,Text,0,0,0,,{=29}{\pos(1251.16,681.43)\fscx100.67\fscy100.67\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.31,0:12:28.35,Map,Text,0,0,0,,{=29}{\pos(1255.07,681.8)\fscx101\fscy101\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.35,0:12:28.39,Map,Text,0,0,0,,{=29}{\pos(1258.96,682.18)\fscx101.31\fscy101.31\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.39,0:12:28.43,Map,Text,0,0,0,,{=29}{\pos(1262.83,682.54)\fscx101.63\fscy101.63\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.43,0:12:28.47,Map,Text,0,0,0,,{=29}{\pos(1266.7,682.92)\fscx101.97\fscy101.97\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.47,0:12:28.52,Map,Text,0,0,0,,{=29}{\pos(1270.56,683.27)\fscx102.28\fscy102.28\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.52,0:12:28.56,Map,Text,0,0,0,,{=29}{\pos(1274.41,683.65)\fscx102.6\fscy102.6\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.56,0:12:28.60,Map,Text,0,0,0,,{=29}{\pos(1278.24,684.01)\fscx102.92\fscy102.92\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.60,0:12:28.64,Map,Text,0,0,0,,{=29}{\pos(1282.06,684.37)\fscx103.24\fscy103.24\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.64,0:12:28.68,Map,Text,0,0,0,,{=29}{\pos(1285.87,684.74)\fscx103.54\fscy103.54\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.68,0:12:28.72,Map,Text,0,0,0,,{=29}{\pos(1289.66,685.09)\fscx103.86\fscy103.86\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.72,0:12:28.77,Map,Text,0,0,0,,{=29}{\pos(1293.44,685.47)\fscx104.17\fscy104.17\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.77,0:12:28.81,Map,Text,0,0,0,,{=29}{\pos(1297.19,685.83)\fscx104.45\fscy104.45\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.81,0:12:28.85,Map,Text,0,0,0,,{=29}{\pos(1300.92,686.18)\fscx104.78\fscy104.78\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.85,0:12:28.89,Map,Text,0,0,0,,{=29}{\pos(1304.61,686.54)\fscx105.08\fscy105.08\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.89,0:12:28.93,Map,Text,0,0,0,,{=29}{\pos(1308.31,686.89)\fscx105.39\fscy105.39\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.93,0:12:28.97,Map,Text,0,0,0,,{=29}{\pos(1311.96,687.25)\fscx105.68\fscy105.68\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:28.97,0:12:29.02,Map,Text,0,0,0,,{=29}{\pos(1315.61,687.59)\fscx105.98\fscy105.98\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.02,0:12:29.06,Map,Text,0,0,0,,{=29}{\pos(1319.21,687.93)\fscx106.29\fscy106.29\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.06,0:12:29.10,Map,Text,0,0,0,,{=29}{\pos(1322.82,688.27)\fscx106.6\fscy106.6\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.10,0:12:29.14,Map,Text,0,0,0,,{=29}{\pos(1326.37,688.62)\fscx106.87\fscy106.87\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.14,0:12:29.18,Map,Text,0,0,0,,{=29}{\pos(1329.89,688.96)\fscx107.17\fscy107.17\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.18,0:12:29.22,Map,Text,0,0,0,,{=29}{\pos(1333.37,689.28)\fscx107.45\fscy107.45\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.22,0:12:29.27,Map,Text,0,0,0,,{=29}{\pos(1336.84,689.6)\fscx107.77\fscy107.77\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.27,0:12:29.31,Map,Text,0,0,0,,{=29}{\pos(1340.25,689.94)\fscx108.04\fscy108.04\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.31,0:12:29.35,Map,Text,0,0,0,,{=29}{\pos(1343.64,690.24)\fscx108.32\fscy108.32\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.35,0:12:29.39,Map,Text,0,0,0,,{=29}{\pos(1346.98,690.58)\fscx108.59\fscy108.59\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.39,0:12:29.43,Map,Text,0,0,0,,{=29}{\pos(1350.3,690.9)\fscx108.87\fscy108.87\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.43,0:12:29.47,Map,Text,0,0,0,,{=29}{\pos(1353.54,691.2)\fscx109.12\fscy109.12\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.47,0:12:29.52,Map,Text,0,0,0,,{=29}{\pos(1356.77,691.5)\fscx109.4\fscy109.4\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.52,0:12:29.56,Map,Text,0,0,0,,{=29}{\pos(1359.93,691.81)\fscx109.65\fscy109.65\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.56,0:12:29.60,Map,Text,0,0,0,,{=29}{\pos(1363.06,692.11)\fscx109.89\fscy109.89\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.60,0:12:29.64,Map,Text,0,0,0,,{=29}{\pos(1366.14,692.4)\fscx110.17\fscy110.17\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.64,0:12:29.68,Map,Text,0,0,0,,{=29}{\pos(1369.16,692.7)\fscx110.43\fscy110.43\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.68,0:12:29.72,Map,Text,0,0,0,,{=29}{\pos(1372.14,692.97)\fscx110.66\fscy110.66\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.72,0:12:29.77,Map,Text,0,0,0,,{=29}{\pos(1375.06,693.25)\fscx110.91\fscy110.91\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.77,0:12:29.81,Map,Text,0,0,0,,{=29}{\pos(1377.92,693.52)\fscx111.16\fscy111.16\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.81,0:12:29.85,Map,Text,0,0,0,,{=29}{\pos(1380.72,693.79)\fscx111.37\fscy111.37\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.85,0:12:29.89,Map,Text,0,0,0,,{=29}{\pos(1383.44,694.04)\fscx111.61\fscy111.61\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.89,0:12:29.93,Map,Text,0,0,0,,{=29}{\pos(1386.13,694.31)\fscx111.82\fscy111.82\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.93,0:12:29.97,Map,Text,0,0,0,,{=29}{\pos(1388.72,694.56)\fscx112.04\fscy112.04\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:29.97,0:12:30.02,Map,Text,0,0,0,,{=29}{\pos(1391.29,694.81)\fscx112.25\fscy112.25\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.02,0:12:30.06,Map,Text,0,0,0,,{=29}{\pos(1393.74,695.03)\fscx112.44\fscy112.44\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.06,0:12:30.10,Map,Text,0,0,0,,{=29}{\pos(1396.17,695.27)\fscx112.62\fscy112.62\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.10,0:12:30.14,Map,Text,0,0,0,,{=29}{\pos(1398.51,695.48)\fscx112.85\fscy112.85\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.14,0:12:30.18,Map,Text,0,0,0,,{=29}{\pos(1400.76,695.71)\fscx113.02\fscy113.02\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.18,0:12:30.23,Map,Text,0,0,0,,{=29}{\pos(1402.94,695.9)\fscx113.21\fscy113.21\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.23,0:12:30.27,Map,Text,0,0,0,,{=29}{\pos(1405.06,696.11)\fscx113.39\fscy113.39\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.27,0:12:30.31,Map,Text,0,0,0,,{=29}{\pos(1407.11,696.3)\fscx113.56\fscy113.56\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.31,0:12:30.35,Map,Text,0,0,0,,{=29}{\pos(1409.04,696.49)\fscx113.73\fscy113.73\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.35,0:12:30.39,Map,Text,0,0,0,,{=29}{\pos(1410.91,696.68)\fscx113.88\fscy113.88\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.39,0:12:30.43,Map,Text,0,0,0,,{=29}{\pos(1412.69,696.85)\fscx114.02\fscy114.02\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.43,0:12:30.48,Map,Text,0,0,0,,{=29}{\pos(1414.35,697.01)\fscx114.14\fscy114.14\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.48,0:12:30.52,Map,Text,0,0,0,,{=29}{\pos(1415.98,697.15)\fscx114.29\fscy114.29\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.52,0:12:30.56,Map,Text,0,0,0,,{=29}{\pos(1417.47,697.31)\fscx114.41\fscy114.41\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.56,0:12:30.60,Map,Text,0,0,0,,{=29}{\pos(1418.89,697.43)\fscx114.55\fscy114.55\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.60,0:12:30.64,Map,Text,0,0,0,,{=29}{\pos(1420.2,697.55)\fscx114.66\fscy114.66\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.64,0:12:30.68,Map,Text,0,0,0,,{=29}{\pos(1421.43,697.68)\fscx114.73\fscy114.73\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.68,0:12:30.73,Map,Text,0,0,0,,{=29}{\pos(1422.54,697.76)\fscx114.86\fscy114.86\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.73,0:12:30.77,Map,Text,0,0,0,,{=29}{\pos(1423.58,697.86)\fscx114.93\fscy114.93\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.77,0:12:30.81,Map,Text,0,0,0,,{=29}{\pos(1424.51,697.94)\fscx115.01\fscy115.01\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.81,0:12:30.85,Map,Text,0,0,0,,{=29}{\pos(1425.31,698.05)\fscx115.07\fscy115.07\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.85,0:12:30.89,Map,Text,0,0,0,,{=29}{\pos(1426.05,698.09)\fscx115.13\fscy115.13\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.89,0:12:30.93,Map,Text,0,0,0,,{=29}{\pos(1426.64,698.15)\fscx115.17\fscy115.17\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.93,0:12:30.98,Map,Text,0,0,0,,{=29}{\pos(1427.13,698.2)\fscx115.23\fscy115.23\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:30.98,0:12:31.02,Map,Text,0,0,0,,{=29}{\pos(1427.49,698.24)\fscx115.26\fscy115.26\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:31.02,0:12:31.06,Map,Text,0,0,0,,{=29}{\pos(1427.7,698.26)\fscx115.28\fscy115.28\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:31.06,0:12:31.23,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H78B8CD&\blur2}Western Nations
+Dialogue: 0,0:12:31.23,0:12:31.27,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H74B4C9&\blur2}Western Nations
+Dialogue: 0,0:12:31.27,0:12:31.31,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H70B0C5&\blur2}Western Nations
+Dialogue: 0,0:12:31.31,0:12:31.35,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H6CACC1&\blur2}Western Nations
+Dialogue: 0,0:12:31.35,0:12:31.39,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H68A9BD&\blur2}Western Nations
+Dialogue: 0,0:12:31.39,0:12:31.43,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H64A5B9&\blur2}Western Nations
+Dialogue: 0,0:12:31.43,0:12:31.48,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H60A1B5&\blur2}Western Nations
+Dialogue: 0,0:12:31.48,0:12:31.52,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H5D9DB1&\blur2}Western Nations
+Dialogue: 0,0:12:31.52,0:12:31.56,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H599AAD&\blur2}Western Nations
+Dialogue: 0,0:12:31.56,0:12:31.60,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H5596A9&\blur2}Western Nations
+Dialogue: 0,0:12:31.60,0:12:31.64,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H5192A5&\blur2}Western Nations
+Dialogue: 0,0:12:31.64,0:12:31.68,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H4D8EA1&\blur2}Western Nations
+Dialogue: 0,0:12:31.68,0:12:31.73,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H498B9D&\blur2}Western Nations
+Dialogue: 0,0:12:31.73,0:12:31.77,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H468799&\blur2}Western Nations
+Dialogue: 0,0:12:31.77,0:12:31.81,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H428395&\blur2}Western Nations
+Dialogue: 0,0:12:31.81,0:12:31.85,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H3E7F91&\blur2}Western Nations
+Dialogue: 0,0:12:31.85,0:12:31.89,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H3A7C8D&\blur2}Western Nations
+Dialogue: 0,0:12:31.89,0:12:31.94,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H367889&\blur2}Western Nations
+Dialogue: 0,0:12:31.94,0:12:31.98,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H327485&\blur2}Western Nations
+Dialogue: 0,0:12:31.98,0:12:41.65,Map,Text,0,0,0,,{=29}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\bord2.5\c&H5AABC3&\3c&H2F7182&\blur2}Western Nations
+Dialogue: 1,0:12:23.64,0:12:23.68,Map,Text,0,0,0,,{=28}{\pos(880,646)\fscx70\fscy70\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:23.68,0:12:23.72,Map,Text,0,0,0,,{=28}{\pos(882.51,646.24)\fscx70.18\fscy70.18\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:23.72,0:12:23.76,Map,Text,0,0,0,,{=28}{\pos(885.03,646.48)\fscx70.42\fscy70.42\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:23.76,0:12:23.80,Map,Text,0,0,0,,{=28}{\pos(887.56,646.71)\fscx70.65\fscy70.65\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:23.80,0:12:23.84,Map,Text,0,0,0,,{=28}{\pos(890.1,646.96)\fscx70.84\fscy70.84\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:23.84,0:12:23.89,Map,Text,0,0,0,,{=28}{\pos(892.68,647.21)\fscx71.05\fscy71.05\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:23.89,0:12:23.93,Map,Text,0,0,0,,{=28}{\pos(895.24,647.47)\fscx71.25\fscy71.25\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:23.93,0:12:23.97,Map,Text,0,0,0,,{=28}{\pos(897.84,647.71)\fscx71.45\fscy71.45\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:23.97,0:12:24.01,Map,Text,0,0,0,,{=28}{\pos(900.43,647.95)\fscx71.67\fscy71.67\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.01,0:12:24.05,Map,Text,0,0,0,,{=28}{\pos(903.07,648.19)\fscx71.89\fscy71.89\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.05,0:12:24.09,Map,Text,0,0,0,,{=28}{\pos(905.71,648.46)\fscx72.1\fscy72.1\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.09,0:12:24.14,Map,Text,0,0,0,,{=28}{\pos(908.36,648.71)\fscx72.33\fscy72.33\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.14,0:12:24.18,Map,Text,0,0,0,,{=28}{\pos(911.02,648.97)\fscx72.54\fscy72.54\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.18,0:12:24.22,Map,Text,0,0,0,,{=28}{\pos(913.71,649.23)\fscx72.77\fscy72.77\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.22,0:12:24.26,Map,Text,0,0,0,,{=28}{\pos(916.42,649.49)\fscx72.99\fscy72.99\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.26,0:12:24.30,Map,Text,0,0,0,,{=28}{\pos(919.14,649.74)\fscx73.23\fscy73.23\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.30,0:12:24.34,Map,Text,0,0,0,,{=28}{\pos(921.85,650)\fscx73.45\fscy73.45\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.34,0:12:24.39,Map,Text,0,0,0,,{=28}{\pos(924.6,650.25)\fscx73.67\fscy73.67\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.39,0:12:24.43,Map,Text,0,0,0,,{=28}{\pos(927.37,650.52)\fscx73.91\fscy73.91\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.43,0:12:24.47,Map,Text,0,0,0,,{=28}{\pos(930.15,650.79)\fscx74.13\fscy74.13\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.47,0:12:24.51,Map,Text,0,0,0,,{=28}{\pos(932.95,651.05)\fscx74.37\fscy74.37\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.51,0:12:24.55,Map,Text,0,0,0,,{=28}{\pos(935.77,651.31)\fscx74.61\fscy74.61\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.55,0:12:24.59,Map,Text,0,0,0,,{=28}{\pos(938.6,651.59)\fscx74.83\fscy74.83\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.59,0:12:24.64,Map,Text,0,0,0,,{=28}{\pos(941.45,651.86)\fscx75.08\fscy75.08\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.64,0:12:24.68,Map,Text,0,0,0,,{=28}{\pos(944.31,652.13)\fscx75.31\fscy75.31\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.68,0:12:24.72,Map,Text,0,0,0,,{=28}{\pos(947.19,652.4)\fscx75.54\fscy75.54\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.72,0:12:24.76,Map,Text,0,0,0,,{=28}{\pos(950.08,652.69)\fscx75.77\fscy75.77\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.76,0:12:24.80,Map,Text,0,0,0,,{=28}{\pos(952.99,652.97)\fscx76.01\fscy76.01\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.80,0:12:24.84,Map,Text,0,0,0,,{=28}{\pos(955.91,653.24)\fscx76.26\fscy76.26\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.84,0:12:24.89,Map,Text,0,0,0,,{=28}{\pos(958.86,653.53)\fscx76.5\fscy76.5\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.89,0:12:24.93,Map,Text,0,0,0,,{=28}{\pos(961.82,653.8)\fscx76.75\fscy76.75\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.93,0:12:24.97,Map,Text,0,0,0,,{=28}{\pos(964.81,654.08)\fscx77\fscy77\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:24.97,0:12:25.01,Map,Text,0,0,0,,{=28}{\pos(967.79,654.36)\fscx77.25\fscy77.25\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.01,0:12:25.05,Map,Text,0,0,0,,{=28}{\pos(970.81,654.66)\fscx77.51\fscy77.51\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.05,0:12:25.09,Map,Text,0,0,0,,{=28}{\pos(973.85,654.95)\fscx77.76\fscy77.76\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.09,0:12:25.14,Map,Text,0,0,0,,{=28}{\pos(976.89,655.24)\fscx78.01\fscy78.01\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.14,0:12:25.18,Map,Text,0,0,0,,{=28}{\pos(979.95,655.53)\fscx78.26\fscy78.26\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.18,0:12:25.22,Map,Text,0,0,0,,{=28}{\pos(983.03,655.83)\fscx78.5\fscy78.5\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.22,0:12:25.26,Map,Text,0,0,0,,{=28}{\pos(986.14,656.12)\fscx78.77\fscy78.77\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.26,0:12:25.30,Map,Text,0,0,0,,{=28}{\pos(989.24,656.4)\fscx79.03\fscy79.03\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.30,0:12:25.35,Map,Text,0,0,0,,{=28}{\pos(992.37,656.7)\fscx79.31\fscy79.31\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.35,0:12:25.39,Map,Text,0,0,0,,{=28}{\pos(995.53,657.01)\fscx79.55\fscy79.55\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.39,0:12:25.43,Map,Text,0,0,0,,{=28}{\pos(998.69,657.32)\fscx79.81\fscy79.81\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.43,0:12:25.47,Map,Text,0,0,0,,{=28}{\pos(1001.86,657.62)\fscx80.07\fscy80.07\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.47,0:12:25.51,Map,Text,0,0,0,,{=28}{\pos(1005.06,657.91)\fscx80.36\fscy80.36\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.51,0:12:25.55,Map,Text,0,0,0,,{=28}{\pos(1008.28,658.22)\fscx80.61\fscy80.61\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.55,0:12:25.60,Map,Text,0,0,0,,{=28}{\pos(1011.51,658.51)\fscx80.92\fscy80.92\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.60,0:12:25.64,Map,Text,0,0,0,,{=28}{\pos(1014.75,658.83)\fscx81.19\fscy81.19\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.64,0:12:25.68,Map,Text,0,0,0,,{=28}{\pos(1018.03,659.14)\fscx81.46\fscy81.46\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.68,0:12:25.72,Map,Text,0,0,0,,{=28}{\pos(1021.31,659.44)\fscx81.73\fscy81.73\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.72,0:12:25.76,Map,Text,0,0,0,,{=28}{\pos(1024.61,659.78)\fscx81.98\fscy81.98\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.76,0:12:25.80,Map,Text,0,0,0,,{=28}{\pos(1027.92,660.09)\fscx82.26\fscy82.26\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.80,0:12:25.85,Map,Text,0,0,0,,{=28}{\pos(1031.26,660.4)\fscx82.54\fscy82.54\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.85,0:12:25.89,Map,Text,0,0,0,,{=28}{\pos(1034.61,660.72)\fscx82.83\fscy82.83\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.89,0:12:25.93,Map,Text,0,0,0,,{=28}{\pos(1037.96,661.07)\fscx83.08\fscy83.08\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.93,0:12:25.97,Map,Text,0,0,0,,{=28}{\pos(1041.34,661.37)\fscx83.37\fscy83.37\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:25.97,0:12:26.01,Map,Text,0,0,0,,{=28}{\pos(1044.76,661.7)\fscx83.63\fscy83.63\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.01,0:12:26.05,Map,Text,0,0,0,,{=28}{\pos(1048.17,662.04)\fscx83.93\fscy83.93\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.05,0:12:26.10,Map,Text,0,0,0,,{=28}{\pos(1051.58,662.37)\fscx84.2\fscy84.2\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.10,0:12:26.14,Map,Text,0,0,0,,{=28}{\pos(1055.03,662.71)\fscx84.47\fscy84.47\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.14,0:12:26.18,Map,Text,0,0,0,,{=28}{\pos(1058.51,663.02)\fscx84.78\fscy84.78\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.18,0:12:26.22,Map,Text,0,0,0,,{=28}{\pos(1061.99,663.37)\fscx85.06\fscy85.06\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.22,0:12:26.26,Map,Text,0,0,0,,{=28}{\pos(1065.48,663.7)\fscx85.35\fscy85.35\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.26,0:12:26.30,Map,Text,0,0,0,,{=28}{\pos(1068.97,664.03)\fscx85.64\fscy85.64\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.30,0:12:26.35,Map,Text,0,0,0,,{=28}{\pos(1072.52,664.38)\fscx85.91\fscy85.91\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.35,0:12:26.39,Map,Text,0,0,0,,{=28}{\pos(1076.07,664.7)\fscx86.22\fscy86.22\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.39,0:12:26.43,Map,Text,0,0,0,,{=28}{\pos(1079.63,665.04)\fscx86.51\fscy86.51\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.43,0:12:26.47,Map,Text,0,0,0,,{=28}{\pos(1083.2,665.39)\fscx86.81\fscy86.81\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.47,0:12:26.51,Map,Text,0,0,0,,{=28}{\pos(1086.78,665.74)\fscx87.1\fscy87.1\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.51,0:12:26.55,Map,Text,0,0,0,,{=28}{\pos(1090.4,666.08)\fscx87.4\fscy87.4\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.55,0:12:26.60,Map,Text,0,0,0,,{=28}{\pos(1094.01,666.42)\fscx87.71\fscy87.71\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.60,0:12:26.64,Map,Text,0,0,0,,{=28}{\pos(1097.65,666.75)\fscx88.02\fscy88.02\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.64,0:12:26.68,Map,Text,0,0,0,,{=28}{\pos(1101.29,667.11)\fscx88.31\fscy88.31\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.68,0:12:26.72,Map,Text,0,0,0,,{=28}{\pos(1104.95,667.45)\fscx88.6\fscy88.6\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.72,0:12:26.76,Map,Text,0,0,0,,{=28}{\pos(1108.61,667.82)\fscx88.91\fscy88.91\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.76,0:12:26.80,Map,Text,0,0,0,,{=28}{\pos(1112.32,668.17)\fscx89.22\fscy89.22\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.80,0:12:26.85,Map,Text,0,0,0,,{=28}{\pos(1116.02,668.51)\fscx89.5\fscy89.5\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.85,0:12:26.89,Map,Text,0,0,0,,{=28}{\pos(1119.74,668.88)\fscx89.82\fscy89.82\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.89,0:12:26.93,Map,Text,0,0,0,,{=28}{\pos(1123.48,669.23)\fscx90.13\fscy90.13\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.93,0:12:26.97,Map,Text,0,0,0,,{=28}{\pos(1127.23,669.58)\fscx90.43\fscy90.43\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:26.97,0:12:27.01,Map,Text,0,0,0,,{=28}{\pos(1130.98,669.95)\fscx90.74\fscy90.74\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.01,0:12:27.06,Map,Text,0,0,0,,{=28}{\pos(1134.77,670.31)\fscx91.06\fscy91.06\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.06,0:12:27.10,Map,Text,0,0,0,,{=28}{\pos(1138.56,670.65)\fscx91.39\fscy91.39\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.10,0:12:27.14,Map,Text,0,0,0,,{=28}{\pos(1142.34,671.03)\fscx91.68\fscy91.68\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.14,0:12:27.18,Map,Text,0,0,0,,{=28}{\pos(1146.13,671.41)\fscx91.98\fscy91.98\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.18,0:12:27.22,Map,Text,0,0,0,,{=28}{\pos(1149.93,671.75)\fscx92.31\fscy92.31\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.22,0:12:27.26,Map,Text,0,0,0,,{=28}{\pos(1153.74,672.14)\fscx92.6\fscy92.6\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.26,0:12:27.31,Map,Text,0,0,0,,{=28}{\pos(1157.6,672.51)\fscx92.94\fscy92.94\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.31,0:12:27.35,Map,Text,0,0,0,,{=28}{\pos(1161.43,672.85)\fscx93.23\fscy93.23\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.35,0:12:27.39,Map,Text,0,0,0,,{=28}{\pos(1165.28,673.24)\fscx93.58\fscy93.58\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.39,0:12:27.43,Map,Text,0,0,0,,{=28}{\pos(1169.12,673.6)\fscx93.89\fscy93.89\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.43,0:12:27.47,Map,Text,0,0,0,,{=28}{\pos(1173,673.93)\fscx94.22\fscy94.22\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.47,0:12:27.51,Map,Text,0,0,0,,{=28}{\pos(1176.89,674.34)\fscx94.54\fscy94.54\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.51,0:12:27.56,Map,Text,0,0,0,,{=28}{\pos(1180.77,674.7)\fscx94.86\fscy94.86\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.56,0:12:27.60,Map,Text,0,0,0,,{=28}{\pos(1184.67,675.07)\fscx95.2\fscy95.2\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.60,0:12:27.64,Map,Text,0,0,0,,{=28}{\pos(1188.55,675.45)\fscx95.51\fscy95.51\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.64,0:12:27.68,Map,Text,0,0,0,,{=28}{\pos(1192.45,675.81)\fscx95.82\fscy95.82\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.68,0:12:27.72,Map,Text,0,0,0,,{=28}{\pos(1196.35,676.18)\fscx96.15\fscy96.15\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.72,0:12:27.76,Map,Text,0,0,0,,{=28}{\pos(1200.27,676.56)\fscx96.47\fscy96.47\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.76,0:12:27.81,Map,Text,0,0,0,,{=28}{\pos(1204.19,676.93)\fscx96.79\fscy96.79\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.81,0:12:27.85,Map,Text,0,0,0,,{=28}{\pos(1208.1,677.31)\fscx97.12\fscy97.12\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.85,0:12:27.89,Map,Text,0,0,0,,{=28}{\pos(1212.02,677.69)\fscx97.44\fscy97.44\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.89,0:12:27.93,Map,Text,0,0,0,,{=28}{\pos(1215.95,678.05)\fscx97.78\fscy97.78\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.93,0:12:27.97,Map,Text,0,0,0,,{=28}{\pos(1219.87,678.42)\fscx98.1\fscy98.1\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:27.97,0:12:28.01,Map,Text,0,0,0,,{=28}{\pos(1223.79,678.8)\fscx98.42\fscy98.42\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.01,0:12:28.06,Map,Text,0,0,0,,{=28}{\pos(1227.71,679.18)\fscx98.74\fscy98.74\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.06,0:12:28.10,Map,Text,0,0,0,,{=28}{\pos(1231.63,679.56)\fscx99.06\fscy99.06\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.10,0:12:28.14,Map,Text,0,0,0,,{=28}{\pos(1235.54,679.93)\fscx99.39\fscy99.39\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.14,0:12:28.18,Map,Text,0,0,0,,{=28}{\pos(1239.47,680.3)\fscx99.71\fscy99.71\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.18,0:12:28.22,Map,Text,0,0,0,,{=28}{\pos(1243.38,680.68)\fscx100.05\fscy100.05\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.22,0:12:28.26,Map,Text,0,0,0,,{=28}{\pos(1247.27,681.05)\fscx100.36\fscy100.36\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.26,0:12:28.31,Map,Text,0,0,0,,{=28}{\pos(1251.16,681.43)\fscx100.67\fscy100.67\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.31,0:12:28.35,Map,Text,0,0,0,,{=28}{\pos(1255.07,681.8)\fscx101\fscy101\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.35,0:12:28.39,Map,Text,0,0,0,,{=28}{\pos(1258.96,682.18)\fscx101.31\fscy101.31\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.39,0:12:28.43,Map,Text,0,0,0,,{=28}{\pos(1262.83,682.54)\fscx101.63\fscy101.63\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.43,0:12:28.47,Map,Text,0,0,0,,{=28}{\pos(1266.7,682.92)\fscx101.97\fscy101.97\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.47,0:12:28.52,Map,Text,0,0,0,,{=28}{\pos(1270.56,683.27)\fscx102.28\fscy102.28\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.52,0:12:28.56,Map,Text,0,0,0,,{=28}{\pos(1274.41,683.65)\fscx102.6\fscy102.6\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.56,0:12:28.60,Map,Text,0,0,0,,{=28}{\pos(1278.24,684.01)\fscx102.92\fscy102.92\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.60,0:12:28.64,Map,Text,0,0,0,,{=28}{\pos(1282.06,684.37)\fscx103.24\fscy103.24\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.64,0:12:28.68,Map,Text,0,0,0,,{=28}{\pos(1285.87,684.74)\fscx103.54\fscy103.54\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.68,0:12:28.72,Map,Text,0,0,0,,{=28}{\pos(1289.66,685.09)\fscx103.86\fscy103.86\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.72,0:12:28.77,Map,Text,0,0,0,,{=28}{\pos(1293.44,685.47)\fscx104.17\fscy104.17\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.77,0:12:28.81,Map,Text,0,0,0,,{=28}{\pos(1297.19,685.83)\fscx104.45\fscy104.45\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.81,0:12:28.85,Map,Text,0,0,0,,{=28}{\pos(1300.92,686.18)\fscx104.78\fscy104.78\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.85,0:12:28.89,Map,Text,0,0,0,,{=28}{\pos(1304.61,686.54)\fscx105.08\fscy105.08\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.89,0:12:28.93,Map,Text,0,0,0,,{=28}{\pos(1308.31,686.89)\fscx105.39\fscy105.39\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.93,0:12:28.97,Map,Text,0,0,0,,{=28}{\pos(1311.96,687.25)\fscx105.68\fscy105.68\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:28.97,0:12:29.02,Map,Text,0,0,0,,{=28}{\pos(1315.61,687.59)\fscx105.98\fscy105.98\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.02,0:12:29.06,Map,Text,0,0,0,,{=28}{\pos(1319.21,687.93)\fscx106.29\fscy106.29\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.06,0:12:29.10,Map,Text,0,0,0,,{=28}{\pos(1322.82,688.27)\fscx106.6\fscy106.6\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.10,0:12:29.14,Map,Text,0,0,0,,{=28}{\pos(1326.37,688.62)\fscx106.87\fscy106.87\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.14,0:12:29.18,Map,Text,0,0,0,,{=28}{\pos(1329.89,688.96)\fscx107.17\fscy107.17\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.18,0:12:29.22,Map,Text,0,0,0,,{=28}{\pos(1333.37,689.28)\fscx107.45\fscy107.45\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.22,0:12:29.27,Map,Text,0,0,0,,{=28}{\pos(1336.84,689.6)\fscx107.77\fscy107.77\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.27,0:12:29.31,Map,Text,0,0,0,,{=28}{\pos(1340.25,689.94)\fscx108.04\fscy108.04\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.31,0:12:29.35,Map,Text,0,0,0,,{=28}{\pos(1343.64,690.24)\fscx108.32\fscy108.32\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.35,0:12:29.39,Map,Text,0,0,0,,{=28}{\pos(1346.98,690.58)\fscx108.59\fscy108.59\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.39,0:12:29.43,Map,Text,0,0,0,,{=28}{\pos(1350.3,690.9)\fscx108.87\fscy108.87\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.43,0:12:29.47,Map,Text,0,0,0,,{=28}{\pos(1353.54,691.2)\fscx109.12\fscy109.12\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.47,0:12:29.52,Map,Text,0,0,0,,{=28}{\pos(1356.77,691.5)\fscx109.4\fscy109.4\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.52,0:12:29.56,Map,Text,0,0,0,,{=28}{\pos(1359.93,691.81)\fscx109.65\fscy109.65\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.56,0:12:29.60,Map,Text,0,0,0,,{=28}{\pos(1363.06,692.11)\fscx109.89\fscy109.89\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.60,0:12:29.64,Map,Text,0,0,0,,{=28}{\pos(1366.14,692.4)\fscx110.17\fscy110.17\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.64,0:12:29.68,Map,Text,0,0,0,,{=28}{\pos(1369.16,692.7)\fscx110.43\fscy110.43\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.68,0:12:29.72,Map,Text,0,0,0,,{=28}{\pos(1372.14,692.97)\fscx110.66\fscy110.66\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.72,0:12:29.77,Map,Text,0,0,0,,{=28}{\pos(1375.06,693.25)\fscx110.91\fscy110.91\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.77,0:12:29.81,Map,Text,0,0,0,,{=28}{\pos(1377.92,693.52)\fscx111.16\fscy111.16\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.81,0:12:29.85,Map,Text,0,0,0,,{=28}{\pos(1380.72,693.79)\fscx111.37\fscy111.37\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.85,0:12:29.89,Map,Text,0,0,0,,{=28}{\pos(1383.44,694.04)\fscx111.61\fscy111.61\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.89,0:12:29.93,Map,Text,0,0,0,,{=28}{\pos(1386.13,694.31)\fscx111.82\fscy111.82\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.93,0:12:29.97,Map,Text,0,0,0,,{=28}{\pos(1388.72,694.56)\fscx112.04\fscy112.04\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:29.97,0:12:30.02,Map,Text,0,0,0,,{=28}{\pos(1391.29,694.81)\fscx112.25\fscy112.25\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.02,0:12:30.06,Map,Text,0,0,0,,{=28}{\pos(1393.74,695.03)\fscx112.44\fscy112.44\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.06,0:12:30.10,Map,Text,0,0,0,,{=28}{\pos(1396.17,695.27)\fscx112.62\fscy112.62\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.10,0:12:30.14,Map,Text,0,0,0,,{=28}{\pos(1398.51,695.48)\fscx112.85\fscy112.85\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.14,0:12:30.18,Map,Text,0,0,0,,{=28}{\pos(1400.76,695.71)\fscx113.02\fscy113.02\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.18,0:12:30.23,Map,Text,0,0,0,,{=28}{\pos(1402.94,695.9)\fscx113.21\fscy113.21\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.23,0:12:30.27,Map,Text,0,0,0,,{=28}{\pos(1405.06,696.11)\fscx113.39\fscy113.39\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.27,0:12:30.31,Map,Text,0,0,0,,{=28}{\pos(1407.11,696.3)\fscx113.56\fscy113.56\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.31,0:12:30.35,Map,Text,0,0,0,,{=28}{\pos(1409.04,696.49)\fscx113.73\fscy113.73\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.35,0:12:30.39,Map,Text,0,0,0,,{=28}{\pos(1410.91,696.68)\fscx113.88\fscy113.88\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.39,0:12:30.43,Map,Text,0,0,0,,{=28}{\pos(1412.69,696.85)\fscx114.02\fscy114.02\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.43,0:12:30.48,Map,Text,0,0,0,,{=28}{\pos(1414.35,697.01)\fscx114.14\fscy114.14\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.48,0:12:30.52,Map,Text,0,0,0,,{=28}{\pos(1415.98,697.15)\fscx114.29\fscy114.29\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.52,0:12:30.56,Map,Text,0,0,0,,{=28}{\pos(1417.47,697.31)\fscx114.41\fscy114.41\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.56,0:12:30.60,Map,Text,0,0,0,,{=28}{\pos(1418.89,697.43)\fscx114.55\fscy114.55\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.60,0:12:30.64,Map,Text,0,0,0,,{=28}{\pos(1420.2,697.55)\fscx114.66\fscy114.66\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.64,0:12:30.68,Map,Text,0,0,0,,{=28}{\pos(1421.43,697.68)\fscx114.73\fscy114.73\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.68,0:12:30.73,Map,Text,0,0,0,,{=28}{\pos(1422.54,697.76)\fscx114.86\fscy114.86\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.73,0:12:30.77,Map,Text,0,0,0,,{=28}{\pos(1423.58,697.86)\fscx114.93\fscy114.93\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.77,0:12:30.81,Map,Text,0,0,0,,{=28}{\pos(1424.51,697.94)\fscx115.01\fscy115.01\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.81,0:12:30.85,Map,Text,0,0,0,,{=28}{\pos(1425.31,698.05)\fscx115.07\fscy115.07\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.85,0:12:30.89,Map,Text,0,0,0,,{=28}{\pos(1426.05,698.09)\fscx115.13\fscy115.13\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.89,0:12:30.93,Map,Text,0,0,0,,{=28}{\pos(1426.64,698.15)\fscx115.17\fscy115.17\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.93,0:12:30.98,Map,Text,0,0,0,,{=28}{\pos(1427.13,698.2)\fscx115.23\fscy115.23\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:30.98,0:12:31.02,Map,Text,0,0,0,,{=28}{\pos(1427.49,698.24)\fscx115.26\fscy115.26\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.02,0:12:31.06,Map,Text,0,0,0,,{=28}{\pos(1427.7,698.26)\fscx115.28\fscy115.28\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.06,0:12:31.23,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H072845&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.23,0:12:31.27,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H062643&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.27,0:12:31.31,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H062541&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.31,0:12:31.35,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H06243F&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.35,0:12:31.39,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H06223D&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.39,0:12:31.43,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H06213B&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.43,0:12:31.48,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H062039&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.48,0:12:31.52,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H061F37&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.52,0:12:31.56,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H061D35&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.56,0:12:31.60,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H061C33&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.60,0:12:31.64,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051B31&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.64,0:12:31.68,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051A2F&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.68,0:12:31.73,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H05182D&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.73,0:12:31.77,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H05172B&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.77,0:12:31.81,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051629&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.81,0:12:31.85,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051527&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.85,0:12:31.89,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051325&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.89,0:12:31.94,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051223&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.94,0:12:31.98,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051121&\4a&HFF&\blur0.8}Western Nations
+Dialogue: 1,0:12:31.98,0:12:41.65,Map,Text,0,0,0,,{=28}{\pos(1427.92,698.28)\fscx115.31\fscy115.31\b1\1c&H051020&\4a&HFF&\blur0.8}Western Nations
 Dialogue: 0,0:12:23.64,0:12:23.68,Map,Text,0,0,0,,{=35}{\pos(392,582)\fscx70\fscy70\frz311\fs54\b1\bord2.5\c&H5AABC3&\3c&H5AABC3&\1a&HFF&\blur2\fade(255,0,255,0,0,7486,8260)}Barren Lands
 Dialogue: 0,0:12:23.68,0:12:23.72,Map,Text,0,0,0,,{=35}{\pos(393.25,582.07)\fscx70.18\fscy70.18\frz311\fs54\b1\bord2.5\c&H5AABC3&\3c&H5AABC3&\1a&HFF&\blur2\fade(255,0,255,-40,-40,7446,8220)}Barren Lands
 Dialogue: 0,0:12:23.72,0:12:23.76,Map,Text,0,0,0,,{=35}{\pos(394.11,582.1)\fscx70.42\fscy70.42\frz311\fs54\b1\bord2.5\c&H5AABC3&\3c&H5AABC3&\1a&HFF&\blur2\fade(255,0,255,-80,-80,7406,8180)}Barren Lands
@@ -1450,7 +1450,7 @@ Dialogue: 1,0:12:31.73,0:12:31.77,Map,Text,0,0,0,,{=34}{\pos(624.08,592.86)\fscx
 Dialogue: 1,0:12:31.77,0:12:31.81,Map,Text,0,0,0,,{=34}{\pos(624.08,592.86)\fscx115.31\fscy115.31\frz311\fs54\b1\c&H072845&\4a&HFF&\blur0.8\fade(255,0,255,-8130,-8130,-644,130)}Barren Lands
 Dialogue: 1,0:12:31.81,0:12:31.85,Map,Text,0,0,0,,{=34}{\pos(624.08,592.86)\fscx115.31\fscy115.31\frz311\fs54\b1\c&H072845&\4a&HFF&\blur0.8\fade(255,0,255,-8170,-8170,-684,90)}Barren Lands
 Dialogue: 1,0:12:31.85,0:12:31.89,Map,Text,0,0,0,,{=34}{\pos(624.08,592.86)\fscx115.31\fscy115.31\frz311\fs54\b1\c&H072845&\4a&HFF&\blur0.8\fade(255,0,255,-8210,-8210,-724,50)}Barren Lands
-Dialogue: 0,0:12:24.14,0:12:27.64,Main,Yuuki,0,0,0,,They're even further west \Nthan the Western Provinces,
+Dialogue: 0,0:12:24.14,0:12:27.64,Main,Yuuki,0,0,0,,They're even further west \Nthan the Western Nations,
 Dialogue: 0,0:12:27.64,0:12:31.19,Main,Yuuki,0,0,0,,in a desert known as the Barren Lands.
 Dialogue: 0,0:12:31.65,0:12:36.24,Main,Kagali,0,0,0,,The Barren Lands are within \NDemon Lord Daggrull's domain,
 Dialogue: 0,0:12:36.65,0:12:41.07,Main,Kagali,0,0,0,,so everyone's too afraid \Nto assume control over it.

@@ -46,7 +46,7 @@ Dialogue: 0,0:00:23.67,0:00:24.75,Main,Damrada,0,0,0,,More importantly...
 Dialogue: 0,0:00:25.21,0:00:27.55,Main,Damrada,0,0,0,,Not only did you fail to finish off Hinata,
 Dialogue: 0,0:00:27.55,0:00:32.39,Main,Damrada,0,0,0,,but it appears you strengthened \Nher ties to Demon Lord Rimuru.
 Dialogue: 0,0:00:32.85,0:00:34.93,Main,Granville,0,0,0,,I suppose I cannot deny that.
-Dialogue: 0,0:00:35.52,0:00:37.98,Main,Granville,0,0,0,,The historical nation of Falmuth will fall,
+Dialogue: 0,0:00:35.52,0:00:37.98,Main,Granville,0,0,0,,The historical nation of Farmus will fall,
 Dialogue: 0,0:00:37.98,0:00:40.27,Main,Granville,0,0,0,,and a new nation will be born.
 Dialogue: 0,0:00:40.62,0:00:44.27,Main,Granville,0,0,0,,That falls in line with \NDemon Lord Rimuru's plans,
 Dialogue: 0,0:00:44.27,0:00:46.78,Main,Granville,0,0,0,,and renders your side's \Nscheme a waste of time.
@@ -62,7 +62,7 @@ Dialogue: 0,0:01:19.31,0:01:23.06,Main,Damrada,0,0,0,,My wish to maintain a \Nfa
 Dialogue: 0,0:01:23.06,0:01:28.07,Main,Damrada,0,0,0,,but my people, at least, have no reason \Nto make an enemy of Demon Lord Rimuru.
 Dialogue: 0,0:01:28.32,0:01:29.44,Main,Granville,0,0,0,,You...
 Dialogue: 0,0:01:31.24,0:01:34.24,Main,Damrada,0,0,0,,And either way, now that \NHinata knows about me,
-Dialogue: 0,0:01:34.24,0:01:37.08,Main,Damrada,0,0,0,,it will be difficult for me to \Ndo anything in the Western Provinces.
+Dialogue: 0,0:01:34.24,0:01:37.08,Main,Damrada,0,0,0,,it will be difficult for me to \Ndo anything in the Western Nations.
 Dialogue: 0,0:01:37.08,0:01:40.83,Main,Damrada,0,0,0,,I will return to my homeland \Nand send someone else in my stead.
 Dialogue: 0,0:01:43.33,0:01:45.21,Main,Damrada,0,0,0,,Our deal remains unchanged.
 Dialogue: 0,0:01:46.96,0:01:49.96,Main,Damrada,0,0,0,,I'll let this whole matter \Nbe water under the bridge.
@@ -116,7 +116,7 @@ Dialogue: 0,0:03:41.37,0:03:45.12,Episode Title,,0,0,0,,{\fad(1425,500)\an4\fscx
 Dialogue: 1,0:03:41.37,0:03:45.12,Episode Title,,0,0,0,,{\an4\fad(1425,500)\fscx103.5\fscy113.5\pos(119.89,981.825)}Reconciliation and Agreement
 Dialogue: 0,0:03:44.62,0:03:46.79,Italics_Top,Rimuru,0,0,0,,Louis, the cloistered emperor of Lubelius.
 Dialogue: 0,0:03:47.25,0:03:50.63,Italics,Rimuru,0,0,0,,Demon Lord Valentine \Nwas his younger brother, Roy,
-Dialogue: 0,0:03:50.63,0:03:53.71,Italics,Rimuru,0,0,0,,who was killed by Laplace \Nof the Moderate Harlequin Alliance.
+Dialogue: 0,0:03:50.63,0:03:53.71,Italics,Rimuru,0,0,0,,who was killed by Laplace \Nof the Moderate Jesters.
 Dialogue: 0,0:03:55.47,0:03:58.01,Italics,Rimuru,0,0,0,,Hinata apologized to the \NCrusaders for not telling them
 Dialogue: 0,0:03:58.38,0:04:00.43,Italics,Rimuru,0,0,0,,who Luminus really was.
 Dialogue: 0,0:04:00.70,0:04:03.01,Flashback,Arnaud,0,0,0,,We have faith in you, Lady Hinata!
@@ -136,7 +136,7 @@ Dialogue: 0,0:04:47.81,0:04:51.90,Main,Rimuru,0,0,0,,There were merchants who fr
 Dialogue: 0,0:04:51.90,0:04:54.44,Main,Rimuru,0,0,0,,So they were the Eastern merchants.
 Dialogue: 0,0:04:54.77,0:04:55.53,Main,Hinata,0,0,0,,Yes.
 Dialogue: 0,0:04:55.82,0:04:59.95,Main,Hinata,0,0,0,,They told me that you \Nhad killed Shizu-san...
-Dialogue: 0,0:05:00.45,0:05:04.45,Main,Hinata,0,0,0,,and that you happened to be staying \Nin the Kingdom of Engrassia at the time.
+Dialogue: 0,0:05:00.45,0:05:04.45,Main,Hinata,0,0,0,,and that you happened to be staying \Nin the Kingdom of Englesia at the time.
 Dialogue: 0,0:05:05.37,0:05:09.16,Main,Rimuru,0,0,0,,Yeah, that was the worst \Npossible timing, all right.
 Dialogue: 0,0:05:09.96,0:05:12.58,Main,Rimuru,0,0,0,,Just remembering it now pisses me off.
 Dialogue: 0,0:05:17.34,0:05:20.34,Main,Luminus,0,0,0,,Stop trying to intimidate us, rookie.
@@ -145,11 +145,11 @@ Dialogue: 0,0:05:25.43,0:05:29.52,Main,Rimuru,0,0,0,,Anyway, I guess it's safe t
 Dialogue: 0,0:05:30.02,0:05:33.27,Main,Rimuru,0,0,0,,They were probably the ones \Nwho egged Edmaris on, too.
 Dialogue: 0,0:05:33.73,0:05:35.06,Main,Hinata,0,0,0,,No doubt about it.
 Dialogue: 0,0:05:35.57,0:05:39.03,Main,Hinata,0,0,0,,Our interrogation \Nof Reyhiem made that clear.
-Dialogue: 0,0:05:39.36,0:05:43.28,Main,Rimuru,0,0,0,,Demon Lord Clayman was controlling \Nthe Kingdom of Falmuth from the shadows.
+Dialogue: 0,0:05:39.36,0:05:43.28,Main,Rimuru,0,0,0,,Demon Lord Clayman was controlling \Nthe Kingdom of Farmus from the shadows.
 Dialogue: 0,0:05:44.05,0:05:47.24,Main,Benimaru,0,0,0,,And the Eastern merchants were mediating?
 Dialogue: 0,0:05:47.49,0:05:48.16,Main,Rimuru,0,0,0,,Yeah.
 Dialogue: 0,0:05:48.54,0:05:52.04,Main,Rimuru,0,0,0,,Clayman was trying \Nto awaken as a True Demon Lord.
-Dialogue: 0,0:05:52.04,0:05:55.42,Main,Rimuru,0,0,0,,The Kingdom of Falmuth \Nwas trying to steal this nation.
+Dialogue: 0,0:05:52.04,0:05:55.42,Main,Rimuru,0,0,0,,The Kingdom of Farmus \Nwas trying to steal this nation.
 Dialogue: 0,0:05:56.17,0:05:58.84,Main,Rimuru,0,0,0,,The Eastern merchants \Nserved as the mediators.
 Dialogue: 0,0:05:59.42,0:06:03.84,Main,Rimuru,0,0,0,,And there was someone pulling all \Nthese strings behind the scenes.
 Dialogue: 0,0:06:04.28,0:06:08.60,Main,Luminus,0,0,0,,Ah, you mean the one Clayman spoke of.
@@ -354,8 +354,8 @@ Dialogue: 0,0:16:41.06,0:16:44.44,Main,Hinata,0,0,0,,Recreation? In a harsh worl
 Dialogue: 0,0:16:44.44,0:16:47.11,Main,Hinata,0,0,0,,When most people are doing \Nall they can just to survive?
 Dialogue: 0,0:16:47.11,0:16:50.62,Main,Rimuru,0,0,0,,Well, we'll get rid of the \Nthreat of monsters and stuff.
 Dialogue: 0,0:16:53.37,0:16:55.75,Main,Rimuru,0,0,0,,There's no point in hidin' \Nthis, so I'll just say it.
-Dialogue: 0,0:16:55.75,0:16:59.04,Main,Rimuru,0,0,0,,I plan to install Youm as king, \Nfound a new nation,
-Dialogue: 0,0:16:59.04,0:17:02.54,Main,Rimuru,0,0,0,,and make it influential among \Nthe Western Provinces.
+Dialogue: 0,0:16:55.75,0:16:59.04,Main,Rimuru,0,0,0,,I plan to install Yohm as king, \Nfound a new nation,
+Dialogue: 0,0:16:59.04,0:17:02.54,Main,Rimuru,0,0,0,,and make it influential among \Nthe Western Nations.
 Dialogue: 0,0:17:02.96,0:17:05.05,Main,Hinata,0,0,0,,Just what are you going to do?
 Dialogue: 0,0:17:05.05,0:17:09.55,Main,Rimuru,0,0,0,,First of all, I'm gonna get \Nus recognized in human society.
 Dialogue: 0,0:17:09.55,0:17:12.55,Main,Rimuru,0,0,0,,I'm halfway to that goal already, though.

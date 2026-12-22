@@ -431,8 +431,8 @@ Dialogue: 3,0:08:30.07,0:08:34.16,Skills,circle,0,0,0,,{\an7\bord2\shad0\blur1\p
 Dialogue: 4,0:08:30.07,0:08:34.16,Skills,circle,0,0,0,,{\an7\bord0\shad0\blur1\p1\c&H090705&\fscx125\fscy125\t(0,891,0.8,\fscx145\fscy145)\pos(956.06,172.56)\4a&HFF&}m -100 -100 b -45 -155 45 -155 100 -100 b 155 -45 155 45 100 100 b 46 155 -45 155 -100 100 b -155 45 -155 -45 -100 -100
 Dialogue: 4,0:08:30.41,0:08:34.16,Skills,box,0,0,0,,{\an5\bord4\shad0\blur1\p1\fscx248\fscy97\3c&HC8D9C1&\c&HC8D9C1&\pos(951.78,358.72)\t(184,226,0.8,\alpha&HFF&)\t(226,267,0.8,\alpha&H00&)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 5,0:08:30.41,0:08:34.16,Skills,box,0,0,0,,{\an5\bord0\shad0\blur1\p1\fscx248\fscy97\c&H080407&\pos(951.78,358.72)\t(184,226,0.8,\alpha&HFF&)\t(226,267,0.8,\alpha&H00&)\4a&HFF&}m 0 0 l 100 0 100 100 0 100
-Dialogue: 7,0:08:30.24,0:08:34.16,Skills,Text,0,0,0,,{\blur8\an5\bord12\3c&H00070E&\c&H00070E&\fscx85\fscy85\pos(1457.89,186.8)}Research Subject 03 \NEngrassia \NInvestigation
-Dialogue: 8,0:08:30.20,0:08:34.16,Skills,Text,0,0,0,,{\blur0.7\an5\c&HB8D5DC&\bord0\4a&HFF&\fscx85\fscy85\pos(1457.89,186.8)}Research Subject 03 \NEngrassia \NInvestigation
+Dialogue: 7,0:08:30.24,0:08:34.16,Skills,Text,0,0,0,,{\blur8\an5\bord12\3c&H00070E&\c&H00070E&\fscx85\fscy85\pos(1457.89,186.8)}Research Subject 03 \NEnglesia \NInvestigation
+Dialogue: 8,0:08:30.20,0:08:34.16,Skills,Text,0,0,0,,{\blur0.7\an5\c&HB8D5DC&\bord0\4a&HFF&\fscx85\fscy85\pos(1457.89,186.8)}Research Subject 03 \NEnglesia \NInvestigation
 Dialogue: 6,0:08:30.70,0:08:34.16,Skills,Text,0,0,0,,{\blur8\an5\bord5\3c&H00070E&\c&H00070E&\fscx70\fscy70\pos(1449.99,357.28)\t(19,61,0.8,\alpha&HFF&)\t(61,102,0.8,\alpha&H00&)}Investigation\N Complete
 Dialogue: 7,0:08:30.70,0:08:34.16,Skills,Text,0,0,0,,{\blur0.7\an5\c&HB8D5DC&\bord0\4a&HFF&\fscx70\fscy70\pos(1449.99,357.28)\t(19,61,0.8,\alpha&HFF&)\t(61,102,0.8,\alpha&H00&)}Investigation\N Complete
 Dialogue: 3,0:08:30.20,0:08:34.16,Skills,circle,0,0,0,,{\an7\bord2\shad0\blur1\p1\3c&HC8D9C1&\c&HC8D9C1&\fscx125\fscy125\t(0,891,0.8,\fscx145\fscy145)\pos(1451.06,172.56)}m -100 -100 b -45 -155 45 -155 100 -100 b 155 -45 155 45 100 100 b 46 155 -45 155 -100 100 b -155 45 -155 -45 -100 -100
@@ -477,8 +477,8 @@ Dialogue: 0,0:10:45.50,0:10:47.04,Italics,Maribel INT,0,0,0,,is me.
 Dialogue: 0,0:10:48.55,0:10:52.09,Italics,Maribel INT,0,0,0,,At all times, the one in control is me.
 Dialogue: 0,0:10:59.22,0:11:01.27,Italics_Top,Rimuru NA,0,0,0,,The Council of the West
 Dialogue: 0,0:11:02.85,0:11:08.77,Italics_Top,Rimuru NA,0,0,0,,is a confederation of nations \Nsurrounding the Great Forest of Jura.
-Dialogue: 2,0:11:04.85,0:11:09.48,General Title,Text,0,0,0,,{\fad(524,0)\blur0.6\fscx45\fscy45\4a&HFF&\bord3\3c&HEFEDEF&\c&HEFEDEF&\pos(956.14,876.18)\1a&HFF&}Kingdom of Engrassia: Council of the West Headquarters
-Dialogue: 3,0:11:04.85,0:11:09.48,General Title,Text,0,0,0,,{\fad(524,0)\blur0.6\fscx45\fscy45\c&H392922&\4a&HFF&\bord0\pos(956.14,876.18)\4a&HFF&}Kingdom of Engrassia: Council of the West Headquarters
+Dialogue: 2,0:11:04.85,0:11:09.48,General Title,Text,0,0,0,,{\fad(524,0)\blur0.6\fscx45\fscy45\4a&HFF&\bord3\3c&HEFEDEF&\c&HEFEDEF&\pos(956.14,876.18)\1a&HFF&}Kingdom of Englesia: Council of the West Headquarters
+Dialogue: 3,0:11:04.85,0:11:09.48,General Title,Text,0,0,0,,{\fad(524,0)\blur0.6\fscx45\fscy45\c&H392922&\4a&HFF&\bord0\pos(956.14,876.18)\4a&HFF&}Kingdom of Englesia: Council of the West Headquarters
 Dialogue: 0,0:11:09.98,0:11:12.82,Italics,Rimuru NA,0,0,0,,The Council's goal is the prosperity
 Dialogue: 0,0:11:12.82,0:11:16.35,Italics,Rimuru NA,0,0,0,,of humanity as a whole, \Nwhether their nation is great or small.
 Dialogue: 0,0:11:17.49,0:11:20.74,Italics,Rimuru NA,0,0,0,,At the top of their agenda \Nare anti-monster measures,
@@ -519,11 +519,11 @@ Dialogue: 0,0:13:12.06,0:13:16.32,Main,Lachia Councilor,0,0,0,,If they say they 
 Dialogue: 0,0:13:16.32,0:13:17.61,Main,Lachia Councilor,0,0,0,,However...
 Dialogue: 0,0:13:17.61,0:13:20.32,Main,Lachia Councilor,0,0,0,,perhaps we should request \Na gift in return.
 Dialogue: 0,0:13:20.32,0:13:22.20,Main,Zamund Councilor,0,0,0,,Good idea.
-Dialogue: 0,0:13:22.20,0:13:25.37,Main,Zamund Councilor,0,0,0,,Fighting them would just result \Nin a repeat of Falmuth.
+Dialogue: 0,0:13:22.20,0:13:25.37,Main,Zamund Councilor,0,0,0,,Fighting them would just result \Nin a repeat of Farmus.
 Dialogue: 0,0:13:25.37,0:13:29.12,Main,Carnada Councilor,0,0,0,,Still, we need them to \Nremember their place.
 Dialogue: 0,0:13:29.12,0:13:33.25,Main,Carnada Councilor,0,0,0,,We must know if they truly intend \Nto uphold our international rules.
 Dialogue: 0,0:13:33.59,0:13:35.88,Main,CouncilorJ,0,0,0,,I don't foresee any problem there.
-Dialogue: 0,0:13:35.88,0:13:39.72,Main,CouncilorJ,0,0,0,,You've heard the rumors about \NDuke Muese's downfall, no?
+Dialogue: 0,0:13:35.88,0:13:39.72,Main,CouncilorJ,0,0,0,,You've heard the rumors about \NDuke Meusé's downfall, no?
 Dialogue: 0,0:13:39.72,0:13:44.01,Main,CouncilorE,0,0,0,,Does it really matter what \NDemon Lord Rimuru may be planning?
 Dialogue: 0,0:13:44.01,0:13:48.85,Main,CouncilorE,0,0,0,,All that really matters is \Nwhether or not we can use him.
 Dialogue: 0,0:13:48.85,0:13:50.77,Main,Johann,0,0,0,,Precisely.
@@ -547,7 +547,7 @@ Dialogue: 0,0:14:32.89,0:14:34.40,Main,Councilors,0,0,0,,Will there be a war?!
 Dialogue: 0,0:14:34.40,0:14:36.02,Main,Johann,0,0,0,,Calm down!
 Dialogue: 0,0:14:36.02,0:14:39.69,Main,Johann,0,0,0,,No one is saying the Empire \Nwill act immediately.
 Dialogue: 0,0:14:39.69,0:14:42.28,Main,CouncilorM,0,0,0,,How can we be calm right now?!
-Dialogue: 0,0:14:42.28,0:14:44.07,Main,CouncilorB,0,0,0,,Now that the Kingdom of Falmuth is gone,
+Dialogue: 0,0:14:42.28,0:14:44.07,Main,CouncilorB,0,0,0,,Now that the Kingdom of Farmus is gone,
 Dialogue: 0,0:14:44.07,0:14:48.74,Main,CouncilorB,0,0,0,,small nations like ours stand \Nno chance in a defensive battle!
 Dialogue: 0,0:14:48.74,0:14:53.71,Main,Johann,0,0,0,,Which is why we should use this \Nopportunity to discuss our plan.
 Dialogue: 0,0:14:53.71,0:14:54.71,Main,CouncilorC,0,0,0,,But...
@@ -593,7 +593,7 @@ Dialogue: 0,0:17:10.72,0:17:12.93,Italics,Hinata INT,0,0,0,,But using the Empire
 Dialogue: 0,0:17:13.51,0:17:15.35,Italics,Hinata INT,0,0,0,,What a farce that was.
 Dialogue: 0,0:17:17.14,0:17:20.23,Italics,Hinata INT,0,0,0,,I hope I never have to \Ndeal with nobles again.
 Dialogue: 0,0:17:21.02,0:17:22.15,Main,Elric,0,0,0,,Lady Hinata.
-Dialogue: 0,0:17:25.48,0:17:28.87,Italics,Hinata INT,0,0,0,,Ugh. The first prince of Engrassia.
+Dialogue: 0,0:17:25.48,0:17:28.87,Italics,Hinata INT,0,0,0,,Ugh. The first prince of Englesia.
 Dialogue: 0,0:17:29.45,0:17:32.28,Italics,Hinata INT,0,0,0,,He's the last noble I \Never wanted to deal with.
 Dialogue: 0,0:17:33.78,0:17:35.79,Main,Hinata,0,0,0,,You have business with me?
 Dialogue: 0,0:17:36.41,0:17:39.79,Main,Elric,0,0,0,,I would like a bit of your time.
@@ -628,7 +628,7 @@ Dialogue: 0,0:19:16.89,0:19:18.97,Main,Hinata,0,0,0,,He is genuinely strong.
 Dialogue: 0,0:19:19.43,0:19:23.64,Main,Hinata,0,0,0,,There is no guarantee I would win \Nif I were to fight him again.
 Dialogue: 0,0:19:24.60,0:19:29.65,Italics,Hinata INT,0,0,0,,Not to mention the rumor that \Nwe tied was spread on purpose.
 Dialogue: 0,0:19:32.24,0:19:33.95,Main,Reiner,0,0,0,,Lady Hinata.
-Dialogue: 0,0:19:33.95,0:19:36.36,Main,Reiner,0,0,0,,Though you do sit before Prince Elric,
+Dialogue: 0,0:19:33.95,0:19:36.36,Main,Reiner,0,0,0,,Though you do sit before Prince Elrick,
 Dialogue: 0,0:19:36.36,0:19:39.28,Main,Reiner,0,0,0,,there is no need to be so modest.
 Dialogue: 0,0:19:39.62,0:19:43.37,Main,Reiner,0,0,0,,I would even understand if you \Nfell for his lovely mask—
 Dialogue: 0,0:19:43.37,0:19:45.25,Main,Hinata,0,0,0,,I respectfully decline.

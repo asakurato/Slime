@@ -361,7 +361,7 @@ Dialogue: 0,0:17:54.43,0:17:57.68,Italics,Leon INT,0,0,0,,You should have come \
 Dialogue: 0,0:17:58.47,0:18:01.39,Italics,Leon INT,0,0,0,,I know that. But you're \Nnowhere to be found.
 Dialogue: 0,0:18:02.35,0:18:05.02,Main,Leon,0,0,0,,Even though I've been trying \Nso hard to find you...
 Dialogue: 0,0:18:07.90,0:18:10.40,Main,Arlos,0,0,0,,Pardon me. I bring an urgent report.
-Dialogue: 0,0:18:10.86,0:18:14.14,Main,Arlos,0,0,0,,The Primordial Demon \NJaune has disappeared.
+Dialogue: 0,0:18:10.86,0:18:14.14,Main,Arlos,0,0,0,,The Primal Demon \NJaune has disappeared.
 Dialogue: 0,0:18:18.04,0:18:19.20,Main,Claude,0,0,0,,It can't be...
 Dialogue: 0,0:18:19.20,0:18:22.58,Main,Claude,0,0,0,,Someone destroyed Jaune's \NUnderworld Gate?!
 Dialogue: 0,0:18:22.58,0:18:24.08,Main,Leon,0,0,0,,I can't believe it.
@@ -385,7 +385,7 @@ Dialogue: 0,0:19:11.51,0:19:13.05,Main,Leon,0,0,0,,Someone who,
 Dialogue: 0,0:19:13.05,0:19:16.80,Main,Leon,0,0,0,,at the very least, knows that I am \Ncollecting Otherworlder children.
 Dialogue: 0,0:19:17.43,0:19:21.64,Main,Leon,0,0,0,,Perhaps Cerberus or someone involved \Nwith Otherworlder summoning.
 Dialogue: 0,0:19:22.85,0:19:27.19,Main,Leon,0,0,0,,If I make a move now, I'll be \Nplaying right into their hands.
-Dialogue: 0,0:19:28.52,0:19:30.19,Flashback,Footman FB,0,0,0,,Kurobe Hoeru.
+Dialogue: 0,0:19:28.52,0:19:30.19,Flashback,Footman FB,0,0,0,,Scoey Colbert.
 Dialogue: 0,0:19:33.19,0:19:34.03,Main,Arlos,0,0,0,,Your Majesty.
 Dialogue: 0,0:19:35.03,0:19:38.53,Main,Arlos,0,0,0,,We are your loyal knights.
 Dialogue: 0,0:19:39.28,0:19:42.66,Main,Arlos,0,0,0,,We will obey any order \Nyou wish to give us.
@@ -425,7 +425,7 @@ Dialogue: 0,0:21:07.46,0:21:09.50,Main,Laplace,0,0,0,,Well, that kinda hurts.
 Dialogue: 0,0:21:09.50,0:21:11.90,Main,Yuuki,0,0,0,,Don't be silly. It's just in case.
 Dialogue: 0,0:21:11.90,0:21:14.55,Main,Yuuki,0,0,0,,You guys will still play the \Ncentral role in the job.
 Dialogue: 0,0:21:14.55,0:21:16.38,Main,Yuuki,0,0,0,,There's something I want \Nto ask of you, anyway.
-Dialogue: 0,0:21:16.38,0:21:18.13,Main,Yuuki,0,0,0,,Of you in particular, Tear.
+Dialogue: 0,0:21:16.38,0:21:18.13,Main,Yuuki,0,0,0,,Of you in particular, Teare.
 Dialogue: 0,0:21:18.47,0:21:19.93,Main,Tear,0,0,0,,Me?
 Dialogue: 0,0:21:19.93,0:21:21.14,Main,Tear,0,0,0,,I'm on it!
 Dialogue: 0,0:21:21.55,0:21:23.68,Main,Laplace,0,0,0,,This'll be our last big job in the west.

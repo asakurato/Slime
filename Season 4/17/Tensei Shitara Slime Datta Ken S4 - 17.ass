@@ -46,8 +46,8 @@ Dialogue: 0,0:00:17.54,0:00:19.37,Main,Granville,0,0,0,,With no protection from 
 Dialogue: 0,0:00:19.37,0:00:23.25,Main,Granville,0,0,0,,Yuuki Kagurazaka and his forces \Nare moving according to plan.
 Dialogue: 0,0:00:23.85,0:00:27.88,Main - Top,Granville,0,0,0,,The Five Elders are acting in the \Ninterests of the Rozzo family.
 Dialogue: 0,0:00:27.88,0:00:30.26,Main - Top,Granville,0,0,0,,The stage is nearly set.
-Dialogue: 0,0:00:23.25,0:00:26.76,General Title 4,,0,0,0,,{\blur1\fscx118\fscy116\bord2.5\shad2\3c&H000000&\c&H000000&\4c&H000000&\pos(977.97,882.56)}- Northern Part of the Kingdom of Engrassia: Cidre Domain -
-Dialogue: 1,0:00:23.25,0:00:26.76,General Title 4,,0,0,0,,{\blur0.6\fscx118\fscy116\bord0\4c&H000000&\shad3\4a&HFF&\pos(977.97,882.56)}- Northern Part of the Kingdom of Engrassia: Cidre Domain -
+Dialogue: 0,0:00:23.25,0:00:26.76,General Title 4,,0,0,0,,{\blur1\fscx118\fscy116\bord2.5\shad2\3c&H000000&\c&H000000&\4c&H000000&\pos(977.97,882.56)}- Northern Part of the Kingdom of Englesia: Cidre Domain -
+Dialogue: 1,0:00:23.25,0:00:26.76,General Title 4,,0,0,0,,{\blur0.6\fscx118\fscy116\bord0\4c&H000000&\shad3\4a&HFF&\pos(977.97,882.56)}- Northern Part of the Kingdom of Englesia: Cidre Domain -
 Dialogue: 0,0:00:26.76,0:00:30.26,General Title 4,,0,0,0,,{\blur1\fscx118\fscy116\bord2.5\shad2\3c&H000000&\c&H000000&\4c&H000000&\pos(977.97,882.56)} - Western Nations Council Headquarters -
 Dialogue: 1,0:00:26.76,0:00:30.26,General Title 4,,0,0,0,,{\blur0.6\fscx118\fscy116\bord0\4c&H000000&\shad3\4a&HFF&\pos(977.97,882.56)} - Western Nations Council Headquarters -
 Dialogue: 0,0:00:36.27,0:00:38.27,Main,Granville,0,0,0,,Forgive me, Maria.
@@ -196,7 +196,7 @@ Dialogue: 0,0:06:49.39,0:06:50.35,Main,Diablo,0,0,0,,For you.
 Dialogue: 0,0:06:50.35,0:06:51.85,Main,Hinata,0,0,0,,Oh, thank you.
 Dialogue: 0,0:06:55.77,0:06:58.90,Italics,Rimuru INT,0,0,0,,What the heck are these two doing?
 Dialogue: 0,0:06:59.48,0:07:01.69,Main,Hinata,0,0,0,,Sorry to ask after I \Nrequested you come here,
-Dialogue: 0,0:07:01.69,0:07:04.70,Main,Hinata,0,0,0,,but isn't the Council \Nmeeting in Engrassia today?
+Dialogue: 0,0:07:01.69,0:07:04.70,Main,Hinata,0,0,0,,but isn't the Council \Nmeeting in Englesia today?
 Dialogue: 0,0:07:04.70,0:07:06.16,Main,Hinata,0,0,0,,Don't you need to go?
 Dialogue: 0,0:07:06.16,0:07:10.54,Main,Rimuru,0,0,0,,Yeah, I do need to be there \Nfor the main part tomorrow.
 Dialogue: 0,0:07:10.87,0:07:15.96,Main,Rimuru,0,0,0,,Also, I'm having my new military \Nattaché handle the Council.
@@ -349,8 +349,8 @@ Dialogue: 0,0:16:28.59,0:16:30.01,Main,Footman,0,0,0,,What a shame.
 Dialogue: 0,0:16:30.30,0:16:33.24,Main,Laplace,0,0,0,,You're Demon Lord Luminus, yeah?
 Dialogue: 0,0:16:33.61,0:16:36.14,Main,Luminus,0,0,0,,I permit you to identify yourself.
 Dialogue: 0,0:16:36.14,0:16:38.94,Main,Laplace,0,0,0,,Pleasure to meet ya!
-Dialogue: 0,0:16:38.94,0:16:41.94,Main,Laplace,0,0,0,,I'm Laplace, the Wonder Pierrot.
-Dialogue: 0,0:16:42.94,0:16:45.99,Main,Footman,0,0,0,,I am Footman, the Angry Pierrot.
+Dialogue: 0,0:16:38.94,0:16:41.94,Main,Laplace,0,0,0,,I'm Laplace, the Wonder Jester.
+Dialogue: 0,0:16:42.94,0:16:45.99,Main,Footman,0,0,0,,I am Footman, the Angry Jester.
 Dialogue: 0,0:16:45.99,0:16:49.66,Main,Laplace,0,0,0,,And there's one more. C'mon in.
 Dialogue: 0,0:16:50.95,0:16:53.91,Main,Laplace,0,0,0,,This quiet one here is Maria.
 Dialogue: 0,0:16:57.16,0:17:00.75,Main,Laplace,0,0,0,,Anyway, we come bearin' \Na message from Granville.
@@ -386,7 +386,7 @@ Dialogue: 0,0:18:44.86,0:18:46.69,Main,Raine,0,0,0,,I'd grown tired of waiting f
 Dialogue: 0,0:18:46.69,0:18:51.90,Main,Diablo,0,0,0,,I would prefer it if you'd \Ncall me "Diablo," Bleu...
 Dialogue: 0,0:18:51.90,0:18:56.45,Main,Diablo,0,0,0,,No, you were given the name \N"Raine," were you not?
 Dialogue: 0,0:18:56.78,0:18:59.87,Main,Raine,0,0,0,,Yes, I received that name from
-Dialogue: 0,0:18:59.87,0:19:05.00,Main,Raine,0,0,0,,the strongest of the Primordials,\Nthe great Guy.
+Dialogue: 0,0:18:59.87,0:19:05.00,Main,Raine,0,0,0,,the strongest of the Primals,\Nthe great Guy.
 Dialogue: 0,0:19:05.29,0:19:09.96,Main,Raine,0,0,0,,And your name came from some mongrel \NDemon Lord. We are not the same.
 Dialogue: 0,0:19:10.54,0:19:13.09,Main,Diablo,0,0,0,,You wish to disappear \Nfrom this world, then?
 Dialogue: 0,0:19:13.09,0:19:16.09,Main,Diablo,0,0,0,,I will grant that wish for you.
@@ -394,7 +394,7 @@ Dialogue: 0,0:19:16.47,0:19:20.18,Main,Raine,0,0,0,,I've always wanted to fight 
 Dialogue: 0,0:19:20.18,0:19:21.85,Main,Diablo,0,0,0,,Nonsense.
 Dialogue: 0,0:19:21.85,0:19:25.52,Main,Diablo,0,0,0,,If you think this will even \Nbe a fight, you are mistaken.
 Dialogue: 0,0:19:25.52,0:19:29.65,Main,Raine,0,0,0,,Let's get this fight started \Nright away, Diablo!
-Dialogue: 0,0:19:34.65,0:19:36.57,Main,Raine,0,0,0,,You call yourself a Primordial,
+Dialogue: 0,0:19:34.65,0:19:36.57,Main,Raine,0,0,0,,You call yourself a Primal,
 Dialogue: 0,0:19:36.57,0:19:39.53,Main,Raine,0,0,0,,yet you formed no factions, \Ntook on no duties...
 Dialogue: 0,0:19:39.53,0:19:41.91,Main,Raine,0,0,0,,You even laughed off the \Nnotion of incarnating!
 Dialogue: 0,0:19:41.91,0:19:45.04,Main,Raine,0,0,0,,And after all that, what could \Npossibly have brought you here now?

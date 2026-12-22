@@ -83,12 +83,12 @@ Dialogue: 0,0:01:35.83,0:01:37.79,Main,Soei,0,0,0,,is heading for Tempest.
 Dialogue: 0,0:01:37.79,0:01:39.45,Main,Soei,0,0,0,,They seem to be of superior ability,
 Dialogue: 0,0:01:39.45,0:01:41.79,Main,Soei,0,0,0,,as they managed to escape Soka's tracking.
 Dialogue: 0,0:01:41.79,0:01:43.50,Main,?,0,0,0,,What?!
-Dialogue: 0,0:01:43.67,0:01:47.46,Main,Soei,0,0,0,,Temple Knights from the surrounding nations \Nare moving toward Falmuth.
+Dialogue: 0,0:01:43.67,0:01:47.46,Main,Soei,0,0,0,,Temple Knights from the surrounding nations \Nare moving toward Farmus.
 Dialogue: 0,0:01:47.82,0:01:50.26,Main,Soei,0,0,0,,They number over 30,000 in total.
 Dialogue: 0,0:01:50.26,0:01:53.76,Main,Soei,0,0,0,,Their goal is to slay the demon \Nwho killed the Archbishop.
-Dialogue: 0,0:01:53.76,0:01:57.93,Main,Soei,0,0,0,,And the demon who is providing Sir \NYoum's backing is that very killer.
+Dialogue: 0,0:01:53.76,0:01:57.93,Main,Soei,0,0,0,,And the demon who is providing Sir \NYohm's backing is that very killer.
 Dialogue: 0,0:01:57.93,0:01:59.93,Main,Soei,0,0,0,,So long as this is the common understanding,
-Dialogue: 0,0:01:59.93,0:02:03.60,Main,Soei,0,0,0,,we cannot expect aid from other nations \Nor from Falmuth's influential nobles.
+Dialogue: 0,0:01:59.93,0:02:03.60,Main,Soei,0,0,0,,we cannot expect aid from other nations \Nor from Farmus's influential nobles.
 Dialogue: 0,0:02:04.40,0:02:08.65,Main,Diablo,0,0,0,,I was mistaken to send \NReyhiem out as a messenger.
 Dialogue: 0,0:02:08.65,0:02:09.98,Main,Shion,0,0,0,,That's right!
 Dialogue: 0,0:02:09.98,0:02:11.96,Main,Shion,0,0,0,,This is your mistake, Diablo!
@@ -207,10 +207,10 @@ Dialogue: 1,0:07:46.82,0:07:49.87,Skills,Text,0,0,0,,{\an4\c&H02B5FE&\fscx207\fs
 Dialogue: 0,0:07:49.87,0:07:53.79,Main,Rimuru,0,0,0,,I really think you're the only \None I can count on to do it...
 Dialogue: 0,0:07:53.79,0:07:57.46,Main,Veldora,0,0,0,,But of course! I was thinking \Nthe same thing myself!
 Dialogue: 0,0:07:57.46,0:08:00.25,Italics,Rimuru,0,0,0,,Good. That'll keep him \Nfrom going on a rampage.
-Dialogue: 0,0:08:00.84,0:08:04.26,Main,Benimaru,0,0,0,,I will now announce the roster \Nfor Sir Youm's reinforcements.
+Dialogue: 0,0:08:00.84,0:08:04.26,Main,Benimaru,0,0,0,,I will now announce the roster \Nfor Sir Yohm's reinforcements.
 Dialogue: 0,0:08:04.26,0:08:07.80,Main,Benimaru,0,0,0,,The 100 Goblin Riders, led by Gobta.
 Dialogue: 0,0:08:08.09,0:08:12.71,Main,Benimaru,0,0,0,,The 4,000 Green Numbers, \Nled by the 100 Kurenai.
-Dialogue: 0,0:08:12.71,0:08:16.02,Main,Benimaru,0,0,0,,Finally, the 100 Hiryu, led by Gabiru.
+Dialogue: 0,0:08:12.71,0:08:16.02,Main,Benimaru,0,0,0,,Finally, the 100 Hiryu, led by Gabil.
 Dialogue: 0,0:08:16.02,0:08:19.02,Main,Benimaru,0,0,0,,This force of 4,300 will serve \Nas the reinforcements.
 Dialogue: 0,0:08:19.02,0:08:20.69,Main,Benimaru,0,0,0,,Any comments?
 Dialogue: 0,0:08:20.69,0:08:22.57,Main,Gobta,0,0,0,,Wait, me?!
@@ -237,493 +237,493 @@ Dialogue: 0,0:09:13.07,0:09:16.41,Main,Diablo,0,0,0,,I had Edmaris send \Na lett
 Dialogue: 0,0:09:17.30,0:09:21.83,Main,Diablo,0,0,0,,The new king would be under no obligation \Nto fulfill a contract formed by Edmaris,
 Dialogue: 0,0:09:21.83,0:09:25.67,Main,Diablo,0,0,0,,so he would execute Edmaris and \Nemphasize the nullification of his vow.
 Dialogue: 0,0:09:26.03,0:09:28.88,Main,Rimuru,0,0,0,,And then, if we got mad \Nand took military action,
-Dialogue: 0,0:09:28.88,0:09:32.89,Main,Rimuru,0,0,0,,the Western Provinces might \Ncome together to fight back.
-Dialogue: 0,0:09:32.88,0:09:32.92,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.41\fscy95.36\3c&HA5B6BC&\c&H353E4A&\pos(544.33,187.2)}Kingdom of Falmuth
-Dialogue: 0,0:09:32.92,0:09:32.96,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.47\fscy95.42\3c&HA5B6BC&\c&H353E4A&\pos(544.05,186.96)}Kingdom of Falmuth
-Dialogue: 0,0:09:32.96,0:09:33.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.52\fscy95.47\3c&HA5B6BC&\c&H353E4A&\pos(543.84,186.77)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.01,0:09:33.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.58\fscy95.53\3c&HA5B6BC&\c&H353E4A&\pos(543.56,186.55)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.05,0:09:33.09,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.64\fscy95.59\3c&HA5B6BC&\c&H353E4A&\pos(543.31,186.35)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.09,0:09:33.13,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.69\fscy95.63\3c&HA5B6BC&\c&H353E4A&\pos(543.19,186.2)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.13,0:09:33.17,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.75\fscy95.7\3c&HA5B6BC&\c&H353E4A&\pos(542.88,185.96)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.17,0:09:33.21,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.8\fscy95.75\3c&HA5B6BC&\c&H353E4A&\pos(542.66,185.76)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.21,0:09:33.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.86\fscy95.8\3c&HA5B6BC&\c&H353E4A&\pos(542.43,185.56)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.26,0:09:33.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.92\fscy95.86\3c&HA5B6BC&\c&H353E4A&\pos(542.18,185.33)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.30,0:09:33.34,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.97\fscy95.92\3c&HA5B6BC&\c&H353E4A&\pos(541.96,185.14)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.34,0:09:33.38,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.03\fscy95.98\3c&HA5B6BC&\c&H353E4A&\pos(541.69,184.91)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.38,0:09:33.42,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.09\fscy96.03\3c&HA5B6BC&\c&H353E4A&\pos(541.45,184.7)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.42,0:09:33.46,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.14\fscy96.09\3c&HA5B6BC&\c&H353E4A&\pos(541.23,184.5)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.46,0:09:33.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.21\fscy96.15\3c&HA5B6BC&\c&H353E4A&\pos(540.91,184.25)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.51,0:09:33.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.27\fscy96.21\3c&HA5B6BC&\c&H353E4A&\pos(540.68,184.05)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.55,0:09:33.59,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.32\fscy96.26\3c&HA5B6BC&\c&H353E4A&\pos(540.46,183.85)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.59,0:09:33.63,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.38\fscy96.32\3c&HA5B6BC&\c&H353E4A&\pos(540.16,183.6)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.63,0:09:33.67,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.44\fscy96.38\3c&HA5B6BC&\c&H353E4A&\pos(539.95,183.41)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.67,0:09:33.72,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.5\fscy96.43\3c&HA5B6BC&\c&H353E4A&\pos(539.7,183.19)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.72,0:09:33.76,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.56\fscy96.5\3c&HA5B6BC&\c&H353E4A&\pos(539.42,182.96)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.76,0:09:33.80,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.61\fscy96.55\3c&HA5B6BC&\c&H353E4A&\pos(539.23,182.77)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.80,0:09:33.84,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.67\fscy96.61\3c&HA5B6BC&\c&H353E4A&\pos(538.94,182.54)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.84,0:09:33.88,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.73\fscy96.67\3c&HA5B6BC&\c&H353E4A&\pos(538.66,182.31)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.88,0:09:33.92,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.79\fscy96.72\3c&HA5B6BC&\c&H353E4A&\pos(538.47,182.12)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.92,0:09:33.97,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.85\fscy96.79\3c&HA5B6BC&\c&H353E4A&\pos(538.13,181.86)}Kingdom of Falmuth
-Dialogue: 0,0:09:33.97,0:09:34.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.91\fscy96.84\3c&HA5B6BC&\c&H353E4A&\pos(537.91,181.66)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.01,0:09:34.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.96\fscy96.9\3c&HA5B6BC&\c&H353E4A&\pos(537.72,181.48)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.05,0:09:34.09,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.02\fscy96.95\3c&HA5B6BC&\c&H353E4A&\pos(537.47,181.26)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.09,0:09:34.13,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.07\fscy97\3c&HA5B6BC&\c&H353E4A&\pos(537.3,181.09)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.13,0:09:34.17,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.13\fscy97.07\3c&HA5B6BC&\c&H353E4A&\pos(537,180.86)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.17,0:09:34.22,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.2\fscy97.13\3c&HA5B6BC&\c&H353E4A&\pos(536.72,180.63)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.22,0:09:34.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.24\fscy97.17\3c&HA5B6BC&\c&H353E4A&\pos(536.59,180.47)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.26,0:09:34.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.31\fscy97.24\3c&HA5B6BC&\c&H353E4A&\pos(536.25,180.21)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.30,0:09:34.34,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.36\fscy97.29\3c&HA5B6BC&\c&H353E4A&\pos(536.08,180.04)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.34,0:09:34.38,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.42\fscy97.35\3c&HA5B6BC&\c&H353E4A&\pos(535.84,179.84)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.38,0:09:34.42,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.49\fscy97.42\3c&HA5B6BC&\c&H353E4A&\pos(535.49,179.57)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.42,0:09:34.47,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.54\fscy97.46\3c&HA5B6BC&\c&H353E4A&\pos(535.32,179.39)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.47,0:09:34.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.6\fscy97.52\3c&HA5B6BC&\c&H353E4A&\pos(535.09,179.18)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.51,0:09:34.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.66\fscy97.59\3c&HA5B6BC&\c&H353E4A&\pos(534.79,178.92)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.55,0:09:34.59,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.72\fscy97.64\3c&HA5B6BC&\c&H353E4A&\pos(534.57,178.72)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.59,0:09:34.63,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.78\fscy97.71\3c&HA5B6BC&\c&H353E4A&\pos(534.26,178.47)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.63,0:09:34.67,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.84\fscy97.77\3c&HA5B6BC&\c&H353E4A&\pos(534,178.24)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.67,0:09:34.72,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.9\fscy97.82\3c&HA5B6BC&\c&H353E4A&\pos(533.79,178.05)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.72,0:09:34.76,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.96\fscy97.88\3c&HA5B6BC&\c&H353E4A&\pos(533.52,177.82)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.76,0:09:34.80,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.02\fscy97.94\3c&HA5B6BC&\c&H353E4A&\pos(533.29,177.61)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.80,0:09:34.84,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.08\fscy98\3c&HA5B6BC&\c&H353E4A&\pos(532.98,177.37)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.84,0:09:34.88,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.14\fscy98.06\3c&HA5B6BC&\c&H353E4A&\pos(532.72,177.15)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.88,0:09:34.92,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.2\fscy98.12\3c&HA5B6BC&\c&H353E4A&\pos(532.5,176.95)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.92,0:09:34.97,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.26\fscy98.18\3c&HA5B6BC&\c&H353E4A&\pos(532.21,176.71)}Kingdom of Falmuth
-Dialogue: 0,0:09:34.97,0:09:35.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.31\fscy98.23\3c&HA5B6BC&\c&H353E4A&\pos(532.03,176.53)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.01,0:09:35.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.38\fscy98.29\3c&HA5B6BC&\c&H353E4A&\pos(531.77,176.31)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.05,0:09:35.09,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.44\fscy98.36\3c&HA5B6BC&\c&H353E4A&\pos(531.49,176.06)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.09,0:09:35.13,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.49\fscy98.4\3c&HA5B6BC&\c&H353E4A&\pos(531.35,175.9)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.13,0:09:35.17,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.55\fscy98.47\3c&HA5B6BC&\c&H353E4A&\pos(531.03,175.65)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.17,0:09:35.22,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.62\fscy98.53\3c&HA5B6BC&\c&H353E4A&\pos(530.75,175.41)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.22,0:09:35.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.67\fscy98.59\3c&HA5B6BC&\c&H353E4A&\pos(530.52,175.21)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.26,0:09:35.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.74\fscy98.66\3c&HA5B6BC&\c&H353E4A&\pos(530.2,174.95)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.30,0:09:35.34,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.8\fscy98.71\3c&HA5B6BC&\c&H353E4A&\pos(530.01,174.76)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.34,0:09:35.38,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.86\fscy98.77\3c&HA5B6BC&\c&H353E4A&\pos(529.72,174.52)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.38,0:09:35.43,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.92\fscy98.83\3c&HA5B6BC&\c&H353E4A&\pos(529.48,174.31)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.43,0:09:35.47,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.98\fscy98.89\3c&HA5B6BC&\c&H353E4A&\pos(529.23,174.08)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.47,0:09:35.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.04\fscy98.95\3c&HA5B6BC&\c&H353E4A&\pos(528.93,173.84)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.51,0:09:35.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.09\fscy99\3c&HA5B6BC&\c&H353E4A&\pos(528.78,173.67)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.55,0:09:35.59,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.16\fscy99.07\3c&HA5B6BC&\c&H353E4A&\pos(528.43,173.39)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.59,0:09:35.63,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.22\fscy99.13\3c&HA5B6BC&\c&H353E4A&\pos(528.2,173.18)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.63,0:09:35.68,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.29\fscy99.19\3c&HA5B6BC&\c&H353E4A&\pos(527.91,172.94)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.68,0:09:35.72,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.36\fscy99.26\3c&HA5B6BC&\c&H353E4A&\pos(527.57,172.68)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.72,0:09:35.76,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.41\fscy99.31\3c&HA5B6BC&\c&H353E4A&\pos(527.41,172.5)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.76,0:09:35.80,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.47\fscy99.38\3c&HA5B6BC&\c&H353E4A&\pos(527.12,172.27)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.80,0:09:35.84,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.53\fscy99.43\3c&HA5B6BC&\c&H353E4A&\pos(526.9,172.06)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.84,0:09:35.88,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.59\fscy99.49\3c&HA5B6BC&\c&H353E4A&\pos(526.68,171.85)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.88,0:09:35.93,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.66\fscy99.56\3c&HA5B6BC&\c&H353E4A&\pos(526.31,171.57)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.93,0:09:35.97,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.71\fscy99.62\3c&HA5B6BC&\c&H353E4A&\pos(526.12,171.37)}Kingdom of Falmuth
-Dialogue: 0,0:09:35.97,0:09:36.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.78\fscy99.68\3c&HA5B6BC&\c&H353E4A&\pos(525.86,171.15)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.01,0:09:36.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.84\fscy99.74\3c&HA5B6BC&\c&H353E4A&\pos(525.63,170.93)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.05,0:09:36.09,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.9\fscy99.8\3c&HA5B6BC&\c&H353E4A&\pos(525.37,170.71)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.09,0:09:36.13,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.96\fscy99.86\3c&HA5B6BC&\c&H353E4A&\pos(525.07,170.45)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.13,0:09:36.18,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.02\fscy99.92\3c&HA5B6BC&\c&H353E4A&\pos(524.85,170.25)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.18,0:09:36.22,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.09\fscy99.99\3c&HA5B6BC&\c&H353E4A&\pos(524.53,169.98)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.22,0:09:36.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.15\fscy100.05\3c&HA5B6BC&\c&H353E4A&\pos(524.27,169.75)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.26,0:09:36.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.21\fscy100.11\3c&HA5B6BC&\c&H353E4A&\pos(523.99,169.51)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.30,0:09:36.34,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.28\fscy100.17\3c&HA5B6BC&\c&H353E4A&\pos(523.75,169.29)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.34,0:09:36.38,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.33\fscy100.23\3c&HA5B6BC&\c&H353E4A&\pos(523.56,169.11)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.38,0:09:36.43,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.4\fscy100.3\3c&HA5B6BC&\c&H353E4A&\pos(523.2,168.83)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.43,0:09:36.47,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.46\fscy100.36\3c&HA5B6BC&\c&H353E4A&\pos(522.95,168.62)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.47,0:09:36.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.52\fscy100.41\3c&HA5B6BC&\c&H353E4A&\pos(522.76,168.43)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.51,0:09:36.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.59\fscy100.48\3c&HA5B6BC&\c&H353E4A&\pos(522.46,168.18)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.55,0:09:36.59,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.65\fscy100.54\3c&HA5B6BC&\c&H353E4A&\pos(522.17,167.96)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.59,0:09:36.63,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.71\fscy100.6\3c&HA5B6BC&\c&H353E4A&\pos(521.9,167.71)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.63,0:09:36.68,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.78\fscy100.67\3c&HA5B6BC&\c&H353E4A&\pos(521.64,167.48)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.68,0:09:36.72,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.83\fscy100.72\3c&HA5B6BC&\c&H353E4A&\pos(521.44,167.28)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.72,0:09:36.76,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.9\fscy100.79\3c&HA5B6BC&\c&H353E4A&\pos(521.11,167.01)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.76,0:09:36.80,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.96\fscy100.85\3c&HA5B6BC&\c&H353E4A&\pos(520.85,166.78)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.80,0:09:36.84,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.03\fscy100.92\3c&HA5B6BC&\c&H353E4A&\pos(520.52,166.52)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.84,0:09:36.89,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.08\fscy100.97\3c&HA5B6BC&\c&H353E4A&\pos(520.35,166.34)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.89,0:09:36.93,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.15\fscy101.03\3c&HA5B6BC&\c&H353E4A&\pos(520.11,166.11)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.93,0:09:36.97,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.22\fscy101.11\3c&HA5B6BC&\c&H353E4A&\pos(519.75,165.83)}Kingdom of Falmuth
-Dialogue: 0,0:09:36.97,0:09:37.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.27\fscy101.16\3c&HA5B6BC&\c&H353E4A&\pos(519.58,165.65)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.01,0:09:37.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.35\fscy101.23\3c&HA5B6BC&\c&H353E4A&\pos(519.21,165.37)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.05,0:09:37.09,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.4\fscy101.29\3c&HA5B6BC&\c&H353E4A&\pos(519,165.17)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.09,0:09:37.14,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.46\fscy101.35\3c&HA5B6BC&\c&H353E4A&\pos(518.78,164.96)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.14,0:09:37.18,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.53\fscy101.42\3c&HA5B6BC&\c&H353E4A&\pos(518.45,164.69)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.18,0:09:37.22,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.59\fscy101.47\3c&HA5B6BC&\c&H353E4A&\pos(518.25,164.5)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.22,0:09:37.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.66\fscy101.54\3c&HA5B6BC&\c&H353E4A&\pos(517.9,164.22)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.26,0:09:37.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.72\fscy101.6\3c&HA5B6BC&\c&H353E4A&\pos(517.71,164.02)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.30,0:09:37.34,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.78\fscy101.66\3c&HA5B6BC&\c&H353E4A&\pos(517.41,163.77)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.34,0:09:37.39,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.85\fscy101.73\3c&HA5B6BC&\c&H353E4A&\pos(517.1,163.52)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.39,0:09:37.43,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.91\fscy101.79\3c&HA5B6BC&\c&H353E4A&\pos(516.85,163.29)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.43,0:09:37.47,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.98\fscy101.86\3c&HA5B6BC&\c&H353E4A&\pos(516.57,163.05)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.47,0:09:37.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.04\fscy101.92\3c&HA5B6BC&\c&H353E4A&\pos(516.33,162.83)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.51,0:09:37.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.11\fscy101.99\3c&HA5B6BC&\c&H353E4A&\pos(516,162.57)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.55,0:09:37.59,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.17\fscy102.05\3c&HA5B6BC&\c&H353E4A&\pos(515.76,162.35)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.59,0:09:37.64,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.23\fscy102.11\3c&HA5B6BC&\c&H353E4A&\pos(515.51,162.12)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.64,0:09:37.68,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.31\fscy102.18\3c&HA5B6BC&\c&H353E4A&\pos(515.18,161.85)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.68,0:09:37.72,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.37\fscy102.24\3c&HA5B6BC&\c&H353E4A&\pos(514.96,161.64)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.72,0:09:37.76,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.43\fscy102.31\3c&HA5B6BC&\c&H353E4A&\pos(514.65,161.38)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.76,0:09:37.80,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.5\fscy102.37\3c&HA5B6BC&\c&H353E4A&\pos(514.37,161.15)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.80,0:09:37.84,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.56\fscy102.44\3c&HA5B6BC&\c&H353E4A&\pos(514.1,160.91)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.84,0:09:37.89,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.62\fscy102.5\3c&HA5B6BC&\c&H353E4A&\pos(513.88,160.69)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.89,0:09:37.93,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.69\fscy102.56\3c&HA5B6BC&\c&H353E4A&\pos(513.59,160.44)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.93,0:09:37.97,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.76\fscy102.63\3c&HA5B6BC&\c&H353E4A&\pos(513.27,160.17)}Kingdom of Falmuth
-Dialogue: 0,0:09:37.97,0:09:38.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.82\fscy102.69\3c&HA5B6BC&\c&H353E4A&\pos(513.04,159.95)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.01,0:09:38.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.89\fscy102.76\3c&HA5B6BC&\c&H353E4A&\pos(512.71,159.68)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.05,0:09:38.09,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.96\fscy102.82\3c&HA5B6BC&\c&H353E4A&\pos(512.44,159.45)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.09,0:09:38.14,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.02\fscy102.89\3c&HA5B6BC&\c&H353E4A&\pos(512.14,159.19)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.14,0:09:38.18,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.09\fscy102.96\3c&HA5B6BC&\c&H353E4A&\pos(511.82,158.93)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.18,0:09:38.22,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.15\fscy103.02\3c&HA5B6BC&\c&H353E4A&\pos(511.61,158.73)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.22,0:09:38.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.23\fscy103.09\3c&HA5B6BC&\c&H353E4A&\pos(511.22,158.44)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.26,0:09:38.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.28\fscy103.15\3c&HA5B6BC&\c&H353E4A&\pos(511.08,158.26)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.30,0:09:38.34,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.36\fscy103.22\3c&HA5B6BC&\c&H353E4A&\pos(510.74,157.99)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.34,0:09:38.39,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.41\fscy103.28\3c&HA5B6BC&\c&H353E4A&\pos(510.51,157.78)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.39,0:09:38.43,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.48\fscy103.34\3c&HA5B6BC&\c&H353E4A&\pos(510.23,157.53)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.43,0:09:38.47,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.55\fscy103.41\3c&HA5B6BC&\c&H353E4A&\pos(509.92,157.28)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.47,0:09:38.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.6\fscy103.47\3c&HA5B6BC&\c&H353E4A&\pos(509.76,157.1)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.51,0:09:38.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.67\fscy103.53\3c&HA5B6BC&\c&H353E4A&\pos(509.48,156.86)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.55,0:09:38.60,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.74\fscy103.59\3c&HA5B6BC&\c&H353E4A&\pos(509.23,156.64)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.60,0:09:38.64,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.81\fscy103.67\3c&HA5B6BC&\c&H353E4A&\pos(508.85,156.34)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.64,0:09:38.68,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.88\fscy103.74\3c&HA5B6BC&\c&H353E4A&\pos(508.55,156.09)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.68,0:09:38.72,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.96\fscy103.81\3c&HA5B6BC&\c&H353E4A&\pos(508.16,155.79)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.72,0:09:38.76,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.01\fscy103.87\3c&HA5B6BC&\c&H353E4A&\pos(507.98,155.59)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.76,0:09:38.80,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.08\fscy103.93\3c&HA5B6BC&\c&H353E4A&\pos(507.75,155.35)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.80,0:09:38.85,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.16\fscy104.02\3c&HA5B6BC&\c&H353E4A&\pos(507.29,155)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.85,0:09:38.89,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.22\fscy104.08\3c&HA5B6BC&\c&H353E4A&\pos(507.01,154.77)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.89,0:09:38.93,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.29\fscy104.15\3c&HA5B6BC&\c&H353E4A&\pos(506.76,154.5)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.93,0:09:38.97,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.36\fscy104.21\3c&HA5B6BC&\c&H353E4A&\pos(506.51,154.27)}Kingdom of Falmuth
-Dialogue: 0,0:09:38.97,0:09:39.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.43\fscy104.28\3c&HA5B6BC&\c&H353E4A&\pos(506.15,154.01)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.01,0:09:39.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.5\fscy104.35\3c&HA5B6BC&\c&H353E4A&\pos(505.8,153.73)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.05,0:09:39.10,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.56\fscy104.41\3c&HA5B6BC&\c&H353E4A&\pos(505.64,153.55)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.10,0:09:39.14,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.63\fscy104.48\3c&HA5B6BC&\c&H353E4A&\pos(505.31,153.3)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.14,0:09:39.18,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.69\fscy104.54\3c&HA5B6BC&\c&H353E4A&\pos(505.07,153.07)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.18,0:09:39.22,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.77\fscy104.62\3c&HA5B6BC&\c&H353E4A&\pos(504.7,152.78)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.22,0:09:39.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.84\fscy104.68\3c&HA5B6BC&\c&H353E4A&\pos(504.41,152.54)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.26,0:09:39.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.9\fscy104.75\3c&HA5B6BC&\c&H353E4A&\pos(504.17,152.3)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.30,0:09:39.35,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.97\fscy104.81\3c&HA5B6BC&\c&H353E4A&\pos(503.93,152.07)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.35,0:09:39.39,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.02\fscy104.87\3c&HA5B6BC&\c&H353E4A&\pos(503.73,151.88)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.39,0:09:39.43,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.1\fscy104.94\3c&HA5B6BC&\c&H353E4A&\pos(503.38,151.59)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.43,0:09:39.47,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.17\fscy105.01\3c&HA5B6BC&\c&H353E4A&\pos(503.08,151.34)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.47,0:09:39.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.24\fscy105.08\3c&HA5B6BC&\c&H353E4A&\pos(502.73,151.06)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.51,0:09:39.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.31\fscy105.15\3c&HA5B6BC&\c&H353E4A&\pos(502.45,150.81)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.55,0:09:39.60,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.38\fscy105.22\3c&HA5B6BC&\c&H353E4A&\pos(502.14,150.55)}Kingdom of Falmuth
-Dialogue: 0,0:09:39.60,0:09:39.64,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.43\fscy105.27\3c&HA5B6BC&\c&H353E4A&\pos(501.9,150.32)}Kingdom of Falmuth
-Dialogue: 1,0:09:32.88,0:09:32.92,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.41\fscy95.36\3c&HCBCFD5&\c&HB7B7B7&\pos(544.33,187.2)}Kingdom of Falmuth
-Dialogue: 1,0:09:32.92,0:09:32.96,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.47\fscy95.42\3c&HCBCFD5&\c&HB7B7B7&\pos(544.05,186.96)}Kingdom of Falmuth
-Dialogue: 1,0:09:32.96,0:09:33.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.52\fscy95.47\3c&HCBCFD5&\c&HB7B7B7&\pos(543.84,186.77)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.01,0:09:33.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.58\fscy95.53\3c&HCBCFD5&\c&HB7B7B7&\pos(543.56,186.55)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.05,0:09:33.09,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.64\fscy95.59\3c&HCBCFD5&\c&HB7B7B7&\pos(543.31,186.35)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.09,0:09:33.13,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.69\fscy95.63\3c&HCBCFD5&\c&HB7B7B7&\pos(543.19,186.2)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.13,0:09:33.17,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.75\fscy95.7\3c&HCBCFD5&\c&HB7B7B7&\pos(542.88,185.96)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.17,0:09:33.21,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.8\fscy95.75\3c&HCBCFD5&\c&HB7B7B7&\pos(542.66,185.76)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.21,0:09:33.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.86\fscy95.8\3c&HCBCFD5&\c&HB7B7B7&\pos(542.43,185.56)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.26,0:09:33.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.92\fscy95.86\3c&HCBCFD5&\c&HB7B7B7&\pos(542.18,185.33)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.30,0:09:33.34,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.97\fscy95.92\3c&HCBCFD5&\c&HB7B7B7&\pos(541.96,185.14)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.34,0:09:33.38,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.03\fscy95.98\3c&HCBCFD5&\c&HB7B7B7&\pos(541.69,184.91)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.38,0:09:33.42,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.09\fscy96.03\3c&HCBCFD5&\c&HB7B7B7&\pos(541.45,184.7)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.42,0:09:33.46,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.14\fscy96.09\3c&HCBCFD5&\c&HB7B7B7&\pos(541.23,184.5)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.46,0:09:33.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.21\fscy96.15\3c&HCBCFD5&\c&HB7B7B7&\pos(540.91,184.25)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.51,0:09:33.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.27\fscy96.21\3c&HCBCFD5&\c&HB7B7B7&\pos(540.68,184.05)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.55,0:09:33.59,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.32\fscy96.26\3c&HCBCFD5&\c&HB7B7B7&\pos(540.46,183.85)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.59,0:09:33.63,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.38\fscy96.32\3c&HCBCFD5&\c&HB7B7B7&\pos(540.16,183.6)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.63,0:09:33.67,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.44\fscy96.38\3c&HCBCFD5&\c&HB7B7B7&\pos(539.95,183.41)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.67,0:09:33.72,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.5\fscy96.43\3c&HCBCFD5&\c&HB7B7B7&\pos(539.7,183.19)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.72,0:09:33.76,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.56\fscy96.5\3c&HCBCFD5&\c&HB7B7B7&\pos(539.42,182.96)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.76,0:09:33.80,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.61\fscy96.55\3c&HCBCFD5&\c&HB7B7B7&\pos(539.23,182.77)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.80,0:09:33.84,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.67\fscy96.61\3c&HCBCFD5&\c&HB7B7B7&\pos(538.94,182.54)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.84,0:09:33.88,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.73\fscy96.67\3c&HCBCFD5&\c&HB7B7B7&\pos(538.66,182.31)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.88,0:09:33.92,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.79\fscy96.72\3c&HCBCFD5&\c&HB7B7B7&\pos(538.47,182.12)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.92,0:09:33.97,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.85\fscy96.79\3c&HCBCFD5&\c&HB7B7B7&\pos(538.13,181.86)}Kingdom of Falmuth
-Dialogue: 1,0:09:33.97,0:09:34.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.91\fscy96.84\3c&HCBCFD5&\c&HB7B7B7&\pos(537.91,181.66)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.01,0:09:34.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.96\fscy96.9\3c&HCBCFD5&\c&HB7B7B7&\pos(537.72,181.48)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.05,0:09:34.09,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.02\fscy96.95\3c&HCBCFD5&\c&HB7B7B7&\pos(537.47,181.26)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.09,0:09:34.13,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.07\fscy97\3c&HCBCFD5&\c&HB7B7B7&\pos(537.3,181.09)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.13,0:09:34.17,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.13\fscy97.07\3c&HCBCFD5&\c&HB7B7B7&\pos(537,180.86)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.17,0:09:34.22,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.2\fscy97.13\3c&HCBCFD5&\c&HB7B7B7&\pos(536.72,180.63)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.22,0:09:34.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.24\fscy97.17\3c&HCBCFD5&\c&HB7B7B7&\pos(536.59,180.47)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.26,0:09:34.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.31\fscy97.24\3c&HCBCFD5&\c&HB7B7B7&\pos(536.25,180.21)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.30,0:09:34.34,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.36\fscy97.29\3c&HCBCFD5&\c&HB7B7B7&\pos(536.08,180.04)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.34,0:09:34.38,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.42\fscy97.35\3c&HCBCFD5&\c&HB7B7B7&\pos(535.84,179.84)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.38,0:09:34.42,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.49\fscy97.42\3c&HCBCFD5&\c&HB7B7B7&\pos(535.49,179.57)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.42,0:09:34.47,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.54\fscy97.46\3c&HCBCFD5&\c&HB7B7B7&\pos(535.32,179.39)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.47,0:09:34.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.6\fscy97.52\3c&HCBCFD5&\c&HB7B7B7&\pos(535.09,179.18)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.51,0:09:34.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.66\fscy97.59\3c&HCBCFD5&\c&HB7B7B7&\pos(534.79,178.92)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.55,0:09:34.59,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.72\fscy97.64\3c&HCBCFD5&\c&HB7B7B7&\pos(534.57,178.72)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.59,0:09:34.63,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.78\fscy97.71\3c&HCBCFD5&\c&HB7B7B7&\pos(534.26,178.47)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.63,0:09:34.67,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.84\fscy97.77\3c&HCBCFD5&\c&HB7B7B7&\pos(534,178.24)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.67,0:09:34.72,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.9\fscy97.82\3c&HCBCFD5&\c&HB7B7B7&\pos(533.79,178.05)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.72,0:09:34.76,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.96\fscy97.88\3c&HCBCFD5&\c&HB7B7B7&\pos(533.52,177.82)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.76,0:09:34.80,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.02\fscy97.94\3c&HCBCFD5&\c&HB7B7B7&\pos(533.29,177.61)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.80,0:09:34.84,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.08\fscy98\3c&HCBCFD5&\c&HB7B7B7&\pos(532.98,177.37)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.84,0:09:34.88,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.14\fscy98.06\3c&HCBCFD5&\c&HB7B7B7&\pos(532.72,177.15)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.88,0:09:34.92,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.2\fscy98.12\3c&HCBCFD5&\c&HB7B7B7&\pos(532.5,176.95)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.92,0:09:34.97,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.26\fscy98.18\3c&HCBCFD5&\c&HB7B7B7&\pos(532.21,176.71)}Kingdom of Falmuth
-Dialogue: 1,0:09:34.97,0:09:35.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.31\fscy98.23\3c&HCBCFD5&\c&HB7B7B7&\pos(532.03,176.53)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.01,0:09:35.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.38\fscy98.29\3c&HCBCFD5&\c&HB7B7B7&\pos(531.77,176.31)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.05,0:09:35.09,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.44\fscy98.36\3c&HCBCFD5&\c&HB7B7B7&\pos(531.49,176.06)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.09,0:09:35.13,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.49\fscy98.4\3c&HCBCFD5&\c&HB7B7B7&\pos(531.35,175.9)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.13,0:09:35.17,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.55\fscy98.47\3c&HCBCFD5&\c&HB7B7B7&\pos(531.03,175.65)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.17,0:09:35.22,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.62\fscy98.53\3c&HCBCFD5&\c&HB7B7B7&\pos(530.75,175.41)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.22,0:09:35.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.67\fscy98.59\3c&HCBCFD5&\c&HB7B7B7&\pos(530.52,175.21)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.26,0:09:35.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.74\fscy98.66\3c&HCBCFD5&\c&HB7B7B7&\pos(530.2,174.95)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.30,0:09:35.34,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.8\fscy98.71\3c&HCBCFD5&\c&HB7B7B7&\pos(530.01,174.76)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.34,0:09:35.38,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.86\fscy98.77\3c&HCBCFD5&\c&HB7B7B7&\pos(529.72,174.52)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.38,0:09:35.43,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.92\fscy98.83\3c&HCBCFD5&\c&HB7B7B7&\pos(529.48,174.31)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.43,0:09:35.47,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.98\fscy98.89\3c&HCBCFD5&\c&HB7B7B7&\pos(529.23,174.08)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.47,0:09:35.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.04\fscy98.95\3c&HCBCFD5&\c&HB7B7B7&\pos(528.93,173.84)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.51,0:09:35.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.09\fscy99\3c&HCBCFD5&\c&HB7B7B7&\pos(528.78,173.67)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.55,0:09:35.59,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.16\fscy99.07\3c&HCBCFD5&\c&HB7B7B7&\pos(528.43,173.39)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.59,0:09:35.63,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.22\fscy99.13\3c&HCBCFD5&\c&HB7B7B7&\pos(528.2,173.18)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.63,0:09:35.68,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.29\fscy99.19\3c&HCBCFD5&\c&HB7B7B7&\pos(527.91,172.94)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.68,0:09:35.72,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.36\fscy99.26\3c&HCBCFD5&\c&HB7B7B7&\pos(527.57,172.68)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.72,0:09:35.76,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.41\fscy99.31\3c&HCBCFD5&\c&HB7B7B7&\pos(527.41,172.5)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.76,0:09:35.80,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.47\fscy99.38\3c&HCBCFD5&\c&HB7B7B7&\pos(527.12,172.27)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.80,0:09:35.84,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.53\fscy99.43\3c&HCBCFD5&\c&HB7B7B7&\pos(526.9,172.06)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.84,0:09:35.88,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.59\fscy99.49\3c&HCBCFD5&\c&HB7B7B7&\pos(526.68,171.85)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.88,0:09:35.93,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.66\fscy99.56\3c&HCBCFD5&\c&HB7B7B7&\pos(526.31,171.57)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.93,0:09:35.97,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.71\fscy99.62\3c&HCBCFD5&\c&HB7B7B7&\pos(526.12,171.37)}Kingdom of Falmuth
-Dialogue: 1,0:09:35.97,0:09:36.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.78\fscy99.68\3c&HCBCFD5&\c&HB7B7B7&\pos(525.86,171.15)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.01,0:09:36.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.84\fscy99.74\3c&HCBCFD5&\c&HB7B7B7&\pos(525.63,170.93)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.05,0:09:36.09,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.9\fscy99.8\3c&HCBCFD5&\c&HB7B7B7&\pos(525.37,170.71)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.09,0:09:36.13,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.96\fscy99.86\3c&HCBCFD5&\c&HB7B7B7&\pos(525.07,170.45)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.13,0:09:36.18,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.02\fscy99.92\3c&HCBCFD5&\c&HB7B7B7&\pos(524.85,170.25)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.18,0:09:36.22,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.09\fscy99.99\3c&HCBCFD5&\c&HB7B7B7&\pos(524.53,169.98)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.22,0:09:36.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.15\fscy100.05\3c&HCBCFD5&\c&HB7B7B7&\pos(524.27,169.75)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.26,0:09:36.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.21\fscy100.11\3c&HCBCFD5&\c&HB7B7B7&\pos(523.99,169.51)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.30,0:09:36.34,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.28\fscy100.17\3c&HCBCFD5&\c&HB7B7B7&\pos(523.75,169.29)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.34,0:09:36.38,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.33\fscy100.23\3c&HCBCFD5&\c&HB7B7B7&\pos(523.56,169.11)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.38,0:09:36.43,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.4\fscy100.3\3c&HCBCFD5&\c&HB7B7B7&\pos(523.2,168.83)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.43,0:09:36.47,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.46\fscy100.36\3c&HCBCFD5&\c&HB7B7B7&\pos(522.95,168.62)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.47,0:09:36.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.52\fscy100.41\3c&HCBCFD5&\c&HB7B7B7&\pos(522.76,168.43)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.51,0:09:36.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.59\fscy100.48\3c&HCBCFD5&\c&HB7B7B7&\pos(522.46,168.18)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.55,0:09:36.59,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.65\fscy100.54\3c&HCBCFD5&\c&HB7B7B7&\pos(522.17,167.96)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.59,0:09:36.63,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.71\fscy100.6\3c&HCBCFD5&\c&HB7B7B7&\pos(521.9,167.71)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.63,0:09:36.68,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.78\fscy100.67\3c&HCBCFD5&\c&HB7B7B7&\pos(521.64,167.48)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.68,0:09:36.72,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.83\fscy100.72\3c&HCBCFD5&\c&HB7B7B7&\pos(521.44,167.28)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.72,0:09:36.76,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.9\fscy100.79\3c&HCBCFD5&\c&HB7B7B7&\pos(521.11,167.01)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.76,0:09:36.80,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.96\fscy100.85\3c&HCBCFD5&\c&HB7B7B7&\pos(520.85,166.78)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.80,0:09:36.84,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.03\fscy100.92\3c&HCBCFD5&\c&HB7B7B7&\pos(520.52,166.52)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.84,0:09:36.89,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.08\fscy100.97\3c&HCBCFD5&\c&HB7B7B7&\pos(520.35,166.34)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.89,0:09:36.93,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.15\fscy101.03\3c&HCBCFD5&\c&HB7B7B7&\pos(520.11,166.11)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.93,0:09:36.97,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.22\fscy101.11\3c&HCBCFD5&\c&HB7B7B7&\pos(519.75,165.83)}Kingdom of Falmuth
-Dialogue: 1,0:09:36.97,0:09:37.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.27\fscy101.16\3c&HCBCFD5&\c&HB7B7B7&\pos(519.58,165.65)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.01,0:09:37.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.35\fscy101.23\3c&HCBCFD5&\c&HB7B7B7&\pos(519.21,165.37)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.05,0:09:37.09,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.4\fscy101.29\3c&HCBCFD5&\c&HB7B7B7&\pos(519,165.17)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.09,0:09:37.14,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.46\fscy101.35\3c&HCBCFD5&\c&HB7B7B7&\pos(518.78,164.96)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.14,0:09:37.18,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.53\fscy101.42\3c&HCBCFD5&\c&HB7B7B7&\pos(518.45,164.69)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.18,0:09:37.22,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.59\fscy101.47\3c&HCBCFD5&\c&HB7B7B7&\pos(518.25,164.5)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.22,0:09:37.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.66\fscy101.54\3c&HCBCFD5&\c&HB7B7B7&\pos(517.9,164.22)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.26,0:09:37.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.72\fscy101.6\3c&HCBCFD5&\c&HB7B7B7&\pos(517.71,164.02)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.30,0:09:37.34,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.78\fscy101.66\3c&HCBCFD5&\c&HB7B7B7&\pos(517.41,163.77)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.34,0:09:37.39,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.85\fscy101.73\3c&HCBCFD5&\c&HB7B7B7&\pos(517.1,163.52)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.39,0:09:37.43,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.91\fscy101.79\3c&HCBCFD5&\c&HB7B7B7&\pos(516.85,163.29)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.43,0:09:37.47,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.98\fscy101.86\3c&HCBCFD5&\c&HB7B7B7&\pos(516.57,163.05)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.47,0:09:37.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.04\fscy101.92\3c&HCBCFD5&\c&HB7B7B7&\pos(516.33,162.83)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.51,0:09:37.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.11\fscy101.99\3c&HCBCFD5&\c&HB7B7B7&\pos(516,162.57)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.55,0:09:37.59,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.17\fscy102.05\3c&HCBCFD5&\c&HB7B7B7&\pos(515.76,162.35)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.59,0:09:37.64,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.23\fscy102.11\3c&HCBCFD5&\c&HB7B7B7&\pos(515.51,162.12)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.64,0:09:37.68,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.31\fscy102.18\3c&HCBCFD5&\c&HB7B7B7&\pos(515.18,161.85)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.68,0:09:37.72,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.37\fscy102.24\3c&HCBCFD5&\c&HB7B7B7&\pos(514.96,161.64)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.72,0:09:37.76,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.43\fscy102.31\3c&HCBCFD5&\c&HB7B7B7&\pos(514.65,161.38)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.76,0:09:37.80,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.5\fscy102.37\3c&HCBCFD5&\c&HB7B7B7&\pos(514.37,161.15)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.80,0:09:37.84,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.56\fscy102.44\3c&HCBCFD5&\c&HB7B7B7&\pos(514.1,160.91)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.84,0:09:37.89,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.62\fscy102.5\3c&HCBCFD5&\c&HB7B7B7&\pos(513.88,160.69)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.89,0:09:37.93,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.69\fscy102.56\3c&HCBCFD5&\c&HB7B7B7&\pos(513.59,160.44)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.93,0:09:37.97,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.76\fscy102.63\3c&HCBCFD5&\c&HB7B7B7&\pos(513.27,160.17)}Kingdom of Falmuth
-Dialogue: 1,0:09:37.97,0:09:38.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.82\fscy102.69\3c&HCBCFD5&\c&HB7B7B7&\pos(513.04,159.95)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.01,0:09:38.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.89\fscy102.76\3c&HCBCFD5&\c&HB7B7B7&\pos(512.71,159.68)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.05,0:09:38.09,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.96\fscy102.82\3c&HCBCFD5&\c&HB7B7B7&\pos(512.44,159.45)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.09,0:09:38.14,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.02\fscy102.89\3c&HCBCFD5&\c&HB7B7B7&\pos(512.14,159.19)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.14,0:09:38.18,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.09\fscy102.96\3c&HCBCFD5&\c&HB7B7B7&\pos(511.82,158.93)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.18,0:09:38.22,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.15\fscy103.02\3c&HCBCFD5&\c&HB7B7B7&\pos(511.61,158.73)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.22,0:09:38.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.23\fscy103.09\3c&HCBCFD5&\c&HB7B7B7&\pos(511.22,158.44)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.26,0:09:38.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.28\fscy103.15\3c&HCBCFD5&\c&HB7B7B7&\pos(511.08,158.26)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.30,0:09:38.34,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.36\fscy103.22\3c&HCBCFD5&\c&HB7B7B7&\pos(510.74,157.99)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.34,0:09:38.39,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.41\fscy103.28\3c&HCBCFD5&\c&HB7B7B7&\pos(510.51,157.78)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.39,0:09:38.43,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.48\fscy103.34\3c&HCBCFD5&\c&HB7B7B7&\pos(510.23,157.53)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.43,0:09:38.47,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.55\fscy103.41\3c&HCBCFD5&\c&HB7B7B7&\pos(509.92,157.28)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.47,0:09:38.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.6\fscy103.47\3c&HCBCFD5&\c&HB7B7B7&\pos(509.76,157.1)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.51,0:09:38.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.67\fscy103.53\3c&HCBCFD5&\c&HB7B7B7&\pos(509.48,156.86)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.55,0:09:38.60,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.74\fscy103.59\3c&HCBCFD5&\c&HB7B7B7&\pos(509.23,156.64)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.60,0:09:38.64,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.81\fscy103.67\3c&HCBCFD5&\c&HB7B7B7&\pos(508.85,156.34)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.64,0:09:38.68,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.88\fscy103.74\3c&HCBCFD5&\c&HB7B7B7&\pos(508.55,156.09)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.68,0:09:38.72,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.96\fscy103.81\3c&HCBCFD5&\c&HB7B7B7&\pos(508.16,155.79)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.72,0:09:38.76,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.01\fscy103.87\3c&HCBCFD5&\c&HB7B7B7&\pos(507.98,155.59)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.76,0:09:38.80,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.08\fscy103.93\3c&HCBCFD5&\c&HB7B7B7&\pos(507.75,155.35)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.80,0:09:38.85,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.16\fscy104.02\3c&HCBCFD5&\c&HB7B7B7&\pos(507.29,155)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.85,0:09:38.89,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.22\fscy104.08\3c&HCBCFD5&\c&HB7B7B7&\pos(507.01,154.77)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.89,0:09:38.93,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.29\fscy104.15\3c&HCBCFD5&\c&HB7B7B7&\pos(506.76,154.5)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.93,0:09:38.97,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.36\fscy104.21\3c&HCBCFD5&\c&HB7B7B7&\pos(506.51,154.27)}Kingdom of Falmuth
-Dialogue: 1,0:09:38.97,0:09:39.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.43\fscy104.28\3c&HCBCFD5&\c&HB7B7B7&\pos(506.15,154.01)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.01,0:09:39.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.5\fscy104.35\3c&HCBCFD5&\c&HB7B7B7&\pos(505.8,153.73)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.05,0:09:39.10,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.56\fscy104.41\3c&HCBCFD5&\c&HB7B7B7&\pos(505.64,153.55)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.10,0:09:39.14,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.63\fscy104.48\3c&HCBCFD5&\c&HB7B7B7&\pos(505.31,153.3)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.14,0:09:39.18,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.69\fscy104.54\3c&HCBCFD5&\c&HB7B7B7&\pos(505.07,153.07)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.18,0:09:39.22,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.77\fscy104.62\3c&HCBCFD5&\c&HB7B7B7&\pos(504.7,152.78)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.22,0:09:39.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.84\fscy104.68\3c&HCBCFD5&\c&HB7B7B7&\pos(504.41,152.54)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.26,0:09:39.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.9\fscy104.75\3c&HCBCFD5&\c&HB7B7B7&\pos(504.17,152.3)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.30,0:09:39.35,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.97\fscy104.81\3c&HCBCFD5&\c&HB7B7B7&\pos(503.93,152.07)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.35,0:09:39.39,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.02\fscy104.87\3c&HCBCFD5&\c&HB7B7B7&\pos(503.73,151.88)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.39,0:09:39.43,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.1\fscy104.94\3c&HCBCFD5&\c&HB7B7B7&\pos(503.38,151.59)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.43,0:09:39.47,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.17\fscy105.01\3c&HCBCFD5&\c&HB7B7B7&\pos(503.08,151.34)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.47,0:09:39.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.24\fscy105.08\3c&HCBCFD5&\c&HB7B7B7&\pos(502.73,151.06)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.51,0:09:39.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.31\fscy105.15\3c&HCBCFD5&\c&HB7B7B7&\pos(502.45,150.81)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.55,0:09:39.60,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.38\fscy105.22\3c&HCBCFD5&\c&HB7B7B7&\pos(502.14,150.55)}Kingdom of Falmuth
-Dialogue: 1,0:09:39.60,0:09:39.64,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.43\fscy105.27\3c&HCBCFD5&\c&HB7B7B7&\pos(501.9,150.32)}Kingdom of Falmuth
-Dialogue: 2,0:09:32.88,0:09:32.92,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.41\fscy95.36\c&H353E4A&\pos(544.33,187.2)}Kingdom of Falmuth
-Dialogue: 2,0:09:32.92,0:09:32.96,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.47\fscy95.42\c&H353E4A&\pos(544.05,186.96)}Kingdom of Falmuth
-Dialogue: 2,0:09:32.96,0:09:33.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.52\fscy95.47\c&H353E4A&\pos(543.84,186.77)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.01,0:09:33.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.58\fscy95.53\c&H353E4A&\pos(543.56,186.55)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.05,0:09:33.09,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.64\fscy95.59\c&H353E4A&\pos(543.31,186.35)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.09,0:09:33.13,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.69\fscy95.63\c&H353E4A&\pos(543.19,186.2)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.13,0:09:33.17,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.75\fscy95.7\c&H353E4A&\pos(542.88,185.96)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.17,0:09:33.21,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.8\fscy95.75\c&H353E4A&\pos(542.66,185.76)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.21,0:09:33.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.86\fscy95.8\c&H353E4A&\pos(542.43,185.56)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.26,0:09:33.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.92\fscy95.86\c&H353E4A&\pos(542.18,185.33)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.30,0:09:33.34,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.97\fscy95.92\c&H353E4A&\pos(541.96,185.14)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.34,0:09:33.38,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.03\fscy95.98\c&H353E4A&\pos(541.69,184.91)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.38,0:09:33.42,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.09\fscy96.03\c&H353E4A&\pos(541.45,184.7)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.42,0:09:33.46,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.14\fscy96.09\c&H353E4A&\pos(541.23,184.5)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.46,0:09:33.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.21\fscy96.15\c&H353E4A&\pos(540.91,184.25)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.51,0:09:33.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.27\fscy96.21\c&H353E4A&\pos(540.68,184.05)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.55,0:09:33.59,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.32\fscy96.26\c&H353E4A&\pos(540.46,183.85)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.59,0:09:33.63,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.38\fscy96.32\c&H353E4A&\pos(540.16,183.6)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.63,0:09:33.67,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.44\fscy96.38\c&H353E4A&\pos(539.95,183.41)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.67,0:09:33.72,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.5\fscy96.43\c&H353E4A&\pos(539.7,183.19)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.72,0:09:33.76,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.56\fscy96.5\c&H353E4A&\pos(539.42,182.96)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.76,0:09:33.80,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.61\fscy96.55\c&H353E4A&\pos(539.23,182.77)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.80,0:09:33.84,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.67\fscy96.61\c&H353E4A&\pos(538.94,182.54)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.84,0:09:33.88,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.73\fscy96.67\c&H353E4A&\pos(538.66,182.31)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.88,0:09:33.92,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.79\fscy96.72\c&H353E4A&\pos(538.47,182.12)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.92,0:09:33.97,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.85\fscy96.79\c&H353E4A&\pos(538.13,181.86)}Kingdom of Falmuth
-Dialogue: 2,0:09:33.97,0:09:34.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.91\fscy96.84\c&H353E4A&\pos(537.91,181.66)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.01,0:09:34.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.96\fscy96.9\c&H353E4A&\pos(537.72,181.48)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.05,0:09:34.09,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.02\fscy96.95\c&H353E4A&\pos(537.47,181.26)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.09,0:09:34.13,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.07\fscy97\c&H353E4A&\pos(537.3,181.09)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.13,0:09:34.17,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.13\fscy97.07\c&H353E4A&\pos(537,180.86)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.17,0:09:34.22,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.2\fscy97.13\c&H353E4A&\pos(536.72,180.63)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.22,0:09:34.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.24\fscy97.17\c&H353E4A&\pos(536.59,180.47)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.26,0:09:34.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.31\fscy97.24\c&H353E4A&\pos(536.25,180.21)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.30,0:09:34.34,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.36\fscy97.29\c&H353E4A&\pos(536.08,180.04)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.34,0:09:34.38,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.42\fscy97.35\c&H353E4A&\pos(535.84,179.84)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.38,0:09:34.42,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.49\fscy97.42\c&H353E4A&\pos(535.49,179.57)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.42,0:09:34.47,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.54\fscy97.46\c&H353E4A&\pos(535.32,179.39)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.47,0:09:34.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.6\fscy97.52\c&H353E4A&\pos(535.09,179.18)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.51,0:09:34.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.66\fscy97.59\c&H353E4A&\pos(534.79,178.92)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.55,0:09:34.59,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.72\fscy97.64\c&H353E4A&\pos(534.57,178.72)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.59,0:09:34.63,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.78\fscy97.71\c&H353E4A&\pos(534.26,178.47)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.63,0:09:34.67,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.84\fscy97.77\c&H353E4A&\pos(534,178.24)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.67,0:09:34.72,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.9\fscy97.82\c&H353E4A&\pos(533.79,178.05)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.72,0:09:34.76,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.96\fscy97.88\c&H353E4A&\pos(533.52,177.82)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.76,0:09:34.80,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.02\fscy97.94\c&H353E4A&\pos(533.29,177.61)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.80,0:09:34.84,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.08\fscy98\c&H353E4A&\pos(532.98,177.37)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.84,0:09:34.88,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.14\fscy98.06\c&H353E4A&\pos(532.72,177.15)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.88,0:09:34.92,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.2\fscy98.12\c&H353E4A&\pos(532.5,176.95)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.92,0:09:34.97,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.26\fscy98.18\c&H353E4A&\pos(532.21,176.71)}Kingdom of Falmuth
-Dialogue: 2,0:09:34.97,0:09:35.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.31\fscy98.23\c&H353E4A&\pos(532.03,176.53)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.01,0:09:35.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.38\fscy98.29\c&H353E4A&\pos(531.77,176.31)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.05,0:09:35.09,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.44\fscy98.36\c&H353E4A&\pos(531.49,176.06)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.09,0:09:35.13,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.49\fscy98.4\c&H353E4A&\pos(531.35,175.9)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.13,0:09:35.17,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.55\fscy98.47\c&H353E4A&\pos(531.03,175.65)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.17,0:09:35.22,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.62\fscy98.53\c&H353E4A&\pos(530.75,175.41)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.22,0:09:35.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.67\fscy98.59\c&H353E4A&\pos(530.52,175.21)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.26,0:09:35.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.74\fscy98.66\c&H353E4A&\pos(530.2,174.95)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.30,0:09:35.34,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.8\fscy98.71\c&H353E4A&\pos(530.01,174.76)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.34,0:09:35.38,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.86\fscy98.77\c&H353E4A&\pos(529.72,174.52)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.38,0:09:35.43,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.92\fscy98.83\c&H353E4A&\pos(529.48,174.31)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.43,0:09:35.47,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.98\fscy98.89\c&H353E4A&\pos(529.23,174.08)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.47,0:09:35.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.04\fscy98.95\c&H353E4A&\pos(528.93,173.84)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.51,0:09:35.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.09\fscy99\c&H353E4A&\pos(528.78,173.67)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.55,0:09:35.59,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.16\fscy99.07\c&H353E4A&\pos(528.43,173.39)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.59,0:09:35.63,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.22\fscy99.13\c&H353E4A&\pos(528.2,173.18)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.63,0:09:35.68,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.29\fscy99.19\c&H353E4A&\pos(527.91,172.94)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.68,0:09:35.72,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.36\fscy99.26\c&H353E4A&\pos(527.57,172.68)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.72,0:09:35.76,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.41\fscy99.31\c&H353E4A&\pos(527.41,172.5)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.76,0:09:35.80,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.47\fscy99.38\c&H353E4A&\pos(527.12,172.27)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.80,0:09:35.84,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.53\fscy99.43\c&H353E4A&\pos(526.9,172.06)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.84,0:09:35.88,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.59\fscy99.49\c&H353E4A&\pos(526.68,171.85)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.88,0:09:35.93,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.66\fscy99.56\c&H353E4A&\pos(526.31,171.57)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.93,0:09:35.97,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.71\fscy99.62\c&H353E4A&\pos(526.12,171.37)}Kingdom of Falmuth
-Dialogue: 2,0:09:35.97,0:09:36.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.78\fscy99.68\c&H353E4A&\pos(525.86,171.15)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.01,0:09:36.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.84\fscy99.74\c&H353E4A&\pos(525.63,170.93)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.05,0:09:36.09,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.9\fscy99.8\c&H353E4A&\pos(525.37,170.71)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.09,0:09:36.13,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.96\fscy99.86\c&H353E4A&\pos(525.07,170.45)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.13,0:09:36.18,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.02\fscy99.92\c&H353E4A&\pos(524.85,170.25)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.18,0:09:36.22,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.09\fscy99.99\c&H353E4A&\pos(524.53,169.98)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.22,0:09:36.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.15\fscy100.05\c&H353E4A&\pos(524.27,169.75)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.26,0:09:36.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.21\fscy100.11\c&H353E4A&\pos(523.99,169.51)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.30,0:09:36.34,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.28\fscy100.17\c&H353E4A&\pos(523.75,169.29)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.34,0:09:36.38,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.33\fscy100.23\c&H353E4A&\pos(523.56,169.11)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.38,0:09:36.43,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.4\fscy100.3\c&H353E4A&\pos(523.2,168.83)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.43,0:09:36.47,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.46\fscy100.36\c&H353E4A&\pos(522.95,168.62)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.47,0:09:36.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.52\fscy100.41\c&H353E4A&\pos(522.76,168.43)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.51,0:09:36.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.59\fscy100.48\c&H353E4A&\pos(522.46,168.18)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.55,0:09:36.59,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.65\fscy100.54\c&H353E4A&\pos(522.17,167.96)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.59,0:09:36.63,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.71\fscy100.6\c&H353E4A&\pos(521.9,167.71)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.63,0:09:36.68,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.78\fscy100.67\c&H353E4A&\pos(521.64,167.48)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.68,0:09:36.72,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.83\fscy100.72\c&H353E4A&\pos(521.44,167.28)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.72,0:09:36.76,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.9\fscy100.79\c&H353E4A&\pos(521.11,167.01)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.76,0:09:36.80,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.96\fscy100.85\c&H353E4A&\pos(520.85,166.78)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.80,0:09:36.84,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.03\fscy100.92\c&H353E4A&\pos(520.52,166.52)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.84,0:09:36.89,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.08\fscy100.97\c&H353E4A&\pos(520.35,166.34)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.89,0:09:36.93,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.15\fscy101.03\c&H353E4A&\pos(520.11,166.11)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.93,0:09:36.97,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.22\fscy101.11\c&H353E4A&\pos(519.75,165.83)}Kingdom of Falmuth
-Dialogue: 2,0:09:36.97,0:09:37.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.27\fscy101.16\c&H353E4A&\pos(519.58,165.65)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.01,0:09:37.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.35\fscy101.23\c&H353E4A&\pos(519.21,165.37)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.05,0:09:37.09,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.4\fscy101.29\c&H353E4A&\pos(519,165.17)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.09,0:09:37.14,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.46\fscy101.35\c&H353E4A&\pos(518.78,164.96)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.14,0:09:37.18,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.53\fscy101.42\c&H353E4A&\pos(518.45,164.69)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.18,0:09:37.22,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.59\fscy101.47\c&H353E4A&\pos(518.25,164.5)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.22,0:09:37.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.66\fscy101.54\c&H353E4A&\pos(517.9,164.22)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.26,0:09:37.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.72\fscy101.6\c&H353E4A&\pos(517.71,164.02)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.30,0:09:37.34,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.78\fscy101.66\c&H353E4A&\pos(517.41,163.77)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.34,0:09:37.39,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.85\fscy101.73\c&H353E4A&\pos(517.1,163.52)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.39,0:09:37.43,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.91\fscy101.79\c&H353E4A&\pos(516.85,163.29)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.43,0:09:37.47,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.98\fscy101.86\c&H353E4A&\pos(516.57,163.05)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.47,0:09:37.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.04\fscy101.92\c&H353E4A&\pos(516.33,162.83)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.51,0:09:37.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.11\fscy101.99\c&H353E4A&\pos(516,162.57)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.55,0:09:37.59,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.17\fscy102.05\c&H353E4A&\pos(515.76,162.35)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.59,0:09:37.64,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.23\fscy102.11\c&H353E4A&\pos(515.51,162.12)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.64,0:09:37.68,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.31\fscy102.18\c&H353E4A&\pos(515.18,161.85)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.68,0:09:37.72,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.37\fscy102.24\c&H353E4A&\pos(514.96,161.64)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.72,0:09:37.76,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.43\fscy102.31\c&H353E4A&\pos(514.65,161.38)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.76,0:09:37.80,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.5\fscy102.37\c&H353E4A&\pos(514.37,161.15)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.80,0:09:37.84,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.56\fscy102.44\c&H353E4A&\pos(514.1,160.91)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.84,0:09:37.89,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.62\fscy102.5\c&H353E4A&\pos(513.88,160.69)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.89,0:09:37.93,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.69\fscy102.56\c&H353E4A&\pos(513.59,160.44)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.93,0:09:37.97,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.76\fscy102.63\c&H353E4A&\pos(513.27,160.17)}Kingdom of Falmuth
-Dialogue: 2,0:09:37.97,0:09:38.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.82\fscy102.69\c&H353E4A&\pos(513.04,159.95)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.01,0:09:38.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.89\fscy102.76\c&H353E4A&\pos(512.71,159.68)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.05,0:09:38.09,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.96\fscy102.82\c&H353E4A&\pos(512.44,159.45)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.09,0:09:38.14,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.02\fscy102.89\c&H353E4A&\pos(512.14,159.19)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.14,0:09:38.18,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.09\fscy102.96\c&H353E4A&\pos(511.82,158.93)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.18,0:09:38.22,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.15\fscy103.02\c&H353E4A&\pos(511.61,158.73)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.22,0:09:38.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.23\fscy103.09\c&H353E4A&\pos(511.22,158.44)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.26,0:09:38.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.28\fscy103.15\c&H353E4A&\pos(511.08,158.26)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.30,0:09:38.34,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.36\fscy103.22\c&H353E4A&\pos(510.74,157.99)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.34,0:09:38.39,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.41\fscy103.28\c&H353E4A&\pos(510.51,157.78)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.39,0:09:38.43,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.48\fscy103.34\c&H353E4A&\pos(510.23,157.53)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.43,0:09:38.47,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.55\fscy103.41\c&H353E4A&\pos(509.92,157.28)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.47,0:09:38.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.6\fscy103.47\c&H353E4A&\pos(509.76,157.1)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.51,0:09:38.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.67\fscy103.53\c&H353E4A&\pos(509.48,156.86)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.55,0:09:38.60,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.74\fscy103.59\c&H353E4A&\pos(509.23,156.64)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.60,0:09:38.64,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.81\fscy103.67\c&H353E4A&\pos(508.85,156.34)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.64,0:09:38.68,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.88\fscy103.74\c&H353E4A&\pos(508.55,156.09)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.68,0:09:38.72,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.96\fscy103.81\c&H353E4A&\pos(508.16,155.79)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.72,0:09:38.76,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.01\fscy103.87\c&H353E4A&\pos(507.98,155.59)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.76,0:09:38.80,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.08\fscy103.93\c&H353E4A&\pos(507.75,155.35)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.80,0:09:38.85,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.16\fscy104.02\c&H353E4A&\pos(507.29,155)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.85,0:09:38.89,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.22\fscy104.08\c&H353E4A&\pos(507.01,154.77)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.89,0:09:38.93,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.29\fscy104.15\c&H353E4A&\pos(506.76,154.5)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.93,0:09:38.97,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.36\fscy104.21\c&H353E4A&\pos(506.51,154.27)}Kingdom of Falmuth
-Dialogue: 2,0:09:38.97,0:09:39.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.43\fscy104.28\c&H353E4A&\pos(506.15,154.01)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.01,0:09:39.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.5\fscy104.35\c&H353E4A&\pos(505.8,153.73)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.05,0:09:39.10,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.56\fscy104.41\c&H353E4A&\pos(505.64,153.55)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.10,0:09:39.14,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.63\fscy104.48\c&H353E4A&\pos(505.31,153.3)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.14,0:09:39.18,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.69\fscy104.54\c&H353E4A&\pos(505.07,153.07)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.18,0:09:39.22,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.77\fscy104.62\c&H353E4A&\pos(504.7,152.78)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.22,0:09:39.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.84\fscy104.68\c&H353E4A&\pos(504.41,152.54)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.26,0:09:39.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.9\fscy104.75\c&H353E4A&\pos(504.17,152.3)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.30,0:09:39.35,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.97\fscy104.81\c&H353E4A&\pos(503.93,152.07)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.35,0:09:39.39,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.02\fscy104.87\c&H353E4A&\pos(503.73,151.88)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.39,0:09:39.43,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.1\fscy104.94\c&H353E4A&\pos(503.38,151.59)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.43,0:09:39.47,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.17\fscy105.01\c&H353E4A&\pos(503.08,151.34)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.47,0:09:39.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.24\fscy105.08\c&H353E4A&\pos(502.73,151.06)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.51,0:09:39.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.31\fscy105.15\c&H353E4A&\pos(502.45,150.81)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.55,0:09:39.60,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.38\fscy105.22\c&H353E4A&\pos(502.14,150.55)}Kingdom of Falmuth
-Dialogue: 2,0:09:39.60,0:09:39.64,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.43\fscy105.27\c&H353E4A&\pos(501.9,150.32)}Kingdom of Falmuth
+Dialogue: 0,0:09:28.88,0:09:32.89,Main,Rimuru,0,0,0,,the Western Nations might \Ncome together to fight back.
+Dialogue: 0,0:09:32.88,0:09:32.92,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.41\fscy95.36\3c&HA5B6BC&\c&H353E4A&\pos(544.33,187.2)}Kingdom of Farmus
+Dialogue: 0,0:09:32.92,0:09:32.96,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.47\fscy95.42\3c&HA5B6BC&\c&H353E4A&\pos(544.05,186.96)}Kingdom of Farmus
+Dialogue: 0,0:09:32.96,0:09:33.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.52\fscy95.47\3c&HA5B6BC&\c&H353E4A&\pos(543.84,186.77)}Kingdom of Farmus
+Dialogue: 0,0:09:33.01,0:09:33.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.58\fscy95.53\3c&HA5B6BC&\c&H353E4A&\pos(543.56,186.55)}Kingdom of Farmus
+Dialogue: 0,0:09:33.05,0:09:33.09,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.64\fscy95.59\3c&HA5B6BC&\c&H353E4A&\pos(543.31,186.35)}Kingdom of Farmus
+Dialogue: 0,0:09:33.09,0:09:33.13,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.69\fscy95.63\3c&HA5B6BC&\c&H353E4A&\pos(543.19,186.2)}Kingdom of Farmus
+Dialogue: 0,0:09:33.13,0:09:33.17,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.75\fscy95.7\3c&HA5B6BC&\c&H353E4A&\pos(542.88,185.96)}Kingdom of Farmus
+Dialogue: 0,0:09:33.17,0:09:33.21,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.8\fscy95.75\3c&HA5B6BC&\c&H353E4A&\pos(542.66,185.76)}Kingdom of Farmus
+Dialogue: 0,0:09:33.21,0:09:33.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.86\fscy95.8\3c&HA5B6BC&\c&H353E4A&\pos(542.43,185.56)}Kingdom of Farmus
+Dialogue: 0,0:09:33.26,0:09:33.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.92\fscy95.86\3c&HA5B6BC&\c&H353E4A&\pos(542.18,185.33)}Kingdom of Farmus
+Dialogue: 0,0:09:33.30,0:09:33.34,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx96.97\fscy95.92\3c&HA5B6BC&\c&H353E4A&\pos(541.96,185.14)}Kingdom of Farmus
+Dialogue: 0,0:09:33.34,0:09:33.38,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.03\fscy95.98\3c&HA5B6BC&\c&H353E4A&\pos(541.69,184.91)}Kingdom of Farmus
+Dialogue: 0,0:09:33.38,0:09:33.42,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.09\fscy96.03\3c&HA5B6BC&\c&H353E4A&\pos(541.45,184.7)}Kingdom of Farmus
+Dialogue: 0,0:09:33.42,0:09:33.46,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.14\fscy96.09\3c&HA5B6BC&\c&H353E4A&\pos(541.23,184.5)}Kingdom of Farmus
+Dialogue: 0,0:09:33.46,0:09:33.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.21\fscy96.15\3c&HA5B6BC&\c&H353E4A&\pos(540.91,184.25)}Kingdom of Farmus
+Dialogue: 0,0:09:33.51,0:09:33.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.27\fscy96.21\3c&HA5B6BC&\c&H353E4A&\pos(540.68,184.05)}Kingdom of Farmus
+Dialogue: 0,0:09:33.55,0:09:33.59,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.32\fscy96.26\3c&HA5B6BC&\c&H353E4A&\pos(540.46,183.85)}Kingdom of Farmus
+Dialogue: 0,0:09:33.59,0:09:33.63,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.38\fscy96.32\3c&HA5B6BC&\c&H353E4A&\pos(540.16,183.6)}Kingdom of Farmus
+Dialogue: 0,0:09:33.63,0:09:33.67,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.44\fscy96.38\3c&HA5B6BC&\c&H353E4A&\pos(539.95,183.41)}Kingdom of Farmus
+Dialogue: 0,0:09:33.67,0:09:33.72,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.5\fscy96.43\3c&HA5B6BC&\c&H353E4A&\pos(539.7,183.19)}Kingdom of Farmus
+Dialogue: 0,0:09:33.72,0:09:33.76,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.56\fscy96.5\3c&HA5B6BC&\c&H353E4A&\pos(539.42,182.96)}Kingdom of Farmus
+Dialogue: 0,0:09:33.76,0:09:33.80,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.61\fscy96.55\3c&HA5B6BC&\c&H353E4A&\pos(539.23,182.77)}Kingdom of Farmus
+Dialogue: 0,0:09:33.80,0:09:33.84,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.67\fscy96.61\3c&HA5B6BC&\c&H353E4A&\pos(538.94,182.54)}Kingdom of Farmus
+Dialogue: 0,0:09:33.84,0:09:33.88,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.73\fscy96.67\3c&HA5B6BC&\c&H353E4A&\pos(538.66,182.31)}Kingdom of Farmus
+Dialogue: 0,0:09:33.88,0:09:33.92,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.79\fscy96.72\3c&HA5B6BC&\c&H353E4A&\pos(538.47,182.12)}Kingdom of Farmus
+Dialogue: 0,0:09:33.92,0:09:33.97,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.85\fscy96.79\3c&HA5B6BC&\c&H353E4A&\pos(538.13,181.86)}Kingdom of Farmus
+Dialogue: 0,0:09:33.97,0:09:34.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.91\fscy96.84\3c&HA5B6BC&\c&H353E4A&\pos(537.91,181.66)}Kingdom of Farmus
+Dialogue: 0,0:09:34.01,0:09:34.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx97.96\fscy96.9\3c&HA5B6BC&\c&H353E4A&\pos(537.72,181.48)}Kingdom of Farmus
+Dialogue: 0,0:09:34.05,0:09:34.09,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.02\fscy96.95\3c&HA5B6BC&\c&H353E4A&\pos(537.47,181.26)}Kingdom of Farmus
+Dialogue: 0,0:09:34.09,0:09:34.13,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.07\fscy97\3c&HA5B6BC&\c&H353E4A&\pos(537.3,181.09)}Kingdom of Farmus
+Dialogue: 0,0:09:34.13,0:09:34.17,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.13\fscy97.07\3c&HA5B6BC&\c&H353E4A&\pos(537,180.86)}Kingdom of Farmus
+Dialogue: 0,0:09:34.17,0:09:34.22,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.2\fscy97.13\3c&HA5B6BC&\c&H353E4A&\pos(536.72,180.63)}Kingdom of Farmus
+Dialogue: 0,0:09:34.22,0:09:34.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.24\fscy97.17\3c&HA5B6BC&\c&H353E4A&\pos(536.59,180.47)}Kingdom of Farmus
+Dialogue: 0,0:09:34.26,0:09:34.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.31\fscy97.24\3c&HA5B6BC&\c&H353E4A&\pos(536.25,180.21)}Kingdom of Farmus
+Dialogue: 0,0:09:34.30,0:09:34.34,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.36\fscy97.29\3c&HA5B6BC&\c&H353E4A&\pos(536.08,180.04)}Kingdom of Farmus
+Dialogue: 0,0:09:34.34,0:09:34.38,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.42\fscy97.35\3c&HA5B6BC&\c&H353E4A&\pos(535.84,179.84)}Kingdom of Farmus
+Dialogue: 0,0:09:34.38,0:09:34.42,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.49\fscy97.42\3c&HA5B6BC&\c&H353E4A&\pos(535.49,179.57)}Kingdom of Farmus
+Dialogue: 0,0:09:34.42,0:09:34.47,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.54\fscy97.46\3c&HA5B6BC&\c&H353E4A&\pos(535.32,179.39)}Kingdom of Farmus
+Dialogue: 0,0:09:34.47,0:09:34.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.6\fscy97.52\3c&HA5B6BC&\c&H353E4A&\pos(535.09,179.18)}Kingdom of Farmus
+Dialogue: 0,0:09:34.51,0:09:34.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.66\fscy97.59\3c&HA5B6BC&\c&H353E4A&\pos(534.79,178.92)}Kingdom of Farmus
+Dialogue: 0,0:09:34.55,0:09:34.59,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.72\fscy97.64\3c&HA5B6BC&\c&H353E4A&\pos(534.57,178.72)}Kingdom of Farmus
+Dialogue: 0,0:09:34.59,0:09:34.63,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.78\fscy97.71\3c&HA5B6BC&\c&H353E4A&\pos(534.26,178.47)}Kingdom of Farmus
+Dialogue: 0,0:09:34.63,0:09:34.67,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.84\fscy97.77\3c&HA5B6BC&\c&H353E4A&\pos(534,178.24)}Kingdom of Farmus
+Dialogue: 0,0:09:34.67,0:09:34.72,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.9\fscy97.82\3c&HA5B6BC&\c&H353E4A&\pos(533.79,178.05)}Kingdom of Farmus
+Dialogue: 0,0:09:34.72,0:09:34.76,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx98.96\fscy97.88\3c&HA5B6BC&\c&H353E4A&\pos(533.52,177.82)}Kingdom of Farmus
+Dialogue: 0,0:09:34.76,0:09:34.80,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.02\fscy97.94\3c&HA5B6BC&\c&H353E4A&\pos(533.29,177.61)}Kingdom of Farmus
+Dialogue: 0,0:09:34.80,0:09:34.84,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.08\fscy98\3c&HA5B6BC&\c&H353E4A&\pos(532.98,177.37)}Kingdom of Farmus
+Dialogue: 0,0:09:34.84,0:09:34.88,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.14\fscy98.06\3c&HA5B6BC&\c&H353E4A&\pos(532.72,177.15)}Kingdom of Farmus
+Dialogue: 0,0:09:34.88,0:09:34.92,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.2\fscy98.12\3c&HA5B6BC&\c&H353E4A&\pos(532.5,176.95)}Kingdom of Farmus
+Dialogue: 0,0:09:34.92,0:09:34.97,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.26\fscy98.18\3c&HA5B6BC&\c&H353E4A&\pos(532.21,176.71)}Kingdom of Farmus
+Dialogue: 0,0:09:34.97,0:09:35.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.31\fscy98.23\3c&HA5B6BC&\c&H353E4A&\pos(532.03,176.53)}Kingdom of Farmus
+Dialogue: 0,0:09:35.01,0:09:35.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.38\fscy98.29\3c&HA5B6BC&\c&H353E4A&\pos(531.77,176.31)}Kingdom of Farmus
+Dialogue: 0,0:09:35.05,0:09:35.09,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.44\fscy98.36\3c&HA5B6BC&\c&H353E4A&\pos(531.49,176.06)}Kingdom of Farmus
+Dialogue: 0,0:09:35.09,0:09:35.13,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.49\fscy98.4\3c&HA5B6BC&\c&H353E4A&\pos(531.35,175.9)}Kingdom of Farmus
+Dialogue: 0,0:09:35.13,0:09:35.17,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.55\fscy98.47\3c&HA5B6BC&\c&H353E4A&\pos(531.03,175.65)}Kingdom of Farmus
+Dialogue: 0,0:09:35.17,0:09:35.22,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.62\fscy98.53\3c&HA5B6BC&\c&H353E4A&\pos(530.75,175.41)}Kingdom of Farmus
+Dialogue: 0,0:09:35.22,0:09:35.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.67\fscy98.59\3c&HA5B6BC&\c&H353E4A&\pos(530.52,175.21)}Kingdom of Farmus
+Dialogue: 0,0:09:35.26,0:09:35.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.74\fscy98.66\3c&HA5B6BC&\c&H353E4A&\pos(530.2,174.95)}Kingdom of Farmus
+Dialogue: 0,0:09:35.30,0:09:35.34,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.8\fscy98.71\3c&HA5B6BC&\c&H353E4A&\pos(530.01,174.76)}Kingdom of Farmus
+Dialogue: 0,0:09:35.34,0:09:35.38,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.86\fscy98.77\3c&HA5B6BC&\c&H353E4A&\pos(529.72,174.52)}Kingdom of Farmus
+Dialogue: 0,0:09:35.38,0:09:35.43,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.92\fscy98.83\3c&HA5B6BC&\c&H353E4A&\pos(529.48,174.31)}Kingdom of Farmus
+Dialogue: 0,0:09:35.43,0:09:35.47,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx99.98\fscy98.89\3c&HA5B6BC&\c&H353E4A&\pos(529.23,174.08)}Kingdom of Farmus
+Dialogue: 0,0:09:35.47,0:09:35.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.04\fscy98.95\3c&HA5B6BC&\c&H353E4A&\pos(528.93,173.84)}Kingdom of Farmus
+Dialogue: 0,0:09:35.51,0:09:35.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.09\fscy99\3c&HA5B6BC&\c&H353E4A&\pos(528.78,173.67)}Kingdom of Farmus
+Dialogue: 0,0:09:35.55,0:09:35.59,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.16\fscy99.07\3c&HA5B6BC&\c&H353E4A&\pos(528.43,173.39)}Kingdom of Farmus
+Dialogue: 0,0:09:35.59,0:09:35.63,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.22\fscy99.13\3c&HA5B6BC&\c&H353E4A&\pos(528.2,173.18)}Kingdom of Farmus
+Dialogue: 0,0:09:35.63,0:09:35.68,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.29\fscy99.19\3c&HA5B6BC&\c&H353E4A&\pos(527.91,172.94)}Kingdom of Farmus
+Dialogue: 0,0:09:35.68,0:09:35.72,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.36\fscy99.26\3c&HA5B6BC&\c&H353E4A&\pos(527.57,172.68)}Kingdom of Farmus
+Dialogue: 0,0:09:35.72,0:09:35.76,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.41\fscy99.31\3c&HA5B6BC&\c&H353E4A&\pos(527.41,172.5)}Kingdom of Farmus
+Dialogue: 0,0:09:35.76,0:09:35.80,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.47\fscy99.38\3c&HA5B6BC&\c&H353E4A&\pos(527.12,172.27)}Kingdom of Farmus
+Dialogue: 0,0:09:35.80,0:09:35.84,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.53\fscy99.43\3c&HA5B6BC&\c&H353E4A&\pos(526.9,172.06)}Kingdom of Farmus
+Dialogue: 0,0:09:35.84,0:09:35.88,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.59\fscy99.49\3c&HA5B6BC&\c&H353E4A&\pos(526.68,171.85)}Kingdom of Farmus
+Dialogue: 0,0:09:35.88,0:09:35.93,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.66\fscy99.56\3c&HA5B6BC&\c&H353E4A&\pos(526.31,171.57)}Kingdom of Farmus
+Dialogue: 0,0:09:35.93,0:09:35.97,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.71\fscy99.62\3c&HA5B6BC&\c&H353E4A&\pos(526.12,171.37)}Kingdom of Farmus
+Dialogue: 0,0:09:35.97,0:09:36.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.78\fscy99.68\3c&HA5B6BC&\c&H353E4A&\pos(525.86,171.15)}Kingdom of Farmus
+Dialogue: 0,0:09:36.01,0:09:36.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.84\fscy99.74\3c&HA5B6BC&\c&H353E4A&\pos(525.63,170.93)}Kingdom of Farmus
+Dialogue: 0,0:09:36.05,0:09:36.09,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.9\fscy99.8\3c&HA5B6BC&\c&H353E4A&\pos(525.37,170.71)}Kingdom of Farmus
+Dialogue: 0,0:09:36.09,0:09:36.13,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx100.96\fscy99.86\3c&HA5B6BC&\c&H353E4A&\pos(525.07,170.45)}Kingdom of Farmus
+Dialogue: 0,0:09:36.13,0:09:36.18,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.02\fscy99.92\3c&HA5B6BC&\c&H353E4A&\pos(524.85,170.25)}Kingdom of Farmus
+Dialogue: 0,0:09:36.18,0:09:36.22,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.09\fscy99.99\3c&HA5B6BC&\c&H353E4A&\pos(524.53,169.98)}Kingdom of Farmus
+Dialogue: 0,0:09:36.22,0:09:36.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.15\fscy100.05\3c&HA5B6BC&\c&H353E4A&\pos(524.27,169.75)}Kingdom of Farmus
+Dialogue: 0,0:09:36.26,0:09:36.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.21\fscy100.11\3c&HA5B6BC&\c&H353E4A&\pos(523.99,169.51)}Kingdom of Farmus
+Dialogue: 0,0:09:36.30,0:09:36.34,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.28\fscy100.17\3c&HA5B6BC&\c&H353E4A&\pos(523.75,169.29)}Kingdom of Farmus
+Dialogue: 0,0:09:36.34,0:09:36.38,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.33\fscy100.23\3c&HA5B6BC&\c&H353E4A&\pos(523.56,169.11)}Kingdom of Farmus
+Dialogue: 0,0:09:36.38,0:09:36.43,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.4\fscy100.3\3c&HA5B6BC&\c&H353E4A&\pos(523.2,168.83)}Kingdom of Farmus
+Dialogue: 0,0:09:36.43,0:09:36.47,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.46\fscy100.36\3c&HA5B6BC&\c&H353E4A&\pos(522.95,168.62)}Kingdom of Farmus
+Dialogue: 0,0:09:36.47,0:09:36.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.52\fscy100.41\3c&HA5B6BC&\c&H353E4A&\pos(522.76,168.43)}Kingdom of Farmus
+Dialogue: 0,0:09:36.51,0:09:36.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.59\fscy100.48\3c&HA5B6BC&\c&H353E4A&\pos(522.46,168.18)}Kingdom of Farmus
+Dialogue: 0,0:09:36.55,0:09:36.59,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.65\fscy100.54\3c&HA5B6BC&\c&H353E4A&\pos(522.17,167.96)}Kingdom of Farmus
+Dialogue: 0,0:09:36.59,0:09:36.63,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.71\fscy100.6\3c&HA5B6BC&\c&H353E4A&\pos(521.9,167.71)}Kingdom of Farmus
+Dialogue: 0,0:09:36.63,0:09:36.68,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.78\fscy100.67\3c&HA5B6BC&\c&H353E4A&\pos(521.64,167.48)}Kingdom of Farmus
+Dialogue: 0,0:09:36.68,0:09:36.72,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.83\fscy100.72\3c&HA5B6BC&\c&H353E4A&\pos(521.44,167.28)}Kingdom of Farmus
+Dialogue: 0,0:09:36.72,0:09:36.76,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.9\fscy100.79\3c&HA5B6BC&\c&H353E4A&\pos(521.11,167.01)}Kingdom of Farmus
+Dialogue: 0,0:09:36.76,0:09:36.80,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx101.96\fscy100.85\3c&HA5B6BC&\c&H353E4A&\pos(520.85,166.78)}Kingdom of Farmus
+Dialogue: 0,0:09:36.80,0:09:36.84,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.03\fscy100.92\3c&HA5B6BC&\c&H353E4A&\pos(520.52,166.52)}Kingdom of Farmus
+Dialogue: 0,0:09:36.84,0:09:36.89,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.08\fscy100.97\3c&HA5B6BC&\c&H353E4A&\pos(520.35,166.34)}Kingdom of Farmus
+Dialogue: 0,0:09:36.89,0:09:36.93,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.15\fscy101.03\3c&HA5B6BC&\c&H353E4A&\pos(520.11,166.11)}Kingdom of Farmus
+Dialogue: 0,0:09:36.93,0:09:36.97,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.22\fscy101.11\3c&HA5B6BC&\c&H353E4A&\pos(519.75,165.83)}Kingdom of Farmus
+Dialogue: 0,0:09:36.97,0:09:37.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.27\fscy101.16\3c&HA5B6BC&\c&H353E4A&\pos(519.58,165.65)}Kingdom of Farmus
+Dialogue: 0,0:09:37.01,0:09:37.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.35\fscy101.23\3c&HA5B6BC&\c&H353E4A&\pos(519.21,165.37)}Kingdom of Farmus
+Dialogue: 0,0:09:37.05,0:09:37.09,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.4\fscy101.29\3c&HA5B6BC&\c&H353E4A&\pos(519,165.17)}Kingdom of Farmus
+Dialogue: 0,0:09:37.09,0:09:37.14,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.46\fscy101.35\3c&HA5B6BC&\c&H353E4A&\pos(518.78,164.96)}Kingdom of Farmus
+Dialogue: 0,0:09:37.14,0:09:37.18,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.53\fscy101.42\3c&HA5B6BC&\c&H353E4A&\pos(518.45,164.69)}Kingdom of Farmus
+Dialogue: 0,0:09:37.18,0:09:37.22,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.59\fscy101.47\3c&HA5B6BC&\c&H353E4A&\pos(518.25,164.5)}Kingdom of Farmus
+Dialogue: 0,0:09:37.22,0:09:37.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.66\fscy101.54\3c&HA5B6BC&\c&H353E4A&\pos(517.9,164.22)}Kingdom of Farmus
+Dialogue: 0,0:09:37.26,0:09:37.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.72\fscy101.6\3c&HA5B6BC&\c&H353E4A&\pos(517.71,164.02)}Kingdom of Farmus
+Dialogue: 0,0:09:37.30,0:09:37.34,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.78\fscy101.66\3c&HA5B6BC&\c&H353E4A&\pos(517.41,163.77)}Kingdom of Farmus
+Dialogue: 0,0:09:37.34,0:09:37.39,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.85\fscy101.73\3c&HA5B6BC&\c&H353E4A&\pos(517.1,163.52)}Kingdom of Farmus
+Dialogue: 0,0:09:37.39,0:09:37.43,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.91\fscy101.79\3c&HA5B6BC&\c&H353E4A&\pos(516.85,163.29)}Kingdom of Farmus
+Dialogue: 0,0:09:37.43,0:09:37.47,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx102.98\fscy101.86\3c&HA5B6BC&\c&H353E4A&\pos(516.57,163.05)}Kingdom of Farmus
+Dialogue: 0,0:09:37.47,0:09:37.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.04\fscy101.92\3c&HA5B6BC&\c&H353E4A&\pos(516.33,162.83)}Kingdom of Farmus
+Dialogue: 0,0:09:37.51,0:09:37.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.11\fscy101.99\3c&HA5B6BC&\c&H353E4A&\pos(516,162.57)}Kingdom of Farmus
+Dialogue: 0,0:09:37.55,0:09:37.59,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.17\fscy102.05\3c&HA5B6BC&\c&H353E4A&\pos(515.76,162.35)}Kingdom of Farmus
+Dialogue: 0,0:09:37.59,0:09:37.64,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.23\fscy102.11\3c&HA5B6BC&\c&H353E4A&\pos(515.51,162.12)}Kingdom of Farmus
+Dialogue: 0,0:09:37.64,0:09:37.68,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.31\fscy102.18\3c&HA5B6BC&\c&H353E4A&\pos(515.18,161.85)}Kingdom of Farmus
+Dialogue: 0,0:09:37.68,0:09:37.72,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.37\fscy102.24\3c&HA5B6BC&\c&H353E4A&\pos(514.96,161.64)}Kingdom of Farmus
+Dialogue: 0,0:09:37.72,0:09:37.76,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.43\fscy102.31\3c&HA5B6BC&\c&H353E4A&\pos(514.65,161.38)}Kingdom of Farmus
+Dialogue: 0,0:09:37.76,0:09:37.80,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.5\fscy102.37\3c&HA5B6BC&\c&H353E4A&\pos(514.37,161.15)}Kingdom of Farmus
+Dialogue: 0,0:09:37.80,0:09:37.84,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.56\fscy102.44\3c&HA5B6BC&\c&H353E4A&\pos(514.1,160.91)}Kingdom of Farmus
+Dialogue: 0,0:09:37.84,0:09:37.89,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.62\fscy102.5\3c&HA5B6BC&\c&H353E4A&\pos(513.88,160.69)}Kingdom of Farmus
+Dialogue: 0,0:09:37.89,0:09:37.93,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.69\fscy102.56\3c&HA5B6BC&\c&H353E4A&\pos(513.59,160.44)}Kingdom of Farmus
+Dialogue: 0,0:09:37.93,0:09:37.97,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.76\fscy102.63\3c&HA5B6BC&\c&H353E4A&\pos(513.27,160.17)}Kingdom of Farmus
+Dialogue: 0,0:09:37.97,0:09:38.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.82\fscy102.69\3c&HA5B6BC&\c&H353E4A&\pos(513.04,159.95)}Kingdom of Farmus
+Dialogue: 0,0:09:38.01,0:09:38.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.89\fscy102.76\3c&HA5B6BC&\c&H353E4A&\pos(512.71,159.68)}Kingdom of Farmus
+Dialogue: 0,0:09:38.05,0:09:38.09,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx103.96\fscy102.82\3c&HA5B6BC&\c&H353E4A&\pos(512.44,159.45)}Kingdom of Farmus
+Dialogue: 0,0:09:38.09,0:09:38.14,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.02\fscy102.89\3c&HA5B6BC&\c&H353E4A&\pos(512.14,159.19)}Kingdom of Farmus
+Dialogue: 0,0:09:38.14,0:09:38.18,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.09\fscy102.96\3c&HA5B6BC&\c&H353E4A&\pos(511.82,158.93)}Kingdom of Farmus
+Dialogue: 0,0:09:38.18,0:09:38.22,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.15\fscy103.02\3c&HA5B6BC&\c&H353E4A&\pos(511.61,158.73)}Kingdom of Farmus
+Dialogue: 0,0:09:38.22,0:09:38.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.23\fscy103.09\3c&HA5B6BC&\c&H353E4A&\pos(511.22,158.44)}Kingdom of Farmus
+Dialogue: 0,0:09:38.26,0:09:38.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.28\fscy103.15\3c&HA5B6BC&\c&H353E4A&\pos(511.08,158.26)}Kingdom of Farmus
+Dialogue: 0,0:09:38.30,0:09:38.34,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.36\fscy103.22\3c&HA5B6BC&\c&H353E4A&\pos(510.74,157.99)}Kingdom of Farmus
+Dialogue: 0,0:09:38.34,0:09:38.39,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.41\fscy103.28\3c&HA5B6BC&\c&H353E4A&\pos(510.51,157.78)}Kingdom of Farmus
+Dialogue: 0,0:09:38.39,0:09:38.43,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.48\fscy103.34\3c&HA5B6BC&\c&H353E4A&\pos(510.23,157.53)}Kingdom of Farmus
+Dialogue: 0,0:09:38.43,0:09:38.47,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.55\fscy103.41\3c&HA5B6BC&\c&H353E4A&\pos(509.92,157.28)}Kingdom of Farmus
+Dialogue: 0,0:09:38.47,0:09:38.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.6\fscy103.47\3c&HA5B6BC&\c&H353E4A&\pos(509.76,157.1)}Kingdom of Farmus
+Dialogue: 0,0:09:38.51,0:09:38.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.67\fscy103.53\3c&HA5B6BC&\c&H353E4A&\pos(509.48,156.86)}Kingdom of Farmus
+Dialogue: 0,0:09:38.55,0:09:38.60,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.74\fscy103.59\3c&HA5B6BC&\c&H353E4A&\pos(509.23,156.64)}Kingdom of Farmus
+Dialogue: 0,0:09:38.60,0:09:38.64,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.81\fscy103.67\3c&HA5B6BC&\c&H353E4A&\pos(508.85,156.34)}Kingdom of Farmus
+Dialogue: 0,0:09:38.64,0:09:38.68,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.88\fscy103.74\3c&HA5B6BC&\c&H353E4A&\pos(508.55,156.09)}Kingdom of Farmus
+Dialogue: 0,0:09:38.68,0:09:38.72,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx104.96\fscy103.81\3c&HA5B6BC&\c&H353E4A&\pos(508.16,155.79)}Kingdom of Farmus
+Dialogue: 0,0:09:38.72,0:09:38.76,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.01\fscy103.87\3c&HA5B6BC&\c&H353E4A&\pos(507.98,155.59)}Kingdom of Farmus
+Dialogue: 0,0:09:38.76,0:09:38.80,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.08\fscy103.93\3c&HA5B6BC&\c&H353E4A&\pos(507.75,155.35)}Kingdom of Farmus
+Dialogue: 0,0:09:38.80,0:09:38.85,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.16\fscy104.02\3c&HA5B6BC&\c&H353E4A&\pos(507.29,155)}Kingdom of Farmus
+Dialogue: 0,0:09:38.85,0:09:38.89,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.22\fscy104.08\3c&HA5B6BC&\c&H353E4A&\pos(507.01,154.77)}Kingdom of Farmus
+Dialogue: 0,0:09:38.89,0:09:38.93,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.29\fscy104.15\3c&HA5B6BC&\c&H353E4A&\pos(506.76,154.5)}Kingdom of Farmus
+Dialogue: 0,0:09:38.93,0:09:38.97,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.36\fscy104.21\3c&HA5B6BC&\c&H353E4A&\pos(506.51,154.27)}Kingdom of Farmus
+Dialogue: 0,0:09:38.97,0:09:39.01,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.43\fscy104.28\3c&HA5B6BC&\c&H353E4A&\pos(506.15,154.01)}Kingdom of Farmus
+Dialogue: 0,0:09:39.01,0:09:39.05,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.5\fscy104.35\3c&HA5B6BC&\c&H353E4A&\pos(505.8,153.73)}Kingdom of Farmus
+Dialogue: 0,0:09:39.05,0:09:39.10,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.56\fscy104.41\3c&HA5B6BC&\c&H353E4A&\pos(505.64,153.55)}Kingdom of Farmus
+Dialogue: 0,0:09:39.10,0:09:39.14,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.63\fscy104.48\3c&HA5B6BC&\c&H353E4A&\pos(505.31,153.3)}Kingdom of Farmus
+Dialogue: 0,0:09:39.14,0:09:39.18,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.69\fscy104.54\3c&HA5B6BC&\c&H353E4A&\pos(505.07,153.07)}Kingdom of Farmus
+Dialogue: 0,0:09:39.18,0:09:39.22,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.77\fscy104.62\3c&HA5B6BC&\c&H353E4A&\pos(504.7,152.78)}Kingdom of Farmus
+Dialogue: 0,0:09:39.22,0:09:39.26,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.84\fscy104.68\3c&HA5B6BC&\c&H353E4A&\pos(504.41,152.54)}Kingdom of Farmus
+Dialogue: 0,0:09:39.26,0:09:39.30,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.9\fscy104.75\3c&HA5B6BC&\c&H353E4A&\pos(504.17,152.3)}Kingdom of Farmus
+Dialogue: 0,0:09:39.30,0:09:39.35,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx105.97\fscy104.81\3c&HA5B6BC&\c&H353E4A&\pos(503.93,152.07)}Kingdom of Farmus
+Dialogue: 0,0:09:39.35,0:09:39.39,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.02\fscy104.87\3c&HA5B6BC&\c&H353E4A&\pos(503.73,151.88)}Kingdom of Farmus
+Dialogue: 0,0:09:39.39,0:09:39.43,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.1\fscy104.94\3c&HA5B6BC&\c&H353E4A&\pos(503.38,151.59)}Kingdom of Farmus
+Dialogue: 0,0:09:39.43,0:09:39.47,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.17\fscy105.01\3c&HA5B6BC&\c&H353E4A&\pos(503.08,151.34)}Kingdom of Farmus
+Dialogue: 0,0:09:39.47,0:09:39.51,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.24\fscy105.08\3c&HA5B6BC&\c&H353E4A&\pos(502.73,151.06)}Kingdom of Farmus
+Dialogue: 0,0:09:39.51,0:09:39.55,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.31\fscy105.15\3c&HA5B6BC&\c&H353E4A&\pos(502.45,150.81)}Kingdom of Farmus
+Dialogue: 0,0:09:39.55,0:09:39.60,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.38\fscy105.22\3c&HA5B6BC&\c&H353E4A&\pos(502.14,150.55)}Kingdom of Farmus
+Dialogue: 0,0:09:39.60,0:09:39.64,Map,Text,0,0,0,,{=21}{\alpha&H00&\blur5\bord5\1a&HFF&\fscx106.43\fscy105.27\3c&HA5B6BC&\c&H353E4A&\pos(501.9,150.32)}Kingdom of Farmus
+Dialogue: 1,0:09:32.88,0:09:32.92,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.41\fscy95.36\3c&HCBCFD5&\c&HB7B7B7&\pos(544.33,187.2)}Kingdom of Farmus
+Dialogue: 1,0:09:32.92,0:09:32.96,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.47\fscy95.42\3c&HCBCFD5&\c&HB7B7B7&\pos(544.05,186.96)}Kingdom of Farmus
+Dialogue: 1,0:09:32.96,0:09:33.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.52\fscy95.47\3c&HCBCFD5&\c&HB7B7B7&\pos(543.84,186.77)}Kingdom of Farmus
+Dialogue: 1,0:09:33.01,0:09:33.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.58\fscy95.53\3c&HCBCFD5&\c&HB7B7B7&\pos(543.56,186.55)}Kingdom of Farmus
+Dialogue: 1,0:09:33.05,0:09:33.09,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.64\fscy95.59\3c&HCBCFD5&\c&HB7B7B7&\pos(543.31,186.35)}Kingdom of Farmus
+Dialogue: 1,0:09:33.09,0:09:33.13,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.69\fscy95.63\3c&HCBCFD5&\c&HB7B7B7&\pos(543.19,186.2)}Kingdom of Farmus
+Dialogue: 1,0:09:33.13,0:09:33.17,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.75\fscy95.7\3c&HCBCFD5&\c&HB7B7B7&\pos(542.88,185.96)}Kingdom of Farmus
+Dialogue: 1,0:09:33.17,0:09:33.21,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.8\fscy95.75\3c&HCBCFD5&\c&HB7B7B7&\pos(542.66,185.76)}Kingdom of Farmus
+Dialogue: 1,0:09:33.21,0:09:33.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.86\fscy95.8\3c&HCBCFD5&\c&HB7B7B7&\pos(542.43,185.56)}Kingdom of Farmus
+Dialogue: 1,0:09:33.26,0:09:33.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.92\fscy95.86\3c&HCBCFD5&\c&HB7B7B7&\pos(542.18,185.33)}Kingdom of Farmus
+Dialogue: 1,0:09:33.30,0:09:33.34,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx96.97\fscy95.92\3c&HCBCFD5&\c&HB7B7B7&\pos(541.96,185.14)}Kingdom of Farmus
+Dialogue: 1,0:09:33.34,0:09:33.38,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.03\fscy95.98\3c&HCBCFD5&\c&HB7B7B7&\pos(541.69,184.91)}Kingdom of Farmus
+Dialogue: 1,0:09:33.38,0:09:33.42,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.09\fscy96.03\3c&HCBCFD5&\c&HB7B7B7&\pos(541.45,184.7)}Kingdom of Farmus
+Dialogue: 1,0:09:33.42,0:09:33.46,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.14\fscy96.09\3c&HCBCFD5&\c&HB7B7B7&\pos(541.23,184.5)}Kingdom of Farmus
+Dialogue: 1,0:09:33.46,0:09:33.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.21\fscy96.15\3c&HCBCFD5&\c&HB7B7B7&\pos(540.91,184.25)}Kingdom of Farmus
+Dialogue: 1,0:09:33.51,0:09:33.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.27\fscy96.21\3c&HCBCFD5&\c&HB7B7B7&\pos(540.68,184.05)}Kingdom of Farmus
+Dialogue: 1,0:09:33.55,0:09:33.59,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.32\fscy96.26\3c&HCBCFD5&\c&HB7B7B7&\pos(540.46,183.85)}Kingdom of Farmus
+Dialogue: 1,0:09:33.59,0:09:33.63,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.38\fscy96.32\3c&HCBCFD5&\c&HB7B7B7&\pos(540.16,183.6)}Kingdom of Farmus
+Dialogue: 1,0:09:33.63,0:09:33.67,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.44\fscy96.38\3c&HCBCFD5&\c&HB7B7B7&\pos(539.95,183.41)}Kingdom of Farmus
+Dialogue: 1,0:09:33.67,0:09:33.72,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.5\fscy96.43\3c&HCBCFD5&\c&HB7B7B7&\pos(539.7,183.19)}Kingdom of Farmus
+Dialogue: 1,0:09:33.72,0:09:33.76,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.56\fscy96.5\3c&HCBCFD5&\c&HB7B7B7&\pos(539.42,182.96)}Kingdom of Farmus
+Dialogue: 1,0:09:33.76,0:09:33.80,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.61\fscy96.55\3c&HCBCFD5&\c&HB7B7B7&\pos(539.23,182.77)}Kingdom of Farmus
+Dialogue: 1,0:09:33.80,0:09:33.84,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.67\fscy96.61\3c&HCBCFD5&\c&HB7B7B7&\pos(538.94,182.54)}Kingdom of Farmus
+Dialogue: 1,0:09:33.84,0:09:33.88,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.73\fscy96.67\3c&HCBCFD5&\c&HB7B7B7&\pos(538.66,182.31)}Kingdom of Farmus
+Dialogue: 1,0:09:33.88,0:09:33.92,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.79\fscy96.72\3c&HCBCFD5&\c&HB7B7B7&\pos(538.47,182.12)}Kingdom of Farmus
+Dialogue: 1,0:09:33.92,0:09:33.97,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.85\fscy96.79\3c&HCBCFD5&\c&HB7B7B7&\pos(538.13,181.86)}Kingdom of Farmus
+Dialogue: 1,0:09:33.97,0:09:34.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.91\fscy96.84\3c&HCBCFD5&\c&HB7B7B7&\pos(537.91,181.66)}Kingdom of Farmus
+Dialogue: 1,0:09:34.01,0:09:34.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx97.96\fscy96.9\3c&HCBCFD5&\c&HB7B7B7&\pos(537.72,181.48)}Kingdom of Farmus
+Dialogue: 1,0:09:34.05,0:09:34.09,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.02\fscy96.95\3c&HCBCFD5&\c&HB7B7B7&\pos(537.47,181.26)}Kingdom of Farmus
+Dialogue: 1,0:09:34.09,0:09:34.13,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.07\fscy97\3c&HCBCFD5&\c&HB7B7B7&\pos(537.3,181.09)}Kingdom of Farmus
+Dialogue: 1,0:09:34.13,0:09:34.17,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.13\fscy97.07\3c&HCBCFD5&\c&HB7B7B7&\pos(537,180.86)}Kingdom of Farmus
+Dialogue: 1,0:09:34.17,0:09:34.22,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.2\fscy97.13\3c&HCBCFD5&\c&HB7B7B7&\pos(536.72,180.63)}Kingdom of Farmus
+Dialogue: 1,0:09:34.22,0:09:34.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.24\fscy97.17\3c&HCBCFD5&\c&HB7B7B7&\pos(536.59,180.47)}Kingdom of Farmus
+Dialogue: 1,0:09:34.26,0:09:34.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.31\fscy97.24\3c&HCBCFD5&\c&HB7B7B7&\pos(536.25,180.21)}Kingdom of Farmus
+Dialogue: 1,0:09:34.30,0:09:34.34,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.36\fscy97.29\3c&HCBCFD5&\c&HB7B7B7&\pos(536.08,180.04)}Kingdom of Farmus
+Dialogue: 1,0:09:34.34,0:09:34.38,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.42\fscy97.35\3c&HCBCFD5&\c&HB7B7B7&\pos(535.84,179.84)}Kingdom of Farmus
+Dialogue: 1,0:09:34.38,0:09:34.42,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.49\fscy97.42\3c&HCBCFD5&\c&HB7B7B7&\pos(535.49,179.57)}Kingdom of Farmus
+Dialogue: 1,0:09:34.42,0:09:34.47,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.54\fscy97.46\3c&HCBCFD5&\c&HB7B7B7&\pos(535.32,179.39)}Kingdom of Farmus
+Dialogue: 1,0:09:34.47,0:09:34.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.6\fscy97.52\3c&HCBCFD5&\c&HB7B7B7&\pos(535.09,179.18)}Kingdom of Farmus
+Dialogue: 1,0:09:34.51,0:09:34.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.66\fscy97.59\3c&HCBCFD5&\c&HB7B7B7&\pos(534.79,178.92)}Kingdom of Farmus
+Dialogue: 1,0:09:34.55,0:09:34.59,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.72\fscy97.64\3c&HCBCFD5&\c&HB7B7B7&\pos(534.57,178.72)}Kingdom of Farmus
+Dialogue: 1,0:09:34.59,0:09:34.63,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.78\fscy97.71\3c&HCBCFD5&\c&HB7B7B7&\pos(534.26,178.47)}Kingdom of Farmus
+Dialogue: 1,0:09:34.63,0:09:34.67,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.84\fscy97.77\3c&HCBCFD5&\c&HB7B7B7&\pos(534,178.24)}Kingdom of Farmus
+Dialogue: 1,0:09:34.67,0:09:34.72,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.9\fscy97.82\3c&HCBCFD5&\c&HB7B7B7&\pos(533.79,178.05)}Kingdom of Farmus
+Dialogue: 1,0:09:34.72,0:09:34.76,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx98.96\fscy97.88\3c&HCBCFD5&\c&HB7B7B7&\pos(533.52,177.82)}Kingdom of Farmus
+Dialogue: 1,0:09:34.76,0:09:34.80,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.02\fscy97.94\3c&HCBCFD5&\c&HB7B7B7&\pos(533.29,177.61)}Kingdom of Farmus
+Dialogue: 1,0:09:34.80,0:09:34.84,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.08\fscy98\3c&HCBCFD5&\c&HB7B7B7&\pos(532.98,177.37)}Kingdom of Farmus
+Dialogue: 1,0:09:34.84,0:09:34.88,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.14\fscy98.06\3c&HCBCFD5&\c&HB7B7B7&\pos(532.72,177.15)}Kingdom of Farmus
+Dialogue: 1,0:09:34.88,0:09:34.92,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.2\fscy98.12\3c&HCBCFD5&\c&HB7B7B7&\pos(532.5,176.95)}Kingdom of Farmus
+Dialogue: 1,0:09:34.92,0:09:34.97,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.26\fscy98.18\3c&HCBCFD5&\c&HB7B7B7&\pos(532.21,176.71)}Kingdom of Farmus
+Dialogue: 1,0:09:34.97,0:09:35.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.31\fscy98.23\3c&HCBCFD5&\c&HB7B7B7&\pos(532.03,176.53)}Kingdom of Farmus
+Dialogue: 1,0:09:35.01,0:09:35.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.38\fscy98.29\3c&HCBCFD5&\c&HB7B7B7&\pos(531.77,176.31)}Kingdom of Farmus
+Dialogue: 1,0:09:35.05,0:09:35.09,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.44\fscy98.36\3c&HCBCFD5&\c&HB7B7B7&\pos(531.49,176.06)}Kingdom of Farmus
+Dialogue: 1,0:09:35.09,0:09:35.13,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.49\fscy98.4\3c&HCBCFD5&\c&HB7B7B7&\pos(531.35,175.9)}Kingdom of Farmus
+Dialogue: 1,0:09:35.13,0:09:35.17,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.55\fscy98.47\3c&HCBCFD5&\c&HB7B7B7&\pos(531.03,175.65)}Kingdom of Farmus
+Dialogue: 1,0:09:35.17,0:09:35.22,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.62\fscy98.53\3c&HCBCFD5&\c&HB7B7B7&\pos(530.75,175.41)}Kingdom of Farmus
+Dialogue: 1,0:09:35.22,0:09:35.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.67\fscy98.59\3c&HCBCFD5&\c&HB7B7B7&\pos(530.52,175.21)}Kingdom of Farmus
+Dialogue: 1,0:09:35.26,0:09:35.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.74\fscy98.66\3c&HCBCFD5&\c&HB7B7B7&\pos(530.2,174.95)}Kingdom of Farmus
+Dialogue: 1,0:09:35.30,0:09:35.34,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.8\fscy98.71\3c&HCBCFD5&\c&HB7B7B7&\pos(530.01,174.76)}Kingdom of Farmus
+Dialogue: 1,0:09:35.34,0:09:35.38,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.86\fscy98.77\3c&HCBCFD5&\c&HB7B7B7&\pos(529.72,174.52)}Kingdom of Farmus
+Dialogue: 1,0:09:35.38,0:09:35.43,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.92\fscy98.83\3c&HCBCFD5&\c&HB7B7B7&\pos(529.48,174.31)}Kingdom of Farmus
+Dialogue: 1,0:09:35.43,0:09:35.47,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx99.98\fscy98.89\3c&HCBCFD5&\c&HB7B7B7&\pos(529.23,174.08)}Kingdom of Farmus
+Dialogue: 1,0:09:35.47,0:09:35.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.04\fscy98.95\3c&HCBCFD5&\c&HB7B7B7&\pos(528.93,173.84)}Kingdom of Farmus
+Dialogue: 1,0:09:35.51,0:09:35.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.09\fscy99\3c&HCBCFD5&\c&HB7B7B7&\pos(528.78,173.67)}Kingdom of Farmus
+Dialogue: 1,0:09:35.55,0:09:35.59,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.16\fscy99.07\3c&HCBCFD5&\c&HB7B7B7&\pos(528.43,173.39)}Kingdom of Farmus
+Dialogue: 1,0:09:35.59,0:09:35.63,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.22\fscy99.13\3c&HCBCFD5&\c&HB7B7B7&\pos(528.2,173.18)}Kingdom of Farmus
+Dialogue: 1,0:09:35.63,0:09:35.68,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.29\fscy99.19\3c&HCBCFD5&\c&HB7B7B7&\pos(527.91,172.94)}Kingdom of Farmus
+Dialogue: 1,0:09:35.68,0:09:35.72,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.36\fscy99.26\3c&HCBCFD5&\c&HB7B7B7&\pos(527.57,172.68)}Kingdom of Farmus
+Dialogue: 1,0:09:35.72,0:09:35.76,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.41\fscy99.31\3c&HCBCFD5&\c&HB7B7B7&\pos(527.41,172.5)}Kingdom of Farmus
+Dialogue: 1,0:09:35.76,0:09:35.80,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.47\fscy99.38\3c&HCBCFD5&\c&HB7B7B7&\pos(527.12,172.27)}Kingdom of Farmus
+Dialogue: 1,0:09:35.80,0:09:35.84,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.53\fscy99.43\3c&HCBCFD5&\c&HB7B7B7&\pos(526.9,172.06)}Kingdom of Farmus
+Dialogue: 1,0:09:35.84,0:09:35.88,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.59\fscy99.49\3c&HCBCFD5&\c&HB7B7B7&\pos(526.68,171.85)}Kingdom of Farmus
+Dialogue: 1,0:09:35.88,0:09:35.93,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.66\fscy99.56\3c&HCBCFD5&\c&HB7B7B7&\pos(526.31,171.57)}Kingdom of Farmus
+Dialogue: 1,0:09:35.93,0:09:35.97,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.71\fscy99.62\3c&HCBCFD5&\c&HB7B7B7&\pos(526.12,171.37)}Kingdom of Farmus
+Dialogue: 1,0:09:35.97,0:09:36.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.78\fscy99.68\3c&HCBCFD5&\c&HB7B7B7&\pos(525.86,171.15)}Kingdom of Farmus
+Dialogue: 1,0:09:36.01,0:09:36.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.84\fscy99.74\3c&HCBCFD5&\c&HB7B7B7&\pos(525.63,170.93)}Kingdom of Farmus
+Dialogue: 1,0:09:36.05,0:09:36.09,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.9\fscy99.8\3c&HCBCFD5&\c&HB7B7B7&\pos(525.37,170.71)}Kingdom of Farmus
+Dialogue: 1,0:09:36.09,0:09:36.13,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx100.96\fscy99.86\3c&HCBCFD5&\c&HB7B7B7&\pos(525.07,170.45)}Kingdom of Farmus
+Dialogue: 1,0:09:36.13,0:09:36.18,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.02\fscy99.92\3c&HCBCFD5&\c&HB7B7B7&\pos(524.85,170.25)}Kingdom of Farmus
+Dialogue: 1,0:09:36.18,0:09:36.22,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.09\fscy99.99\3c&HCBCFD5&\c&HB7B7B7&\pos(524.53,169.98)}Kingdom of Farmus
+Dialogue: 1,0:09:36.22,0:09:36.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.15\fscy100.05\3c&HCBCFD5&\c&HB7B7B7&\pos(524.27,169.75)}Kingdom of Farmus
+Dialogue: 1,0:09:36.26,0:09:36.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.21\fscy100.11\3c&HCBCFD5&\c&HB7B7B7&\pos(523.99,169.51)}Kingdom of Farmus
+Dialogue: 1,0:09:36.30,0:09:36.34,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.28\fscy100.17\3c&HCBCFD5&\c&HB7B7B7&\pos(523.75,169.29)}Kingdom of Farmus
+Dialogue: 1,0:09:36.34,0:09:36.38,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.33\fscy100.23\3c&HCBCFD5&\c&HB7B7B7&\pos(523.56,169.11)}Kingdom of Farmus
+Dialogue: 1,0:09:36.38,0:09:36.43,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.4\fscy100.3\3c&HCBCFD5&\c&HB7B7B7&\pos(523.2,168.83)}Kingdom of Farmus
+Dialogue: 1,0:09:36.43,0:09:36.47,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.46\fscy100.36\3c&HCBCFD5&\c&HB7B7B7&\pos(522.95,168.62)}Kingdom of Farmus
+Dialogue: 1,0:09:36.47,0:09:36.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.52\fscy100.41\3c&HCBCFD5&\c&HB7B7B7&\pos(522.76,168.43)}Kingdom of Farmus
+Dialogue: 1,0:09:36.51,0:09:36.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.59\fscy100.48\3c&HCBCFD5&\c&HB7B7B7&\pos(522.46,168.18)}Kingdom of Farmus
+Dialogue: 1,0:09:36.55,0:09:36.59,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.65\fscy100.54\3c&HCBCFD5&\c&HB7B7B7&\pos(522.17,167.96)}Kingdom of Farmus
+Dialogue: 1,0:09:36.59,0:09:36.63,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.71\fscy100.6\3c&HCBCFD5&\c&HB7B7B7&\pos(521.9,167.71)}Kingdom of Farmus
+Dialogue: 1,0:09:36.63,0:09:36.68,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.78\fscy100.67\3c&HCBCFD5&\c&HB7B7B7&\pos(521.64,167.48)}Kingdom of Farmus
+Dialogue: 1,0:09:36.68,0:09:36.72,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.83\fscy100.72\3c&HCBCFD5&\c&HB7B7B7&\pos(521.44,167.28)}Kingdom of Farmus
+Dialogue: 1,0:09:36.72,0:09:36.76,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.9\fscy100.79\3c&HCBCFD5&\c&HB7B7B7&\pos(521.11,167.01)}Kingdom of Farmus
+Dialogue: 1,0:09:36.76,0:09:36.80,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx101.96\fscy100.85\3c&HCBCFD5&\c&HB7B7B7&\pos(520.85,166.78)}Kingdom of Farmus
+Dialogue: 1,0:09:36.80,0:09:36.84,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.03\fscy100.92\3c&HCBCFD5&\c&HB7B7B7&\pos(520.52,166.52)}Kingdom of Farmus
+Dialogue: 1,0:09:36.84,0:09:36.89,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.08\fscy100.97\3c&HCBCFD5&\c&HB7B7B7&\pos(520.35,166.34)}Kingdom of Farmus
+Dialogue: 1,0:09:36.89,0:09:36.93,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.15\fscy101.03\3c&HCBCFD5&\c&HB7B7B7&\pos(520.11,166.11)}Kingdom of Farmus
+Dialogue: 1,0:09:36.93,0:09:36.97,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.22\fscy101.11\3c&HCBCFD5&\c&HB7B7B7&\pos(519.75,165.83)}Kingdom of Farmus
+Dialogue: 1,0:09:36.97,0:09:37.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.27\fscy101.16\3c&HCBCFD5&\c&HB7B7B7&\pos(519.58,165.65)}Kingdom of Farmus
+Dialogue: 1,0:09:37.01,0:09:37.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.35\fscy101.23\3c&HCBCFD5&\c&HB7B7B7&\pos(519.21,165.37)}Kingdom of Farmus
+Dialogue: 1,0:09:37.05,0:09:37.09,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.4\fscy101.29\3c&HCBCFD5&\c&HB7B7B7&\pos(519,165.17)}Kingdom of Farmus
+Dialogue: 1,0:09:37.09,0:09:37.14,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.46\fscy101.35\3c&HCBCFD5&\c&HB7B7B7&\pos(518.78,164.96)}Kingdom of Farmus
+Dialogue: 1,0:09:37.14,0:09:37.18,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.53\fscy101.42\3c&HCBCFD5&\c&HB7B7B7&\pos(518.45,164.69)}Kingdom of Farmus
+Dialogue: 1,0:09:37.18,0:09:37.22,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.59\fscy101.47\3c&HCBCFD5&\c&HB7B7B7&\pos(518.25,164.5)}Kingdom of Farmus
+Dialogue: 1,0:09:37.22,0:09:37.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.66\fscy101.54\3c&HCBCFD5&\c&HB7B7B7&\pos(517.9,164.22)}Kingdom of Farmus
+Dialogue: 1,0:09:37.26,0:09:37.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.72\fscy101.6\3c&HCBCFD5&\c&HB7B7B7&\pos(517.71,164.02)}Kingdom of Farmus
+Dialogue: 1,0:09:37.30,0:09:37.34,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.78\fscy101.66\3c&HCBCFD5&\c&HB7B7B7&\pos(517.41,163.77)}Kingdom of Farmus
+Dialogue: 1,0:09:37.34,0:09:37.39,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.85\fscy101.73\3c&HCBCFD5&\c&HB7B7B7&\pos(517.1,163.52)}Kingdom of Farmus
+Dialogue: 1,0:09:37.39,0:09:37.43,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.91\fscy101.79\3c&HCBCFD5&\c&HB7B7B7&\pos(516.85,163.29)}Kingdom of Farmus
+Dialogue: 1,0:09:37.43,0:09:37.47,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx102.98\fscy101.86\3c&HCBCFD5&\c&HB7B7B7&\pos(516.57,163.05)}Kingdom of Farmus
+Dialogue: 1,0:09:37.47,0:09:37.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.04\fscy101.92\3c&HCBCFD5&\c&HB7B7B7&\pos(516.33,162.83)}Kingdom of Farmus
+Dialogue: 1,0:09:37.51,0:09:37.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.11\fscy101.99\3c&HCBCFD5&\c&HB7B7B7&\pos(516,162.57)}Kingdom of Farmus
+Dialogue: 1,0:09:37.55,0:09:37.59,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.17\fscy102.05\3c&HCBCFD5&\c&HB7B7B7&\pos(515.76,162.35)}Kingdom of Farmus
+Dialogue: 1,0:09:37.59,0:09:37.64,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.23\fscy102.11\3c&HCBCFD5&\c&HB7B7B7&\pos(515.51,162.12)}Kingdom of Farmus
+Dialogue: 1,0:09:37.64,0:09:37.68,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.31\fscy102.18\3c&HCBCFD5&\c&HB7B7B7&\pos(515.18,161.85)}Kingdom of Farmus
+Dialogue: 1,0:09:37.68,0:09:37.72,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.37\fscy102.24\3c&HCBCFD5&\c&HB7B7B7&\pos(514.96,161.64)}Kingdom of Farmus
+Dialogue: 1,0:09:37.72,0:09:37.76,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.43\fscy102.31\3c&HCBCFD5&\c&HB7B7B7&\pos(514.65,161.38)}Kingdom of Farmus
+Dialogue: 1,0:09:37.76,0:09:37.80,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.5\fscy102.37\3c&HCBCFD5&\c&HB7B7B7&\pos(514.37,161.15)}Kingdom of Farmus
+Dialogue: 1,0:09:37.80,0:09:37.84,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.56\fscy102.44\3c&HCBCFD5&\c&HB7B7B7&\pos(514.1,160.91)}Kingdom of Farmus
+Dialogue: 1,0:09:37.84,0:09:37.89,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.62\fscy102.5\3c&HCBCFD5&\c&HB7B7B7&\pos(513.88,160.69)}Kingdom of Farmus
+Dialogue: 1,0:09:37.89,0:09:37.93,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.69\fscy102.56\3c&HCBCFD5&\c&HB7B7B7&\pos(513.59,160.44)}Kingdom of Farmus
+Dialogue: 1,0:09:37.93,0:09:37.97,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.76\fscy102.63\3c&HCBCFD5&\c&HB7B7B7&\pos(513.27,160.17)}Kingdom of Farmus
+Dialogue: 1,0:09:37.97,0:09:38.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.82\fscy102.69\3c&HCBCFD5&\c&HB7B7B7&\pos(513.04,159.95)}Kingdom of Farmus
+Dialogue: 1,0:09:38.01,0:09:38.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.89\fscy102.76\3c&HCBCFD5&\c&HB7B7B7&\pos(512.71,159.68)}Kingdom of Farmus
+Dialogue: 1,0:09:38.05,0:09:38.09,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx103.96\fscy102.82\3c&HCBCFD5&\c&HB7B7B7&\pos(512.44,159.45)}Kingdom of Farmus
+Dialogue: 1,0:09:38.09,0:09:38.14,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.02\fscy102.89\3c&HCBCFD5&\c&HB7B7B7&\pos(512.14,159.19)}Kingdom of Farmus
+Dialogue: 1,0:09:38.14,0:09:38.18,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.09\fscy102.96\3c&HCBCFD5&\c&HB7B7B7&\pos(511.82,158.93)}Kingdom of Farmus
+Dialogue: 1,0:09:38.18,0:09:38.22,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.15\fscy103.02\3c&HCBCFD5&\c&HB7B7B7&\pos(511.61,158.73)}Kingdom of Farmus
+Dialogue: 1,0:09:38.22,0:09:38.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.23\fscy103.09\3c&HCBCFD5&\c&HB7B7B7&\pos(511.22,158.44)}Kingdom of Farmus
+Dialogue: 1,0:09:38.26,0:09:38.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.28\fscy103.15\3c&HCBCFD5&\c&HB7B7B7&\pos(511.08,158.26)}Kingdom of Farmus
+Dialogue: 1,0:09:38.30,0:09:38.34,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.36\fscy103.22\3c&HCBCFD5&\c&HB7B7B7&\pos(510.74,157.99)}Kingdom of Farmus
+Dialogue: 1,0:09:38.34,0:09:38.39,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.41\fscy103.28\3c&HCBCFD5&\c&HB7B7B7&\pos(510.51,157.78)}Kingdom of Farmus
+Dialogue: 1,0:09:38.39,0:09:38.43,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.48\fscy103.34\3c&HCBCFD5&\c&HB7B7B7&\pos(510.23,157.53)}Kingdom of Farmus
+Dialogue: 1,0:09:38.43,0:09:38.47,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.55\fscy103.41\3c&HCBCFD5&\c&HB7B7B7&\pos(509.92,157.28)}Kingdom of Farmus
+Dialogue: 1,0:09:38.47,0:09:38.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.6\fscy103.47\3c&HCBCFD5&\c&HB7B7B7&\pos(509.76,157.1)}Kingdom of Farmus
+Dialogue: 1,0:09:38.51,0:09:38.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.67\fscy103.53\3c&HCBCFD5&\c&HB7B7B7&\pos(509.48,156.86)}Kingdom of Farmus
+Dialogue: 1,0:09:38.55,0:09:38.60,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.74\fscy103.59\3c&HCBCFD5&\c&HB7B7B7&\pos(509.23,156.64)}Kingdom of Farmus
+Dialogue: 1,0:09:38.60,0:09:38.64,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.81\fscy103.67\3c&HCBCFD5&\c&HB7B7B7&\pos(508.85,156.34)}Kingdom of Farmus
+Dialogue: 1,0:09:38.64,0:09:38.68,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.88\fscy103.74\3c&HCBCFD5&\c&HB7B7B7&\pos(508.55,156.09)}Kingdom of Farmus
+Dialogue: 1,0:09:38.68,0:09:38.72,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx104.96\fscy103.81\3c&HCBCFD5&\c&HB7B7B7&\pos(508.16,155.79)}Kingdom of Farmus
+Dialogue: 1,0:09:38.72,0:09:38.76,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.01\fscy103.87\3c&HCBCFD5&\c&HB7B7B7&\pos(507.98,155.59)}Kingdom of Farmus
+Dialogue: 1,0:09:38.76,0:09:38.80,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.08\fscy103.93\3c&HCBCFD5&\c&HB7B7B7&\pos(507.75,155.35)}Kingdom of Farmus
+Dialogue: 1,0:09:38.80,0:09:38.85,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.16\fscy104.02\3c&HCBCFD5&\c&HB7B7B7&\pos(507.29,155)}Kingdom of Farmus
+Dialogue: 1,0:09:38.85,0:09:38.89,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.22\fscy104.08\3c&HCBCFD5&\c&HB7B7B7&\pos(507.01,154.77)}Kingdom of Farmus
+Dialogue: 1,0:09:38.89,0:09:38.93,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.29\fscy104.15\3c&HCBCFD5&\c&HB7B7B7&\pos(506.76,154.5)}Kingdom of Farmus
+Dialogue: 1,0:09:38.93,0:09:38.97,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.36\fscy104.21\3c&HCBCFD5&\c&HB7B7B7&\pos(506.51,154.27)}Kingdom of Farmus
+Dialogue: 1,0:09:38.97,0:09:39.01,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.43\fscy104.28\3c&HCBCFD5&\c&HB7B7B7&\pos(506.15,154.01)}Kingdom of Farmus
+Dialogue: 1,0:09:39.01,0:09:39.05,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.5\fscy104.35\3c&HCBCFD5&\c&HB7B7B7&\pos(505.8,153.73)}Kingdom of Farmus
+Dialogue: 1,0:09:39.05,0:09:39.10,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.56\fscy104.41\3c&HCBCFD5&\c&HB7B7B7&\pos(505.64,153.55)}Kingdom of Farmus
+Dialogue: 1,0:09:39.10,0:09:39.14,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.63\fscy104.48\3c&HCBCFD5&\c&HB7B7B7&\pos(505.31,153.3)}Kingdom of Farmus
+Dialogue: 1,0:09:39.14,0:09:39.18,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.69\fscy104.54\3c&HCBCFD5&\c&HB7B7B7&\pos(505.07,153.07)}Kingdom of Farmus
+Dialogue: 1,0:09:39.18,0:09:39.22,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.77\fscy104.62\3c&HCBCFD5&\c&HB7B7B7&\pos(504.7,152.78)}Kingdom of Farmus
+Dialogue: 1,0:09:39.22,0:09:39.26,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.84\fscy104.68\3c&HCBCFD5&\c&HB7B7B7&\pos(504.41,152.54)}Kingdom of Farmus
+Dialogue: 1,0:09:39.26,0:09:39.30,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.9\fscy104.75\3c&HCBCFD5&\c&HB7B7B7&\pos(504.17,152.3)}Kingdom of Farmus
+Dialogue: 1,0:09:39.30,0:09:39.35,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx105.97\fscy104.81\3c&HCBCFD5&\c&HB7B7B7&\pos(503.93,152.07)}Kingdom of Farmus
+Dialogue: 1,0:09:39.35,0:09:39.39,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.02\fscy104.87\3c&HCBCFD5&\c&HB7B7B7&\pos(503.73,151.88)}Kingdom of Farmus
+Dialogue: 1,0:09:39.39,0:09:39.43,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.1\fscy104.94\3c&HCBCFD5&\c&HB7B7B7&\pos(503.38,151.59)}Kingdom of Farmus
+Dialogue: 1,0:09:39.43,0:09:39.47,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.17\fscy105.01\3c&HCBCFD5&\c&HB7B7B7&\pos(503.08,151.34)}Kingdom of Farmus
+Dialogue: 1,0:09:39.47,0:09:39.51,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.24\fscy105.08\3c&HCBCFD5&\c&HB7B7B7&\pos(502.73,151.06)}Kingdom of Farmus
+Dialogue: 1,0:09:39.51,0:09:39.55,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.31\fscy105.15\3c&HCBCFD5&\c&HB7B7B7&\pos(502.45,150.81)}Kingdom of Farmus
+Dialogue: 1,0:09:39.55,0:09:39.60,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.38\fscy105.22\3c&HCBCFD5&\c&HB7B7B7&\pos(502.14,150.55)}Kingdom of Farmus
+Dialogue: 1,0:09:39.60,0:09:39.64,Map,Text,0,0,0,,{=20}{\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\fscx106.43\fscy105.27\3c&HCBCFD5&\c&HB7B7B7&\pos(501.9,150.32)}Kingdom of Farmus
+Dialogue: 2,0:09:32.88,0:09:32.92,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.41\fscy95.36\c&H353E4A&\pos(544.33,187.2)}Kingdom of Farmus
+Dialogue: 2,0:09:32.92,0:09:32.96,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.47\fscy95.42\c&H353E4A&\pos(544.05,186.96)}Kingdom of Farmus
+Dialogue: 2,0:09:32.96,0:09:33.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.52\fscy95.47\c&H353E4A&\pos(543.84,186.77)}Kingdom of Farmus
+Dialogue: 2,0:09:33.01,0:09:33.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.58\fscy95.53\c&H353E4A&\pos(543.56,186.55)}Kingdom of Farmus
+Dialogue: 2,0:09:33.05,0:09:33.09,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.64\fscy95.59\c&H353E4A&\pos(543.31,186.35)}Kingdom of Farmus
+Dialogue: 2,0:09:33.09,0:09:33.13,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.69\fscy95.63\c&H353E4A&\pos(543.19,186.2)}Kingdom of Farmus
+Dialogue: 2,0:09:33.13,0:09:33.17,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.75\fscy95.7\c&H353E4A&\pos(542.88,185.96)}Kingdom of Farmus
+Dialogue: 2,0:09:33.17,0:09:33.21,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.8\fscy95.75\c&H353E4A&\pos(542.66,185.76)}Kingdom of Farmus
+Dialogue: 2,0:09:33.21,0:09:33.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.86\fscy95.8\c&H353E4A&\pos(542.43,185.56)}Kingdom of Farmus
+Dialogue: 2,0:09:33.26,0:09:33.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.92\fscy95.86\c&H353E4A&\pos(542.18,185.33)}Kingdom of Farmus
+Dialogue: 2,0:09:33.30,0:09:33.34,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx96.97\fscy95.92\c&H353E4A&\pos(541.96,185.14)}Kingdom of Farmus
+Dialogue: 2,0:09:33.34,0:09:33.38,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.03\fscy95.98\c&H353E4A&\pos(541.69,184.91)}Kingdom of Farmus
+Dialogue: 2,0:09:33.38,0:09:33.42,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.09\fscy96.03\c&H353E4A&\pos(541.45,184.7)}Kingdom of Farmus
+Dialogue: 2,0:09:33.42,0:09:33.46,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.14\fscy96.09\c&H353E4A&\pos(541.23,184.5)}Kingdom of Farmus
+Dialogue: 2,0:09:33.46,0:09:33.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.21\fscy96.15\c&H353E4A&\pos(540.91,184.25)}Kingdom of Farmus
+Dialogue: 2,0:09:33.51,0:09:33.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.27\fscy96.21\c&H353E4A&\pos(540.68,184.05)}Kingdom of Farmus
+Dialogue: 2,0:09:33.55,0:09:33.59,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.32\fscy96.26\c&H353E4A&\pos(540.46,183.85)}Kingdom of Farmus
+Dialogue: 2,0:09:33.59,0:09:33.63,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.38\fscy96.32\c&H353E4A&\pos(540.16,183.6)}Kingdom of Farmus
+Dialogue: 2,0:09:33.63,0:09:33.67,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.44\fscy96.38\c&H353E4A&\pos(539.95,183.41)}Kingdom of Farmus
+Dialogue: 2,0:09:33.67,0:09:33.72,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.5\fscy96.43\c&H353E4A&\pos(539.7,183.19)}Kingdom of Farmus
+Dialogue: 2,0:09:33.72,0:09:33.76,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.56\fscy96.5\c&H353E4A&\pos(539.42,182.96)}Kingdom of Farmus
+Dialogue: 2,0:09:33.76,0:09:33.80,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.61\fscy96.55\c&H353E4A&\pos(539.23,182.77)}Kingdom of Farmus
+Dialogue: 2,0:09:33.80,0:09:33.84,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.67\fscy96.61\c&H353E4A&\pos(538.94,182.54)}Kingdom of Farmus
+Dialogue: 2,0:09:33.84,0:09:33.88,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.73\fscy96.67\c&H353E4A&\pos(538.66,182.31)}Kingdom of Farmus
+Dialogue: 2,0:09:33.88,0:09:33.92,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.79\fscy96.72\c&H353E4A&\pos(538.47,182.12)}Kingdom of Farmus
+Dialogue: 2,0:09:33.92,0:09:33.97,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.85\fscy96.79\c&H353E4A&\pos(538.13,181.86)}Kingdom of Farmus
+Dialogue: 2,0:09:33.97,0:09:34.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.91\fscy96.84\c&H353E4A&\pos(537.91,181.66)}Kingdom of Farmus
+Dialogue: 2,0:09:34.01,0:09:34.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx97.96\fscy96.9\c&H353E4A&\pos(537.72,181.48)}Kingdom of Farmus
+Dialogue: 2,0:09:34.05,0:09:34.09,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.02\fscy96.95\c&H353E4A&\pos(537.47,181.26)}Kingdom of Farmus
+Dialogue: 2,0:09:34.09,0:09:34.13,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.07\fscy97\c&H353E4A&\pos(537.3,181.09)}Kingdom of Farmus
+Dialogue: 2,0:09:34.13,0:09:34.17,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.13\fscy97.07\c&H353E4A&\pos(537,180.86)}Kingdom of Farmus
+Dialogue: 2,0:09:34.17,0:09:34.22,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.2\fscy97.13\c&H353E4A&\pos(536.72,180.63)}Kingdom of Farmus
+Dialogue: 2,0:09:34.22,0:09:34.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.24\fscy97.17\c&H353E4A&\pos(536.59,180.47)}Kingdom of Farmus
+Dialogue: 2,0:09:34.26,0:09:34.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.31\fscy97.24\c&H353E4A&\pos(536.25,180.21)}Kingdom of Farmus
+Dialogue: 2,0:09:34.30,0:09:34.34,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.36\fscy97.29\c&H353E4A&\pos(536.08,180.04)}Kingdom of Farmus
+Dialogue: 2,0:09:34.34,0:09:34.38,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.42\fscy97.35\c&H353E4A&\pos(535.84,179.84)}Kingdom of Farmus
+Dialogue: 2,0:09:34.38,0:09:34.42,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.49\fscy97.42\c&H353E4A&\pos(535.49,179.57)}Kingdom of Farmus
+Dialogue: 2,0:09:34.42,0:09:34.47,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.54\fscy97.46\c&H353E4A&\pos(535.32,179.39)}Kingdom of Farmus
+Dialogue: 2,0:09:34.47,0:09:34.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.6\fscy97.52\c&H353E4A&\pos(535.09,179.18)}Kingdom of Farmus
+Dialogue: 2,0:09:34.51,0:09:34.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.66\fscy97.59\c&H353E4A&\pos(534.79,178.92)}Kingdom of Farmus
+Dialogue: 2,0:09:34.55,0:09:34.59,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.72\fscy97.64\c&H353E4A&\pos(534.57,178.72)}Kingdom of Farmus
+Dialogue: 2,0:09:34.59,0:09:34.63,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.78\fscy97.71\c&H353E4A&\pos(534.26,178.47)}Kingdom of Farmus
+Dialogue: 2,0:09:34.63,0:09:34.67,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.84\fscy97.77\c&H353E4A&\pos(534,178.24)}Kingdom of Farmus
+Dialogue: 2,0:09:34.67,0:09:34.72,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.9\fscy97.82\c&H353E4A&\pos(533.79,178.05)}Kingdom of Farmus
+Dialogue: 2,0:09:34.72,0:09:34.76,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx98.96\fscy97.88\c&H353E4A&\pos(533.52,177.82)}Kingdom of Farmus
+Dialogue: 2,0:09:34.76,0:09:34.80,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.02\fscy97.94\c&H353E4A&\pos(533.29,177.61)}Kingdom of Farmus
+Dialogue: 2,0:09:34.80,0:09:34.84,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.08\fscy98\c&H353E4A&\pos(532.98,177.37)}Kingdom of Farmus
+Dialogue: 2,0:09:34.84,0:09:34.88,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.14\fscy98.06\c&H353E4A&\pos(532.72,177.15)}Kingdom of Farmus
+Dialogue: 2,0:09:34.88,0:09:34.92,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.2\fscy98.12\c&H353E4A&\pos(532.5,176.95)}Kingdom of Farmus
+Dialogue: 2,0:09:34.92,0:09:34.97,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.26\fscy98.18\c&H353E4A&\pos(532.21,176.71)}Kingdom of Farmus
+Dialogue: 2,0:09:34.97,0:09:35.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.31\fscy98.23\c&H353E4A&\pos(532.03,176.53)}Kingdom of Farmus
+Dialogue: 2,0:09:35.01,0:09:35.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.38\fscy98.29\c&H353E4A&\pos(531.77,176.31)}Kingdom of Farmus
+Dialogue: 2,0:09:35.05,0:09:35.09,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.44\fscy98.36\c&H353E4A&\pos(531.49,176.06)}Kingdom of Farmus
+Dialogue: 2,0:09:35.09,0:09:35.13,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.49\fscy98.4\c&H353E4A&\pos(531.35,175.9)}Kingdom of Farmus
+Dialogue: 2,0:09:35.13,0:09:35.17,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.55\fscy98.47\c&H353E4A&\pos(531.03,175.65)}Kingdom of Farmus
+Dialogue: 2,0:09:35.17,0:09:35.22,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.62\fscy98.53\c&H353E4A&\pos(530.75,175.41)}Kingdom of Farmus
+Dialogue: 2,0:09:35.22,0:09:35.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.67\fscy98.59\c&H353E4A&\pos(530.52,175.21)}Kingdom of Farmus
+Dialogue: 2,0:09:35.26,0:09:35.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.74\fscy98.66\c&H353E4A&\pos(530.2,174.95)}Kingdom of Farmus
+Dialogue: 2,0:09:35.30,0:09:35.34,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.8\fscy98.71\c&H353E4A&\pos(530.01,174.76)}Kingdom of Farmus
+Dialogue: 2,0:09:35.34,0:09:35.38,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.86\fscy98.77\c&H353E4A&\pos(529.72,174.52)}Kingdom of Farmus
+Dialogue: 2,0:09:35.38,0:09:35.43,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.92\fscy98.83\c&H353E4A&\pos(529.48,174.31)}Kingdom of Farmus
+Dialogue: 2,0:09:35.43,0:09:35.47,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx99.98\fscy98.89\c&H353E4A&\pos(529.23,174.08)}Kingdom of Farmus
+Dialogue: 2,0:09:35.47,0:09:35.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.04\fscy98.95\c&H353E4A&\pos(528.93,173.84)}Kingdom of Farmus
+Dialogue: 2,0:09:35.51,0:09:35.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.09\fscy99\c&H353E4A&\pos(528.78,173.67)}Kingdom of Farmus
+Dialogue: 2,0:09:35.55,0:09:35.59,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.16\fscy99.07\c&H353E4A&\pos(528.43,173.39)}Kingdom of Farmus
+Dialogue: 2,0:09:35.59,0:09:35.63,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.22\fscy99.13\c&H353E4A&\pos(528.2,173.18)}Kingdom of Farmus
+Dialogue: 2,0:09:35.63,0:09:35.68,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.29\fscy99.19\c&H353E4A&\pos(527.91,172.94)}Kingdom of Farmus
+Dialogue: 2,0:09:35.68,0:09:35.72,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.36\fscy99.26\c&H353E4A&\pos(527.57,172.68)}Kingdom of Farmus
+Dialogue: 2,0:09:35.72,0:09:35.76,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.41\fscy99.31\c&H353E4A&\pos(527.41,172.5)}Kingdom of Farmus
+Dialogue: 2,0:09:35.76,0:09:35.80,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.47\fscy99.38\c&H353E4A&\pos(527.12,172.27)}Kingdom of Farmus
+Dialogue: 2,0:09:35.80,0:09:35.84,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.53\fscy99.43\c&H353E4A&\pos(526.9,172.06)}Kingdom of Farmus
+Dialogue: 2,0:09:35.84,0:09:35.88,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.59\fscy99.49\c&H353E4A&\pos(526.68,171.85)}Kingdom of Farmus
+Dialogue: 2,0:09:35.88,0:09:35.93,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.66\fscy99.56\c&H353E4A&\pos(526.31,171.57)}Kingdom of Farmus
+Dialogue: 2,0:09:35.93,0:09:35.97,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.71\fscy99.62\c&H353E4A&\pos(526.12,171.37)}Kingdom of Farmus
+Dialogue: 2,0:09:35.97,0:09:36.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.78\fscy99.68\c&H353E4A&\pos(525.86,171.15)}Kingdom of Farmus
+Dialogue: 2,0:09:36.01,0:09:36.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.84\fscy99.74\c&H353E4A&\pos(525.63,170.93)}Kingdom of Farmus
+Dialogue: 2,0:09:36.05,0:09:36.09,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.9\fscy99.8\c&H353E4A&\pos(525.37,170.71)}Kingdom of Farmus
+Dialogue: 2,0:09:36.09,0:09:36.13,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx100.96\fscy99.86\c&H353E4A&\pos(525.07,170.45)}Kingdom of Farmus
+Dialogue: 2,0:09:36.13,0:09:36.18,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.02\fscy99.92\c&H353E4A&\pos(524.85,170.25)}Kingdom of Farmus
+Dialogue: 2,0:09:36.18,0:09:36.22,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.09\fscy99.99\c&H353E4A&\pos(524.53,169.98)}Kingdom of Farmus
+Dialogue: 2,0:09:36.22,0:09:36.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.15\fscy100.05\c&H353E4A&\pos(524.27,169.75)}Kingdom of Farmus
+Dialogue: 2,0:09:36.26,0:09:36.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.21\fscy100.11\c&H353E4A&\pos(523.99,169.51)}Kingdom of Farmus
+Dialogue: 2,0:09:36.30,0:09:36.34,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.28\fscy100.17\c&H353E4A&\pos(523.75,169.29)}Kingdom of Farmus
+Dialogue: 2,0:09:36.34,0:09:36.38,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.33\fscy100.23\c&H353E4A&\pos(523.56,169.11)}Kingdom of Farmus
+Dialogue: 2,0:09:36.38,0:09:36.43,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.4\fscy100.3\c&H353E4A&\pos(523.2,168.83)}Kingdom of Farmus
+Dialogue: 2,0:09:36.43,0:09:36.47,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.46\fscy100.36\c&H353E4A&\pos(522.95,168.62)}Kingdom of Farmus
+Dialogue: 2,0:09:36.47,0:09:36.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.52\fscy100.41\c&H353E4A&\pos(522.76,168.43)}Kingdom of Farmus
+Dialogue: 2,0:09:36.51,0:09:36.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.59\fscy100.48\c&H353E4A&\pos(522.46,168.18)}Kingdom of Farmus
+Dialogue: 2,0:09:36.55,0:09:36.59,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.65\fscy100.54\c&H353E4A&\pos(522.17,167.96)}Kingdom of Farmus
+Dialogue: 2,0:09:36.59,0:09:36.63,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.71\fscy100.6\c&H353E4A&\pos(521.9,167.71)}Kingdom of Farmus
+Dialogue: 2,0:09:36.63,0:09:36.68,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.78\fscy100.67\c&H353E4A&\pos(521.64,167.48)}Kingdom of Farmus
+Dialogue: 2,0:09:36.68,0:09:36.72,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.83\fscy100.72\c&H353E4A&\pos(521.44,167.28)}Kingdom of Farmus
+Dialogue: 2,0:09:36.72,0:09:36.76,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.9\fscy100.79\c&H353E4A&\pos(521.11,167.01)}Kingdom of Farmus
+Dialogue: 2,0:09:36.76,0:09:36.80,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx101.96\fscy100.85\c&H353E4A&\pos(520.85,166.78)}Kingdom of Farmus
+Dialogue: 2,0:09:36.80,0:09:36.84,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.03\fscy100.92\c&H353E4A&\pos(520.52,166.52)}Kingdom of Farmus
+Dialogue: 2,0:09:36.84,0:09:36.89,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.08\fscy100.97\c&H353E4A&\pos(520.35,166.34)}Kingdom of Farmus
+Dialogue: 2,0:09:36.89,0:09:36.93,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.15\fscy101.03\c&H353E4A&\pos(520.11,166.11)}Kingdom of Farmus
+Dialogue: 2,0:09:36.93,0:09:36.97,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.22\fscy101.11\c&H353E4A&\pos(519.75,165.83)}Kingdom of Farmus
+Dialogue: 2,0:09:36.97,0:09:37.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.27\fscy101.16\c&H353E4A&\pos(519.58,165.65)}Kingdom of Farmus
+Dialogue: 2,0:09:37.01,0:09:37.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.35\fscy101.23\c&H353E4A&\pos(519.21,165.37)}Kingdom of Farmus
+Dialogue: 2,0:09:37.05,0:09:37.09,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.4\fscy101.29\c&H353E4A&\pos(519,165.17)}Kingdom of Farmus
+Dialogue: 2,0:09:37.09,0:09:37.14,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.46\fscy101.35\c&H353E4A&\pos(518.78,164.96)}Kingdom of Farmus
+Dialogue: 2,0:09:37.14,0:09:37.18,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.53\fscy101.42\c&H353E4A&\pos(518.45,164.69)}Kingdom of Farmus
+Dialogue: 2,0:09:37.18,0:09:37.22,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.59\fscy101.47\c&H353E4A&\pos(518.25,164.5)}Kingdom of Farmus
+Dialogue: 2,0:09:37.22,0:09:37.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.66\fscy101.54\c&H353E4A&\pos(517.9,164.22)}Kingdom of Farmus
+Dialogue: 2,0:09:37.26,0:09:37.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.72\fscy101.6\c&H353E4A&\pos(517.71,164.02)}Kingdom of Farmus
+Dialogue: 2,0:09:37.30,0:09:37.34,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.78\fscy101.66\c&H353E4A&\pos(517.41,163.77)}Kingdom of Farmus
+Dialogue: 2,0:09:37.34,0:09:37.39,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.85\fscy101.73\c&H353E4A&\pos(517.1,163.52)}Kingdom of Farmus
+Dialogue: 2,0:09:37.39,0:09:37.43,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.91\fscy101.79\c&H353E4A&\pos(516.85,163.29)}Kingdom of Farmus
+Dialogue: 2,0:09:37.43,0:09:37.47,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx102.98\fscy101.86\c&H353E4A&\pos(516.57,163.05)}Kingdom of Farmus
+Dialogue: 2,0:09:37.47,0:09:37.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.04\fscy101.92\c&H353E4A&\pos(516.33,162.83)}Kingdom of Farmus
+Dialogue: 2,0:09:37.51,0:09:37.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.11\fscy101.99\c&H353E4A&\pos(516,162.57)}Kingdom of Farmus
+Dialogue: 2,0:09:37.55,0:09:37.59,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.17\fscy102.05\c&H353E4A&\pos(515.76,162.35)}Kingdom of Farmus
+Dialogue: 2,0:09:37.59,0:09:37.64,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.23\fscy102.11\c&H353E4A&\pos(515.51,162.12)}Kingdom of Farmus
+Dialogue: 2,0:09:37.64,0:09:37.68,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.31\fscy102.18\c&H353E4A&\pos(515.18,161.85)}Kingdom of Farmus
+Dialogue: 2,0:09:37.68,0:09:37.72,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.37\fscy102.24\c&H353E4A&\pos(514.96,161.64)}Kingdom of Farmus
+Dialogue: 2,0:09:37.72,0:09:37.76,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.43\fscy102.31\c&H353E4A&\pos(514.65,161.38)}Kingdom of Farmus
+Dialogue: 2,0:09:37.76,0:09:37.80,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.5\fscy102.37\c&H353E4A&\pos(514.37,161.15)}Kingdom of Farmus
+Dialogue: 2,0:09:37.80,0:09:37.84,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.56\fscy102.44\c&H353E4A&\pos(514.1,160.91)}Kingdom of Farmus
+Dialogue: 2,0:09:37.84,0:09:37.89,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.62\fscy102.5\c&H353E4A&\pos(513.88,160.69)}Kingdom of Farmus
+Dialogue: 2,0:09:37.89,0:09:37.93,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.69\fscy102.56\c&H353E4A&\pos(513.59,160.44)}Kingdom of Farmus
+Dialogue: 2,0:09:37.93,0:09:37.97,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.76\fscy102.63\c&H353E4A&\pos(513.27,160.17)}Kingdom of Farmus
+Dialogue: 2,0:09:37.97,0:09:38.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.82\fscy102.69\c&H353E4A&\pos(513.04,159.95)}Kingdom of Farmus
+Dialogue: 2,0:09:38.01,0:09:38.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.89\fscy102.76\c&H353E4A&\pos(512.71,159.68)}Kingdom of Farmus
+Dialogue: 2,0:09:38.05,0:09:38.09,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx103.96\fscy102.82\c&H353E4A&\pos(512.44,159.45)}Kingdom of Farmus
+Dialogue: 2,0:09:38.09,0:09:38.14,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.02\fscy102.89\c&H353E4A&\pos(512.14,159.19)}Kingdom of Farmus
+Dialogue: 2,0:09:38.14,0:09:38.18,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.09\fscy102.96\c&H353E4A&\pos(511.82,158.93)}Kingdom of Farmus
+Dialogue: 2,0:09:38.18,0:09:38.22,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.15\fscy103.02\c&H353E4A&\pos(511.61,158.73)}Kingdom of Farmus
+Dialogue: 2,0:09:38.22,0:09:38.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.23\fscy103.09\c&H353E4A&\pos(511.22,158.44)}Kingdom of Farmus
+Dialogue: 2,0:09:38.26,0:09:38.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.28\fscy103.15\c&H353E4A&\pos(511.08,158.26)}Kingdom of Farmus
+Dialogue: 2,0:09:38.30,0:09:38.34,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.36\fscy103.22\c&H353E4A&\pos(510.74,157.99)}Kingdom of Farmus
+Dialogue: 2,0:09:38.34,0:09:38.39,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.41\fscy103.28\c&H353E4A&\pos(510.51,157.78)}Kingdom of Farmus
+Dialogue: 2,0:09:38.39,0:09:38.43,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.48\fscy103.34\c&H353E4A&\pos(510.23,157.53)}Kingdom of Farmus
+Dialogue: 2,0:09:38.43,0:09:38.47,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.55\fscy103.41\c&H353E4A&\pos(509.92,157.28)}Kingdom of Farmus
+Dialogue: 2,0:09:38.47,0:09:38.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.6\fscy103.47\c&H353E4A&\pos(509.76,157.1)}Kingdom of Farmus
+Dialogue: 2,0:09:38.51,0:09:38.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.67\fscy103.53\c&H353E4A&\pos(509.48,156.86)}Kingdom of Farmus
+Dialogue: 2,0:09:38.55,0:09:38.60,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.74\fscy103.59\c&H353E4A&\pos(509.23,156.64)}Kingdom of Farmus
+Dialogue: 2,0:09:38.60,0:09:38.64,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.81\fscy103.67\c&H353E4A&\pos(508.85,156.34)}Kingdom of Farmus
+Dialogue: 2,0:09:38.64,0:09:38.68,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.88\fscy103.74\c&H353E4A&\pos(508.55,156.09)}Kingdom of Farmus
+Dialogue: 2,0:09:38.68,0:09:38.72,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx104.96\fscy103.81\c&H353E4A&\pos(508.16,155.79)}Kingdom of Farmus
+Dialogue: 2,0:09:38.72,0:09:38.76,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.01\fscy103.87\c&H353E4A&\pos(507.98,155.59)}Kingdom of Farmus
+Dialogue: 2,0:09:38.76,0:09:38.80,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.08\fscy103.93\c&H353E4A&\pos(507.75,155.35)}Kingdom of Farmus
+Dialogue: 2,0:09:38.80,0:09:38.85,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.16\fscy104.02\c&H353E4A&\pos(507.29,155)}Kingdom of Farmus
+Dialogue: 2,0:09:38.85,0:09:38.89,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.22\fscy104.08\c&H353E4A&\pos(507.01,154.77)}Kingdom of Farmus
+Dialogue: 2,0:09:38.89,0:09:38.93,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.29\fscy104.15\c&H353E4A&\pos(506.76,154.5)}Kingdom of Farmus
+Dialogue: 2,0:09:38.93,0:09:38.97,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.36\fscy104.21\c&H353E4A&\pos(506.51,154.27)}Kingdom of Farmus
+Dialogue: 2,0:09:38.97,0:09:39.01,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.43\fscy104.28\c&H353E4A&\pos(506.15,154.01)}Kingdom of Farmus
+Dialogue: 2,0:09:39.01,0:09:39.05,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.5\fscy104.35\c&H353E4A&\pos(505.8,153.73)}Kingdom of Farmus
+Dialogue: 2,0:09:39.05,0:09:39.10,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.56\fscy104.41\c&H353E4A&\pos(505.64,153.55)}Kingdom of Farmus
+Dialogue: 2,0:09:39.10,0:09:39.14,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.63\fscy104.48\c&H353E4A&\pos(505.31,153.3)}Kingdom of Farmus
+Dialogue: 2,0:09:39.14,0:09:39.18,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.69\fscy104.54\c&H353E4A&\pos(505.07,153.07)}Kingdom of Farmus
+Dialogue: 2,0:09:39.18,0:09:39.22,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.77\fscy104.62\c&H353E4A&\pos(504.7,152.78)}Kingdom of Farmus
+Dialogue: 2,0:09:39.22,0:09:39.26,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.84\fscy104.68\c&H353E4A&\pos(504.41,152.54)}Kingdom of Farmus
+Dialogue: 2,0:09:39.26,0:09:39.30,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.9\fscy104.75\c&H353E4A&\pos(504.17,152.3)}Kingdom of Farmus
+Dialogue: 2,0:09:39.30,0:09:39.35,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx105.97\fscy104.81\c&H353E4A&\pos(503.93,152.07)}Kingdom of Farmus
+Dialogue: 2,0:09:39.35,0:09:39.39,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.02\fscy104.87\c&H353E4A&\pos(503.73,151.88)}Kingdom of Farmus
+Dialogue: 2,0:09:39.39,0:09:39.43,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.1\fscy104.94\c&H353E4A&\pos(503.38,151.59)}Kingdom of Farmus
+Dialogue: 2,0:09:39.43,0:09:39.47,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.17\fscy105.01\c&H353E4A&\pos(503.08,151.34)}Kingdom of Farmus
+Dialogue: 2,0:09:39.47,0:09:39.51,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.24\fscy105.08\c&H353E4A&\pos(502.73,151.06)}Kingdom of Farmus
+Dialogue: 2,0:09:39.51,0:09:39.55,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.31\fscy105.15\c&H353E4A&\pos(502.45,150.81)}Kingdom of Farmus
+Dialogue: 2,0:09:39.55,0:09:39.60,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.38\fscy105.22\c&H353E4A&\pos(502.14,150.55)}Kingdom of Farmus
+Dialogue: 2,0:09:39.60,0:09:39.64,Map,Text,0,0,0,,{=19}{\alpha&H00&\blur0.8\bord0\4a&HFF&\fscx106.43\fscy105.27\c&H353E4A&\pos(501.9,150.32)}Kingdom of Farmus
 Dialogue: 1,0:09:32.88,0:09:32.92,Map,Text,0,0,0,,{=18}{\fscx91.41\fscy90.36\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\3c&HC6D8DE&\c&HB7B7B7&\pos(1206.94,371.9)}Nidol Domain
 Dialogue: 1,0:09:32.92,0:09:32.96,Map,Text,0,0,0,,{=18}{\fscx91.47\fscy90.42\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\3c&HC6D8DE&\c&HB7B7B7&\pos(1207.08,371.78)}Nidol Domain
 Dialogue: 1,0:09:32.96,0:09:33.01,Map,Text,0,0,0,,{=18}{\fscx91.52\fscy90.47\alpha&H00&\blur0.6\bord2.5\4a&HFF&\1a&HFF&\3c&HC6D8DE&\c&HB7B7B7&\pos(1207.24,371.69)}Nidol Domain
@@ -1751,7 +1751,7 @@ Dialogue: 0,0:09:35.84,0:09:35.88,Map,Text,0,0,0,,{=13}{\fscx83.5\fscy83.5\blur5
 Dialogue: 1,0:09:35.84,0:09:35.88,Map,Text,0,0,0,,{=12}{\fscx83.5\fscy83.5\blur0.6\bord2\4a&HFF&\1a&HFF&\3c&HCBCFD5&\c&HB7B7B7&\pos(981.64,849.03)\t(-1234,59,\alpha&HFF&)}Kingdom\N of Blumund
 Dialogue: 2,0:09:35.84,0:09:35.88,Map,Text,0,0,0,,{=11}{\fscx83.5\fscy83.5\blur0.8\bord0\4a&HFF&\c&H313D45&\pos(981.64,849.03)\t(-1234,59,\alpha&HFF&)}Kingdom\N of Blumund
 Dialogue: 9,0:09:33.26,0:09:36.35,Main,Diablo,0,0,0,,Edmaris is currently \Nsheltering in the Nidol Domain,
-Dialogue: 0,0:09:36.35,0:09:38.85,Main,Diablo,0,0,0,,under the protection of Sir Youm.
+Dialogue: 0,0:09:36.35,0:09:38.85,Main,Diablo,0,0,0,,under the protection of Sir Yohm.
 Dialogue: 0,0:09:39.77,0:09:42.44,Main,Benimaru,0,0,0,,The Nidol Domain has 5,000 soldiers.
 Dialogue: 0,0:09:42.44,0:09:45.15,Main,Benimaru,0,0,0,,The plan was that you \Nwould use transport magic
 Dialogue: 0,0:09:45.15,0:09:49.15,Main,Benimaru,0,0,0,,to send our force of 4,300 there, as well...
@@ -1781,12 +1781,12 @@ Dialogue: 0,0:11:01.72,0:11:04.73,Main,Hakuro,0,0,0,,It would have been easier t
 Dialogue: 0,0:11:04.73,0:11:07.44,Main,Hakuro,0,0,0,,but that would not serve \Nas training for our troops.
 Dialogue: 0,0:11:07.44,0:11:08.06,Main,Rimuru,0,0,0,,Wait, what?
 Dialogue: 0,0:11:08.06,0:11:08.94,Main,Benimaru,0,0,0,,True.
-Dialogue: 0,0:11:09.15,0:11:11.99,Main,Benimaru,0,0,0,,Gabiru, have plenty \Nof healing potions ready.
+Dialogue: 0,0:11:09.15,0:11:11.99,Main,Benimaru,0,0,0,,Gabil, have plenty \Nof healing potions ready.
 Dialogue: 0,0:11:11.44,0:11:12.49,Main - Top,Rimuru,0,0,0,,What, now?
 Dialogue: 0,0:11:11.99,0:11:14.36,Main,Gabiru,0,0,0,,Understood! You can count on me!
 Dialogue: 0,0:11:14.53,0:11:18.37,Italics,Rimuru,0,0,0,,This whole thing is just \Nmoving right along without me...
 Dialogue: 0,0:11:18.73,0:11:21.04,Main,Shion,0,0,0,,Great Rimuru, it looks like \Nwe won't need to worry
-Dialogue: 0,0:11:21.04,0:11:23.00,Main,Shion,0,0,0,,about the conquest \Nof the Kingdom of Falmuth.
+Dialogue: 0,0:11:21.04,0:11:23.00,Main,Shion,0,0,0,,about the conquest \Nof the Kingdom of Farmus.
 Dialogue: 0,0:11:23.00,0:11:25.42,Main,Rimuru,0,0,0,,Y-Yeah, I guess so.
 Dialogue: 0,0:11:25.42,0:11:27.29,Main,Rimuru,0,0,0,,Best of luck, all of you.
 Dialogue: 0,0:11:27.29,0:11:28.50,Main,All,0,0,0,,Yes, sir!
@@ -1795,7 +1795,7 @@ Dialogue: 0,0:11:37.01,0:11:39.60,Main,Soei,0,0,0,,Great Rimuru, urgent news.
 Dialogue: 0,0:11:39.60,0:11:41.56,Main,Soei,0,0,0,,Movement has been observed \Namong the Crusaders.
 Dialogue: 0,0:11:41.56,0:11:43.27,Main,Rimuru,0,0,0,,Something happened to Hinata's group?
 Dialogue: 0,0:11:43.27,0:11:44.10,Main,Soei,0,0,0,,No.
-Dialogue: 0,0:11:44.31,0:11:47.73,Main,Soei,0,0,0,,Hokuso, who was watching \Nthe Kingdom of Engrassia,
+Dialogue: 0,0:11:44.31,0:11:47.73,Main,Soei,0,0,0,,Hokuso, who was watching \Nthe Kingdom of Englesia,
 Dialogue: 0,0:11:47.73,0:11:50.06,Main,Soei,0,0,0,,reported that 100 mounted \Ntroops just departed.
 Dialogue: 0,0:11:50.06,0:11:51.32,Main,Rimuru,0,0,0,,What?!
 Dialogue: 0,0:11:53.15,0:11:56.15,Main,Soei,0,0,0,,It seems certain that they \Nare on their way here.
@@ -1867,7 +1867,7 @@ Dialogue: 0,0:14:50.66,0:14:54.92,Main,Rimuru,0,0,0,,That just leaves the four \
 Dialogue: 0,0:14:54.92,0:14:58.34,Main,Rimuru,0,0,0,,The only ones we have who can face \Noff against Enlightened right now are...
 Dialogue: 0,0:15:00.63,0:15:02.84,Main,Rimuru,0,0,0,,I'll be dealing with Hinata.
 Dialogue: 0,0:15:02.84,0:15:06.14,Main,Rimuru,0,0,0,,Veldora's out of the question. \NGeld's on hold.
-Dialogue: 0,0:15:06.14,0:15:11.81,Main,Rimuru,0,0,0,,Diablo, Ranga, Hakuro, and Gabiru need \Nto focus on the Kingdom of Falmuth.
+Dialogue: 0,0:15:06.14,0:15:11.81,Main,Rimuru,0,0,0,,Diablo, Ranga, Hakuro, and Gabil need \Nto focus on the Kingdom of Farmus.
 Dialogue: 0,0:15:11.81,0:15:13.48,Main,Rimuru,0,0,0,,Which means...
 Dialogue: 0,0:15:14.10,0:15:18.31,Main,Rimuru,0,0,0,,Only Benimaru, Shion, \Nand Soei will be free to move around.
 Dialogue: 0,0:15:18.31,0:15:20.15,Main,Benimaru,0,0,0,,I'll go, of course.
@@ -1901,7 +1901,7 @@ Dialogue: 0,0:16:24.42,0:16:25.97,Main,Rimuru,0,0,0,,Okay, just hang on!
 Dialogue: 0,0:16:25.97,0:16:29.05,Main,Rimuru,0,0,0,,I think the risk is a little \Ntoo much for you guys.
 Dialogue: 0,0:16:29.05,0:16:31.68,Main,Gobwa,0,0,0,,Wh-What is this about? \NWe're in a meeting right now!
 Dialogue: 0,0:16:31.68,0:16:35.06,Main,Suphia,0,0,0,,Yeah, and we wanna be \Na part of your meeting, too!
-Dialogue: 0,0:16:35.06,0:16:35.93,Main,Albis,0,0,0,,Now, Suphia.
+Dialogue: 0,0:16:35.06,0:16:35.93,Main,Albis,0,0,0,,Now, Sufia.
 Dialogue: 0,0:16:35.93,0:16:38.44,Main,Albis,0,0,0,,Don't go in swinging like that.
 Dialogue: 0,0:16:38.44,0:16:40.31,Main,Suphia,0,0,0,,Hey, we're comin' in.
 Dialogue: 0,0:16:40.56,0:16:43.94,Main,Suphia,0,0,0,,Let us help you, too, Great Rimuru.
@@ -1909,7 +1909,7 @@ Dialogue: 0,0:16:43.94,0:16:49.99,Main,Albis,0,0,0,,Demon Lord Rimuru, please gr
 Dialogue: 0,0:16:50.24,0:16:51.99,Main,Rimuru,0,0,0,,You'll help us?
 Dialogue: 0,0:16:51.99,0:16:52.87,Main,Suphia,0,0,0,,Yeah.
 Dialogue: 0,0:16:52.87,0:16:56.87,Main,Suphia,0,0,0,,There won't be a better time \Nfor us to return the favor.
-Dialogue: 0,0:16:56.87,0:17:01.33,Main,Rimuru,0,0,0,,But you can't take any action \Nwithout Carrion's permission, can you?
+Dialogue: 0,0:16:56.87,0:17:01.33,Main,Rimuru,0,0,0,,But you can't take any action \Nwithout Carillon's permission, can you?
 Dialogue: 0,0:17:01.33,0:17:05.84,Main,Albis,0,0,0,,He would be more likely to rebuke \Nus if we did nothing right now.
 Dialogue: 0,0:17:06.17,0:17:08.30,Main,Benimaru,0,0,0,,We can trust them.
 Dialogue: 0,0:17:08.88,0:17:09.93,Main,Rimuru,0,0,0,,Can I count on you?
@@ -1958,7 +1958,7 @@ Dialogue: 0,0:19:32.61,0:19:34.61,Main,Damrada,0,0,0,,A gun, eh?
 Dialogue: 0,0:19:34.61,0:19:38.20,Main,Damrada,0,0,0,,I'm surprised to see they're \Nin distribution in the west.
 Dialogue: 0,0:19:38.20,0:19:40.87,Main,Glenda,0,0,0,,Oh, you know what this is?
 Dialogue: 0,0:19:41.19,0:19:43.04,Main,Granville,0,0,0,,Stand down, Glenda.
-Dialogue: 0,0:19:44.29,0:19:48.38,Main,Granville,0,0,0,,We do not wish to tip the scales \Ntoward either Engrassia or Falmuth.
+Dialogue: 0,0:19:44.29,0:19:48.38,Main,Granville,0,0,0,,We do not wish to tip the scales \Ntoward either Englesia or Farmus.
 Dialogue: 0,0:19:48.85,0:19:52.13,Main,Granville,0,0,0,,We cannot have our lands taken \Nover by a Demon Lord.
 Dialogue: 0,0:19:52.84,0:19:55.01,Main,Damrada,0,0,0,,We also find nothing amusing in the notion
 Dialogue: 0,0:19:55.01,0:19:59.85,Main,Damrada,0,0,0,,of our sales channel through \Nthe Dwarven Kingdom being stolen.
@@ -1969,7 +1969,7 @@ Dialogue: 0,0:20:10.57,0:20:12.78,Main,Granville,0,0,0,,We have the matter of Hi
 Dialogue: 0,0:20:12.78,0:20:15.03,Main,Glenda,0,0,0,,Yeah, no doubt about that.
 Dialogue: 0,0:20:15.03,0:20:17.57,Main,Glenda,0,0,0,,Hinata is heading for Tempest.
 Dialogue: 0,0:20:17.57,0:20:20.87,Main,Damrada,0,0,0,,Then, as planned, I shall \Neliminate the demon working
-Dialogue: 0,0:20:20.87,0:20:23.70,Main,Damrada,0,0,0,,behind the scenes in the Kingdom of Falmuth.
+Dialogue: 0,0:20:20.87,0:20:23.70,Main,Damrada,0,0,0,,behind the scenes in the Kingdom of Farmus.
 Dialogue: 0,0:20:23.70,0:20:24.75,Main,Granville,0,0,0,,Indeed.
 Dialogue: 0,0:20:24.75,0:20:29.21,Main,Granville,0,0,0,,Glenda, assist Edward in cornering Edmaris.
 Dialogue: 0,0:20:29.21,0:20:30.63,Main,Glenda,0,0,0,,Yeah, I know.
@@ -1989,7 +1989,7 @@ Dialogue: 0,0:21:15.38,0:21:18.01,Main,Granville,0,0,0,,none other than Cerberus
 Dialogue: 0,0:21:18.01,0:21:20.28,Main,Granville,0,0,0,,And he is one of their leaders, \NDamrada of Gold.
 Dialogue: 0,0:21:20.28,0:21:21.18,Main,Granville,0,0,0,,That said...
 Dialogue: 0,0:21:21.51,0:21:24.10,Main,Granville,0,0,0,,It may not be so easy for them.
-Dialogue: 0,0:21:24.10,0:21:29.77,Main,Granville,0,0,0,,The demon they face is \Nno mere Archdemon, after all.
+Dialogue: 0,0:21:24.10,0:21:29.77,Main,Granville,0,0,0,,The demon they face is \Nno mere Arch Demon, after all.
 Dialogue: 0,0:21:29.77,0:21:31.56,Main,Glenda,0,0,0,,If it comes down to it, I'll—
 Dialogue: 0,0:21:31.86,0:21:34.32,Main,Granville,0,0,0,,I'm sure it wouldn't be a problem for you,
 Dialogue: 0,0:21:34.32,0:21:38.32,Main,Granville,0,0,0,,but the other two Battlesages \Nare also involved, just in case.
@@ -2006,8 +2006,8 @@ Dialogue: 0,0:22:07.89,0:22:11.35,Main,Glenda,0,0,0,,and for my freedom.
 Dialogue: 0,0:22:14.36,0:22:16.69,Main,Granville,0,0,0,,That will do, will it not, Maribel?
 Dialogue: 0,0:22:16.69,0:22:20.15,Main,Maribel,0,0,0,,Yes. Yes, Grandfather.
 Dialogue: 0,0:22:20.15,0:22:23.95,Main,Maribel,0,0,0,,Demon Lord Rimuru has his hands \Nfull with Hinata the Saint.
-Dialogue: 0,0:22:24.42,0:22:27.45,Main,Maribel,0,0,0,,We will use this opportunity \Nto quell the civil war in Falmuth
-Dialogue: 0,0:22:27.45,0:22:29.95,Main,Maribel,0,0,0,,via the Western Provinces' intervention.
+Dialogue: 0,0:22:24.42,0:22:27.45,Main,Maribel,0,0,0,,We will use this opportunity \Nto quell the civil war in Farmus
+Dialogue: 0,0:22:27.45,0:22:29.95,Main,Maribel,0,0,0,,via the Western Nations' intervention.
 Dialogue: 0,0:22:30.25,0:22:32.96,Main,Maribel,0,0,0,,In the name of the new king, Edward.
 Dialogue: 0,0:22:33.46,0:22:37.50,Main,Maribel,0,0,0,,And then Edward will be indebted to you.
 Dialogue: 0,0:22:38.09,0:22:41.59,Main,Granville,0,0,0,,Indeed. That's right, Maribel.

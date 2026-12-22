@@ -113,20 +113,20 @@ Dialogue: 0,0:03:27.23,0:03:30.52,Main,Ritus,0,0,0,,Entry into the Sealed Cave i
 Dialogue: 0,0:03:31.15,0:03:33.32,Main,Ritus,0,0,0,,so I could not confirm his presence.
 Dialogue: 0,0:03:33.99,0:03:35.03,Main,Hinata,0,0,0,,Hm...
 Dialogue: 0,0:03:35.81,0:03:37.41,Main,Ritus,0,0,0,,That concludes my report.
-Dialogue: 0,0:03:37.41,0:03:39.16,Main,Hinata,0,0,0,,Thank you, Ritus.
+Dialogue: 0,0:03:37.41,0:03:39.16,Main,Hinata,0,0,0,,Thank you, Litus.
 Dialogue: 0,0:03:40.78,0:03:45.16,Main,Fritz,0,0,0,,So the thing about Veldora \Nbeing back was clearly wron—
 Dialogue: 0,0:03:45.16,0:03:46.83,Main,Hinata,0,0,0,,The oracle is absolute.
 Dialogue: 0,0:03:47.67,0:03:50.00,Main,Fritz,0,0,0,,A-Apologies.
 Dialogue: 0,0:03:51.17,0:03:52.63,Main,Hinata,0,0,0,,Next report.
-Dialogue: 0,0:04:17.15,0:04:21.62,Main,Garde,0,0,0,,Which is why I conclude that the Kingdom \Nof Engrassia is as peaceful as can be.
-Dialogue: 0,0:04:21.62,0:04:25.12,Main,Garde,0,0,0,,With the fall of the great \Nnation of Falmuth, its rival,
-Dialogue: 0,0:04:25.12,0:04:29.25,Main,Garde,0,0,0,,Engrassia's influence will \Nsurely grow more powerful.
+Dialogue: 0,0:04:17.15,0:04:21.62,Main,Garde,0,0,0,,Which is why I conclude that the Kingdom \Nof Englesia is as peaceful as can be.
+Dialogue: 0,0:04:21.62,0:04:25.12,Main,Garde,0,0,0,,With the fall of the great \Nnation of Farmus, its rival,
+Dialogue: 0,0:04:25.12,0:04:29.25,Main,Garde,0,0,0,,Englesia's influence will \Nsurely grow more powerful.
 Dialogue: 0,0:04:30.96,0:04:31.96,Main,Hinata,0,0,0,,Thank you.
 Dialogue: 0,0:04:34.54,0:04:36.59,Main,Saare,0,0,0,,And now it's my turn.
 Dialogue: 0,0:04:36.59,0:04:38.51,Main,Saare,0,0,0,,This is what you were after, right?
 Dialogue: 0,0:04:38.90,0:04:42.51,Main,Hinata,0,0,0,,Yes, it is. \NThat's why I entrusted it to you.
 Dialogue: 0,0:04:42.92,0:04:44.10,Main,Saare,0,0,0,,I hear ya.
-Dialogue: 0,0:04:44.93,0:04:47.23,Main,Saare,0,0,0,,The current status \Nof the Kingdom of Falmuth:
+Dialogue: 0,0:04:44.93,0:04:47.23,Main,Saare,0,0,0,,The current status \Nof the Kingdom of Farmus:
 Dialogue: 0,0:04:47.23,0:04:50.27,Main,Saare,0,0,0,,King Edmaris has abdicated the throne.
 Dialogue: 0,0:04:50.27,0:04:53.40,Main,Saare,0,0,0,,At a glance, it appears that the \Nabdication has concluded peacefully.
 Dialogue: 0,0:04:53.89,0:04:55.02,Main,Saare,0,0,0,,Except...
@@ -137,7 +137,7 @@ Dialogue: 0,0:05:06.33,0:05:09.87,Main,Saare,0,0,0,,I suspect these are all sign
 Dialogue: 0,0:05:10.54,0:05:17.67,Main,Saare,0,0,0,,But we don't have enough info to determine \Nwhether or not Demon Lord Rimuru is involved.
 Dialogue: 0,0:05:17.67,0:05:20.51,Main,Hinata,0,0,0,,True. And?
 Dialogue: 0,0:05:20.80,0:05:24.68,Main,Saare,0,0,0,,I've figured out who the new \Nking Edward was in contact with.
-Dialogue: 0,0:05:24.68,0:05:28.39,Main,Saare,0,0,0,,It's the leader of the council, \Nthe top brass of the Free Union,
+Dialogue: 0,0:05:24.68,0:05:28.39,Main,Saare,0,0,0,,It's the leader of the council, \Nthe top brass of the Free Guild,
 Dialogue: 0,0:05:28.39,0:05:30.85,Main,Saare,0,0,0,,and merchants from the east.
 Dialogue: 0,0:05:30.85,0:05:34.98,Main,Saare,0,0,0,,It seems like he even tried to \Nmake contact with some of my men.
 Dialogue: 0,0:05:35.36,0:05:38.11,Main,Hinata,0,0,0,,All for the goal of increasing \Ntheir military strength?
@@ -169,7 +169,7 @@ Dialogue: 0,0:06:56.44,0:06:58.23,Italics,Hinata,0,0,0,,They all look down on me
 Dialogue: 0,0:06:59.38,0:07:03.53,Main,Hinata,0,0,0,,I think you all understand \Nthe current state of affairs now.
 Dialogue: 0,0:07:03.53,0:07:04.45,Main,Renard,0,0,0,,Yes.
 Dialogue: 0,0:07:04.86,0:07:08.95,Main,Renard,0,0,0,,The effects of Storm Dragon Veldora's \Nreturn have been less than expected,
-Dialogue: 0,0:07:08.95,0:07:13.29,Main,Renard,0,0,0,,and the only damage reported was Falmuth's army, \Nwhich was in the middle of an operation.
+Dialogue: 0,0:07:08.95,0:07:13.29,Main,Renard,0,0,0,,and the only damage reported was Farmus's army, \Nwhich was in the middle of an operation.
 Dialogue: 0,0:07:13.85,0:07:18.46,Main,Renard,0,0,0,,But since we suspect that this information \Nwas spread by Demon Lord Rimuru,
 Dialogue: 0,0:07:18.46,0:07:21.30,Main,Renard,0,0,0,,in effect, the damage is actually zero.
 Dialogue: 0,0:07:21.68,0:07:26.26,Main,Saare,0,0,0,,I'd like to hear what \NArchbishop Reyhiem has to say.
@@ -190,7 +190,7 @@ Dialogue: 0,0:08:15.77,0:08:18.14,Main,Arnaud,0,0,0,,D-Doesn't that mean...
 Dialogue: 0,0:08:19.27,0:08:21.27,Main,Hinata,0,0,0,,I'm going to make this very clear.
 Dialogue: 0,0:08:21.77,0:08:26.78,Main,Hinata,0,0,0,,We are not going to initiate any aggression \Nwith the Demon Lord over this matter.
 Dialogue: 0,0:08:28.78,0:08:30.07,Main,Grigori,0,0,0,,You're kidding!
-Dialogue: 0,0:08:30.07,0:08:33.54,Main,Grigori,0,0,0,,So we're to just ignore \NDemon Lord Rimuru's scheme in Falmuth?!
+Dialogue: 0,0:08:30.07,0:08:33.54,Main,Grigori,0,0,0,,So we're to just ignore \NDemon Lord Rimuru's scheme in Farmus?!
 Dialogue: 0,0:08:33.54,0:08:36.12,Main,Saare,0,0,0,,I know Demon Lords are untouchable,
 Dialogue: 0,0:08:36.12,0:08:38.29,Main,Saare,0,0,0,,but that's only on the surface, isn't it?
 Dialogue: 0,0:08:38.29,0:08:41.96,Main,Saare,0,0,0,,We're the Ten Great Saints! \NNo Demon Lord can get the better of us!
@@ -198,7 +198,7 @@ Dialogue: 0,0:08:41.96,0:08:44.80,Main,Renard,0,0,0,,But we're not just dealing 
 Dialogue: 0,0:08:44.80,0:08:46.21,Main,Renard,0,0,0,,There's the Storm Dragon, too.
 Dialogue: 0,0:08:46.21,0:08:52.14,Main,Grigori,0,0,0,,Still, we can't just let a Demon Lord \Nhave his way with a human territory!
 Dialogue: 0,0:08:56.06,0:08:59.52,Main,Hinata,0,0,0,,The oracle is absolute. \NDefiance will not be tolerated.
-Dialogue: 0,0:09:00.02,0:09:04.40,Main,Hinata,0,0,0,,Besides, it's incorrect to say \Nwe'll simply ignore Falmuth.
+Dialogue: 0,0:09:00.02,0:09:04.40,Main,Hinata,0,0,0,,Besides, it's incorrect to say \Nwe'll simply ignore Farmus.
 Dialogue: 0,0:09:04.98,0:09:07.86,Main,Hinata,0,0,0,,What's happening there is \Nnothing short of a civil war.
 Dialogue: 0,0:09:08.24,0:09:11.32,Main,Hinata,0,0,0,,It is the people who must be protected, \Nnot the royalty or nobility.
 Dialogue: 0,0:09:11.32,0:09:16.70,Main,Hinata,0,0,0,,Take utmost care to ensure that no harm \Nspills over into the populace or other nations.
@@ -251,7 +251,7 @@ Dialogue: 0,0:11:55.03,0:11:58.11,Italics,Hinata,0,0,0,,He seemed that way \Nwhe
 Dialogue: 0,0:11:58.74,0:12:00.66,Italics,Hinata,0,0,0,,It may be selfish of me,
 Dialogue: 0,0:12:00.99,0:12:04.33,Italics,Hinata,0,0,0,,but perhaps if I'm honest with him, \Nwe can understand each other.
 Dialogue: 0,0:12:06.67,0:12:09.25,Main,Hinata,0,0,0,,He's finally here. Enter.
-Dialogue: 0,0:12:19.09,0:12:22.06,Main,Reyhiem,0,0,0,,I am Reyhiem, Archbishop of Falmuth.
+Dialogue: 0,0:12:19.09,0:12:22.06,Main,Reyhiem,0,0,0,,I am Reyhiem, Archbishop of Farmus.
 Dialogue: 0,0:12:22.06,0:12:24.81,Main,Reyhiem,0,0,0,,I have come in response to your summons.
 Dialogue: 0,0:12:25.59,0:12:27.19,Main,Hinata,0,0,0,,I'll get straight to the point, Archbishop.
 Dialogue: 0,0:12:27.64,0:12:29.85,Main,Hinata,0,0,0,,I want to know the details \Nof Veldora's return—
@@ -349,7 +349,7 @@ Dialogue: 0,0:18:19.41,0:18:22.71,Main,Saare,0,0,0,,we're probably better off \N
 Dialogue: 0,0:18:22.71,0:18:24.25,Main,Ritus,0,0,0,,He's right, Arnaud.
 Dialogue: 0,0:18:24.25,0:18:26.71,Main,Ritus,0,0,0,,Besides, he has \Nthe Storm Dragon on his side.
 Dialogue: 0,0:18:27.00,0:18:29.13,Main,Ritus,0,0,0,,If we took a punitive force \Nto eliminate him,
-Dialogue: 0,0:18:29.13,0:18:32.72,Main,Ritus,0,0,0,,it could lead to a great war \Ninvolving all of the Western Provinces.
+Dialogue: 0,0:18:29.13,0:18:32.72,Main,Ritus,0,0,0,,it could lead to a great war \Ninvolving all of the Western Nations.
 Dialogue: 0,0:18:33.72,0:18:35.60,Italics,Hinata,0,0,0,,What is this all about?
 Dialogue: 0,0:18:36.35,0:18:38.47,Italics,Hinata,0,0,0,,He finally got Clayman out of his way,
 Dialogue: 0,0:18:38.47,0:18:40.68,Italics,Hinata,0,0,0,,and now it's my turn?
@@ -392,7 +392,7 @@ Dialogue: 0,0:21:10.17,0:21:12.21,Main,Rimuru,0,0,0,,throwing a festival...
 Dialogue: 0,0:21:14.21,0:21:18.09,Italics,Soka,0,0,0,,Great Rimuru, Hinata Sakaguchi \Nis headed this way!
 Dialogue: 0,0:21:18.09,0:21:19.26,Main,Rimuru,0,0,0,,What?!
 Dialogue: 0,0:21:19.26,0:21:21.76,Main,Rimuru,0,0,0,,She's coming alone? Really?
-Dialogue: 0,0:21:21.76,0:21:25.60,Main,Soka,0,0,0,,Yes. Only Hinata left \Nthe Kingdom of Engrassia.
+Dialogue: 0,0:21:21.76,0:21:25.60,Main,Soka,0,0,0,,Yes. Only Hinata left \Nthe Kingdom of Englesia.
 Dialogue: 0,0:21:26.35,0:21:27.23,Italics,Rimuru,0,0,0,,What happened?!
 Dialogue: 0,0:21:27.23,0:21:31.48,Main,Soka,0,0,0,,Four Holy Knights seem \Nto be following Hinata.
 Dialogue: 0,0:21:31.73,0:21:33.69,Main,Rimuru,0,0,0,,Only four?
@@ -415,7 +415,7 @@ Dialogue: 0,0:22:17.19,0:22:20.53,Main,Diablo,0,0,0,,And after you showed concer
 Dialogue: 0,0:22:20.90,0:22:22.86,Main,Diablo,0,0,0,,This was an oversight on my part.
 Dialogue: 0,0:22:23.41,0:22:26.91,Main,Rimuru,0,0,0,,N-No, I wasn't really \Nbeing serious about that...
 Dialogue: 0,0:22:26.91,0:22:29.20,Main,Rimuru,0,0,0,,I never imagined it'd actually happen.
-Dialogue: 0,0:22:29.83,0:22:32.62,Main,Diablo,0,0,0,,The nations surrounding Falmuth \Nare simultaneously
+Dialogue: 0,0:22:29.83,0:22:32.62,Main,Diablo,0,0,0,,The nations surrounding Farmus \Nare simultaneously
 Dialogue: 0,0:22:32.62,0:22:38.50,Main,Diablo,0,0,0,,spreading rumors that the Archbishop \Nwas killed as part of a demon's scheme.
 Dialogue: 0,0:22:38.88,0:22:40.80,Main,Diablo,0,0,0,,As if in response to that,
 Dialogue: 0,0:22:40.80,0:22:43.38,Main,Diablo,0,0,0,,the temple knights of all \Nthose nations have mobilized.

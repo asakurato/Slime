@@ -116,8 +116,8 @@ Dialogue: 0,0:03:39.91,0:03:41.49,Main,Rimuru,0,0,0,,Did something happen?
 Dialogue: 0,0:03:42.16,0:03:47.00,Main,Ramiris,0,0,0,,I'm telling you, \Nwe've already taken over this spot!
 Dialogue: 0,0:03:47.00,0:03:48.88,Main,Gobkyu,0,0,0,,Well, I don't know what to tell you.
 Dialogue: 0,0:03:48.88,0:03:51.75,Main,Gobkyu,0,0,0,,We're not allowed to approve that.
-Dialogue: 0,0:03:52.34,0:03:53.83,Italics,Rimuru,0,0,0,,That's Gobkyu.
-Dialogue: 0,0:03:53.83,0:03:56.42,Italics,Rimuru,0,0,0,,He's Myrd's disciple and \Na very talented builder.
+Dialogue: 0,0:03:52.34,0:03:53.83,Italics,Rimuru,0,0,0,,That's Gobkyuu.
+Dialogue: 0,0:03:53.83,0:03:56.42,Italics,Rimuru,0,0,0,,He's Mildo's disciple and \Na very talented builder.
 Dialogue: 0,0:03:56.84,0:03:58.97,Main,Gobkyu,0,0,0,,I'll ask Great Rimuru about this.
 Dialogue: 0,0:03:58.97,0:04:02.01,Main,Gobkyu,0,0,0,,Wait here, and don't do anything \Nyou don't have permission to do.
 Dialogue: 0,0:04:02.01,0:04:02.86,Main,Ramiris,0,0,0,,I refuse!
@@ -173,7 +173,7 @@ Dialogue: 0,0:06:32.83,0:06:34.96,Main,Treyni,0,0,0,,Poor Lady Ramiris...
 Dialogue: 0,0:06:34.00,0:06:34.96,Main,Ramiris,0,0,0,,Poor me!
 Dialogue: 0,0:06:34.96,0:06:38.01,Main,Rimuru,0,0,0,,Don't be so soft on her, Treyni-san!
 Dialogue: 0,0:06:38.42,0:06:40.92,Main,Rimuru,0,0,0,,Anyway, I get the gist.
-Dialogue: 0,0:06:41.80,0:06:43.76,Main,Rimuru,0,0,0,,You've had a rough day, Gobkyu.
+Dialogue: 0,0:06:41.80,0:06:43.76,Main,Rimuru,0,0,0,,You've had a rough day, Gobkyuu.
 Dialogue: 0,0:06:43.76,0:06:46.43,Main,Gobkyu,0,0,0,,Nah, I'm fine, but...
 Dialogue: 0,0:06:46.89,0:06:49.56,Main,Gobkyu,0,0,0,,The guards kinda went through a lot.
 Dialogue: 0,0:06:49.56,0:06:50.39,Main,Rimuru,0,0,0,,Hey!
@@ -184,7 +184,7 @@ Dialogue: 0,0:06:59.48,0:07:02.57,Main,Treyni,0,0,0,,so I merely put them to sle
 Dialogue: 0,0:07:03.03,0:07:04.03,Main,Rimuru,0,0,0,,In other words...
 Dialogue: 0,0:07:04.49,0:07:08.45,Main,Rimuru,0,0,0,,You tried to build a shack here, \Nand the guards stopped you.
 Dialogue: 0,0:07:08.45,0:07:12.58,Main,Rimuru,0,0,0,,You didn't like that, so you ordered \NTreyni-san to put them to sleep,
-Dialogue: 0,0:07:12.58,0:07:14.83,Main,Rimuru,0,0,0,,but Gobkyu came along and found you.
+Dialogue: 0,0:07:12.58,0:07:14.83,Main,Rimuru,0,0,0,,but Gobkyuu came along and found you.
 Dialogue: 0,0:07:15.08,0:07:16.58,Main,Rimuru,0,0,0,,Do I have that right?
 Dialogue: 0,0:07:16.58,0:07:18.29,Main,Ramiris,0,0,0,,Well, er...
 Dialogue: 0,0:07:18.29,0:07:20.13,Main,Ramiris,0,0,0,,No, you don't!
@@ -229,7 +229,7 @@ Dialogue: 0,0:09:55.07,0:09:58.19,Main,Elmesia,0,0,0,,regarding the sweets I ord
 Dialogue: 0,0:09:58.19,0:10:01.75,Main,Elmesia,0,0,0,,Their quality has drastically \Nimproved as of late.
 Dialogue: 0,0:10:02.25,0:10:03.96,Main,Elmesia,0,0,0,,Do you know why?
 Dialogue: 0,0:10:04.58,0:10:05.96,Main,Erald,0,0,0,,Mr. Yoshida...
-Dialogue: 0,0:10:06.34,0:10:11.51,Main,Erald,0,0,0,,Are you referring to the confectionery \Nmaker who opened a shop in Engrassia?
+Dialogue: 0,0:10:06.34,0:10:11.51,Main,Erald,0,0,0,,Are you referring to the confectionery \Nmaker who opened a shop in Englesia?
 Dialogue: 0,0:10:11.51,0:10:12.79,Main,Erald,0,0,0,,What of him?
 Dialogue: 0,0:10:12.79,0:10:14.80,Main,Elmesia,0,0,0,,For a man so renowned as a tactician,
 Dialogue: 0,0:10:14.80,0:10:16.68,Main,Elmesia,0,0,0,,it seems you know little of the world.
@@ -237,15 +237,15 @@ Dialogue: 0,0:10:16.68,0:10:17.93,Main,Elmesia,0,0,0,,How disappointing.
 Dialogue: 0,0:10:17.93,0:10:19.77,Main,Erald,0,0,0,,I am truly sorry.
 Dialogue: 0,0:10:20.39,0:10:25.52,Main,Erald,0,0,0,,What does this Mr. Yoshida have to do \Nwith the invitation from Rimuru?
 Dialogue: 0,0:10:25.52,0:10:28.53,Main,Elmesia,0,0,0,,Goodness, you really don't know?
-Dialogue: 0,0:10:28.86,0:10:32.82,Main,Elmesia,0,0,0,,Eryune once bought me some \Nof his sweets as a souvenir.
+Dialogue: 0,0:10:28.86,0:10:32.82,Main,Elmesia,0,0,0,,Ellwyn once bought me some \Nof his sweets as a souvenir.
 Dialogue: 0,0:10:33.32,0:10:35.53,Main,Elmesia,0,0,0,,I suppose you didn't get any, then?
 Dialogue: 0,0:10:35.53,0:10:38.54,Main,Erald,0,0,0,,What?!
 Dialogue: 0,0:10:41.04,0:10:43.29,Main,Elmesia,0,0,0,,Very well. I will fill you in.
 Dialogue: 0,0:10:43.79,0:10:48.13,Main,Elmesia,0,0,0,,It seems Mr. Yoshida has started procuring \Ningredients from a certain someone,
 Dialogue: 0,0:10:48.51,0:10:51.09,Main,Elmesia,0,0,0,,and that has caused a drastic increase \Nin the quality of his goods.
-Dialogue: 0,0:10:51.46,0:10:56.09,Main,Elmesia,0,0,0,,The souvenir Eryune brought \Nwas a terribly delicious cake.
+Dialogue: 0,0:10:51.46,0:10:56.09,Main,Elmesia,0,0,0,,The souvenir Ellwyn brought \Nwas a terribly delicious cake.
 Dialogue: 0,0:10:56.47,0:10:57.51,Italics,Erald,0,0,0,,Cake?!
-Dialogue: 0,0:10:58.30,0:11:01.56,Italics,Erald,0,0,0,,Eren, why didn't you bring \Nany back for your daddy?
+Dialogue: 0,0:10:58.30,0:11:01.56,Italics,Erald,0,0,0,,Elen, why didn't you bring \Nany back for your daddy?
 Dialogue: 0,0:11:01.56,0:11:06.69,Main,Elmesia,0,0,0,,So I invited him to become this \Nempire's exclusive sweets supplier,
 Dialogue: 0,0:11:07.02,0:11:08.65,Main,Elmesia,0,0,0,,but he turned me down.
 Dialogue: 0,0:11:09.02,0:11:13.36,Main,Elmesia,0,0,0,,No matter how much money I offered, \NMr. Yoshida would not come here.
@@ -256,14 +256,14 @@ Dialogue: 0,0:11:29.00,0:11:30.17,Main,Elmesia,0,0,0,,In any case,
 Dialogue: 0,0:11:30.17,0:11:35.51,Main,Elmesia,0,0,0,,do you not feel that being unable to eat his \Nsweets in the meantime is a major problem?
 Dialogue: 0,0:11:35.51,0:11:38.01,Main,Erald,0,0,0,,I do not, actually. What of it?
 Dialogue: 0,0:11:38.68,0:11:42.68,Main,Elmesia,0,0,0,,Oh? So that's what you have to say?
-Dialogue: 0,0:11:43.10,0:11:46.31,Main,Elmesia,0,0,0,,Eryune absolutely loved his sweets,
+Dialogue: 0,0:11:43.10,0:11:46.31,Main,Elmesia,0,0,0,,Ellwyn absolutely loved his sweets,
 Dialogue: 0,0:11:46.31,0:11:48.90,Main,Elmesia,0,0,0,,so if she were able to \Nobtain them here with ease,
 Dialogue: 0,0:11:48.90,0:11:52.15,Main,Elmesia,0,0,0,,I'm certain she would come home more often.
 Dialogue: 0,0:11:52.15,0:11:52.98,Main,Erald,0,0,0,,Ah!
 Dialogue: 0,0:11:53.40,0:11:57.99,Main,Elmesia,0,0,0,,She does attend the tea parties \NI hold periodically, after all.
 Dialogue: 0,0:11:58.32,0:11:59.12,Italics,Erald,0,0,0,,What?!
 Dialogue: 0,0:11:59.91,0:12:01.20,Italics,Erald,0,0,0,,Those punks!
-Dialogue: 0,0:12:01.20,0:12:04.87,Italics,Erald,0,0,0,,I ordered them to let me \Nknow whenever Eren came home!
+Dialogue: 0,0:12:01.20,0:12:04.87,Italics,Erald,0,0,0,,I ordered them to let me \Nknow whenever Elen came home!
 Dialogue: 0,0:12:06.04,0:12:08.37,Main,Erald,0,0,0,,This is a serious matter!
 Dialogue: 0,0:12:08.71,0:12:09.66,Main,Elmesia,0,0,0,,You see?
 Dialogue: 0,0:12:10.38,0:12:13.84,Main,Elmesia,0,0,0,,But by letting my money \Nand authority do the talking,
@@ -278,7 +278,7 @@ Dialogue: 0,0:12:39.78,0:12:43.24,Flashback,Eren,0,0,0,,This is a perfect recrea
 Dialogue: 0,0:12:48.21,0:12:53.25,Main,Erald,0,0,0,,Ah... You mean that recipe \Nwas... Mr. Yoshida's?
 Dialogue: 0,0:12:53.55,0:12:56.55,Main,Elmesia,0,0,0,,Are you really as shrewd as you claim to be?
 Dialogue: 0,0:12:56.97,0:12:58.72,Main,Erald,0,0,0,,I am most ashamed.
-Dialogue: 0,0:12:59.05,0:13:05.18,Main,Elmesia,0,0,0,,I thought you were there to secure \Na monopoly on his sweets for Eryune.
+Dialogue: 0,0:12:59.05,0:13:05.18,Main,Elmesia,0,0,0,,I thought you were there to secure \Na monopoly on his sweets for Ellwyn.
 Dialogue: 0,0:13:05.18,0:13:07.73,Main,Erald,0,0,0,,I wouldn't do such a thing.
 Dialogue: 0,0:13:08.10,0:13:11.31,Main,Elmesia,0,0,0,,Wouldn't you? You're such a \Ndoting father, after all.
 Dialogue: 0,0:13:13.82,0:13:17.24,Main,Erald,0,0,0,,Anyway, Your Majesty, if I may \Nreturn to the original subject,
@@ -484,14 +484,14 @@ Dialogue: 1,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\fad(601,1563)\an5\bord0
 Dialogue: 1,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\fad(601,1563)\an5\bord0\shad0\blur1\p1\fscx470\fscy306\pos(1637.33,793.33)\c&H505FC4&\4a&HFF&\clip(1382,962,1891,964)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 1,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\fad(601,1563)\an5\bord0\shad0\blur1\p1\fscx470\fscy306\pos(1637.33,793.33)\c&H5060C5&\4a&HFF&\clip(1382,964,1891,966)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 1,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\fad(601,1563)\an5\bord0\shad0\blur1\p1\fscx470\fscy306\pos(1637.33,793.33)\c&H5060C5&\4a&HFF&\clip(1382,966,1891,968)}m 0 0 l 100 0 100 100 0 100
-Dialogue: 2,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,682.67)\fscx71\fscy71\bord2\3c&H5498AE&\c&H5498AE&\1a&HFF&}Puppet Nation of Distave
-Dialogue: 3,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,682.67)\fscx71\fscy71\c&H0D1A36&\bord0\4a&HFF&}Puppet Nation of Distave
+Dialogue: 2,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,682.67)\fscx71\fscy71\bord2\3c&H5498AE&\c&H5498AE&\1a&HFF&}Puppet Nation of Dhistav
+Dialogue: 3,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,682.67)\fscx71\fscy71\c&H0D1A36&\bord0\4a&HFF&}Puppet Nation of Dhistav
 Dialogue: 2,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,732.67)\fscx71\fscy71\bord2\3c&H5498AE&\c&H5498AE&\1a&HFF&}Ameld River
 Dialogue: 3,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,732.67)\fscx71\fscy71\c&H0D1A36&\bord0\4a&HFF&}Ameld River
 Dialogue: 2,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,782.67)\fscx71\fscy71\bord2\3c&H5498AE&\c&H5498AE&\1a&HFF&}City of the Forgotten Dragon
 Dialogue: 3,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,782.67)\fscx71\fscy71\c&H0D1A36&\bord0\4a&HFF&}City of the Forgotten Dragon
-Dialogue: 2,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,832.67)\fscx71\fscy71\bord2\3c&H5498AE&\c&H5498AE&\1a&HFF&}Animal Kingdom of Eurazania
-Dialogue: 3,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,832.67)\fscx71\fscy71\c&H0D1A36&\bord0\4a&HFF&}Animal Kingdom of Eurazania
+Dialogue: 2,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,832.67)\fscx71\fscy71\bord2\3c&H5498AE&\c&H5498AE&\1a&HFF&}Beast Kingdom of Eurazania
+Dialogue: 3,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,832.67)\fscx71\fscy71\c&H0D1A36&\bord0\4a&HFF&}Beast Kingdom of Eurazania
 Dialogue: 2,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,882.67)\fscx71\fscy71\bord2\3c&H5498AE&\c&H5498AE&\1a&HFF&}Harpy Queendom of Fulbrosia
 Dialogue: 3,0:15:12.02,0:15:21.90,Map,Text,0,0,0,Milim,{\blur0.6\fad(601,1563)\an4\pos(1423.67,882.67)\fscx71\fscy71\c&H0D1A36&\bord0\4a&HFF&}Harpy Queendom of Fulbrosia
 Dialogue: 0,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\an5\bord3\shad0\blur1\p1\fscx470\fscy306\pos(331.43,204)\3c&H03050C&\c&H101A36&\1a&HFF&}m 0 0 l 100 0 100 100 0 100
@@ -654,16 +654,16 @@ Dialogue: 1,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647
 Dialogue: 1,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\an5\bord0\shad0\blur1\p1\fscx470\fscy306\pos(331.43,204)\c&H177F59&\4a&HFF&\clip(85,357,572,359)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 1,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\an5\bord0\shad0\blur1\p1\fscx470\fscy306\pos(331.43,204)\c&H177F59&\4a&HFF&\clip(85,359,572,361)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 1,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\an5\bord0\shad0\blur1\p1\fscx470\fscy306\pos(331.43,204)\c&H177F59&\4a&HFF&\clip(85,361,572,363)}m 0 0 l 100 0 100 100 0 100
-Dialogue: 2,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\fscx71\fscy71\pos(118.67,79.34)\bord2\3c&H4CAB77&\c&H4CAB77&}Western Provinces
-Dialogue: 3,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\fscx71\fscy71\pos(118.67,79.34)\c&H101A36&\bord0\4a&HFF&}Western Provinces
-Dialogue: 2,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,119.34)\fscx71\fscy71\bord2\3c&H4CAB77&\c&H4CAB77&}Kingdom of Siltrosso
-Dialogue: 3,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,119.34)\fscx71\fscy71\c&H101A36&\bord0\4a&HFF&}Kingdom of Siltrosso
-Dialogue: 3,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,159.34)\fscx71\fscy71\bord2\3c&H4CAB77&\c&H4CAB77&}Kingdom of Falmuth
-Dialogue: 4,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,159.34)\fscx71\fscy71\c&H101A36&\bord0\4a&HFF&}Kingdom of Falmuth
+Dialogue: 2,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\fscx71\fscy71\pos(118.67,79.34)\bord2\3c&H4CAB77&\c&H4CAB77&}Western Nations
+Dialogue: 3,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\fscx71\fscy71\pos(118.67,79.34)\c&H101A36&\bord0\4a&HFF&}Western Nations
+Dialogue: 2,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,119.34)\fscx71\fscy71\bord2\3c&H4CAB77&\c&H4CAB77&}Kingdom of Seltrozzo
+Dialogue: 3,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,119.34)\fscx71\fscy71\c&H101A36&\bord0\4a&HFF&}Kingdom of Seltrozzo
+Dialogue: 3,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,159.34)\fscx71\fscy71\bord2\3c&H4CAB77&\c&H4CAB77&}Kingdom of Farmus
+Dialogue: 4,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,159.34)\fscx71\fscy71\c&H101A36&\bord0\4a&HFF&}Kingdom of Farmus
 Dialogue: 2,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,199.34)\fscx71\fscy71\bord2\3c&H4CAB77&\c&H4CAB77&}Kingdom of Blumund
 Dialogue: 3,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,199.34)\fscx71\fscy71\c&H101A36&\bord0\4a&HFF&}Kingdom of Blumund
-Dialogue: 2,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,239.34)\fscx71\fscy71\bord2\3c&H4CAB77&\c&H4CAB77&}Kingdom of Engrassia
-Dialogue: 3,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,239.34)\fscx71\fscy71\c&H101A36&\bord0\4a&HFF&}Kingdom of Engrassia
+Dialogue: 2,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,239.34)\fscx71\fscy71\bord2\3c&H4CAB77&\c&H4CAB77&}Kingdom of Englesia
+Dialogue: 3,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,239.34)\fscx71\fscy71\c&H101A36&\bord0\4a&HFF&}Kingdom of Englesia
 Dialogue: 2,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,279.34)\fscx71\fscy71\bord2\3c&H4CAB77&\c&H4CAB77&}Holy Empire Lubelius
 Dialogue: 3,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,279.34)\fscx71\fscy71\c&H101A36&\bord0\4a&HFF&}Holy Empire Lubelius
 Dialogue: 2,0:15:21.61,0:15:23.82,Map,Text,0,0,0,Western Provinces,{\fad(270,647)\blur0.6\an4\pos(118.67,319.34)\fscx71\fscy71\bord2\3c&H4CAB77&\c&H4CAB77&}Sorcerous Dynasty of Thalion
@@ -938,18 +938,18 @@ Dialogue: 2,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an
 Dialogue: 3,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\c&H101A36&\pos(1389.34,490.67)\bord0\4a&HFF&}Jura Tempest Federation
 Dialogue: 2,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\pos(1389.34,535.67)\bord2\3c&H7F986F&\c&H6D865C&}Sealed Cave
 Dialogue: 3,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\c&H101A36&\pos(1389.34,535.67)\bord0\4a&HFF&}Sealed Cave
-Dialogue: 2,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\pos(1389.34,580.67)\bord2\3c&H7F986F&\c&H6D865C&}Kusha Mountains
-Dialogue: 3,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\c&H101A36&\pos(1389.34,580.67)\bord0\4a&HFF&}Kusha Mountains
+Dialogue: 2,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\pos(1389.34,580.67)\bord2\3c&H7F986F&\c&H6D865C&}Khusha Mountains
+Dialogue: 3,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\c&H101A36&\pos(1389.34,580.67)\bord0\4a&HFF&}Khusha Mountains
 Dialogue: 2,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\pos(1389.34,625.67)\bord2\3c&H7F986F&\c&H6D865C&}Canaat Mountains
 Dialogue: 3,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\c&H101A36&\pos(1389.34,625.67)\bord0\4a&HFF&}Canaat Mountains
 Dialogue: 2,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\pos(1389.34,670.67)\bord2\3c&H7F986F&\c&H6D865C&}Great Forest of Jura
 Dialogue: 3,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\c&H101A36&\pos(1389.34,670.67)\bord0\4a&HFF&}Great Forest of Jura
-Dialogue: 2,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\pos(1389.34,715.67)\bord2\3c&H7F986F&\c&H6D865C&}Lake Siss
-Dialogue: 3,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\c&H101A36&\pos(1389.34,715.67)\bord0\4a&HFF&}Lake Siss
+Dialogue: 2,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\pos(1389.34,715.67)\bord2\3c&H7F986F&\c&H6D865C&}Lake Sisu
+Dialogue: 3,0:15:27.95,0:15:32.87,Map,Text,0,0,0,Rimuru,{\fad(1438,0)\blur0.6\an4\fscx71\fscy71\c&H101A36&\pos(1389.34,715.67)\bord0\4a&HFF&}Lake Sisu
 Dialogue: 9,0:15:10.60,0:15:13.85,Main,Elmesia,0,0,0,,But now, the vast Demon \NLord territory to the south
 Dialogue: 9,0:15:13.85,0:15:16.35,Main,Elmesia,0,0,0,,falls under Demon Lord Milim's dominion.
 Dialogue: 9,0:15:16.77,0:15:20.36,Main,Elmesia,0,0,0,,Backed by overwhelming military might, \Nit will be most prosperous.
-Dialogue: 9,0:15:20.90,0:15:23.57,Main,Elmesia,0,0,0,,And in the west, the Western Provinces...
+Dialogue: 9,0:15:20.90,0:15:23.57,Main,Elmesia,0,0,0,,And in the west, the Western Nations...
 Dialogue: 0,0:15:23.57,0:15:26.03,Main,Elmesia,0,0,0,,In the north, the Armed Nation of Dwargon...
 Dialogue: 0,0:15:26.66,0:15:29.45,Main,Elmesia,0,0,0,,The nation that will link them all
 Dialogue: 0,0:15:29.45,0:15:32.87,Main,Elmesia,0,0,0,,is the newly-founded nation \Nof Tempest, is it not?
@@ -977,14 +977,14 @@ Dialogue: 0,0:16:44.11,0:16:46.28,Main,Elmesia,0,0,0,,Even considering his statu
 Dialogue: 0,0:16:46.28,0:16:48.20,Main,Elmesia,0,0,0,,he is a force to be reckoned with.
 Dialogue: 0,0:16:48.82,0:16:53.45,Main,Elmesia,0,0,0,,The disciples of the Hero Shizu Izawa—\NGrandmaster Yuuki Kagurazaka
 Dialogue: 0,0:16:53.45,0:16:56.25,Main,Elmesia,0,0,0,,and Holy Knight Captain Hinata Sakaguchi—
-Dialogue: 0,0:16:56.25,0:16:58.92,Main,Elmesia,0,0,0,,are quite powerful in the Western Provinces,
+Dialogue: 0,0:16:56.25,0:16:58.92,Main,Elmesia,0,0,0,,are quite powerful in the Western Nations,
 Dialogue: 0,0:16:58.92,0:17:02.21,Main,Elmesia,0,0,0,,but if they ultimately fall \Nshort of Demon Lord Rimuru...
 Dialogue: 0,0:17:02.67,0:17:04.55,Main,Erald,0,0,0,,By which you mean...
 Dialogue: 0,0:17:05.96,0:17:08.01,Main,Elmesia,0,0,0,,Not attending isn't an option.
 Dialogue: 0,0:17:22.81,0:17:27.40,Main,Ramiris,0,0,0,,U-Um... Might I ask what will happen to us?
 Dialogue: 0,0:17:27.99,0:17:30.57,Main,Rimuru,0,0,0,,No need for all the honorific talk.
 Dialogue: 0,0:17:30.57,0:17:34.08,Main,Rimuru,0,0,0,,Actually, that was hardly even \Npolite, let alone honorific.
-Dialogue: 0,0:17:35.70,0:17:36.62,Main,Rimuru,0,0,0,,Gobkyu,
+Dialogue: 0,0:17:35.70,0:17:36.62,Main,Rimuru,0,0,0,,Gobkyuu,
 Dialogue: 0,0:17:36.62,0:17:40.50,Main,Rimuru,0,0,0,,I'm thinking of making an evacuation \Nshelter in the arena's basement.
 Dialogue: 0,0:17:40.50,0:17:41.46,Main,Rimuru,0,0,0,,Can we do that?
 Dialogue: 0,0:17:42.79,0:17:47.09,Main,Gobkyu,0,0,0,,Even with structural calculations based \Non the strength of your top officers...

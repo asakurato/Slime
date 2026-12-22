@@ -167,11 +167,11 @@ Dialogue: 0,0:05:50.37,0:05:53.42,Main,Arze,0,0,0,,If it's come to this, \Nwe mu
 Dialogue: 0,0:05:54.50,0:05:56.46,Main,Dena,0,0,0,,Time for you to die!
 Dialogue: 0,0:05:56.88,0:05:59.34,Main,Dena/Vena/Arze,0,0,0,,Trinity Break!
 Dialogue: 0,0:06:01.22,0:06:01.93,Italics_Top,Raphael,0,0,0,,Notice.
-Dialogue: 0,0:06:01.93,0:06:04.72,Italics_Top,Raphael,0,0,0,,Reactivating ultimate skill Beelzebub.
+Dialogue: 0,0:06:01.93,0:06:04.72,Italics_Top,Raphael,0,0,0,,Reactivating ultimate skill Belzebuth.
 Dialogue: 0,0:06:04.72,0:06:05.30,Main,Rimuru,0,0,0,,Huh?!
 Dialogue: 0,0:06:10.18,0:06:11.39,Main,Dena,0,0,0,,Impossible!
 Dialogue: 0,0:06:12.98,0:06:14.56,Italics,Rimuru,0,0,0,,Excuse me, Raphael-sensei?
-Dialogue: 0,0:06:14.56,0:06:18.27,Italics,Rimuru,0,0,0,,Wasn't Beelzebub sacrificed \Nto stop Hinata's attack earlier?
+Dialogue: 0,0:06:14.56,0:06:18.27,Italics,Rimuru,0,0,0,,Wasn't Belzebuth sacrificed \Nto stop Hinata's attack earlier?
 Dialogue: 0,0:06:18.27,0:06:21.57,Italics_Top,Raphael,0,0,0,,Yes. I had made a backup, \Nso there was no problem.
 Dialogue: 0,0:06:21.57,0:06:23.66,Italics,Rimuru,0,0,0,,What?! A backup?!
 Dialogue: 0,0:06:23.66,0:06:25.99,Italics,Rimuru,0,0,0,,You should've told me \Nthat in the first place!
@@ -181,7 +181,7 @@ Dialogue: 0,0:06:28.33,0:06:30.20,Italics_Top,Raphael,0,0,0,,Spirit energy respo
 Dialogue: 0,0:06:30.20,0:06:31.58,Italics_Top,Raphael,0,0,0,,Their main attack is incoming.
 Dialogue: 0,0:06:31.58,0:06:33.16,Main,Arze,0,0,0,,Die, Demon Lord!
 Dialogue: 0,0:06:38.09,0:06:41.34,Main,Dena/Vena/Arze,0,0,0,,Trinity Disintegration!
-Dialogue: 0,0:06:48.18,0:06:51.85,Main,Rimuru,0,0,0,,Shit! No way Beelzebub can handle this!
+Dialogue: 0,0:06:48.18,0:06:51.85,Main,Rimuru,0,0,0,,Shit! No way Belzebuth can handle this!
 Dialogue: 0,0:06:52.18,0:06:53.56,Italics_Top,Raphael,0,0,0,,Not a problem.
 Dialogue: 0,0:06:52.27,0:06:52.31,Skills,Text,0,0,0,,{\an4\pos(741.47,729.44)\fscx130\fscy130\bord8\c&H002053&\3c&H021634&\blur5}X{\alpha&HFF&}ot a problem.
 Dialogue: 0,0:06:52.31,0:06:52.35,Skills,Text,0,0,0,,{\an4\pos(741.47,729.44)\fscx130\fscy130\bord8\c&H002053&\3c&H021634&\blur5}Nr{\alpha&HFF&}t a problem.
@@ -230,7 +230,7 @@ Dialogue: 0,0:06:57.52,0:06:58.69,Italics,Rimuru,0,0,0,,Uriel?!
 Dialogue: 0,0:06:58.69,0:07:01.57,Italics,Rimuru,0,0,0,,Oh, yeah, the thing Raphael \Njust quietly picked up
 Dialogue: 0,0:07:01.57,0:07:04.53,Italics,Rimuru,0,0,0,,when my skills were being reorganized.
 Dialogue: 0,0:07:04.99,0:07:07.57,Italics,Rimuru,0,0,0,,Actually, if Absolute Guard is a thing,
-Dialogue: 0,0:07:07.57,0:07:10.91,Italics,Rimuru,0,0,0,,was it even necessary \Nto sacrifice Beelzebub?
+Dialogue: 0,0:07:07.57,0:07:10.91,Italics,Rimuru,0,0,0,,was it even necessary \Nto sacrifice Belzebuth?
 Dialogue: 0,0:07:12.37,0:07:13.91,Italics,Rimuru,0,0,0,,Anyway, yes.
 Dialogue: 0,0:07:13.91,0:07:16.25,Italics,Rimuru,0,0,0,,But that aside, Raphael-sensei...
 Dialogue: 0,0:07:17.33,0:07:19.25,Italics,Rimuru,0,0,0,,We need to talk later.
@@ -289,11 +289,11 @@ Dialogue: 0,0:10:26.40,0:10:30.94,Main,Edward,0,0,0,,Please spare me! I ask not 
 Dialogue: 0,0:10:30.94,0:10:32.74,Main,Edward,0,0,0,,I'll give you all I have!
 Dialogue: 0,0:10:32.74,0:10:36.03,Main,Edward,0,0,0,,Money, status... \Nmy throne itself! All yours!
 Dialogue: 0,0:10:36.03,0:10:37.62,Main,Diablo,0,0,0,,The throne, you say?
-Dialogue: 0,0:10:38.04,0:10:43.25,Main,Diablo,0,0,0,,Come to think of it, Youm the champion \Nwas Edmaris's guardian, wasn't he?
-Dialogue: 0,0:10:46.96,0:10:52.88,Main,Diablo,0,0,0,,Personally, I believe he is the \Nman most suited to lead Falmuth.
+Dialogue: 0,0:10:38.04,0:10:43.25,Main,Diablo,0,0,0,,Come to think of it, Yohm the champion \Nwas Edmaris's guardian, wasn't he?
+Dialogue: 0,0:10:46.96,0:10:52.88,Main,Diablo,0,0,0,,Personally, I believe he is the \Nman most suited to lead Farmus.
 Dialogue: 0,0:10:52.88,0:10:54.80,Main,Diablo,0,0,0,,What do you think?
 Dialogue: 0,0:10:54.80,0:10:58.30,Main,Edward,0,0,0,,I-I agree with you! He does have promise!
-Dialogue: 0,0:10:59.01,0:11:03.81,Main,Edward,0,0,0,,Y-You people! I want to publicly \Ndeclare Youm my successor!
+Dialogue: 0,0:10:59.01,0:11:03.81,Main,Edward,0,0,0,,Y-You people! I want to publicly \Ndeclare Yohm my successor!
 Dialogue: 0,0:11:03.81,0:11:06.27,Main,Edward,0,0,0,,Will you write an article about that, too?
 Dialogue: 0,0:11:07.65,0:11:09.86,Main,ReporterA,0,0,0,,The birth of a champion king, huh?
 Dialogue: 0,0:11:09.86,0:11:12.03,Main,ReporterB,0,0,0,,We'll have to spread that far and wide!
@@ -586,7 +586,7 @@ Dialogue: 0,0:22:32.96,0:22:36.34,Main,Veldora,0,0,0,,R-Rimuru! Get this pighead
 Dialogue: 0,0:22:36.34,0:22:39.21,Main,Luminus,0,0,0,,Oh? It seems you're still \Nlucid enough to complain.
 Dialogue: 0,0:22:41.93,0:22:44.59,Italics,Rimuru,0,0,0,,And that's how Luminus \Nand I reconciled our differences,
 Dialogue: 0,0:22:45.26,0:22:47.10,Italics,Rimuru,0,0,0,,the misunderstanding \Nabout Hinata was resolved,
-Dialogue: 0,0:22:47.10,0:22:51.94,Italics,Rimuru,0,0,0,,and Tempest was formally accepted \Nby the Western Provinces.
+Dialogue: 0,0:22:47.10,0:22:51.94,Italics,Rimuru,0,0,0,,and Tempest was formally accepted \Nby the Western Nations.
 Dialogue: 0,0:24:25.36,0:24:28.03,Italics_Top,Raphael,0,0,0,,Next time, "Reconciliation and Agreement."
 Dialogue: 9,0:24:25.99,0:24:26.03,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H03112F&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(681.24,709.63)\clip(308.53,621.37,441.71,747.12)}Reconciliation and
 Dialogue: 9,0:24:26.03,0:24:26.07,FormalF,Text,0,0,0,,{\fscx153\fscy134\c&H031245&\4c&H60C7EA&\4a&HFF&\blur0.8\pos(681.24,709.63)\clip(292.25,619.15,555.65,733.81)}Reconciliation and

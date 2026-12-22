@@ -179,7 +179,7 @@ Dialogue: 0,0:06:43.08,0:06:46.18,Main,Rimuru,0,0,0,,Haruna-san, don't give \NVe
 Dialogue: 0,0:06:46.18,0:06:49.93,Main,Veldora,0,0,0,,What?! That's cruel! \NThat's too cruel, Rimuru!
 Dialogue: 0,0:06:50.32,0:06:51.93,Main,Veldora,0,0,0,,I can't be bothered anymore.
 Dialogue: 0,0:06:52.27,0:06:55.94,Main,Rimuru,0,0,0,,Anyway, should you be wasting time here?
-Dialogue: 0,0:06:55.94,0:06:58.06,Main,Rimuru,0,0,0,,Is everything okay with Falmuth?
+Dialogue: 0,0:06:55.94,0:06:58.06,Main,Rimuru,0,0,0,,Is everything okay with Farmus?
 Dialogue: 0,0:06:58.06,0:06:59.11,Main,Shion,0,0,0,,Hmph!
 Dialogue: 0,0:06:59.11,0:07:02.11,Main,Shion,0,0,0,,A tea server is better off serving tea.
 Dialogue: 0,0:07:02.43,0:07:04.99,Main,Shion,0,0,0,,Allow me to take care of this matter.
@@ -197,7 +197,7 @@ Dialogue: 0,0:07:33.98,0:07:35.52,Flashback,Diablo,0,0,0,,What a hassle.
 Dialogue: 0,0:07:36.85,0:07:40.44,Flashback,Diablo,0,0,0,,Healing magic is not even effective on you.
 Dialogue: 0,0:07:40.44,0:07:45.86,Flashback,Diablo,0,0,0,,What sort of skill bends all \Nthe rules to this extent?
 Dialogue: 0,0:07:47.70,0:07:51.37,Flashback,Diablo,0,0,0,,I'll need to take some drastic \Nmeasures. Try to endure it.
-Dialogue: 0,0:07:56.71,0:08:01.29,Flashback,Youm,0,0,0,,You think the three in that carriage \Nare gonna make it to Falmuth in one piece?
+Dialogue: 0,0:07:56.71,0:08:01.29,Flashback,Youm,0,0,0,,You think the three in that carriage \Nare gonna make it to Farmus in one piece?
 Dialogue: 0,0:08:01.29,0:08:04.01,Flashback,Grucius,0,0,0,,I'm not sure you could say \Nthey're in one piece {\i1}now{\i0}.
 Dialogue: 0,0:08:06.05,0:08:07.26,Flashback,Reyhiem,0,0,0,,Thank you!
 Dialogue: 0,0:08:07.26,0:08:10.05,Flashback,Reyhiem,0,0,0,,Thank you, Lord Diablo!
@@ -210,13 +210,13 @@ Dialogue: 0,0:08:24.61,0:08:27.86,Flashback,Diablo,0,0,0,,Your name was Ramen...
 Dialogue: 0,0:08:28.24,0:08:30.74,Flashback,Diablo,0,0,0,,You do understand, of course,
 Dialogue: 0,0:08:30.74,0:08:35.50,Flashback,Diablo,0,0,0,,that asking a favor of me comes \Nat a very high price?
 Dialogue: 0,0:08:35.50,0:08:37.87,Flashback_Italics,Razen,0,0,0,,That's right... This man...
-Dialogue: 0,0:08:38.25,0:08:42.25,Flashback_Italics,Razen,0,0,0,,He's Noir, one of \Nthe seven Primordial Demons.
+Dialogue: 0,0:08:38.25,0:08:42.25,Flashback_Italics,Razen,0,0,0,,He's Noir, one of \Nthe seven Primal Demons.
 Dialogue: 0,0:08:42.79,0:08:44.92,Flashback_Italics,Razen,0,0,0,,But what's truly terrifying is...
 Dialogue: 0,0:08:44.92,0:08:49.05,Flashback_Italics,Razen,0,0,0,,that there's someone this demon serves!
 Dialogue: 0,0:08:49.76,0:08:52.05,Flashback,Rimuru,0,0,0,,Shion, don't overdo it.
 Dialogue: 0,0:08:52.85,0:08:57.77,Flashback_Italics,Razen,0,0,0,,A Demon Lord possessing a hidden power that, \Nwhile fleeting, surpasses imagination.
 Dialogue: 0,0:08:57.77,0:08:59.81,Flashback_Italics,Razen,0,0,0,,I knew in that moment
-Dialogue: 0,0:08:59.81,0:09:04.11,Flashback_Italics,Razen,0,0,0,,that the Kingdom of Falmuth \Nhad awakened a sleeping lion.
+Dialogue: 0,0:08:59.81,0:09:04.11,Flashback_Italics,Razen,0,0,0,,that the Kingdom of Farmus \Nhad awakened a sleeping lion.
 Dialogue: 0,0:09:08.61,0:09:10.91,Flashback,Razen,0,0,0,,Take me... no.
 Dialogue: 0,0:09:11.07,0:09:15.20,Flashback,Razen,0,0,0,,Please accept me as your \Nlowest-ranked servant.
 Dialogue: 0,0:09:15.62,0:09:19.04,Flashback,Razen,0,0,0,,I will devote every \Naspect of my life to you.
@@ -224,17 +224,17 @@ Dialogue: 0,0:09:19.04,0:09:22.75,Flashback,Razen,0,0,0,,So please, show King Ed
 Dialogue: 0,0:09:24.34,0:09:25.84,Flashback,Diablo,0,0,0,,Very well, then.
 Dialogue: 0,0:09:26.29,0:09:30.76,Flashback,Diablo,0,0,0,,However, I will not tolerate further \Ndisrespect toward Great Rimuru.
 Dialogue: 0,0:09:31.23,0:09:35.14,Flashback,Diablo,0,0,0,,If I detect any malice, \Nthe king will not be the only one to die.
-Dialogue: 0,0:09:35.14,0:09:39.52,Flashback,Diablo,0,0,0,,You can expect the breath of life to vanish \Nfrom the land of Falmuth itself.
+Dialogue: 0,0:09:35.14,0:09:39.52,Flashback,Diablo,0,0,0,,You can expect the breath of life to vanish \Nfrom the land of Farmus itself.
 Dialogue: 0,0:09:39.52,0:09:43.77,Flashback,Razen,0,0,0,,Of course. My loyalty is yours alone.
 Dialogue: 0,0:09:43.77,0:09:45.73,Flashback,Reyhiem,0,0,0,,M-Me, too!
 Dialogue: 0,0:09:46.23,0:09:49.32,Flashback,Reyhiem,0,0,0,,I am the Archbishop \Nof the Western Holy Church!
 Dialogue: 0,0:09:49.32,0:09:51.36,Flashback,Reyhiem,0,0,0,,I can surely be of use to you!
 Dialogue: 0,0:09:53.16,0:09:56.70,Flashback_Italics,Edmaris,0,0,0,,A royal mage who served \Nthe royal family for so long
-Dialogue: 0,0:09:56.70,0:10:00.37,Flashback_Italics,Edmaris,0,0,0,,has at last turned his back \Non the Kingdom of Falmuth.
+Dialogue: 0,0:09:56.70,0:10:00.37,Flashback_Italics,Edmaris,0,0,0,,has at last turned his back \Non the Kingdom of Farmus.
 Dialogue: 0,0:10:01.46,0:10:06.88,Flashback,Shion,0,0,0,,You sullied Great Rimuru's \Nbeautiful hands with human blood!
 Dialogue: 0,0:10:07.67,0:10:11.34,Flashback,Rimuru,0,0,0,,This is the fate you and I must bear.
 Dialogue: 0,0:10:11.97,0:10:16.85,Flashback_Italics,Edmaris,0,0,0,,I'm sure Razen's decision was the right one.
-Dialogue: 0,0:10:17.97,0:10:22.10,Flashback,Edmaris,0,0,0,,As the last king of Falmuth...
+Dialogue: 0,0:10:17.97,0:10:22.10,Flashback,Edmaris,0,0,0,,As the last king of Farmus...
 Dialogue: 0,0:10:22.56,0:10:31.07,Flashback,Edmaris,0,0,0,,I swear to cooperate in any \Nway you desire, Lord Diablo.
 Dialogue: 0,0:10:32.11,0:10:33.82,Flashback,Diablo,0,0,0,,Worry not.
 Dialogue: 0,0:10:33.82,0:10:37.62,Flashback,Diablo,0,0,0,,So long as you obey me, I will treat you well.
@@ -254,8 +254,8 @@ Dialogue: 0,0:10:44.25,0:10:45.38,Skills 3,Text,0,0,0,,{\c&HA8B2C9&\3c&H000000&\
 Dialogue: 0,0:10:45.38,0:10:48.38,Flashback,Diablo,0,0,0,,preventing betrayal is a simple matter.
 Dialogue: 0,0:10:50.09,0:10:52.47,Flashback,Youm,0,0,0,,Hey, Diablo!
 Dialogue: 0,0:10:52.47,0:10:54.68,Flashback,Youm,0,0,0,,The prisoners are alive, right?
-Dialogue: 0,0:10:54.68,0:10:56.97,Flashback,Diablo,0,0,0,,Not to worry, Sir Youm.
-Dialogue: 0,0:10:57.26,0:10:59.47,Flashback,Diablo,0,0,0,,We will soon reach the capital of Falmuth.
+Dialogue: 0,0:10:54.68,0:10:56.97,Flashback,Diablo,0,0,0,,Not to worry, Sir Yohm.
+Dialogue: 0,0:10:57.26,0:10:59.47,Flashback,Diablo,0,0,0,,We will soon reach the capital of Farmus.
 Dialogue: 0,0:10:59.47,0:11:01.14,Flashback,Diablo,0,0,0,,Taking over a country is trivial.
 Dialogue: 0,0:11:01.14,0:11:03.43,Flashback,Diablo,0,0,0,,Let us get it over with quickly.
 Dialogue: 0,0:11:03.43,0:11:04.69,Flashback,Youm,0,0,0,,S-Sure.
@@ -266,7 +266,7 @@ Dialogue: 0,0:11:21.37,0:11:25.37,Flashback,Minister3,0,0,0,,Where are the other
 Dialogue: 0,0:11:25.37,0:11:28.21,Flashback,Razen,0,0,0,,Calm down. I'm Razen.
 Dialogue: 0,0:11:28.21,0:11:32.63,Flashback,Razen,0,0,0,,To protect the king, I cooperated \Nwith the champion to escape.
 Dialogue: 0,0:11:32.63,0:11:37.01,Flashback,Minister1,0,0,0,,What? You're saying that you aren't Shogo?
-Dialogue: 0,0:11:37.01,0:11:40.01,Flashback,Minister4,0,0,0,,And you say the Falmuth army was defeated?
+Dialogue: 0,0:11:37.01,0:11:40.01,Flashback,Minister4,0,0,0,,And you say the Farmus army was defeated?
 Dialogue: 0,0:11:40.01,0:11:42.27,Flashback,Minister2,0,0,0,,Don't tell me you failed \Nto subjugate the monsters,
 Dialogue: 0,0:11:42.27,0:11:45.06,Flashback,Minister2,0,0,0,,and you had the nerve \Nto run back home in disgrace?!
 Dialogue: 0,0:11:45.06,0:11:45.69,Flashback,Ministers,0,0,0,,What?!
@@ -355,7 +355,7 @@ Dialogue: 0,0:16:04.40,0:16:07.61,Flashback,Youm,0,0,0,,You sent Otherworlders \
 Dialogue: 0,0:16:07.61,0:16:10.53,Flashback,Youm,0,0,0,,without sending messengers \Nor declaring war first, right?
 Dialogue: 0,0:16:10.95,0:16:13.54,Flashback,Youm,0,0,0,,I went out there to try to make peace,
 Dialogue: 0,0:16:13.54,0:16:16.33,Flashback,Youm,0,0,0,,but when I heard about that, I was shocked.
-Dialogue: 0,0:16:16.75,0:16:20.63,Flashback,Youm,0,0,0,,Still, I was born here \Nin the Kingdom of Falmuth.
+Dialogue: 0,0:16:16.75,0:16:20.63,Flashback,Youm,0,0,0,,Still, I was born here \Nin the Kingdom of Farmus.
 Dialogue: 0,0:16:20.63,0:16:23.30,Flashback,Youm,0,0,0,,I didn't want to see my \Nhomeland get destroyed,
 Dialogue: 0,0:16:23.30,0:16:26.59,Flashback,Youm,0,0,0,,so I pleaded with him \Nto make some sort of deal.
 Dialogue: 0,0:16:26.59,0:16:30.68,Flashback,Carlos,0,0,0,,A commoner has no right \Nto speak of our kingdom's cause!
@@ -363,14 +363,14 @@ Dialogue: 0,0:16:30.68,0:16:32.39,Flashback,Carlos,0,0,0,,Listen here! I refuse 
 Dialogue: 0,0:16:32.39,0:16:33.81,Flashback,Razen,0,0,0,,I told you to stand down!
 Dialogue: 0,0:16:33.81,0:16:36.06,Flashback,Razen,0,0,0,,You absolute moron!
 Dialogue: 0,0:16:37.56,0:16:40.44,Flashback,Razen,0,0,0,,You have no clue what went \Ndown, so just butt out!
-Dialogue: 0,0:16:45.49,0:16:49.61,Flashback,Razen,0,0,0,,Listen to me, everyone. \NWhat Sir Youm says is true.
+Dialogue: 0,0:16:45.49,0:16:49.61,Flashback,Razen,0,0,0,,Listen to me, everyone. \NWhat Sir Yohm says is true.
 Dialogue: 0,0:16:49.99,0:16:51.99,Flashback,Razen,0,0,0,,We were defeated.
 Dialogue: 0,0:16:51.99,0:16:54.62,Flashback,Razen,0,0,0,,The only survivors were \NArchbishop Reyhiem, myself,
 Dialogue: 0,0:16:54.62,0:16:57.33,Flashback,Razen,0,0,0,,and King Edmaris, \Nwho was transformed into this
 Dialogue: 0,0:16:57.33,0:17:01.13,Flashback,Razen,0,0,0,,after coming in contact \Nwith the Storm Dragon's magicules.
 Dialogue: 0,0:17:01.48,0:17:02.96,Flashback,Razen,0,0,0,,We were imprisoned,
-Dialogue: 0,0:17:02.96,0:17:06.97,Flashback,Razen,0,0,0,,and it was Sir Youm who \Nrecommended we be set free.
-Dialogue: 0,0:17:07.30,0:17:11.55,Flashback,Minister3,0,0,0,,The great Kingdom of Falmuth, \Noverpowered by a nation of monsters?
+Dialogue: 0,0:17:02.96,0:17:06.97,Flashback,Razen,0,0,0,,and it was Sir Yohm who \Nrecommended we be set free.
+Dialogue: 0,0:17:07.30,0:17:11.55,Flashback,Minister3,0,0,0,,The great Kingdom of Farmus, \Noverpowered by a nation of monsters?
 Dialogue: 0,0:17:11.97,0:17:14.10,Flashback,Minister4,0,0,0,,Yet we have no choice.
 Dialogue: 0,0:17:14.10,0:17:17.02,Flashback,Minister4,0,0,0,,Do you intend to make \Nan enemy of the Storm Dragon?
 Dialogue: 0,0:17:17.02,0:17:19.10,Flashback,Minister3,0,0,0,,Well, I...
@@ -388,7 +388,7 @@ Dialogue: 0,0:17:56.97,0:18:00.31,Flashback,Diablo,0,0,0,,A full potion, a local
 Dialogue: 0,0:18:00.31,0:18:02.81,Flashback,Diablo,0,0,0,,The best healing medicine there is.
 Dialogue: 0,0:18:04.27,0:18:06.48,Flashback,Diablo,0,0,0,,How are you feeling?
 Dialogue: 0,0:18:08.82,0:18:11.57,Flashback,Edmaris,0,0,0,,You've saved me. Thank you.
-Dialogue: 0,0:18:11.57,0:18:13.95,Flashback,Diablo,0,0,0,,Now, King of Falmuth,
+Dialogue: 0,0:18:11.57,0:18:13.95,Flashback,Diablo,0,0,0,,Now, King of Farmus,
 Dialogue: 0,0:18:13.95,0:18:18.08,Flashback,Diablo,0,0,0,,I have a message for you \Nfrom my king, Great Rimuru.
 Dialogue: 0,0:18:18.83,0:18:22.58,Flashback,Edmaris,0,0,0,,Speak, messenger \Nfrom the nation of monsters.
 Dialogue: 0,0:18:23.08,0:18:25.54,Flashback,Diablo,0,0,0,,Very well. I shall.
@@ -448,7 +448,7 @@ Dialogue: 0,0:20:28.33,0:20:31.92,Main,Diablo,0,0,0,,Which means they'll choose 
 Dialogue: 0,0:20:31.92,0:20:35.42,Main,Diablo,0,0,0,,and they will make every \Neffort to negotiate.
 Dialogue: 0,0:20:35.63,0:20:39.93,Main,Rimuru,0,0,0,,Like, to lower the amount or let them \Npay in installments for ten years?
 Dialogue: 0,0:20:40.27,0:20:42.10,Main,Diablo,0,0,0,,We will not agree to lower the amount.
-Dialogue: 0,0:20:42.10,0:20:45.31,Main,Diablo,0,0,0,,The Kingdom of Falmuth will have no choice \Nbut to accept our terms.
+Dialogue: 0,0:20:42.10,0:20:45.31,Main,Diablo,0,0,0,,The Kingdom of Farmus will have no choice \Nbut to accept our terms.
 Dialogue: 0,0:20:45.65,0:20:51.27,Main,Diablo,0,0,0,,They will most likely go about it by forcing \Nall responsibility upon a third party.
 Dialogue: 0,0:20:51.27,0:20:53.32,Main,Rimuru,0,0,0,,And what happens then?
 Dialogue: 0,0:20:53.32,0:20:54.94,Main,Diablo,0,0,0,,Exactly what I've planned.
@@ -471,13 +471,13 @@ Dialogue: 0,0:21:46.24,0:21:50.58,Main,Diablo,0,0,0,,But that would only be on t
 Dialogue: 0,0:21:50.58,0:21:54.34,Main,Rimuru,0,0,0,,With no military, the king's faction \Nlose to the nobles' faction.
 Dialogue: 0,0:21:54.34,0:21:55.96,Main,Rimuru,0,0,0,,And to avoid that...
 Dialogue: 0,0:21:56.21,0:21:57.05,Italics_Top,Raphael,0,0,0,,Answer.
-Dialogue: 0,0:21:57.05,0:21:59.72,Italics_Top,Raphael,0,0,0,,The optimal method is to absorb Youm's faction
+Dialogue: 0,0:21:57.05,0:21:59.72,Italics_Top,Raphael,0,0,0,,The optimal method is to absorb Yohm's faction
 Dialogue: 0,0:21:59.72,0:22:02.39,Italics_Top,Raphael,0,0,0,,and maintain a cooperative partnership.
 Dialogue: 0,0:22:02.39,0:22:03.72,Italics_Top,Raphael,0,0,0,,By doing so...
-Dialogue: 0,0:22:03.72,0:22:05.93,Main,Rimuru,0,0,0,,King Edmaris would have to \Nmake an ally of Youm...
+Dialogue: 0,0:22:03.72,0:22:05.93,Main,Rimuru,0,0,0,,King Edmaris would have to \Nmake an ally of Yohm...
 Dialogue: 0,0:22:05.93,0:22:09.35,Main,Rimuru,0,0,0,,or in other words, allies of us all.
 Dialogue: 0,0:22:09.80,0:22:12.19,Main,Diablo,0,0,0,,Precisely. Most impressive.
-Dialogue: 0,0:22:12.19,0:22:15.69,Main,Rimuru,0,0,0,,So we'd just need to lend \NYoum some of our forces, right?
+Dialogue: 0,0:22:12.19,0:22:15.69,Main,Rimuru,0,0,0,,So we'd just need to lend \NYohm some of our forces, right?
 Dialogue: 0,0:22:16.00,0:22:16.82,Main,Diablo,0,0,0,,Yes.
 Dialogue: 0,0:22:16.82,0:22:20.20,Main,Diablo,0,0,0,,I expect Razen to contact me soon.
 Dialogue: 0,0:22:20.40,0:22:22.45,Main,Rimuru,0,0,0,,Would that be enough for us to win?

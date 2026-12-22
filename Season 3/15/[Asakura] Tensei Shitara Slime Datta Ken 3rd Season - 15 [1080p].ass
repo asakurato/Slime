@@ -117,7 +117,7 @@ Dialogue: 0,0:03:34.24,0:03:39.03,Episode Title,,0,0,0,,{\an4\fad(1184,520)\fscx
 Dialogue: 1,0:03:34.24,0:03:39.03,Episode Title,,0,0,0,,{\an4\fscx103.5\fscy113.5\fad(1184,520)\pos(119.89,979.1)}Episode 63: Audience
 Dialogue: 0,0:03:34.40,0:03:36.86,Main - Top,Milim,0,0,0,,Give me a job to do, too!
 Dialogue: 0,0:03:36.86,0:03:39.74,Main - Top,Rimuru,0,0,0,,Are your subordinates okay \Nwith this, though?
-Dialogue: 0,0:03:39.74,0:03:43.52,Main,Rimuru,0,0,0,,You got permission from \NCarrion-san or Frey-san, right?
+Dialogue: 0,0:03:39.74,0:03:43.52,Main,Rimuru,0,0,0,,You got permission from \NCarillon-san or Frey-san, right?
 Dialogue: 0,0:03:44.66,0:03:46.08,Main,Milim,0,0,0,,Yeah, well...
 Dialogue: 0,0:03:46.08,0:03:49.05,Main,Milim,0,0,0,,I mean, I'm just so brilliant, you know?
 Dialogue: 0,0:03:49.05,0:03:52.13,Main,Milim,0,0,0,,It's not like I ran away \Nbecause I didn't want to study!
@@ -268,16 +268,16 @@ Dialogue: 0,0:05:39.11,0:05:41.15,Main,Rigurd,0,0,0,,That is a brilliant idea!
 Dialogue: 0,0:05:41.15,0:05:43.82,Main,Mjöllmile,0,0,0,,Whoa, whoa, whoa, whoa! \NI'm not ready for that!
 Dialogue: 0,0:05:44.28,0:05:49.21,Main,Mjöllmile,0,0,0,,Still, I will take on the task \Nto the best of my ability.
 Dialogue: 0,0:05:59.26,0:06:02.72,Main,Mjöllmile,0,0,0,,Unbelievable... This is simply unbelievable!
-Dialogue: 0,0:06:02.72,0:06:06.30,Main,Mjöllmile,0,0,0,,Even compared to the finest lodgings \Nin the Kingdom of Engrassia... ooh!
+Dialogue: 0,0:06:02.72,0:06:06.30,Main,Mjöllmile,0,0,0,,Even compared to the finest lodgings \Nin the Kingdom of Englesia... ooh!
 Dialogue: 0,0:06:06.30,0:06:09.97,Main,Mjöllmile,0,0,0,,This house is far more luxurious \Nthan any of them!
-Dialogue: 0,0:06:09.97,0:06:12.31,Main,Rimuru,0,0,0,,Thanks for bringing him \Nall this way, Gobuemon.
+Dialogue: 0,0:06:09.97,0:06:12.31,Main,Rimuru,0,0,0,,Thanks for bringing him \Nall this way, Gob'emon.
 Dialogue: 0,0:06:12.31,0:06:14.31,Main,Rimuru,0,0,0,,Did you have any trouble getting here?
 Dialogue: 0,0:06:14.31,0:06:16.44,Main,Gobuemon,0,0,0,,Well, as it happens...
 Dialogue: 0,0:06:16.44,0:06:20.11,Main,Mjöllmile,0,0,0,,Boy, I sure am grateful to you \Nfor sending an escort for me, Rimuru!
 Dialogue: 0,0:06:20.11,0:06:21.44,Main,Mjöllmile,0,0,0,,The thing is...
 Dialogue: 0,0:06:30.08,0:06:31.75,Main,Gobuemon,0,0,0,,It was a fearsome monster.
-Dialogue: 0,0:06:32.04,0:06:36.21,Main,Mjöllmile,0,0,0,,It may have been the work \Nof a resentful Viscount Kazak.
-Dialogue: 0,0:06:38.21,0:06:42.30,Main,Rimuru,0,0,0,,Gobuemon, continue to escort \NMjöllmile-kun for the time being.
+Dialogue: 0,0:06:32.04,0:06:36.21,Main,Mjöllmile,0,0,0,,It may have been the work \Nof a resentful Viscount Cazac.
+Dialogue: 0,0:06:38.21,0:06:42.30,Main,Rimuru,0,0,0,,Gob'emon, continue to escort \NMjöllmile-kun for the time being.
 Dialogue: 0,0:06:42.59,0:06:44.43,Main,Gobuemon,0,0,0,,Understood, Your Majesty Rimuru.
 Dialogue: 0,0:06:44.83,0:06:46.34,Main,Rimuru,0,0,0,,That's okay, right, Mjöllmile-kun?
 Dialogue: 0,0:06:46.34,0:06:48.35,Main,Mjöllmile,0,0,0,,I certainly don't mind!
@@ -308,17 +308,17 @@ Dialogue: 0,0:08:02.05,0:08:03.71,Main,Rimuru,0,0,0,,A formal audience?
 Dialogue: 0,0:08:07.93,0:08:09.89,Main,Shion,0,0,0,,It suits you, Great Rimuru!
 Dialogue: 0,0:08:09.89,0:08:14.14,Main,Shuna,0,0,0,,The audience will be held over the \Nnext three days, starting this afternoon.
 Dialogue: 0,0:08:14.14,0:08:15.77,Main,Shuna,0,0,0,,Do give it your best!
-Dialogue: 0,0:08:15.77,0:08:20.19,Main,Gabiru,0,0,0,,Diablo and Hakuro have not \Nyet returned from Falmuth,
+Dialogue: 0,0:08:15.77,0:08:20.19,Main,Gabiru,0,0,0,,Diablo and Hakuro have not \Nyet returned from Farmus,
 Dialogue: 0,0:08:20.19,0:08:24.23,Main,Gabiru,0,0,0,,and they were terribly vexed that \Nthey would miss seeing you at your finest!
-Dialogue: 0,0:08:24.86,0:08:28.19,Main,Rimuru,0,0,0,,Well, they have Youm's \Ncoronation to deal with.
-Dialogue: 0,0:08:29.07,0:08:30.99,Italics,Rimuru,0,0,0,,The name "Falmuth" will be erased,
+Dialogue: 0,0:08:24.86,0:08:28.19,Main,Rimuru,0,0,0,,Well, they have Yohm's \Ncoronation to deal with.
+Dialogue: 0,0:08:29.07,0:08:30.99,Italics,Rimuru,0,0,0,,The name "Farmus" will be erased,
 Dialogue: 0,0:08:30.99,0:08:33.16,Italics,Rimuru,0,0,0,,and a new nation will be born.
 Dialogue: 0,0:08:33.66,0:08:36.08,Italics,Rimuru,0,0,0,,They're probably super \Nbusy getting things ready.
 Dialogue: 0,0:08:37.58,0:08:40.75,Italics,Rimuru,0,0,0,,I'm not the only one who's dealing \Nwith a lot right now.
 Dialogue: 0,0:08:40.75,0:08:43.38,Italics,Rimuru,0,0,0,,It's embarrassing, \Nbut I'll have to do the best I can.
 Dialogue: 0,0:09:03.02,0:09:05.02,Italics,Rimuru,0,0,0,,Yeah, definitely embarrassing...
 Dialogue: 0,0:09:06.94,0:09:09.70,Main,Rigurd,0,0,0,,The formal audience will hereby begin!
-Dialogue: 0,0:09:12.45,0:09:15.20,Main,Rimuru,0,0,0,,Hey, it's Abiru!
+Dialogue: 0,0:09:12.45,0:09:15.20,Main,Rimuru,0,0,0,,Hey, it's Abil!
 Dialogue: 0,0:09:15.20,0:09:17.87,Main,Abiru,0,0,0,,It is delightful to see \Nyou again, Great Rimuru.
 Dialogue: 0,0:09:17.87,0:09:21.25,Main,Abiru,0,0,0,,I'm so happy—that is,
 Dialogue: 0,0:09:21.25,0:09:24.34,Main,Abiru,0,0,0,,I am utterly delighted to be present \Nfor this momentous occasion.
@@ -326,17 +326,17 @@ Dialogue: 0,0:09:24.34,0:09:26.96,Main,Rimuru,0,0,0,,There's no need to be so fo
 Dialogue: 0,0:09:26.96,0:09:29.76,Main,Rimuru,0,0,0,,You're a fellow leader in our federation!
 Dialogue: 0,0:09:29.76,0:09:31.84,Main,Rimuru,0,0,0,,I look forward to our \Ncontinued relationship.
 Dialogue: 0,0:09:31.84,0:09:34.10,Main,Abiru,0,0,0,,That simply would not do.
-Dialogue: 0,0:09:34.10,0:09:37.10,Main,Rimuru,0,0,0,,No, really. Gabiru's been \Ndoing great work for me.
+Dialogue: 0,0:09:34.10,0:09:37.10,Main,Rimuru,0,0,0,,No, really. Gabil's been \Ndoing great work for me.
 Dialogue: 0,0:09:37.10,0:09:39.77,Main,Rimuru,0,0,0,,I have him in charge of development now.
-Dialogue: 0,0:09:39.77,0:09:40.89,Main,Rimuru,0,0,0,,Right, Gabiru?
+Dialogue: 0,0:09:39.77,0:09:40.89,Main,Rimuru,0,0,0,,Right, Gabil?
 Dialogue: 0,0:09:40.89,0:09:41.85,Main,Gabiru,0,0,0,,Huh?!
 Dialogue: 0,0:09:43.73,0:09:45.11,Main,Gabiru,0,0,0,,Yes!
 Dialogue: 0,0:09:46.77,0:09:48.36,Main,Abiru,0,0,0,,My foolish son...
-Dialogue: 0,0:09:51.11,0:09:52.74,Main,Yashichi,0,0,0,,Sir Gabiru...
+Dialogue: 0,0:09:51.11,0:09:52.74,Main,Yashichi,0,0,0,,Sir Gabil...
 Dialogue: 0,0:09:52.74,0:09:54.41,Main,Sukero,0,0,0,,I'm so glad he forgave him!
 Dialogue: 0,0:09:54.41,0:09:55.37,Main,Kakushin,0,0,0,,Indeed!
 Dialogue: 0,0:09:56.49,0:09:58.66,Main,Rigurd,0,0,0,,This is the last group of the day.
-Dialogue: 0,0:09:59.37,0:10:01.41,Main,Rimuru,0,0,0,,Trya-san and Doris-san?
+Dialogue: 0,0:09:59.37,0:10:01.41,Main,Rimuru,0,0,0,,Traya-san and Doreth-san?
 Dialogue: 0,0:10:01.41,0:10:02.92,Main,Rimuru,0,0,0,,Long time no see! How've you been?
 Dialogue: 0,0:10:03.25,0:10:04.25,Main,Trya,0,0,0,,Great Rimuru...
 Dialogue: 0,0:10:04.25,0:10:06.17,Main,Doris,0,0,0,,We have an important matter to discuss.
@@ -558,7 +558,7 @@ Dialogue: 0,0:21:56.09,0:21:58.76,Main,Elder Elf,0,0,0,,I find it hard to believ
 Dialogue: 0,0:22:02.01,0:22:04.76,Flashback,Rimuru,0,0,0,,Man, taking elves as slaves, huh?
 Dialogue: 0,0:22:04.76,0:22:07.43,Flashback,Rimuru,0,0,0,,Some people have some pretty cruel ideas.
 Dialogue: 0,0:22:09.56,0:22:10.56,Italics,Rimuru,0,0,0,,Soei,
-Dialogue: 0,0:22:10.81,0:22:13.86,Italics,Rimuru,0,0,0,,look into a guy called \NViscount Kazak in Blumund.
+Dialogue: 0,0:22:10.81,0:22:13.86,Italics,Rimuru,0,0,0,,look into a guy called \NViscount Cazac in Blumund.
 Dialogue: 0,0:22:14.19,0:22:14.90,Italics,Soei,0,0,0,,Understood.
 Dialogue: 0,0:22:19.78,0:22:23.07,Main,Rimuru,0,0,0,,Whew, day three. It's finally almost over...
 Dialogue: 0,0:22:23.07,0:22:25.33,Main,Rimuru,0,0,0,,Geld, is Diablo back, too?
@@ -567,7 +567,7 @@ Dialogue: 0,0:22:27.87,0:22:30.41,Main,Geld,0,0,0,,so he will be able to \Nsee y
 Dialogue: 0,0:22:30.66,0:22:31.75,Main,Diablo,0,0,0,,Great Rimuru!
 Dialogue: 0,0:22:32.12,0:22:34.50,Main,Diablo,0,0,0,,As always, you present \Nyourself with such dignity!
 Dialogue: 0,0:22:34.50,0:22:39.51,Main,Diablo,0,0,0,,I am so overjoyed to see you again, \NI feel my chest is about to burst!
-Dialogue: 0,0:22:39.51,0:22:42.80,Main,Rimuru,0,0,0,,I wanted to get your report \Non what's going on in Falmuth...
+Dialogue: 0,0:22:39.51,0:22:42.80,Main,Rimuru,0,0,0,,I wanted to get your report \Non what's going on in Farmus...
 Dialogue: 0,0:22:43.22,0:22:46.80,Main,Rimuru,0,0,0,,{\fad(0,517)}But it looks like today's \Naudience might be the toughest.
 Dialogue: 0,0:22:47.18,0:22:50.52,Main,Rimuru,0,0,0,,I mean, it's with...
 Dialogue: 0,0:22:51.43,0:22:53.14,Main,Rimuru,0,0,0,,the Tengu clan.

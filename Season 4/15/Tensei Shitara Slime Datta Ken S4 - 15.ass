@@ -174,12 +174,12 @@ Dialogue: 0,0:08:41.38,0:08:43.17,Main,Laplace,0,0,0,,So that's why there's noth
 Dialogue: 0,0:08:43.17,0:08:44.57,Main,Leon,0,0,0,,These children...
 Dialogue: 0,0:08:44.57,0:08:45.13,Main,Laplace,0,0,0,,Wha?
 Dialogue: 0,0:08:45.13,0:08:47.38,Main,Leon,0,0,0,,What are their names?
-Dialogue: 0,0:08:47.80,0:08:54.76,Main,Footman,0,0,0,,Ken Mizaru, Ryozeki, Gail Ribus,\NAlison, and Kurobe Hoeru.
+Dialogue: 0,0:08:47.80,0:08:54.76,Main,Footman,0,0,0,,Ken Mizerre, Ryozeki, Gale Gibbs,\NAlison, and Scoey Colbert.
 Dialogue: 0,0:08:56.39,0:08:59.39,Main,Laplace,0,0,0,,Yeah! Somethin' like that!
 Dialogue: 0,0:08:59.39,0:09:03.77,Main,Laplace,0,0,0,,I doubt yer interested in merchandise\Nya can't get yer hands on, though.
 Dialogue: 0,0:09:04.94,0:09:07.03,Main,Leon,0,0,0,,Are those names accurate?
 Dialogue: 0,0:09:07.03,0:09:08.32,Main,Laplace,0,0,0,,Eh?
-Dialogue: 0,0:09:08.65,0:09:12.70,Main,Leon,0,0,0,,Is it truly Kurobe and not Chloe?
+Dialogue: 0,0:09:08.65,0:09:12.70,Main,Leon,0,0,0,,Is it truly Scoey and not Chloe?
 Dialogue: 0,0:09:13.58,0:09:16.72,Italics,Laplace INT,0,0,0,,Wow, he's gettin' awful heated.
 Dialogue: 0,0:09:17.08,0:09:18.91,Main,Tear,0,0,0,,I am terribly sorry.
 Dialogue: 0,0:09:18.91,0:09:21.58,Main,Tear,0,0,0,,All of those names are inaccurate.
@@ -279,8 +279,8 @@ Dialogue: 0,0:14:33.98,0:14:36.61,Main,Footman,0,0,0,,Then again, come to think 
 Dialogue: 0,0:14:36.94,0:14:38.36,Main,Kagali,0,0,0,,Did something happen?
 Dialogue: 0,0:14:38.36,0:14:39.48,Main,Footman,0,0,0,,Well...
 Dialogue: 0,0:14:39.48,0:14:42.74,Main,Footman,0,0,0,,he tried to confirm the\Nnames of the children.
-Dialogue: 0,0:14:42.74,0:14:45.11,Main,Footman,0,0,0,,When I said "Kurobe Hoeru,"
-Dialogue: 0,0:14:45.49,0:14:49.37,Main,Footman,0,0,0,,he asked if I was sure it was\N"Kurobe" and not "Chloe."
+Dialogue: 0,0:14:42.74,0:14:45.11,Main,Footman,0,0,0,,When I said "Scoey Colbert,"
+Dialogue: 0,0:14:45.49,0:14:49.37,Main,Footman,0,0,0,,he asked if I was sure it was\N"Scoey" and not "Chloe."
 Dialogue: 0,0:14:50.50,0:14:52.54,Main,Laplace,0,0,0,,No use worryin' about that, Footman.
 Dialogue: 0,0:14:52.54,0:14:55.38,Main,Laplace,0,0,0,,That man's just nervous by nature.
 Dialogue: 0,0:14:55.71,0:14:57.17,Main,Yuuki,0,0,0,,What do you think?

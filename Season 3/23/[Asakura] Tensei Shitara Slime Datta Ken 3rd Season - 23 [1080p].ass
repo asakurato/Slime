@@ -87,7 +87,7 @@ Dialogue: 0,0:02:36.30,0:02:38.26,Main,Basson,0,0,0,,So long as you and I are te
 Dialogue: 0,0:02:38.26,0:02:41.27,Main,Basson,0,0,0,,our party, Great Lightning, is unbeatable!
 Dialogue: 0,0:02:41.72,0:02:43.23,Main,Rimuru,0,0,0,,Who the heck are those guys?
 Dialogue: 0,0:02:43.64,0:02:45.65,Main,Rimuru,0,0,0,,Well, they sound fun, so whatever.
-Dialogue: 0,0:02:46.02,0:02:51.86,Main,Soka,0,0,0,,Next up, your very own friendly \Ntrio of Eren, Kaval, and Gido!
+Dialogue: 0,0:02:46.02,0:02:51.86,Main,Soka,0,0,0,,Next up, your very own friendly \Ntrio of Elen, Kabal, and Gido!
 Dialogue: 0,0:02:51.86,0:02:53.82,Main,Gido,0,0,0,,We're really doin' this?
 Dialogue: 0,0:02:54.28,0:02:56.03,Main,Eren,0,0,0,,Of course we are!
 Dialogue: 0,0:02:56.03,0:02:58.62,Main,Eren,0,0,0,,We haven't done any \Nadventuring at all lately!
@@ -95,10 +95,10 @@ Dialogue: 0,0:02:58.62,0:03:00.54,Main,Eren,0,0,0,,I've been waiting for this da
 Dialogue: 0,0:03:00.54,0:03:05.25,Main,Kaval,0,0,0,,Just so I know... as the party leader, \Ndo I have any say here?
 Dialogue: 0,0:03:05.25,0:03:06.04,Main,Kaval,0,0,0,,I do, right?
 Dialogue: 0,0:03:06.04,0:03:09.46,Main,Eren,0,0,0,,Of course you don't! \NThis decision's already made!
-Dialogue: 0,0:03:09.46,0:03:11.67,Main,Erald,0,0,0,,Eren, my baby!
+Dialogue: 0,0:03:09.46,0:03:11.67,Main,Erald,0,0,0,,Elen, my baby!
 Dialogue: 0,0:03:11.67,0:03:13.80,Main,Erald,0,0,0,,You said you were coming back home!
 Dialogue: 0,0:03:14.22,0:03:15.13,Main,Elmesia,0,0,0,,Be quiet.
-Dialogue: 0,0:03:16.55,0:03:18.80,Main,Rimuru,0,0,0,,I wasn't expecting Eren and her buddies.
+Dialogue: 0,0:03:16.55,0:03:18.80,Main,Rimuru,0,0,0,,I wasn't expecting Elen and her buddies.
 Dialogue: 0,0:03:19.10,0:03:22.10,Main,Soka,0,0,0,,And our third party needs no introduction!
 Dialogue: 0,0:03:22.10,0:03:25.81,Main,Soka,0,0,0,,The Lightspeed Hero, \NMasayuki, and his companions!
 Dialogue: 0,0:03:25.81,0:03:34.94,Main - Top,Crowd,0,0,0,,Masayuki! Masayuki! Masayuki!
@@ -192,12 +192,12 @@ Dialogue: 0,0:08:04.92,0:08:09.18,Main,Ramiris,0,0,0,,B-But there were even nast
 Dialogue: 0,0:08:09.18,0:08:12.72,Main,Ramiris,0,0,0,,So I thought maybe you'd \Nforgotten to place them!
 Dialogue: 0,0:08:12.72,0:08:15.02,Main,Ramiris,0,0,0,,I had good intentions! I swear!
 Dialogue: 0,0:08:15.02,0:08:16.77,Main,Rimuru,0,0,0,,Well, no one asked!
-Dialogue: 0,0:08:17.64,0:08:19.98,Main,Soka,0,0,0,,Team Kaval is coming along well.
+Dialogue: 0,0:08:17.64,0:08:19.98,Main,Soka,0,0,0,,Team Kabal is coming along well.
 Dialogue: 0,0:08:19.98,0:08:21.98,Main,Soka,0,0,0,,They're even writing down what they learn.
 Dialogue: 0,0:08:21.98,0:08:23.48,Main,Soka,0,0,0,,A model conquest!
 Dialogue: 0,0:08:23.48,0:08:25.03,Italics,Gido,0,0,0,,I think it's this way.
 Dialogue: 0,0:08:26.74,0:08:30.03,Main,Soka,0,0,0,,They've already found \Ntheir third treasure chest!
-Dialogue: 0,0:08:30.31,0:08:33.08,Main,Rimuru,0,0,0,,Oh, Eren's team is doing really well.
+Dialogue: 0,0:08:30.31,0:08:33.08,Main,Rimuru,0,0,0,,Oh, Elen's team is doing really well.
 Dialogue: 0,0:08:33.45,0:08:35.50,Main,Rimuru,0,0,0,,They haven't fallen into any pitfalls,
 Dialogue: 0,0:08:35.50,0:08:37.83,Main,Rimuru,0,0,0,,and they're avoiding all \Nthe traps I set, too.
 Dialogue: 0,0:08:38.80,0:08:40.71,Main,Rimuru,0,0,0,,Huh? Hey, Ramiris...
@@ -205,10 +205,10 @@ Dialogue: 0,0:08:40.71,0:08:42.50,Main,Ramiris,0,0,0,,H-How may I help you?
 Dialogue: 0,0:08:43.00,0:08:45.13,Main,Rimuru,0,0,0,,I trust you.
 Dialogue: 0,0:08:45.13,0:08:47.72,Main,Rimuru,0,0,0,,You wouldn't hide anything from me, right?
 Dialogue: 0,0:08:47.72,0:08:49.84,Main,Ramiris,0,0,0,,Of course not, Rimuru!
-Dialogue: 0,0:08:50.17,0:08:53.99,Main,Rimuru,0,0,0,,Then I'll ask this: did you \Ndo something to Eren's party?
+Dialogue: 0,0:08:50.17,0:08:53.99,Main,Rimuru,0,0,0,,Then I'll ask this: did you \Ndo something to Elen's party?
 Dialogue: 0,0:08:53.99,0:08:56.52,Main,Ramiris,0,0,0,,W-Well, the truth is...
 Dialogue: 0,0:08:56.52,0:08:58.64,Main,Rimuru,0,0,0,,Not again! What did you do?
-Dialogue: 0,0:08:58.64,0:09:04.15,Main,Ramiris,0,0,0,,Oh, well... I had Eren bring us snacks...
+Dialogue: 0,0:08:58.64,0:09:04.15,Main,Ramiris,0,0,0,,Oh, well... I had Elen bring us snacks...
 Dialogue: 0,0:09:04.36,0:09:06.90,Flashback,Eren,0,0,0,,Hi, everyone!
 Dialogue: 0,0:09:06.90,0:09:08.82,Flashback,Eren,0,0,0,,I brought you a snack!
 Dialogue: 0,0:09:08.82,0:09:11.11,Flashback,Eren,0,0,0,,It's a cake made by Mr. Yoshida!
@@ -224,7 +224,7 @@ Dialogue: 0,0:09:29.34,0:09:31.38,Italics,Rimuru,0,0,0,,This is obvious bribery.
 Dialogue: 0,0:09:31.38,0:09:34.01,Italics,Rimuru,0,0,0,,So this is how quickly \Ncorruption spreads...
 Dialogue: 0,0:09:34.72,0:09:37.97,Main,Rimuru,0,0,0,,Oh, well. It's only for the first floor.
 Dialogue: 0,0:09:37.97,0:09:41.64,Main,Rimuru,0,0,0,,None of the really useful treasures \Nare on this floor, anyway.
-Dialogue: 0,0:09:41.64,0:09:46.11,Main,Soka,0,0,0,,Team Kaval seems to be doing \Na good job finding treasure chests.
+Dialogue: 0,0:09:41.64,0:09:46.11,Main,Soka,0,0,0,,Team Kabal seems to be doing \Na good job finding treasure chests.
 Dialogue: 0,0:09:46.11,0:09:50.45,Main,Mjöllmile,0,0,0,,It looks like there are small rooms \Nthat house treasure chests.
 Dialogue: 0,0:09:50.45,0:09:54.12,Main,Mjöllmile,0,0,0,,But I'm told some of them are traps, \Nso they'd best be careful.
 Dialogue: 0,0:09:54.45,0:09:57.49,Main,Mjöllmile,0,0,0,,There are three types of treasure chests: \Ngold, silver, and bronze.
@@ -251,7 +251,7 @@ Dialogue: 0,0:10:59.85,0:11:02.52,Main,Rimuru,0,0,0,,Only bronze treasure chests
 Dialogue: 0,0:11:02.52,0:11:05.06,Main,Rimuru,0,0,0,,Uh, you didn't mess with \Nwhat's in them, did you?
 Dialogue: 0,0:11:05.06,0:11:06.87,Main,Ramiris,0,0,0,,No, sir, I did not!
 Dialogue: 0,0:11:06.87,0:11:08.02,Main,Rimuru,0,0,0,,Okay, good.
-Dialogue: 0,0:11:08.39,0:11:12.82,Main,Rimuru,0,0,0,,Eren's party and their model conquest \Nis good promotion in itself.
+Dialogue: 0,0:11:08.39,0:11:12.82,Main,Rimuru,0,0,0,,Elen's party and their model conquest \Nis good promotion in itself.
 Dialogue: 0,0:11:13.21,0:11:14.82,Main,Rimuru,0,0,0,,How's Masayuki doing, anyway?
 Dialogue: 0,0:11:14.82,0:11:17.07,Main,Soka,0,0,0,,Oh, my! This is remarkable!
 Dialogue: 0,0:11:17.07,0:11:21.20,Main,Soka,0,0,0,,Team Lightspeed has already \Nreached the third floor!
@@ -300,17 +300,17 @@ Dialogue: 0,0:13:48.98,0:13:50.56,Main,Basson,0,0,0,,Y-You'd better believe it!
 Dialogue: 0,0:13:52.56,0:13:54.40,Main,Rimuru,0,0,0,,How many times does this make?
 Dialogue: 0,0:13:54.40,0:13:57.90,Main,Shion,0,0,0,,Last time, they all fell \Nfor a sleeping gas trap.
 Dialogue: 0,0:13:57.90,0:13:59.19,Main,Rimuru,0,0,0,,They suck at this.
-Dialogue: 0,0:13:59.65,0:14:02.95,Main,Rimuru,0,0,0,,Anyway, is Eren's party \Nstill on the first floor?
+Dialogue: 0,0:13:59.65,0:14:02.95,Main,Rimuru,0,0,0,,Anyway, is Elen's party \Nstill on the first floor?
 Dialogue: 0,0:14:02.95,0:14:05.45,Main,Rimuru,0,0,0,,They're being a little {\i1}too{\i0} careful now.
 Dialogue: 0,0:14:05.45,0:14:08.58,Italics,Eren,0,0,0,,We've got enough potions now. \NWe're set, right?
 Dialogue: 0,0:14:08.58,0:14:09.95,Italics,Gido,0,0,0,,Are we really going?
 Dialogue: 0,0:14:09.95,0:14:10.62,Italics,Kaval,0,0,0,,Do I have a say?
 Dialogue: 0,0:14:10.62,0:14:11.71,Italics,Eren,0,0,0,,Let's go!
 Dialogue: 0,0:14:12.04,0:14:15.34,Italics,Eren,0,0,0,,We're after the big one!
-Dialogue: 0,0:14:15.34,0:14:18.59,Main,Soka,0,0,0,,Oh! It looks like Team Kaval \Nis making a move!
+Dialogue: 0,0:14:15.34,0:14:18.59,Main,Soka,0,0,0,,Oh! It looks like Team Kabal \Nis making a move!
 Dialogue: 0,0:14:24.22,0:14:26.68,Main,Soka,0,0,0,,In a drastic turn from their \Ncareful progress thus far,
 Dialogue: 0,0:14:26.68,0:14:28.85,Main,Soka,0,0,0,,they're shooting right \Nfor the lower floors now!
-Dialogue: 0,0:14:29.14,0:14:31.27,Main,Erald,0,0,0,,My little Eren!
+Dialogue: 0,0:14:29.14,0:14:31.27,Main,Erald,0,0,0,,My little Elen!
 Dialogue: 0,0:14:31.27,0:14:35.61,Main,Mjöllmile,0,0,0,,Hmm... Is this part of a strategy \Nto find better treasures?
 Dialogue: 0,0:14:35.61,0:14:38.53,Main,Soka,0,0,0,,Do silver chests occasionally \Nhold rare items, as well?
 Dialogue: 0,0:14:38.53,0:14:41.32,Main,Mjöllmile,0,0,0,,Yes, but you can't find them \Njust by looking for them.
@@ -332,19 +332,19 @@ Dialogue: 0,0:15:22.74,0:15:24.61,Italics,Rimuru,0,0,0,,I gotta stay positive ab
 Dialogue: 0,0:15:24.61,0:15:26.87,Italics,Rimuru,0,0,0,,There are some pretty \Nnasty monsters in there,
 Dialogue: 0,0:15:26.87,0:15:30.27,Italics,Rimuru,0,0,0,,but if they know about them, \Nthey can prepare for them.
 Dialogue: 0,0:15:32.20,0:15:34.83,Italics,Gido,0,0,0,,Oh, imagine that! It's a giant bat!
-Dialogue: 0,0:15:34.83,0:15:37.46,Italics,Eren,0,0,0,,Don't panic! Kaval, I'm counting on you!
+Dialogue: 0,0:15:34.83,0:15:37.46,Italics,Eren,0,0,0,,Don't panic! Kabal, I'm counting on you!
 Dialogue: 0,0:15:37.46,0:15:39.84,Italics,Kaval,0,0,0,,I don't want it sucking my blood, though...
 Dialogue: 0,0:15:39.84,0:15:42.84,Italics,Rimuru,0,0,0,,That looks a bit forced, but... okay...
 Dialogue: 0,0:15:44.59,0:15:46.26,Italics,Eren,0,0,0,,Here goes!
 Dialogue: 0,0:15:49.10,0:15:51.60,Italics,Eren,0,0,0,,Icicle Shot!
 Dialogue: 0,0:15:56.81,0:15:58.90,Italics,Kaval,0,0,0,,Th-That was a close one.
-Dialogue: 0,0:15:59.19,0:16:01.40,Main,Erald,0,0,0,,My sweet Eren! You're the best—
+Dialogue: 0,0:15:59.19,0:16:01.40,Main,Erald,0,0,0,,My sweet Elen! You're the best—
 Dialogue: 0,0:16:01.40,0:16:02.65,Main,Elmesia,0,0,0,,Pipe down.
 Dialogue: 0,0:16:01.40,0:16:02.65,Main,Erald,0,0,0,,Ow!
 Dialogue: 0,0:16:02.65,0:16:05.95,Main,Rimuru,0,0,0,,Hmm... When I see it this way, \Nmaybe we made it too easy...
 Dialogue: 0,0:16:05.95,0:16:06.95,Main,Ramiris,0,0,0,,Yeah, maybe.
 Dialogue: 0,0:16:06.95,0:16:11.78,Main,Ramiris,0,0,0,,For Basson's party, it might have been \Na life-or-death battle,
-Dialogue: 0,0:16:11.78,0:16:15.33,Main,Ramiris,0,0,0,,but if you consider Eren's party \Nthe benchmark...
+Dialogue: 0,0:16:11.78,0:16:15.33,Main,Ramiris,0,0,0,,but if you consider Elen's party \Nthe benchmark...
 Dialogue: 0,0:16:15.33,0:16:16.87,Main,Rimuru,0,0,0,,You shouldn't be saying all this!
 Dialogue: 0,0:16:19.83,0:16:21.21,Italics,Gido,0,0,0,,It's a sword.
 Dialogue: 0,0:16:21.21,0:16:22.21,Italics,Kaval,0,0,0,,A sword?!
@@ -360,12 +360,12 @@ Dialogue: 0,0:16:40.19,0:16:41.86,Main,Mjöllmile,0,0,0,,None of the gold chests
 Dialogue: 0,0:16:41.86,0:16:45.07,Main,Mjöllmile,0,0,0,,Those are the words of Great Rimuru himself!
 Dialogue: 0,0:16:50.74,0:16:51.78,Main,Eren,0,0,0,,We're back!
 Dialogue: 0,0:16:51.78,0:16:52.70,Main,Soka,0,0,0,,Wow!
-Dialogue: 0,0:16:52.70,0:16:56.96,Main,Soka,0,0,0,,Team Kaval has made their way back \Nbefore the time limit!
+Dialogue: 0,0:16:52.70,0:16:56.96,Main,Soka,0,0,0,,Team Kabal has made their way back \Nbefore the time limit!
 Dialogue: 0,0:16:56.96,0:16:58.81,Main,Soka,0,0,0,,Good work in there!
 Dialogue: 0,0:16:58.81,0:17:02.21,Main,Eren,0,0,0,,We managed to get some \Ntreasure, too! It was fun!
 Dialogue: 0,0:17:02.67,0:17:03.67,Main,Rimuru,0,0,0,,Sheesh...
 Dialogue: 0,0:17:03.67,0:17:05.96,Main,Rimuru,0,0,0,,I don't know if I should \Ncall them calculating or...
-Dialogue: 0,0:17:05.96,0:17:08.97,Main,Erald,0,0,0,,I'm so glad my little Eren is safe...
+Dialogue: 0,0:17:05.96,0:17:08.97,Main,Erald,0,0,0,,I'm so glad my little Elen is safe...
 Dialogue: 0,0:17:09.38,0:17:11.72,Main,AdventurerA,0,0,0,,I bet we could make it at least that far.
 Dialogue: 0,0:17:11.72,0:17:13.83,Main,AdventurerB,0,0,0,,Yeah, and if we die, we'll just come back.
 Dialogue: 0,0:17:13.83,0:17:16.56,Main,AdventurerA,0,0,0,,And we can get magicrystals \Nfor defeating monsters!

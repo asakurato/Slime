@@ -98,7 +98,7 @@ Dialogue: 0,0:02:41.93,0:02:44.31,Main,Hinata,0,0,0,,You kids wouldn't be oppose
 Dialogue: 0,0:02:44.31,0:02:45.73,Main,Kenya,0,0,0,,Of course not!
 Dialogue: 0,0:02:45.73,0:02:46.56,Main,Ryota,0,0,0,,Ken-chan...
 Dialogue: 0,0:02:46.56,0:02:47.94,Main,Gale,0,0,0,,Please take the job!
-Dialogue: 0,0:02:47.94,0:02:49.32,Main,Ryota,0,0,0,,Gale-kun, too?
+Dialogue: 0,0:02:47.94,0:02:49.32,Main,Ryota,0,0,0,,Gail-kun, too?
 Dialogue: 0,0:02:49.70,0:02:51.48,Main,Ryota,0,0,0,,Well, then... I'm in, too.
 Dialogue: 0,0:02:51.65,0:02:54.36,Main,Alice,0,0,0,,I've looked up to you for so long!
 Dialogue: 0,0:02:54.36,0:02:55.95,Main,Alice,0,0,0,,I'm so happy to meet you!
@@ -260,7 +260,7 @@ Dialogue: 0,0:10:24.90,0:10:28.82,Main,Vesta,0,0,0,,but one that mutated {\i1}be
 Dialogue: 0,0:10:29.23,0:10:32.61,Main,Vesta,0,0,0,,That is the true identity \Nof the hipokute herb!
 Dialogue: 0,0:10:34.11,0:10:36.91,Main,Jeff,0,0,0,,Th-This is a huge discovery!
 Dialogue: 0,0:10:36.91,0:10:37.78,Main,Jeff,0,0,0,,This is...
-Dialogue: 0,0:10:37.78,0:10:42.08,Main,Jeff,0,0,0,,This is not the proper venue to \Nannounce a discovery like this, Vesta!
+Dialogue: 0,0:10:37.78,0:10:42.08,Main,Jeff,0,0,0,,This is not the proper venue to \Nannounce a discovery like this, Vester!
 Dialogue: 0,0:10:42.46,0:10:43.21,Main,Jeff,0,0,0,,You...
 Dialogue: 0,0:10:43.21,0:10:46.33,Main,Jeff,0,0,0,,You should have announced it \Nat a more appropriate event,
 Dialogue: 0,0:10:46.33,0:10:47.75,Main,Jeff,0,0,0,,like an academic conference!
@@ -1499,7 +1499,7 @@ Dialogue: 0,0:16:43.48,0:16:47.78,Main,Mjöllmile,0,0,0,,The small retail trader
 Dialogue: 0,0:16:48.09,0:16:49.86,Main,Rimuru,0,0,0,,Wait, that can't be right.
 Dialogue: 0,0:16:49.86,0:16:53.58,Main,Rimuru,0,0,0,,Don't we have the money and treasure \Nwe recovered from Clayman's castle?
 Dialogue: 0,0:16:53.97,0:16:56.70,Main,Diablo,0,0,0,,And what of the 1,500 stellar \Ngold coins in reparations
-Dialogue: 0,0:16:56.70,0:16:59.37,Main,Diablo,0,0,0,,that I collected from \Nthe Kingdom of Falmuth?
+Dialogue: 0,0:16:56.70,0:16:59.37,Main,Diablo,0,0,0,,that I collected from \Nthe Kingdom of Farmus?
 Dialogue: 0,0:16:59.37,0:17:00.29,Main,Rimuru,0,0,0,,Yeah!
 Dialogue: 0,0:17:00.29,0:17:03.96,Main,Rimuru,0,0,0,,With that much, we could throw \Na hundred festivals with change to spare!
 Dialogue: 0,0:17:04.33,0:17:06.84,Main,Mjöllmile,0,0,0,,It's not a budget issue.
@@ -3844,7 +3844,7 @@ Dialogue: 0,0:18:08.65,0:18:12.57,Main,Rimuru,0,0,0,,It means someone's trying \
 Dialogue: 0,0:18:12.57,0:18:14.20,Main,Mjöllmile,0,0,0,,I do believe so.
 Dialogue: 0,0:18:14.20,0:18:16.70,Main,Mjöllmile,0,0,0,,According to the rules set by the council,
 Dialogue: 0,0:18:16.70,0:18:22.54,Main,Mjöllmile,0,0,0,,monetary payments must be made using \Ncoins minted in the Dwarven Kingdom.
-Dialogue: 0,0:18:22.54,0:18:27.30,Main,Mjöllmile,0,0,0,,By the standards of the Western Provinces, \Nthe traders' demands are legitimate.
+Dialogue: 0,0:18:22.54,0:18:27.30,Main,Mjöllmile,0,0,0,,By the standards of the Western Nations, \Nthe traders' demands are legitimate.
 Dialogue: 0,0:18:27.57,0:18:33.30,Main,Benimaru,0,0,0,,So they won't agree easily if we explain \Nthat these are our own country's rules?
 Dialogue: 0,0:18:31.80,0:18:33.30,Main - Top,Mjöllmile,0,0,0,,Not a chance!
 Dialogue: 0,0:18:33.30,0:18:39.22,Main,Diablo,0,0,0,,It is also possible that they are \Nall colluding to create this problem.
@@ -3853,11 +3853,11 @@ Dialogue: 0,0:18:42.81,0:18:46.56,Main,Mjöllmile,0,0,0,,This is a method being 
 Dialogue: 0,0:18:46.56,0:18:52.45,Main,Mjöllmile,0,0,0,,I find it hard to believe their only goal \Nis to tank this country's reputation.
 Dialogue: 0,0:18:52.86,0:18:56.16,Main,Shion,0,0,0,,And we can't simply force them \Nto abide by our rules?
 Dialogue: 0,0:18:56.91,0:18:57.62,Main,Rimuru,0,0,0,,Right.
-Dialogue: 0,0:18:57.91,0:19:03.29,Main,Rimuru,0,0,0,,If we do that, the Western Provinces \Nmight not accept us as an ally.
+Dialogue: 0,0:18:57.91,0:19:03.29,Main,Rimuru,0,0,0,,If we do that, the Western Nations \Nmight not accept us as an ally.
 Dialogue: 0,0:19:04.29,0:19:07.96,Main,Rimuru,0,0,0,,Since we want to get along with humans,
 Dialogue: 0,0:19:07.96,0:19:11.21,Main,Rimuru,0,0,0,,that's the one thing we want to avoid doing.
 Dialogue: 0,0:19:11.63,0:19:14.38,Main,Shion,0,0,0,,But, Great Rimuru, your vision involves
-Dialogue: 0,0:19:14.38,0:19:19.93,Main,Shion,0,0,0,,Thalion, Blumund, Dwargon, \NFalmuth—excuse me, Falmenace—
+Dialogue: 0,0:19:14.38,0:19:19.93,Main,Shion,0,0,0,,Thalion, Blumund, Dwargon, \NFarmus—excuse me, Farminus—
 Dialogue: 0,0:19:19.93,0:19:22.67,Main,Shion,0,0,0,,and the territory that \NDemon Lord Milim rules over
 Dialogue: 0,0:19:22.67,0:19:26.19,Main,Shion,0,0,0,,coming together to form \Na co-prosperity sphere, right?
 Dialogue: 0,0:19:24.14,0:19:24.18,Signs,Text,0,0,0,,{=310=313}{\fade(255,0,255,0,818,4590,4590)\blur1\fnSource Han Serif CN Heavy Strp\fscx76.59\fscy76.59\pos(1317.53,578.47)\bord4.79\3c&H67B5C7&\c&H6BB6C8&\1a&HFF&}Co-Prosperity\NSphere

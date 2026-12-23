@@ -24,6 +24,7 @@ Video Position: 3748
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: OP2S3,LT Crafted,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,15,15,30,1
+Style: ED2S3,Seagull Md BT,66,&H00FFFFFF,&H000000FF,&H00D38CF2,&H00BA79D6,0,0,0,0,100,85,0,0,1,3,3,8,15,15,40,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

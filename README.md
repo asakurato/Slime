@@ -1,2 +1,2 @@
 # Slime
- Slime Season 3 and Season 4
+ Slime Seasons 1-4

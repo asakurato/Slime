@@ -32916,7 +32916,7 @@ Dialogue: 9,0:23:56.33,0:23:56.37,FormalF,Title,0,0,0,,{\an4\pos(1049.99,672.66)
 Dialogue: 9,0:23:56.37,0:23:56.42,FormalF,Title,0,0,0,,{\an4\pos(1049.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}Feel{\c&H55759D&}iq{\alpha&HFF&}g
 Dialogue: 9,0:23:56.42,0:23:56.46,FormalF,Title,0,0,0,,{\an4\pos(1049.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}Feel{\c&H8DAAC0&}inr
 Dialogue: 9,0:23:56.46,0:23:59.92,FormalF,Title,0,0,0,,{\an4\pos(1049.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}Feeling
-Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Line,0,0,0,,{\an4\pos(1063.26,721.59)\fscx340\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1053.13,612.8,1078.86,757.23)\t(0,649,1\clip(1053.13,612.8,1305.07,774.77))}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Line,0,0,0,,{\an4\pos(1063.26,721.59)\fscx340\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1053.13,612.8,1078.86,757.23)\t(0,649,1,\clip(1053.13,612.8,1305.07,774.77))}m 0 0 l 100 0 100 100 0 100
 
 [Aegisub Extradata]
 Data: 0,a-mo,e{"originalText"#3A"{\\blur0.6\\c&HB6D1E3&\\fscx70\\fscy70\\pos(954.92#2C398.2)\\t(22#2C64#2C1#2C\\alpha&HFF&)\\t(64#2C106#2C1#2C\\c&H6F74B7&)\\t(64#2C106#2C1#2C\\alpha&H00&)\\t(106#2C147#2C1#2C\\c&HB6D1E3&)}Negative"#2C"uuid"#3A"376a8579-badd-453e-bea4-eeec4aa088f3"}

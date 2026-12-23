@@ -32904,7 +32904,7 @@ Dialogue: 1,0:05:07.16,0:05:07.20,Skills,Text,0,0,0,,{\an4\blur0.7\c&HB2D6E5&\fs
 Dialogue: 1,0:05:07.20,0:05:07.25,Skills,Text,0,0,0,,{\an4\blur0.7\c&HB2D6E5&\fscx135\fscy135\bord0\4a&HFF&\pos(786.354,932.27)}Existence V{\c&H72999F&}alq
 Dialogue: 0,0:05:07.25,0:05:10.37,Skills,Text,0,0,0,,{\an4\blur6\fscx135\fscy135\bord9\3c&H000000&\c&H000000&\1a&HFF&\pos(786.354,932.27)}Existence Value
 Dialogue: 1,0:05:07.25,0:05:10.37,Skills,Text,0,0,0,,{\an4\blur0.7\c&HB2D6E5&\fscx135\fscy135\bord0\4a&HFF&\pos(786.354,932.27)}Existence Value
-Dialogue: 4,0:05:07.12,0:05:10.37,FormalF,Line,0,0,0,,{\an4\pos(789.26,971.59)\fscx450\fscy6\c&HC2DBE3&\4c&HC5B14A&\blur0.5\p1\clip(775.25,960.71,818.51,983.52)\t(20,349,0.5\clip(775.25,960.71,1257.59,988.2)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:05:07.12,0:05:10.37,FormalF,Line,0,0,0,,{\an4\pos(789.26,971.59)\fscx450\fscy6\c&HC2DBE3&\4c&HC5B14A&\blur0.5\p1\clip(775.25,960.71,818.51,983.52)\t(20,349,0.5,\clip(775.25,960.71,1257.59,988.2))}m 0 0 l 100 0 100 100 0 100
 Dialogue: 0,0:05:07.79,0:05:10.37,Skills,Text,0,0,0,,{\blur6\fscx135\fscy135\bord9\3c&H000000&\c&H000000&\pos(1009.99,1059.28)}Incomparably higher
 Dialogue: 1,0:05:07.79,0:05:10.37,Skills,Text,0,0,0,,{=7}{\blur0.7\c&HB2D6E5&\fscx135\fscy135\bord0\4a&HFF&\pos(1009.99,1059.28)\t(18,60,1,\alpha&HFF&)\t(60,143,1,\alpha&H00&)}Incomparably higher
 Dialogue: 0,0:09:34.93,0:09:35.85,Skills,Text,0,0,0,,{=1}{\fad(0,149)\alpha&H00&\an5\fscx100\fscy100\blur0.6\c&HC6DCE8&\frz315.6\pos(1102.72,503.97)\t(62,103,1,\alpha&HFF&)\t(103,228,1,\alpha&H00&)\t(562,687,1,\blur4)\t(687,771,1,\blur0.8)\t(771,896,1,\blur5)}Notice
@@ -33221,7 +33221,7 @@ Dialogue: 4,0:23:56.29,0:23:56.33,FormalF,Box,0,0,0,,{\an6\pos(1236.09,678.06)\f
 Dialogue: 4,0:23:56.33,0:23:56.37,FormalF,Box,0,0,0,,{\an6\pos(1236.09,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(798.66,617.92,1234.14,732.22)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 4,0:23:56.37,0:23:59.96,FormalF,Box,0,0,0,,{\an6\pos(1236.09,678.06)\fscx400\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1}m 0 0 l 100 0 100 100 0 100
 Dialogue: 9,0:23:56.37,0:23:59.96,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HBFD9E2&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8.7\pos(1249.62,671.92)\2a&HFF&\ko3.8}H{\ko3.8}o{\ko3.8}p{\ko3.8}e
-Dialogue: 4,0:23:56.37,0:23:59.96,FormalF,Line,0,0,0,,{\an4\pos(1259.26,721.59)\fscx320\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1254.12,617.61,1275.47,744.91)\t(20,729,0.5\clip(1254.12,617.61,1535.65,757.2)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.37,0:23:59.96,FormalF,Line,0,0,0,,{\an4\pos(1259.26,721.59)\fscx320\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1254.12,617.61,1275.47,744.91)\t(20,729,0.5,\clip(1254.12,617.61,1535.65,757.2))}m 0 0 l 100 0 100 100 0 100
 
 [Aegisub Extradata]
 Data: 1,a-mo,e{"uuid"#3A"1761e814-5871-4983-b0e4-402830a6c45b"#2C"originalText"#3A"{\\an5\\blur0.6\\pos(958#2C698)\\c&HB3DBE7&\\t(397#2C522#2C1#2C\\blur4)\\t(397#2C522#2C1#2C\\fscx110\\fscy110)\\t(522#2C605#2C1#2C\\blur0.6\\fscx100\\fscy100)\\t(605#2C730#2C1#2C\\blur4)\\t(605#2C730#2C1#2C\\c&H7489C2&)}Notice"}

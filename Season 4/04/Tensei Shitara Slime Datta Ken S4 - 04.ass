@@ -3273,7 +3273,7 @@ Dialogue: 9,0:23:56.33,0:23:56.37,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)
 Dialogue: 9,0:23:56.37,0:23:56.42,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}St{\alpha&HFF&}ep
 Dialogue: 9,0:23:56.42,0:23:56.46,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}Step
 Dialogue: 9,0:23:56.46,0:23:59.88,FormalF,Title,0,0,0,,{\an4\pos(1061.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8}Step
-Dialogue: 4,0:23:56.29,0:24:00.04,FormalF,Line,0,0,0,,{\an4\pos(1072.76,721.59)\fscx360\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\p1\clip(1065.19,709.14,1087.36,738.21)\t(21,730,0.3\clip(1065.19,709.14,1237.36,738.21))}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.29,0:24:00.04,FormalF,Line,0,0,0,,{\an4\pos(1072.76,721.59)\fscx360\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\p1\clip(1065.19,709.14,1087.36,738.21)\t(21,730,0.3,\clip(1065.19,709.14,1237.36,738.21))}m 0 0 l 100 0 100 100 0 100
 
 [Aegisub Extradata]
 Data: 4,a-mo,e{"originalText"#3A"{\\blur0.7\\c&H120C8F&\\pos(966.5#2C728.67)\\bord0\\4a&HFF&\\t(18#2C59#2C1#2C\\alpha&HFF&)\\t(59#2C143#2C1#2C\\alpha&H00&)}No Need"#2C"uuid"#3A"662f121c-510f-4583-802f-297842da24bd"}

@@ -32900,7 +32900,7 @@ Dialogue: 4,0:23:56.25,0:23:56.29,FormalF,Box,0,0,0,,{\an6\pos(1204.09,678.06)\f
 Dialogue: 4,0:23:56.29,0:23:56.33,FormalF,Box,0,0,0,,{\an6\pos(1204.09,678.06)\fscx230\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(939.94,607.09,1205.02,744.55)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Box,0,0,0,,{\an6\pos(1204.09,678.06)\fscx230\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1}m 0 0 l 100 0 100 100 0 100
 Dialogue: 9,0:23:56.25,0:23:59.92,FormalF,Title,0,0,0,,{\an4\pos(1222.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&\alpha&HFF&\t(0,120,\alpha&H00&)\ko1.8}t{\alpha&HFF&\t(9,129,\alpha&H00&)\ko1.8}h{\alpha&HFF&\t(18,138,\alpha&H00&)\ko1.8}e {\alpha&HFF&\t(27,147,\alpha&H00&)\ko1.8}H{\alpha&HFF&\t(36,156,\alpha&H00&)\ko1.8}e{\alpha&HFF&\t(45,165,\alpha&H00&)\ko1.8}r{\alpha&HFF&\t(54,174,\alpha&H00&)\ko1.8}o {\alpha&HFF&\t(63,183,\alpha&H00&)\ko1.8}o{\alpha&HFF&\t(72,192,\alpha&H00&)\ko1.8}f {\alpha&HFF&\t(81,201,\alpha&H00&)\ko1.8}D{\alpha&HFF&\t(90,210,\alpha&H00&)\ko1.8}a{\alpha&HFF&\t(99,219,\alpha&H00&)\ko1.8}w{\alpha&HFF&\t(108,228,\alpha&H00&)\ko1.8}n
-Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Line,0,0,0,,{\an4\pos(1236.26,721.59)\fscx640\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1226.13,612.8,1251.86,757.23)\t(0,649,1\clip(1226.13,612.8,1978.07,774.77))}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Line,0,0,0,,{\an4\pos(1236.26,721.59)\fscx640\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1226.13,612.8,1251.86,757.23)\t(0,649,1,\clip(1226.13,612.8,1978.07,774.77))}m 0 0 l 100 0 100 100 0 100
 
 [Aegisub Extradata]
 Data: 0,_aegi_folddata,e0;1;1

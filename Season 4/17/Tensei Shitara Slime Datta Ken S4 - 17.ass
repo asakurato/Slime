@@ -32868,7 +32868,7 @@ Dialogue: 4,0:23:56.29,0:23:56.33,FormalF,Box,0,0,0,,{\an6\pos(981.59,678.06)\fs
 Dialogue: 4,0:23:56.33,0:23:56.37,FormalF,Box,0,0,0,,{\an6\pos(981.59,678.06)\fscx430\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(422.54,603.06,981.49,749.88)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 4,0:23:56.37,0:23:59.96,FormalF,Box,0,0,0,,{\an6\pos(981.59,678.06)\fscx430\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1}m 0 0 l 100 0 100 100 0 100
 Dialogue: 9,0:23:56.37,0:23:59.96,FormalF,Title,0,0,0,,{\an4\pos(999.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&\ko1.7}i{\ko1.7}n {\ko1.7}t{\ko1.7}h{\ko1.7}e {\ko1.7}W{\ko1.7}e{\ko1.7}s{\ko1.7}t
-Dialogue: 4,0:23:56.37,0:23:59.96,FormalF,Line,0,0,0,,{\an4\pos(1012.26,721.59)\fscx400\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1002.13,612.8,990.86,757.23)\t(0,649,1\clip(1002.13,612.8,1420.07,774.77))}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.37,0:23:59.96,FormalF,Line,0,0,0,,{\an4\pos(1012.26,721.59)\fscx400\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1002.13,612.8,990.86,757.23)\t(0,649,1,\clip(1002.13,612.8,1420.07,774.77))}m 0 0 l 100 0 100 100 0 100
 
 [Aegisub Extradata]
 Data: 0,_aegi_folddata,e0;1;1

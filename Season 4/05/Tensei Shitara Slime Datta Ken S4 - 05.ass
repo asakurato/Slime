@@ -3169,7 +3169,7 @@ Dialogue: 9,0:23:56.33,0:23:59.92,FormalF,Text,0,0,0,,{\pos(821.59,712.16)\fscx1
 Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Box,0,0,0,,{\an6\pos(1055.09,678.06)\fscx449\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1}m 0 0 l 100 0 100 100 0 100
 Dialogue: 9,0:23:56.25,0:23:56.50,FormalF,Title,0,0,0,,{\an4\pos(1076.49,672.66)\fscx153\fscy134\c&H8598B7&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&\t(0,61,1,\c&HC2DBE3&)\ko2.5}o{\ko2.5}f {\ko2.5}t{\ko2.5}h{\ko2.5}e {\ko2.5}W{\ko2.5}e{\ko2.5}s{\ko2.5}t
 Dialogue: 9,0:23:56.50,0:23:59.92,FormalF,Title,0,0,0,,{\an4\pos(1076.49,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}of the West
-Dialogue: 4,0:23:56.33,0:24:00.04,FormalF,Line,0,0,0,,{\an4\pos(1081.76,721.59)\fscx420\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1076.14,708.39,1102.64,736.98)\t(0,732,0.5\clip(1076.14,708.39,1510.64,736.98)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.33,0:24:00.04,FormalF,Line,0,0,0,,{\an4\pos(1081.76,721.59)\fscx420\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(1076.14,708.39,1102.64,736.98)\t(0,732,0.5,\clip(1076.14,708.39,1510.64,736.98))}m 0 0 l 100 0 100 100 0 100
 
 [Aegisub Extradata]
 Data: 0,_aegi_folddata,e0;1;1

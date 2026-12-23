@@ -32884,7 +32884,7 @@ Dialogue: 9,0:23:56.33,0:23:56.37,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\
 Dialogue: 9,0:23:56.37,0:23:56.42,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the Point of Conv{\c&H375B7C&}erd{\alpha&HFF&}ence
 Dialogue: 9,0:23:56.42,0:23:56.46,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the Point of Convergencj
 Dialogue: 9,0:23:56.46,0:23:59.92,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}the Point of Convergence
-Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Line,0,0,0,,{\an4\pos(990.26,721.59)\fscx920\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(980.13,612.8,1005.86,757.23)\t(0,649,1\clip(980.13,612.8,1932.07,774.77))}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Line,0,0,0,,{\an4\pos(990.26,721.59)\fscx920\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(980.13,612.8,1005.86,757.23)\t(0,649,1,\clip(980.13,612.8,1932.07,774.77))}m 0 0 l 100 0 100 100 0 100
 
 [Aegisub Extradata]
 Data: 0,_aegi_folddata,e0;1;1

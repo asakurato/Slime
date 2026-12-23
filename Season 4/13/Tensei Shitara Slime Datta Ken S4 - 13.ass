@@ -33245,7 +33245,7 @@ Dialogue: 4,0:23:56.21,0:23:59.88,FormalF,Box,0,0,0,,{\an6\pos(972.59,678.06)\fs
 Dialogue: 9,0:23:56.25,0:23:56.29,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&H9CBCD0&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}Nam
 Dialogue: 9,0:23:56.29,0:23:56.42,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}Num
 Dialogue: 9,0:23:56.42,0:23:59.88,FormalF,Title,0,0,0,,{\an4\pos(989.99,672.66)\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&}Numbers
-Dialogue: 4,0:23:56.29,0:23:59.88,FormalF,Line,0,0,0,,{\an4\pos(993.26,721.59)\fscx340\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(983.13,612.8,1008.86,757.23)\t(0,649,0.5\clip(983.13,612.8,1535.07,774.77))}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.29,0:23:59.88,FormalF,Line,0,0,0,,{\an4\pos(993.26,721.59)\fscx340\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(983.13,612.8,1008.86,757.23)\t(0,649,0.5,\clip(983.13,612.8,1535.07,774.77))}m 0 0 l 100 0 100 100 0 100
 
 [Aegisub Extradata]
 Data: 0,a-mo,e{"uuid"#3A"0b66e18e-2f81-4885-a836-e2559c158e21"#2C"originalText"#3A"{\\blur0.7\\fnBrushStrokes Heavy ModByArmonth\\b0\\fscx300\\fscy300\\pos(1090.33#2C394.66)\\bord0\\4a&HFF&}Chaotic Breath"}

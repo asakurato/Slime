@@ -4793,7 +4793,7 @@ Dialogue: 0,0:01:30.78,0:01:34.53,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c
 Dialogue: 0,0:01:34.53,0:01:36.41,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(692.3,75,694.3,145)\t(0,300,\clip(692.3,75,1247.7,145))}Broaden our field of vision
 Dialogue: 0,0:01:36.41,0:01:38.04,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(619.8,75,621.8,145)\t(0,300,\clip(619.8,75,1320.3,145))}To eliminate all of the blind spots
 Dialogue: 0,0:01:38.04,0:01:44.38,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(477,75,479,145)\t(0,300,\clip(477,75,1463,145))}Let's take a deep dive into this confusing world
-Dialogue: 0,0:01:44.38,0:01:47.63,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(528,82.29,530.86,136)\t(0,300,\clip(528,82.29,1412,146.29)}Even if we are depending on someone else
+Dialogue: 0,0:01:44.38,0:01:47.63,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(528,82.29,530.86,136)\t(0,300,\clip(528,82.29,1412,146.29))}Even if we are depending on someone else
 Dialogue: 0,0:01:47.63,0:01:51.42,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(736.2,75,738.2,145)\t(0,300,\clip(736.2,75,1203.8,145))}Let's stay close today
 Dialogue: 0,0:01:51.42,0:01:54.68,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(694.6,75,696.6,145)\t(0,300,\clip(694.6,75,1245.4,145))}Let's hold hands and sleep
 Dialogue: 0,0:01:55.55,0:01:59.02,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord5\c&H7496AE&\3c&HECE8EE&\blur0.8\clip(516,75,518,145)\t(0,300,\clip(516,75,1423.9,145))}Embracing my anxiety despite our short life
@@ -4818,7 +4818,7 @@ Dialogue: 1,0:01:30.78,0:01:34.53,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c
 Dialogue: 1,0:01:34.53,0:01:36.41,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(695.3,78,697.3,142)\t(0,300,\clip(695.3,78,1244.7,142))}Broaden our field of vision
 Dialogue: 1,0:01:36.41,0:01:38.04,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(622.8,78,624.8,142)\t(0,300,\clip(622.8,78,1317.3,142))}To eliminate all of the blind spots
 Dialogue: 1,0:01:38.04,0:01:44.38,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(480,78,482,142)\t(0,300,\clip(480,78,1460,142))}Let's take a deep dive into this confusing world
-Dialogue: 1,0:01:44.38,0:01:47.63,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(528,82.29,530.86,136)\t(0,300,\clip(528,82.29,1412,146.29)}Even if we are depending on someone else
+Dialogue: 1,0:01:44.38,0:01:47.63,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(528,82.29,530.86,136)\t(0,300,\clip(528,82.29,1412,146.29))}Even if we are depending on someone else
 Dialogue: 1,0:01:47.63,0:01:51.42,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(739.2,78,741.2,142)\t(0,300,\clip(739.2,78,1200.8,142))}Let's stay close today
 Dialogue: 1,0:01:51.42,0:01:54.68,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(697.6,78,699.6,142)\t(0,300,\clip(697.6,78,1242.4,142))}Let's hold hands and sleep
 Dialogue: 1,0:01:55.55,0:01:59.02,OP2S3,bottom,0,0,0,,{\an5\pos(970,110)\bord2\c&H7496AE&\blur0.8\clip(519,78,521,142)\t(0,300,\clip(519,78,1420.9,142))}Embracing my anxiety despite our short life

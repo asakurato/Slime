@@ -600,7 +600,7 @@ Dialogue: 9,0:24:26.65,0:24:26.74,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&H
 Dialogue: 9,0:24:26.74,0:24:26.78,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1006.62,673.19)}Is Ope{\alpha&HA0&}e{\alpha&HFF&}ed
 Dialogue: 9,0:24:26.78,0:24:26.91,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1006.62,673.19)}Is O
 Dialogue: 9,0:24:26.91,0:24:29.95,FormalF,Title,0,0,0,,{\an4\fscx153\fscy134\c&HC5DFE5&\2c&HC4DDE7&\4c&H60C7EA&\2a&HFF&\4a&HFF&\blur0.8\pos(1006.62,673.19)}Is Opened
-Dialogue: 4,0:24:26.36,0:24:29.99,FormalF,Line,0,0,0,,{\an4\pos(1002.45,712)\fscx380\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\p1\clip(997.14,702.68,1043.39,724.5)\t(23,732,0.6,\clip(997.14,702.68,1476.23,723.98)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:24:26.36,0:24:29.99,FormalF,Line,0,0,0,,{\an4\pos(1002.45,712)\fscx380\fscy4\c&HC3DDE3&\4c&HC5B14A&\blur1\p1\clip(997.14,702.68,1043.39,724.5)\t(23,732,0.6,\clip(997.14,702.68,1476.23,723.98))}m 0 0 l 100 0 100 100 0 100
 Dialogue: 0,0:23:04.86,0:23:09.90,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}toketeku no soup mitai ni
 Dialogue: 1,0:23:04.86,0:23:09.90,ED2S3,top,0,0,0,,{\fad(300,300)\bord0\fs50\blur0.8\pos(960,40)\shad3\4a&HFF&}toketeku no soup mitai ni
 Dialogue: 0,0:23:09.90,0:23:13.90,ED2S3,top,0,0,0,,{\fad(300,300)\fs50\blur5\pos(960,40)\c&HD38CF2&}Time will tell maru de mahou ne

@@ -406,4 +406,4 @@ Dialogue: 4,0:23:56.25,0:23:56.29,FormalF,Box,0,0,0,,{\an6\pos(971.59,678.06)\fs
 Dialogue: 4,0:23:56.29,0:23:56.33,FormalF,Box,0,0,0,,{\an6\pos(971.59,678.06)\fscx580\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1\clip(374.96,609.06,972.26,739.39)}m 0 0 l 100 0 100 100 0 100
 Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Box,0,0,0,,{\an6\pos(971.59,678.06)\fscx580\fscy85\xshad-2\c&HC5DFE6&\4c&HC5B14A&\blur1\p1}m 0 0 l 100 0 100 100 0 100
 Dialogue: 9,0:23:56.29,0:23:59.92,FormalF,Title,0,0,0,,{\an4\pos(993.99,672.66)\fscx153\fscy134\c&H98BAD0&\2c&HC4DDE7&\4c&H60C7EA&\blur0.8\2a&HFF&\ko2.7\t(21,63,1,\c&HC4DEE4&)}R{\ko2.7}e{\ko2.7}s{\ko2.7}i{\ko2.7}d{\ko2.7}e{\ko2.7}s
-Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Line,0,0,0,,{\an4\pos(999.26,721.59)\fscx320\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(994.12,617.61,1015.47,744.91)\t(20,729,0.5\clip(994.12,617.61,1275.65,757.2)}m 0 0 l 100 0 100 100 0 100
+Dialogue: 4,0:23:56.33,0:23:59.92,FormalF,Line,0,0,0,,{\an4\pos(999.26,721.59)\fscx320\fscy4\c&HC2DBE3&\4c&HC5B14A&\blur1\p1\clip(994.12,617.61,1015.47,744.91)\t(20,729,0.5,\clip(994.12,617.61,1275.65,757.2))}m 0 0 l 100 0 100 100 0 100

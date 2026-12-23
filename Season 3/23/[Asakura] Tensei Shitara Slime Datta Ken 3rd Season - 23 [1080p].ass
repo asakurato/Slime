@@ -89,12 +89,12 @@ Dialogue: 0,0:02:41.72,0:02:43.23,Main,Rimuru,0,0,0,,Who the heck are those guys
 Dialogue: 0,0:02:43.64,0:02:45.65,Main,Rimuru,0,0,0,,Well, they sound fun, so whatever.
 Dialogue: 0,0:02:46.02,0:02:51.86,Main,Soka,0,0,0,,Next up, your very own friendly \Ntrio of Elen, Kabal, and Gido!
 Dialogue: 0,0:02:51.86,0:02:53.82,Main,Gido,0,0,0,,We're really doin' this?
-Dialogue: 0,0:02:54.28,0:02:56.03,Main,Eren,0,0,0,,Of course we are!
-Dialogue: 0,0:02:56.03,0:02:58.62,Main,Eren,0,0,0,,We haven't done any \Nadventuring at all lately!
-Dialogue: 0,0:02:58.62,0:03:00.54,Main,Eren,0,0,0,,I've been waiting for this day!
-Dialogue: 0,0:03:00.54,0:03:05.25,Main,Kaval,0,0,0,,Just so I know... as the party leader, \Ndo I have any say here?
-Dialogue: 0,0:03:05.25,0:03:06.04,Main,Kaval,0,0,0,,I do, right?
-Dialogue: 0,0:03:06.04,0:03:09.46,Main,Eren,0,0,0,,Of course you don't! \NThis decision's already made!
+Dialogue: 0,0:02:54.28,0:02:56.03,Main,Elen,0,0,0,,Of course we are!
+Dialogue: 0,0:02:56.03,0:02:58.62,Main,Elen,0,0,0,,We haven't done any \Nadventuring at all lately!
+Dialogue: 0,0:02:58.62,0:03:00.54,Main,Elen,0,0,0,,I've been waiting for this day!
+Dialogue: 0,0:03:00.54,0:03:05.25,Main,Kabal,0,0,0,,Just so I know... as the party leader, \Ndo I have any say here?
+Dialogue: 0,0:03:05.25,0:03:06.04,Main,Kabal,0,0,0,,I do, right?
+Dialogue: 0,0:03:06.04,0:03:09.46,Main,Elen,0,0,0,,Of course you don't! \NThis decision's already made!
 Dialogue: 0,0:03:09.46,0:03:11.67,Main,Erald,0,0,0,,Elen, my baby!
 Dialogue: 0,0:03:11.67,0:03:13.80,Main,Erald,0,0,0,,You said you were coming back home!
 Dialogue: 0,0:03:14.22,0:03:15.13,Main,Elmesia,0,0,0,,Be quiet.
@@ -209,12 +209,12 @@ Dialogue: 0,0:08:50.17,0:08:53.99,Main,Rimuru,0,0,0,,Then I'll ask this: did you
 Dialogue: 0,0:08:53.99,0:08:56.52,Main,Ramiris,0,0,0,,W-Well, the truth is...
 Dialogue: 0,0:08:56.52,0:08:58.64,Main,Rimuru,0,0,0,,Not again! What did you do?
 Dialogue: 0,0:08:58.64,0:09:04.15,Main,Ramiris,0,0,0,,Oh, well... I had Elen bring us snacks...
-Dialogue: 0,0:09:04.36,0:09:06.90,Flashback,Eren,0,0,0,,Hi, everyone!
-Dialogue: 0,0:09:06.90,0:09:08.82,Flashback,Eren,0,0,0,,I brought you a snack!
-Dialogue: 0,0:09:08.82,0:09:11.11,Flashback,Eren,0,0,0,,It's a cake made by Mr. Yoshida!
+Dialogue: 0,0:09:04.36,0:09:06.90,Flashback,Elen,0,0,0,,Hi, everyone!
+Dialogue: 0,0:09:06.90,0:09:08.82,Flashback,Elen,0,0,0,,I brought you a snack!
+Dialogue: 0,0:09:08.82,0:09:11.11,Flashback,Elen,0,0,0,,It's a cake made by Mr. Yoshida!
 Dialogue: 0,0:09:11.11,0:09:11.91,Flashback,Ramiris,0,0,0,,Wow!
-Dialogue: 0,0:09:11.91,0:09:15.16,Flashback,Eren,0,0,0,,So where are the pitfalls located?
-Dialogue: 0,0:09:15.16,0:09:17.54,Flashback,Eren,0,0,0,,I want to know where \Nthe treasure chests are, too!
+Dialogue: 0,0:09:11.91,0:09:15.16,Flashback,Elen,0,0,0,,So where are the pitfalls located?
+Dialogue: 0,0:09:15.16,0:09:17.54,Flashback,Elen,0,0,0,,I want to know where \Nthe treasure chests are, too!
 Dialogue: 0,0:09:19.21,0:09:20.00,Flashback,Ramiris,0,0,0,,Okay, so...
 Dialogue: 0,0:09:20.33,0:09:22.33,Main,Ramiris,0,0,0,,W-Well, can you blame me?!
 Dialogue: 0,0:09:22.33,0:09:24.63,Main,Ramiris,0,0,0,,I couldn't fight the magic of cake!
@@ -302,11 +302,11 @@ Dialogue: 0,0:13:54.40,0:13:57.90,Main,Shion,0,0,0,,Last time, they all fell \Nf
 Dialogue: 0,0:13:57.90,0:13:59.19,Main,Rimuru,0,0,0,,They suck at this.
 Dialogue: 0,0:13:59.65,0:14:02.95,Main,Rimuru,0,0,0,,Anyway, is Elen's party \Nstill on the first floor?
 Dialogue: 0,0:14:02.95,0:14:05.45,Main,Rimuru,0,0,0,,They're being a little {\i1}too{\i0} careful now.
-Dialogue: 0,0:14:05.45,0:14:08.58,Italics,Eren,0,0,0,,We've got enough potions now. \NWe're set, right?
+Dialogue: 0,0:14:05.45,0:14:08.58,Italics,Elen,0,0,0,,We've got enough potions now. \NWe're set, right?
 Dialogue: 0,0:14:08.58,0:14:09.95,Italics,Gido,0,0,0,,Are we really going?
-Dialogue: 0,0:14:09.95,0:14:10.62,Italics,Kaval,0,0,0,,Do I have a say?
-Dialogue: 0,0:14:10.62,0:14:11.71,Italics,Eren,0,0,0,,Let's go!
-Dialogue: 0,0:14:12.04,0:14:15.34,Italics,Eren,0,0,0,,We're after the big one!
+Dialogue: 0,0:14:09.95,0:14:10.62,Italics,Kabal,0,0,0,,Do I have a say?
+Dialogue: 0,0:14:10.62,0:14:11.71,Italics,Elen,0,0,0,,Let's go!
+Dialogue: 0,0:14:12.04,0:14:15.34,Italics,Elen,0,0,0,,We're after the big one!
 Dialogue: 0,0:14:15.34,0:14:18.59,Main,Soka,0,0,0,,Oh! It looks like Team Kabal \Nis making a move!
 Dialogue: 0,0:14:24.22,0:14:26.68,Main,Soka,0,0,0,,In a drastic turn from their \Ncareful progress thus far,
 Dialogue: 0,0:14:26.68,0:14:28.85,Main,Soka,0,0,0,,they're shooting right \Nfor the lower floors now!
@@ -332,12 +332,12 @@ Dialogue: 0,0:15:22.74,0:15:24.61,Italics,Rimuru,0,0,0,,I gotta stay positive ab
 Dialogue: 0,0:15:24.61,0:15:26.87,Italics,Rimuru,0,0,0,,There are some pretty \Nnasty monsters in there,
 Dialogue: 0,0:15:26.87,0:15:30.27,Italics,Rimuru,0,0,0,,but if they know about them, \Nthey can prepare for them.
 Dialogue: 0,0:15:32.20,0:15:34.83,Italics,Gido,0,0,0,,Oh, imagine that! It's a giant bat!
-Dialogue: 0,0:15:34.83,0:15:37.46,Italics,Eren,0,0,0,,Don't panic! Kabal, I'm counting on you!
-Dialogue: 0,0:15:37.46,0:15:39.84,Italics,Kaval,0,0,0,,I don't want it sucking my blood, though...
+Dialogue: 0,0:15:34.83,0:15:37.46,Italics,Elen,0,0,0,,Don't panic! Kabal, I'm counting on you!
+Dialogue: 0,0:15:37.46,0:15:39.84,Italics,Kabal,0,0,0,,I don't want it sucking my blood, though...
 Dialogue: 0,0:15:39.84,0:15:42.84,Italics,Rimuru,0,0,0,,That looks a bit forced, but... okay...
-Dialogue: 0,0:15:44.59,0:15:46.26,Italics,Eren,0,0,0,,Here goes!
-Dialogue: 0,0:15:49.10,0:15:51.60,Italics,Eren,0,0,0,,Icicle Shot!
-Dialogue: 0,0:15:56.81,0:15:58.90,Italics,Kaval,0,0,0,,Th-That was a close one.
+Dialogue: 0,0:15:44.59,0:15:46.26,Italics,Elen,0,0,0,,Here goes!
+Dialogue: 0,0:15:49.10,0:15:51.60,Italics,Elen,0,0,0,,Icicle Shot!
+Dialogue: 0,0:15:56.81,0:15:58.90,Italics,Kabal,0,0,0,,Th-That was a close one.
 Dialogue: 0,0:15:59.19,0:16:01.40,Main,Erald,0,0,0,,My sweet Elen! You're the best—
 Dialogue: 0,0:16:01.40,0:16:02.65,Main,Elmesia,0,0,0,,Pipe down.
 Dialogue: 0,0:16:01.40,0:16:02.65,Main,Erald,0,0,0,,Ow!
@@ -347,10 +347,10 @@ Dialogue: 0,0:16:06.95,0:16:11.78,Main,Ramiris,0,0,0,,For Basson's party, it mig
 Dialogue: 0,0:16:11.78,0:16:15.33,Main,Ramiris,0,0,0,,but if you consider Elen's party \Nthe benchmark...
 Dialogue: 0,0:16:15.33,0:16:16.87,Main,Rimuru,0,0,0,,You shouldn't be saying all this!
 Dialogue: 0,0:16:19.83,0:16:21.21,Italics,Gido,0,0,0,,It's a sword.
-Dialogue: 0,0:16:21.21,0:16:22.21,Italics,Kaval,0,0,0,,A sword?!
-Dialogue: 0,0:16:22.21,0:16:24.84,Italics,Eren,0,0,0,,I wanted something a mage could use!
-Dialogue: 0,0:16:24.84,0:16:25.76,Italics,Kaval,0,0,0,,All right!
-Dialogue: 0,0:16:25.76,0:16:28.80,Italics_Top,Kaval,0,0,0,,The heavens were keeping \Nan eye on my efforts!
+Dialogue: 0,0:16:21.21,0:16:22.21,Italics,Kabal,0,0,0,,A sword?!
+Dialogue: 0,0:16:22.21,0:16:24.84,Italics,Elen,0,0,0,,I wanted something a mage could use!
+Dialogue: 0,0:16:24.84,0:16:25.76,Italics,Kabal,0,0,0,,All right!
+Dialogue: 0,0:16:25.76,0:16:28.80,Italics_Top,Kabal,0,0,0,,The heavens were keeping \Nan eye on my efforts!
 Dialogue: 0,0:16:29.05,0:16:30.60,Main,Rimuru,0,0,0,,The Tempest Sword?!
 Dialogue: 0,0:16:30.60,0:16:33.18,Main,Rimuru,0,0,0,,That's beyond rare! That's a unique item!
 Dialogue: 0,0:16:33.56,0:16:35.06,Main,Rimuru,0,0,0,,I feel like I'm losing.
@@ -358,11 +358,11 @@ Dialogue: 0,0:16:35.06,0:16:38.44,Main,Soka,0,0,0,,Oh, wow! They really did find
 Dialogue: 0,0:16:38.44,0:16:40.19,Main,Mjöllmile,0,0,0,,Well, of course they did!
 Dialogue: 0,0:16:40.19,0:16:41.86,Main,Mjöllmile,0,0,0,,None of the gold chests are duds!
 Dialogue: 0,0:16:41.86,0:16:45.07,Main,Mjöllmile,0,0,0,,Those are the words of Great Rimuru himself!
-Dialogue: 0,0:16:50.74,0:16:51.78,Main,Eren,0,0,0,,We're back!
+Dialogue: 0,0:16:50.74,0:16:51.78,Main,Elen,0,0,0,,We're back!
 Dialogue: 0,0:16:51.78,0:16:52.70,Main,Soka,0,0,0,,Wow!
 Dialogue: 0,0:16:52.70,0:16:56.96,Main,Soka,0,0,0,,Team Kabal has made their way back \Nbefore the time limit!
 Dialogue: 0,0:16:56.96,0:16:58.81,Main,Soka,0,0,0,,Good work in there!
-Dialogue: 0,0:16:58.81,0:17:02.21,Main,Eren,0,0,0,,We managed to get some \Ntreasure, too! It was fun!
+Dialogue: 0,0:16:58.81,0:17:02.21,Main,Elen,0,0,0,,We managed to get some \Ntreasure, too! It was fun!
 Dialogue: 0,0:17:02.67,0:17:03.67,Main,Rimuru,0,0,0,,Sheesh...
 Dialogue: 0,0:17:03.67,0:17:05.96,Main,Rimuru,0,0,0,,I don't know if I should \Ncall them calculating or...
 Dialogue: 0,0:17:05.96,0:17:08.97,Main,Erald,0,0,0,,I'm so glad my little Elen is safe...

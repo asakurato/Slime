@@ -142,15 +142,15 @@ Dialogue: 0,0:06:54.96,0:06:55.52,Main,Alice,0,0,0,,For real!
 Dialogue: 0,0:06:55.52,0:06:56.64,Main,Rimuru,0,0,0,,Right, sorry about that.
 Dialogue: 0,0:06:56.64,0:06:57.94,Main - Top,Gail,0,0,0,,Well, Sensei's busy, you know.
 Dialogue: 0,0:06:57.94,0:06:59.90,Main,Alice,0,0,0,,That's no excuse!
-Dialogue: 0,0:07:04.45,0:07:07.16,Main - Top,Tear,0,0,0,,Demon Lord Leon Cromwell.
-Dialogue: 0,0:07:07.48,0:07:09.24,Main,Tear,0,0,0,,We have come to ask that you
-Dialogue: 0,0:07:09.24,0:07:13.66,Main,Tear,0,0,0,,allow us to stop selling you\Nour "top-secret merchandise."
+Dialogue: 0,0:07:04.45,0:07:07.16,Main - Top,Teare,0,0,0,,Demon Lord Leon Cromwell.
+Dialogue: 0,0:07:07.48,0:07:09.24,Main,Teare,0,0,0,,We have come to ask that you
+Dialogue: 0,0:07:09.24,0:07:13.66,Main,Teare,0,0,0,,allow us to stop selling you\Nour "top-secret merchandise."
 Dialogue: 0,0:07:14.50,0:07:15.54,Main,Leon,0,0,0,,What?
-Dialogue: 0,0:07:15.54,0:07:17.96,Main,Tear,0,0,0,,A-As you are aware,
-Dialogue: 0,0:07:17.96,0:07:21.59,Main,Tear,0,0,0,,Demon Lord Rimuru is gaining\Npower in the Western Nations.
-Dialogue: 0,0:07:21.59,0:07:26.22,Main,Tear,0,0,0,,He loathes the summoning of\NOtherworlders and strictly forbids it.
-Dialogue: 0,0:07:26.22,0:07:29.51,Main,Tear,0,0,0,,For this reason,\Nwe have found it difficult
-Dialogue: 0,0:07:29.51,0:07:33.73,Main,Tear,0,0,0,,to obtain enough merchandise—that is,\Nchildren who couldn't become Heroes.
+Dialogue: 0,0:07:15.54,0:07:17.96,Main,Teare,0,0,0,,A-As you are aware,
+Dialogue: 0,0:07:17.96,0:07:21.59,Main,Teare,0,0,0,,Demon Lord Rimuru is gaining\Npower in the Western Nations.
+Dialogue: 0,0:07:21.59,0:07:26.22,Main,Teare,0,0,0,,He loathes the summoning of\NOtherworlders and strictly forbids it.
+Dialogue: 0,0:07:26.22,0:07:29.51,Main,Teare,0,0,0,,For this reason,\Nwe have found it difficult
+Dialogue: 0,0:07:29.51,0:07:33.73,Main,Teare,0,0,0,,to obtain enough merchandise—that is,\Nchildren who couldn't become Heroes.
 Dialogue: 0,0:07:34.57,0:07:36.35,Main,Leon,0,0,0,,Rimuru, eh?
 Dialogue: 0,0:07:39.23,0:07:41.65,Main,Leon,0,0,0,,I'm afraid that can't be helped,
 Dialogue: 0,0:07:41.65,0:07:44.49,Main,Leon,0,0,0,,but you still have the East, do you not?
@@ -181,10 +181,10 @@ Dialogue: 0,0:09:04.94,0:09:07.03,Main,Leon,0,0,0,,Are those names accurate?
 Dialogue: 0,0:09:07.03,0:09:08.32,Main,Laplace,0,0,0,,Eh?
 Dialogue: 0,0:09:08.65,0:09:12.70,Main,Leon,0,0,0,,Is it truly Scoey and not Chloe?
 Dialogue: 0,0:09:13.58,0:09:16.72,Italics,Laplace INT,0,0,0,,Wow, he's gettin' awful heated.
-Dialogue: 0,0:09:17.08,0:09:18.91,Main,Tear,0,0,0,,I am terribly sorry.
-Dialogue: 0,0:09:18.91,0:09:21.58,Main,Tear,0,0,0,,All of those names are inaccurate.
+Dialogue: 0,0:09:17.08,0:09:18.91,Main,Teare,0,0,0,,I am terribly sorry.
+Dialogue: 0,0:09:18.91,0:09:21.58,Main,Teare,0,0,0,,All of those names are inaccurate.
 Dialogue: 0,0:09:23.25,0:09:24.34,Main,Leon,0,0,0,,I see.
-Dialogue: 0,0:09:25.21,0:09:29.76,Main,Tear,0,0,0,,W-Well, then, Demon Lord Leon,\Nwe will take our leave now.
+Dialogue: 0,0:09:25.21,0:09:29.76,Main,Teare,0,0,0,,W-Well, then, Demon Lord Leon,\Nwe will take our leave now.
 Dialogue: 0,0:09:33.18,0:09:35.31,Main,Arlos,0,0,0,,Shall I eliminate those three?
 Dialogue: 0,0:09:35.31,0:09:37.10,Main,Leon,0,0,0,,Leave them.
 Dialogue: 0,0:09:37.10,0:09:39.68,Main,Leon,0,0,0,,I am more concerned about this war.
@@ -272,7 +272,7 @@ Dialogue: 0,0:14:12.54,0:14:13.79,Main,Yuuki,0,0,0,,Pretty much.
 Dialogue: 0,0:14:15.34,0:14:18.80,Main,Laplace,0,0,0,,Man, I wish you woulda just told us that!
 Dialogue: 0,0:14:18.80,0:14:21.13,Main,Laplace,0,0,0,,I was sweatin' bullets when\Nhe started doubtin' me!
 Dialogue: 0,0:14:21.13,0:14:22.59,Main,Yuuki,0,0,0,,Yeah, yeah, I'm sorry.
-Dialogue: 0,0:14:22.59,0:14:26.14,Main,Tear,0,0,0,,And I was freaking out thinking\NLaplace had blown it!
+Dialogue: 0,0:14:22.59,0:14:26.14,Main,Teare,0,0,0,,And I was freaking out thinking\NLaplace had blown it!
 Dialogue: 0,0:14:27.64,0:14:28.77,Main,Footman,0,0,0,,As was I.
 Dialogue: 0,0:14:28.77,0:14:31.10,Main,Laplace,0,0,0,,What?! You guys are so mean!
 Dialogue: 0,0:14:33.98,0:14:36.61,Main,Footman,0,0,0,,Then again, come to think of it...

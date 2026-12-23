@@ -272,13 +272,13 @@ Dialogue: 0,0:06:02.72,0:06:06.30,Main,Mjöllmile,0,0,0,,Even compared to the fi
 Dialogue: 0,0:06:06.30,0:06:09.97,Main,Mjöllmile,0,0,0,,This house is far more luxurious \Nthan any of them!
 Dialogue: 0,0:06:09.97,0:06:12.31,Main,Rimuru,0,0,0,,Thanks for bringing him \Nall this way, Gob'emon.
 Dialogue: 0,0:06:12.31,0:06:14.31,Main,Rimuru,0,0,0,,Did you have any trouble getting here?
-Dialogue: 0,0:06:14.31,0:06:16.44,Main,Gobuemon,0,0,0,,Well, as it happens...
+Dialogue: 0,0:06:14.31,0:06:16.44,Main,Gob'emon,0,0,0,,Well, as it happens...
 Dialogue: 0,0:06:16.44,0:06:20.11,Main,Mjöllmile,0,0,0,,Boy, I sure am grateful to you \Nfor sending an escort for me, Rimuru!
 Dialogue: 0,0:06:20.11,0:06:21.44,Main,Mjöllmile,0,0,0,,The thing is...
-Dialogue: 0,0:06:30.08,0:06:31.75,Main,Gobuemon,0,0,0,,It was a fearsome monster.
+Dialogue: 0,0:06:30.08,0:06:31.75,Main,Gob'emon,0,0,0,,It was a fearsome monster.
 Dialogue: 0,0:06:32.04,0:06:36.21,Main,Mjöllmile,0,0,0,,It may have been the work \Nof a resentful Viscount Cazac.
 Dialogue: 0,0:06:38.21,0:06:42.30,Main,Rimuru,0,0,0,,Gob'emon, continue to escort \NMjöllmile-kun for the time being.
-Dialogue: 0,0:06:42.59,0:06:44.43,Main,Gobuemon,0,0,0,,Understood, Your Majesty Rimuru.
+Dialogue: 0,0:06:42.59,0:06:44.43,Main,Gob'emon,0,0,0,,Understood, Your Majesty Rimuru.
 Dialogue: 0,0:06:44.83,0:06:46.34,Main,Rimuru,0,0,0,,That's okay, right, Mjöllmile-kun?
 Dialogue: 0,0:06:46.34,0:06:48.35,Main,Mjöllmile,0,0,0,,I certainly don't mind!
 Dialogue: 0,0:06:48.35,0:06:51.89,Main,Mjöllmile,0,0,0,,Heck, I would have asked him \Nto myself if you hadn't!
@@ -308,8 +308,8 @@ Dialogue: 0,0:08:02.05,0:08:03.71,Main,Rimuru,0,0,0,,A formal audience?
 Dialogue: 0,0:08:07.93,0:08:09.89,Main,Shion,0,0,0,,It suits you, Great Rimuru!
 Dialogue: 0,0:08:09.89,0:08:14.14,Main,Shuna,0,0,0,,The audience will be held over the \Nnext three days, starting this afternoon.
 Dialogue: 0,0:08:14.14,0:08:15.77,Main,Shuna,0,0,0,,Do give it your best!
-Dialogue: 0,0:08:15.77,0:08:20.19,Main,Gabiru,0,0,0,,Diablo and Hakuro have not \Nyet returned from Farmus,
-Dialogue: 0,0:08:20.19,0:08:24.23,Main,Gabiru,0,0,0,,and they were terribly vexed that \Nthey would miss seeing you at your finest!
+Dialogue: 0,0:08:15.77,0:08:20.19,Main,Gabil,0,0,0,,Diablo and Hakuro have not \Nyet returned from Farmus,
+Dialogue: 0,0:08:20.19,0:08:24.23,Main,Gabil,0,0,0,,and they were terribly vexed that \Nthey would miss seeing you at your finest!
 Dialogue: 0,0:08:24.86,0:08:28.19,Main,Rimuru,0,0,0,,Well, they have Yohm's \Ncoronation to deal with.
 Dialogue: 0,0:08:29.07,0:08:30.99,Italics,Rimuru,0,0,0,,The name "Farmus" will be erased,
 Dialogue: 0,0:08:30.99,0:08:33.16,Italics,Rimuru,0,0,0,,and a new nation will be born.
@@ -319,30 +319,30 @@ Dialogue: 0,0:08:40.75,0:08:43.38,Italics,Rimuru,0,0,0,,It's embarrassing, \Nbut
 Dialogue: 0,0:09:03.02,0:09:05.02,Italics,Rimuru,0,0,0,,Yeah, definitely embarrassing...
 Dialogue: 0,0:09:06.94,0:09:09.70,Main,Rigurd,0,0,0,,The formal audience will hereby begin!
 Dialogue: 0,0:09:12.45,0:09:15.20,Main,Rimuru,0,0,0,,Hey, it's Abil!
-Dialogue: 0,0:09:15.20,0:09:17.87,Main,Abiru,0,0,0,,It is delightful to see \Nyou again, Great Rimuru.
-Dialogue: 0,0:09:17.87,0:09:21.25,Main,Abiru,0,0,0,,I'm so happy—that is,
-Dialogue: 0,0:09:21.25,0:09:24.34,Main,Abiru,0,0,0,,I am utterly delighted to be present \Nfor this momentous occasion.
+Dialogue: 0,0:09:15.20,0:09:17.87,Main,Abil,0,0,0,,It is delightful to see \Nyou again, Great Rimuru.
+Dialogue: 0,0:09:17.87,0:09:21.25,Main,Abil,0,0,0,,I'm so happy—that is,
+Dialogue: 0,0:09:21.25,0:09:24.34,Main,Abil,0,0,0,,I am utterly delighted to be present \Nfor this momentous occasion.
 Dialogue: 0,0:09:24.34,0:09:26.96,Main,Rimuru,0,0,0,,There's no need to be so formal.
 Dialogue: 0,0:09:26.96,0:09:29.76,Main,Rimuru,0,0,0,,You're a fellow leader in our federation!
 Dialogue: 0,0:09:29.76,0:09:31.84,Main,Rimuru,0,0,0,,I look forward to our \Ncontinued relationship.
-Dialogue: 0,0:09:31.84,0:09:34.10,Main,Abiru,0,0,0,,That simply would not do.
+Dialogue: 0,0:09:31.84,0:09:34.10,Main,Abil,0,0,0,,That simply would not do.
 Dialogue: 0,0:09:34.10,0:09:37.10,Main,Rimuru,0,0,0,,No, really. Gabil's been \Ndoing great work for me.
 Dialogue: 0,0:09:37.10,0:09:39.77,Main,Rimuru,0,0,0,,I have him in charge of development now.
 Dialogue: 0,0:09:39.77,0:09:40.89,Main,Rimuru,0,0,0,,Right, Gabil?
-Dialogue: 0,0:09:40.89,0:09:41.85,Main,Gabiru,0,0,0,,Huh?!
-Dialogue: 0,0:09:43.73,0:09:45.11,Main,Gabiru,0,0,0,,Yes!
-Dialogue: 0,0:09:46.77,0:09:48.36,Main,Abiru,0,0,0,,My foolish son...
+Dialogue: 0,0:09:40.89,0:09:41.85,Main,Gabil,0,0,0,,Huh?!
+Dialogue: 0,0:09:43.73,0:09:45.11,Main,Gabil,0,0,0,,Yes!
+Dialogue: 0,0:09:46.77,0:09:48.36,Main,Abil,0,0,0,,My foolish son...
 Dialogue: 0,0:09:51.11,0:09:52.74,Main,Yashichi,0,0,0,,Sir Gabil...
 Dialogue: 0,0:09:52.74,0:09:54.41,Main,Sukero,0,0,0,,I'm so glad he forgave him!
 Dialogue: 0,0:09:54.41,0:09:55.37,Main,Kakushin,0,0,0,,Indeed!
 Dialogue: 0,0:09:56.49,0:09:58.66,Main,Rigurd,0,0,0,,This is the last group of the day.
 Dialogue: 0,0:09:59.37,0:10:01.41,Main,Rimuru,0,0,0,,Traya-san and Doreth-san?
 Dialogue: 0,0:10:01.41,0:10:02.92,Main,Rimuru,0,0,0,,Long time no see! How've you been?
-Dialogue: 0,0:10:03.25,0:10:04.25,Main,Trya,0,0,0,,Great Rimuru...
-Dialogue: 0,0:10:04.25,0:10:06.17,Main,Doris,0,0,0,,We have an important matter to discuss.
-Dialogue: 0,0:10:10.38,0:10:13.26,Main,Trya,0,0,0,,Ah, Lady Ramiris, you are truly lovely!
-Dialogue: 0,0:10:13.26,0:10:16.64,Main,Doris,0,0,0,,As beautiful as ever, \Nand with just as much dignity.
-Dialogue: 0,0:10:16.93,0:10:19.81,Main,Doris,0,0,0,,You are indeed worthy to be our master.
+Dialogue: 0,0:10:03.25,0:10:04.25,Main,Traya,0,0,0,,Great Rimuru...
+Dialogue: 0,0:10:04.25,0:10:06.17,Main,Doreth,0,0,0,,We have an important matter to discuss.
+Dialogue: 0,0:10:10.38,0:10:13.26,Main,Traya,0,0,0,,Ah, Lady Ramiris, you are truly lovely!
+Dialogue: 0,0:10:13.26,0:10:16.64,Main,Doreth,0,0,0,,As beautiful as ever, \Nand with just as much dignity.
+Dialogue: 0,0:10:16.93,0:10:19.81,Main,Doreth,0,0,0,,You are indeed worthy to be our master.
 Dialogue: 0,0:10:20.55,0:10:21.52,Main,Ramiris,0,0,0,,You hear that?
 Dialogue: 0,0:10:21.52,0:10:23.65,Main,Ramiris,0,0,0,,Hey, you heard that, right?!
 Dialogue: 0,0:10:23.65,0:10:26.75,Main,Ramiris,0,0,0,,You see me a little \Ndifferently now, don't ya?!
@@ -359,17 +359,17 @@ Dialogue: 0,0:10:57.09,0:11:00.85,Main,Treyni,0,0,0,,But as denizens of the Grea
 Dialogue: 0,0:11:00.85,0:11:03.14,Main,Treyni,0,0,0,,should they not fall under \NGreat Rimuru's jurisdiction?
 Dialogue: 0,0:11:03.14,0:11:06.24,Main,Rimuru,0,0,0,,Well, the inside of the labyrinth \Nis under Ramiris's rule.
 Dialogue: 0,0:11:06.24,0:11:08.69,Main,Rimuru,0,0,0,,It's extraterritorial, so I don't mind.
-Dialogue: 0,0:11:11.78,0:11:13.90,Main,Trya,0,0,0,,We, the Treants and Dryads,
-Dialogue: 0,0:11:13.90,0:11:16.61,Main,Trya,0,0,0,,wish to be under Lady Ramiris's patronage.
-Dialogue: 0,0:11:16.61,0:11:18.24,Main,Doris,0,0,0,,We realize it's a selfish request,
-Dialogue: 0,0:11:18.24,0:11:20.24,Main,Doris,0,0,0,,but could we have your permission?
+Dialogue: 0,0:11:11.78,0:11:13.90,Main,Traya,0,0,0,,We, the Treants and Dryads,
+Dialogue: 0,0:11:13.90,0:11:16.61,Main,Traya,0,0,0,,wish to be under Lady Ramiris's patronage.
+Dialogue: 0,0:11:16.61,0:11:18.24,Main,Doreth,0,0,0,,We realize it's a selfish request,
+Dialogue: 0,0:11:18.24,0:11:20.24,Main,Doreth,0,0,0,,but could we have your permission?
 Dialogue: 0,0:11:20.62,0:11:22.50,Main,Rimuru,0,0,0,,Sure. It's yours.
 Dialogue: 0,0:11:25.00,0:11:26.58,Main,Ramiris,0,0,0,,Yay!
 Dialogue: 0,0:11:28.25,0:11:30.96,Main,Treyni,0,0,0,,With such a lovely \Nparadise built just for us,
 Dialogue: 0,0:11:30.96,0:11:33.84,Main,Treyni,0,0,0,,I'm sure our people will \Nlive very happily here.
 Dialogue: 0,0:11:34.38,0:11:36.61,Main,Treyni,0,0,0,,Please allow us to return this favor.
 Dialogue: 0,0:11:36.61,0:11:41.10,Main,Rimuru,0,0,0,,Okay, then, can I ask the Dryads \Nto help me manage the labyrinth?
-Dialogue: 0,0:11:41.10,0:11:42.47,Main,Trya,0,0,0,,That will be easy!
+Dialogue: 0,0:11:41.10,0:11:42.47,Main,Traya,0,0,0,,That will be easy!
 Dialogue: 0,0:11:42.89,0:11:43.59,Main,Rimuru,0,0,0,,Great!
 Dialogue: 0,0:11:51.48,0:11:53.86,Main,Bovix,0,0,0,,Get your people out of here!
 Dialogue: 0,0:11:53.86,0:11:57.61,Main,Equix,0,0,0,,I'm impressed {\i1}your{\i0} people brought \Nyour ugly faces before the king.

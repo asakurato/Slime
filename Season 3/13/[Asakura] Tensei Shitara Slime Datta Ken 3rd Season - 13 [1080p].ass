@@ -41,7 +41,7 @@ Dialogue: 0,0:00:04.98,0:00:09.07,Main,Gazel,0,0,0,,He's really gone and done \N
 Dialogue: 0,0:00:13.67,0:00:15.50,Main,Vaughn,0,0,0,,It's hard to believe.
 Dialogue: 0,0:00:15.50,0:00:18.08,Main,Vaughn,0,0,0,,To think that slime managed \Nto defeat Hinata the Saint
 Dialogue: 0,0:00:18.08,0:00:20.08,Main,Vaughn,0,0,0,,so soon after becoming a Demon Lord.
-Dialogue: 0,0:00:20.34,0:00:22.03,Main,Dorf,0,0,0,,Don't be rude, Vaughn.
+Dialogue: 0,0:00:20.34,0:00:22.03,Main,Dolph,0,0,0,,Don't be rude, Vaughn.
 Dialogue: 0,0:00:22.32,0:00:25.84,Main,Vaughn,0,0,0,,But do you really expect me \Nto believe this report?
 Dialogue: 0,0:00:26.40,0:00:27.72,Main,Henrietta,0,0,0,,There is no question.
 Dialogue: 0,0:00:28.37,0:00:30.84,Main,Henrietta,0,0,0,,Over a hundred Crusaders \Nwere soundly defeated,
@@ -53,11 +53,11 @@ Dialogue: 0,0:00:46.15,0:00:49.03,Main,Gazel,0,0,0,,I can imagine why Vaughn wou
 Dialogue: 0,0:00:49.52,0:00:52.12,Main,Jane,0,0,0,,How can one help but laugh?
 Dialogue: 0,0:00:53.49,0:00:59.12,Main,Jane,0,0,0,,King Gazel, there is a chance that Demon \NLord Rimuru has grown stronger than you.
 Dialogue: 0,0:00:59.71,0:01:01.56,Main,Jane,0,0,0,,This makes him a threat.
-Dialogue: 0,0:01:02.50,0:01:03.88,Main,Dorf,0,0,0,,Jane!
+Dialogue: 0,0:01:02.50,0:01:03.88,Main,Dolph,0,0,0,,Jane!
 Dialogue: 0,0:01:03.88,0:01:06.80,Main,Gazel,0,0,0,,His evolution to Demon Lord \Nis indeed a threat,
 Dialogue: 0,0:01:06.80,0:01:09.47,Main,Gazel,0,0,0,,but I know what sort of person Rimuru is.
 Dialogue: 0,0:01:09.72,0:01:12.55,Main,Gazel,0,0,0,,I highly doubt that he would betray me.
-Dialogue: 0,0:01:23.24,0:01:24.84,Main,Dorf,0,0,0,,What do you intend to do?
+Dialogue: 0,0:01:23.24,0:01:24.84,Main,Dolph,0,0,0,,What do you intend to do?
 Dialogue: 0,0:01:27.82,0:01:30.61,Main,Gazel,0,0,0,,His debut as a newly-appointed Demon Lord?
 Dialogue: 0,0:01:31.32,0:01:35.54,Main,Gazel,0,0,0,,What in blazes is that Rimuru thinking?
 Dialogue: 4,0:02:39.60,0:02:44.19,SeriesTitle,,0,0,0,,{\fad(1500,0)\pos(954,924)\fscx128\fscy133\c&HCC8700&\blur0.6}That Time I {\c&H4A230D&}Got {\c&H854E0A&\alpha&HFF&}Reincarnated {\c&H4B200A&\alpha&H00&}as a {\c&HCE8B04&}Slime
@@ -114,16 +114,16 @@ Dialogue: 0,0:03:37.91,0:03:39.62,Main,Ranga,0,0,0,,She's making quite a commoti
 Dialogue: 0,0:03:38.45,0:03:41.49,Main - Top,Ramiris,0,0,0,,Damn it all! What's your problem?!
 Dialogue: 0,0:03:39.91,0:03:41.49,Main,Rimuru,0,0,0,,Did something happen?
 Dialogue: 0,0:03:42.16,0:03:47.00,Main,Ramiris,0,0,0,,I'm telling you, \Nwe've already taken over this spot!
-Dialogue: 0,0:03:47.00,0:03:48.88,Main,Gobkyu,0,0,0,,Well, I don't know what to tell you.
-Dialogue: 0,0:03:48.88,0:03:51.75,Main,Gobkyu,0,0,0,,We're not allowed to approve that.
+Dialogue: 0,0:03:47.00,0:03:48.88,Main,Gobkyuu,0,0,0,,Well, I don't know what to tell you.
+Dialogue: 0,0:03:48.88,0:03:51.75,Main,Gobkyuu,0,0,0,,We're not allowed to approve that.
 Dialogue: 0,0:03:52.34,0:03:53.83,Italics,Rimuru,0,0,0,,That's Gobkyuu.
 Dialogue: 0,0:03:53.83,0:03:56.42,Italics,Rimuru,0,0,0,,He's Mildo's disciple and \Na very talented builder.
-Dialogue: 0,0:03:56.84,0:03:58.97,Main,Gobkyu,0,0,0,,I'll ask Great Rimuru about this.
-Dialogue: 0,0:03:58.97,0:04:02.01,Main,Gobkyu,0,0,0,,Wait here, and don't do anything \Nyou don't have permission to do.
+Dialogue: 0,0:03:56.84,0:03:58.97,Main,Gobkyuu,0,0,0,,I'll ask Great Rimuru about this.
+Dialogue: 0,0:03:58.97,0:04:02.01,Main,Gobkyuu,0,0,0,,Wait here, and don't do anything \Nyou don't have permission to do.
 Dialogue: 0,0:04:02.01,0:04:02.86,Main,Ramiris,0,0,0,,I refuse!
 Dialogue: 0,0:04:02.86,0:04:06.52,Main,Ramiris,0,0,0,,We abandoned our previous \Nlabyrinth to come here!
 Dialogue: 0,0:04:07.56,0:04:13.78,Main,Ramiris,0,0,0,,You would run us poor, pitiful souls out \Nwhen we've been left with nowhere to go?
-Dialogue: 0,0:04:14.57,0:04:18.54,Main,Gobkyu,0,0,0,,Complain all you want, \Nbut this is Great Rimuru's domain.
+Dialogue: 0,0:04:14.57,0:04:18.54,Main,Gobkyuu,0,0,0,,Complain all you want, \Nbut this is Great Rimuru's domain.
 Dialogue: 0,0:04:19.20,0:04:21.24,Main,Ramiris,0,0,0,,I see you won't be persuaded by tears.
 Dialogue: 0,0:04:21.24,0:04:24.04,Main,Ramiris,0,0,0,,In that case, I'm prepared to use force!
 Dialogue: 0,0:04:24.62,0:04:28.04,Main,Ramiris,0,0,0,,If you keep nitpicking like that,
@@ -174,8 +174,8 @@ Dialogue: 0,0:06:34.00,0:06:34.96,Main,Ramiris,0,0,0,,Poor me!
 Dialogue: 0,0:06:34.96,0:06:38.01,Main,Rimuru,0,0,0,,Don't be so soft on her, Treyni-san!
 Dialogue: 0,0:06:38.42,0:06:40.92,Main,Rimuru,0,0,0,,Anyway, I get the gist.
 Dialogue: 0,0:06:41.80,0:06:43.76,Main,Rimuru,0,0,0,,You've had a rough day, Gobkyuu.
-Dialogue: 0,0:06:43.76,0:06:46.43,Main,Gobkyu,0,0,0,,Nah, I'm fine, but...
-Dialogue: 0,0:06:46.89,0:06:49.56,Main,Gobkyu,0,0,0,,The guards kinda went through a lot.
+Dialogue: 0,0:06:43.76,0:06:46.43,Main,Gobkyuu,0,0,0,,Nah, I'm fine, but...
+Dialogue: 0,0:06:46.89,0:06:49.56,Main,Gobkyuu,0,0,0,,The guards kinda went through a lot.
 Dialogue: 0,0:06:49.56,0:06:50.39,Main,Rimuru,0,0,0,,Hey!
 Dialogue: 0,0:06:51.31,0:06:54.06,Main,Ramiris,0,0,0,,Y-Yeah, I got a little excited...
 Dialogue: 0,0:06:54.06,0:06:56.31,Main,Treyni,0,0,0,,Lady Ramiris is not to blame!
@@ -273,8 +273,8 @@ Dialogue: 0,0:12:20.43,0:12:22.01,Main,Elmesia,0,0,0,,Shockingly enough,
 Dialogue: 0,0:12:22.01,0:12:24.18,Main,Elmesia,0,0,0,,the place he intends to relocate to
 Dialogue: 0,0:12:24.18,0:12:26.85,Main,Elmesia,0,0,0,,is Tempest, the very nation you visited!
 Dialogue: 0,0:12:27.89,0:12:31.81,Main,Elmesia,0,0,0,,What were you doing when you went there?
-Dialogue: 0,0:12:37.20,0:12:39.49,Flashback,Eren,0,0,0,,You nailed it again, Shuna!
-Dialogue: 0,0:12:39.78,0:12:43.24,Flashback,Eren,0,0,0,,This is a perfect recreation \Nof that brand-new recipe!
+Dialogue: 0,0:12:37.20,0:12:39.49,Flashback,Elen,0,0,0,,You nailed it again, Shuna!
+Dialogue: 0,0:12:39.78,0:12:43.24,Flashback,Elen,0,0,0,,This is a perfect recreation \Nof that brand-new recipe!
 Dialogue: 0,0:12:48.21,0:12:53.25,Main,Erald,0,0,0,,Ah... You mean that recipe \Nwas... Mr. Yoshida's?
 Dialogue: 0,0:12:53.55,0:12:56.55,Main,Elmesia,0,0,0,,Are you really as shrewd as you claim to be?
 Dialogue: 0,0:12:56.97,0:12:58.72,Main,Erald,0,0,0,,I am most ashamed.
@@ -306,7 +306,7 @@ Dialogue: 0,0:14:35.27,0:14:38.02,Main,Erald,0,0,0,,Are you referring to concess
 Dialogue: 0,0:14:38.48,0:14:40.74,Main,Elmesia,0,0,0,,You still have much to learn.
 Dialogue: 0,0:14:41.15,0:14:43.74,Main,Elmesia,0,0,0,,When long-lived races like us make plans,
 Dialogue: 0,0:14:43.74,0:14:48.24,Main,Elmesia,0,0,0,,long-term profits are always a prerequisite.
-Dialogue: 0,0:14:48.24,0:14:49.79,Main,Eren,0,0,0,,Yes, of course.
+Dialogue: 0,0:14:48.24,0:14:49.79,Main,Elen,0,0,0,,Yes, of course.
 Dialogue: 0,0:14:49.79,0:14:55.12,Main,Erald,0,0,0,,The transit fees charged for using \Nthe road Demon Lord Rimuru is building
 Dialogue: 0,0:14:55.12,0:14:57.75,Main,Erald,0,0,0,,and our own expenses \Nin the road's construction
 Dialogue: 0,0:14:58.25,0:15:00.76,Main,Erald,0,0,0,,were all considered in making the decision.
@@ -987,17 +987,17 @@ Dialogue: 0,0:17:30.57,0:17:34.08,Main,Rimuru,0,0,0,,Actually, that was hardly e
 Dialogue: 0,0:17:35.70,0:17:36.62,Main,Rimuru,0,0,0,,Gobkyuu,
 Dialogue: 0,0:17:36.62,0:17:40.50,Main,Rimuru,0,0,0,,I'm thinking of making an evacuation \Nshelter in the arena's basement.
 Dialogue: 0,0:17:40.50,0:17:41.46,Main,Rimuru,0,0,0,,Can we do that?
-Dialogue: 0,0:17:42.79,0:17:47.09,Main,Gobkyu,0,0,0,,Even with structural calculations based \Non the strength of your top officers...
-Dialogue: 0,0:17:47.09,0:17:49.63,Main,Gobkyu,0,0,0,,I don't think it will be \Nsafe directly under the arena.
-Dialogue: 0,0:17:50.26,0:17:51.47,Main,Gobkyu,0,0,0,,If there's a big space there,
-Dialogue: 0,0:17:51.47,0:17:54.14,Main,Gobkyu,0,0,0,,any significant impact would cause \Nthe building to fall into it.
-Dialogue: 0,0:17:54.85,0:17:57.81,Main,Gobkyu,0,0,0,,But if it's not directly below, \Nit should be fine.
+Dialogue: 0,0:17:42.79,0:17:47.09,Main,Gobkyuu,0,0,0,,Even with structural calculations based \Non the strength of your top officers...
+Dialogue: 0,0:17:47.09,0:17:49.63,Main,Gobkyuu,0,0,0,,I don't think it will be \Nsafe directly under the arena.
+Dialogue: 0,0:17:50.26,0:17:51.47,Main,Gobkyuu,0,0,0,,If there's a big space there,
+Dialogue: 0,0:17:51.47,0:17:54.14,Main,Gobkyuu,0,0,0,,any significant impact would cause \Nthe building to fall into it.
+Dialogue: 0,0:17:54.85,0:17:57.81,Main,Gobkyuu,0,0,0,,But if it's not directly below, \Nit should be fine.
 Dialogue: 0,0:17:58.61,0:17:59.81,Main,Rimuru,0,0,0,,That makes sense.
 Dialogue: 0,0:18:00.23,0:18:02.81,Main,Rimuru,0,0,0,,I want to put a door \Nin this underground space.
-Dialogue: 0,0:18:04.06,0:18:05.57,Main,Gobkyu,0,0,0,,A door?
+Dialogue: 0,0:18:04.06,0:18:05.57,Main,Gobkyuu,0,0,0,,A door?
 Dialogue: 0,0:18:05.57,0:18:06.55,Main,Rimuru,0,0,0,,Yeah.
 Dialogue: 0,0:18:06.55,0:18:11.20,Main,Rimuru,0,0,0,,Make it a big, heavy one that \Na stone slab could be fitted into.
-Dialogue: 0,0:18:11.45,0:18:15.58,Main,Gobkyu,0,0,0,,And are we putting an evacuation \Nshelter behind this door, as well?
+Dialogue: 0,0:18:11.45,0:18:15.58,Main,Gobkyuu,0,0,0,,And are we putting an evacuation \Nshelter behind this door, as well?
 Dialogue: 0,0:18:15.58,0:18:17.56,Main,Rimuru,0,0,0,,Nope. No need for that.
 Dialogue: 0,0:18:17.56,0:18:19.33,Main,Rimuru,0,0,0,,All that matters is the door.
 Dialogue: 0,0:18:19.62,0:18:21.08,Main,Rimuru,0,0,0,,Right, Ramiris?
@@ -1006,7 +1006,7 @@ Dialogue: 0,0:18:22.75,0:18:25.79,Main,Ramiris,0,0,0,,Are you, by any chance, ta
 Dialogue: 0,0:18:25.79,0:18:30.59,Main,Rimuru,0,0,0,,I want you to help me make \Nan underground labyrinth—a dungeon.
 Dialogue: 0,0:18:36.47,0:18:40.14,Main,Rimuru,0,0,0,,We'll let monsters loose in it \Nand send adventurers inside.
 Dialogue: 0,0:18:40.14,0:18:44.31,Main,Rimuru,0,0,0,,That should attract some visitors every day.
-Dialogue: 0,0:18:44.60,0:18:47.90,Main,Gobkyu,0,0,0,,A l-labyrinth? Under the arena?
+Dialogue: 0,0:18:44.60,0:18:47.90,Main,Gobkyuu,0,0,0,,A l-labyrinth? Under the arena?
 Dialogue: 0,0:18:48.57,0:18:52.74,Main,Rimuru,0,0,0,,In the arena itself, \Nwe could train rookie adventurers.
 Dialogue: 0,0:18:52.74,0:18:55.32,Main,Rimuru,0,0,0,,I plan to put a stall there \Nthat'll sell potions, too.
 Dialogue: 0,0:18:55.62,0:18:58.45,Main,Rimuru,0,0,0,,And with Ramiris running a dungeon there,
@@ -1049,13 +1049,13 @@ Dialogue: 0,0:20:54.57,0:20:57.90,Main,Ramiris,0,0,0,,Why? There's open space \N
 Dialogue: 0,0:20:57.90,0:21:02.28,Main,Rimuru,0,0,0,,The Lycanthropes are using \Nthat area as a shelter right now.
 Dialogue: 0,0:21:02.28,0:21:04.54,Main,Rimuru,0,0,0,,There's a lot of temporary housing there,
 Dialogue: 0,0:21:04.54,0:21:07.41,Main,Rimuru,0,0,0,,so it's not the best place \Nto build an arena.
-Dialogue: 0,0:21:07.79,0:21:11.50,Main,Gobkyu,0,0,0,,And we can't just run the \NLycanthrope refugees out of the city.
-Dialogue: 0,0:21:11.79,0:21:13.67,Main,Gobkyu,0,0,0,,I think developing that area
-Dialogue: 0,0:21:13.67,0:21:16.92,Main,Gobkyu,0,0,0,,will have to wait until after Sir Geld \Nfinishes building the new capital.
+Dialogue: 0,0:21:07.79,0:21:11.50,Main,Gobkyuu,0,0,0,,And we can't just run the \NLycanthrope refugees out of the city.
+Dialogue: 0,0:21:11.79,0:21:13.67,Main,Gobkyuu,0,0,0,,I think developing that area
+Dialogue: 0,0:21:13.67,0:21:16.92,Main,Gobkyuu,0,0,0,,will have to wait until after Sir Geld \Nfinishes building the new capital.
 Dialogue: 0,0:21:16.92,0:21:21.55,Main,Ramiris,0,0,0,,Then why not have them \Nmove into my labyrinth?
 Dialogue: 0,0:21:21.55,0:21:26.02,Main,Ramiris,0,0,0,,I can pick up and move the entire thing, \Nso it won't be too much work.
-Dialogue: 0,0:21:26.39,0:21:27.10,Main,Rimuru/Gobkyu,0,0,0,,Huh?
-Dialogue: 0,0:21:29.48,0:21:33.82,Main,Gobkyu,0,0,0,,Does that mean you can move \Nthe people living there along with it?
+Dialogue: 0,0:21:26.39,0:21:27.10,Main,Rimuru/Gobkyuu,0,0,0,,Huh?
+Dialogue: 0,0:21:29.48,0:21:33.82,Main,Gobkyuu,0,0,0,,Does that mean you can move \Nthe people living there along with it?
 Dialogue: 0,0:21:34.11,0:21:35.65,Main,Ramiris,0,0,0,,Oh, well...
 Dialogue: 0,0:21:35.65,0:21:40.11,Main,Ramiris,0,0,0,,I'd need their permission before \Nmoving them into the labyrinth.
 Dialogue: 0,0:21:40.11,0:21:43.91,Main,Ramiris,0,0,0,,But I can move objects that have no \Nconsciousness without anyone's permission!

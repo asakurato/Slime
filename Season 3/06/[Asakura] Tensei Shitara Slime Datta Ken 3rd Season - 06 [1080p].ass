@@ -121,8 +121,8 @@ Dialogue: 0,0:03:35.65,0:03:38.24,Main,Rimuru,0,0,0,,Adalmann? Who's that?
 Dialogue: 0,0:03:38.24,0:03:39.03,Italics_Top,Raphael,0,0,0,,Answer.
 Dialogue: 0,0:03:39.03,0:03:41.62,Italics_Top,Raphael,0,0,0,,He defended Clayman's castle.
 Dialogue: 0,0:03:41.62,0:03:45.62,Main,Rimuru,0,0,0,,Oh! The Undead guy \Nthat Shuna turned into a friend?
-Dialogue: 0,0:03:46.43,0:03:49.63,Main,Gabiru,0,0,0,,Adalmann is currently \Nat work in the Sealed Cave.
-Dialogue: 0,0:03:49.63,0:03:52.88,Main,Gabiru,0,0,0,,I will use Thought Communication \Nto call him here right away.
+Dialogue: 0,0:03:46.43,0:03:49.63,Main,Gabil,0,0,0,,Adalmann is currently \Nat work in the Sealed Cave.
+Dialogue: 0,0:03:49.63,0:03:52.88,Main,Gabil,0,0,0,,I will use Thought Communication \Nto call him here right away.
 Dialogue: 0,0:03:52.88,0:03:53.80,Main,Rimuru,0,0,0,,Thanks.
 Dialogue: 0,0:03:55.09,0:03:56.84,Main,Adalmann,0,0,0,,Truly, this is divine grace!
 Dialogue: 0,0:03:56.84,0:03:58.84,Main,Adalmann,0,0,0,,I am utterly delighted!
@@ -1783,7 +1783,7 @@ Dialogue: 0,0:11:07.44,0:11:08.06,Main,Rimuru,0,0,0,,Wait, what?
 Dialogue: 0,0:11:08.06,0:11:08.94,Main,Benimaru,0,0,0,,True.
 Dialogue: 0,0:11:09.15,0:11:11.99,Main,Benimaru,0,0,0,,Gabil, have plenty \Nof healing potions ready.
 Dialogue: 0,0:11:11.44,0:11:12.49,Main - Top,Rimuru,0,0,0,,What, now?
-Dialogue: 0,0:11:11.99,0:11:14.36,Main,Gabiru,0,0,0,,Understood! You can count on me!
+Dialogue: 0,0:11:11.99,0:11:14.36,Main,Gabil,0,0,0,,Understood! You can count on me!
 Dialogue: 0,0:11:14.53,0:11:18.37,Italics,Rimuru,0,0,0,,This whole thing is just \Nmoving right along without me...
 Dialogue: 0,0:11:18.73,0:11:21.04,Main,Shion,0,0,0,,Great Rimuru, it looks like \Nwe won't need to worry
 Dialogue: 0,0:11:21.04,0:11:23.00,Main,Shion,0,0,0,,about the conquest \Nof the Kingdom of Farmus.
@@ -1900,21 +1900,21 @@ Dialogue: 0,0:16:21.67,0:16:24.42,Main,Rigur,0,0,0,,You have me, too! \NI won't 
 Dialogue: 0,0:16:24.42,0:16:25.97,Main,Rimuru,0,0,0,,Okay, just hang on!
 Dialogue: 0,0:16:25.97,0:16:29.05,Main,Rimuru,0,0,0,,I think the risk is a little \Ntoo much for you guys.
 Dialogue: 0,0:16:29.05,0:16:31.68,Main,Gobwa,0,0,0,,Wh-What is this about? \NWe're in a meeting right now!
-Dialogue: 0,0:16:31.68,0:16:35.06,Main,Suphia,0,0,0,,Yeah, and we wanna be \Na part of your meeting, too!
-Dialogue: 0,0:16:35.06,0:16:35.93,Main,Albis,0,0,0,,Now, Sufia.
-Dialogue: 0,0:16:35.93,0:16:38.44,Main,Albis,0,0,0,,Don't go in swinging like that.
-Dialogue: 0,0:16:38.44,0:16:40.31,Main,Suphia,0,0,0,,Hey, we're comin' in.
-Dialogue: 0,0:16:40.56,0:16:43.94,Main,Suphia,0,0,0,,Let us help you, too, Great Rimuru.
-Dialogue: 0,0:16:43.94,0:16:49.99,Main,Albis,0,0,0,,Demon Lord Rimuru, please grant us \Nthe opportunity to repay our debt to you.
+Dialogue: 0,0:16:31.68,0:16:35.06,Main,Sufia,0,0,0,,Yeah, and we wanna be \Na part of your meeting, too!
+Dialogue: 0,0:16:35.06,0:16:35.93,Main,Alvis,0,0,0,,Now, Sufia.
+Dialogue: 0,0:16:35.93,0:16:38.44,Main,Alvis,0,0,0,,Don't go in swinging like that.
+Dialogue: 0,0:16:38.44,0:16:40.31,Main,Sufia,0,0,0,,Hey, we're comin' in.
+Dialogue: 0,0:16:40.56,0:16:43.94,Main,Sufia,0,0,0,,Let us help you, too, Great Rimuru.
+Dialogue: 0,0:16:43.94,0:16:49.99,Main,Alvis,0,0,0,,Demon Lord Rimuru, please grant us \Nthe opportunity to repay our debt to you.
 Dialogue: 0,0:16:50.24,0:16:51.99,Main,Rimuru,0,0,0,,You'll help us?
-Dialogue: 0,0:16:51.99,0:16:52.87,Main,Suphia,0,0,0,,Yeah.
-Dialogue: 0,0:16:52.87,0:16:56.87,Main,Suphia,0,0,0,,There won't be a better time \Nfor us to return the favor.
+Dialogue: 0,0:16:51.99,0:16:52.87,Main,Sufia,0,0,0,,Yeah.
+Dialogue: 0,0:16:52.87,0:16:56.87,Main,Sufia,0,0,0,,There won't be a better time \Nfor us to return the favor.
 Dialogue: 0,0:16:56.87,0:17:01.33,Main,Rimuru,0,0,0,,But you can't take any action \Nwithout Carillon's permission, can you?
-Dialogue: 0,0:17:01.33,0:17:05.84,Main,Albis,0,0,0,,He would be more likely to rebuke \Nus if we did nothing right now.
+Dialogue: 0,0:17:01.33,0:17:05.84,Main,Alvis,0,0,0,,He would be more likely to rebuke \Nus if we did nothing right now.
 Dialogue: 0,0:17:06.17,0:17:08.30,Main,Benimaru,0,0,0,,We can trust them.
 Dialogue: 0,0:17:08.88,0:17:09.93,Main,Rimuru,0,0,0,,Can I count on you?
-Dialogue: 0,0:17:10.22,0:17:11.18,Main,Albis,0,0,0,,Please do.
-Dialogue: 0,0:17:11.18,0:17:13.26,Main,Suphia,0,0,0,,We're grateful to hear you ask that.
+Dialogue: 0,0:17:10.22,0:17:11.18,Main,Alvis,0,0,0,,Please do.
+Dialogue: 0,0:17:11.18,0:17:13.26,Main,Sufia,0,0,0,,We're grateful to hear you ask that.
 Dialogue: 0,0:17:16.14,0:17:17.73,Main,Rimuru,0,0,0,,Let me say one last thing.
 Dialogue: 0,0:17:18.39,0:17:22.40,Main,Rimuru,0,0,0,,If it comes down to a battle and maintaining \Nour current position becomes difficult,
 Dialogue: 0,0:17:22.40,0:17:25.32,Main,Rimuru,0,0,0,,immediately switch your focus \Nto annihilating your opponents.

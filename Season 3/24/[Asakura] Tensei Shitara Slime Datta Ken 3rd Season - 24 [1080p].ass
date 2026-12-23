@@ -36,45 +36,45 @@ Style: Signs,Gandhi Sans,70,&H00FFFFFF,&H000000FF,&H00362205,&H00000000,-1,0,0,0
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.42,0:00:02.86,Main,MerchantA,0,0,0,,So you thought you could trick us?!
 Dialogue: 0,0:00:02.86,0:00:07.61,Main,Mjöllmile,0,0,0,,I told you, we can pay right away if \Nyou'll accept coins that aren't dwarven.
-Dialogue: 0,0:00:07.61,0:00:09.74,Main,Muese,0,0,0,,Now, now, gentlemen.
-Dialogue: 0,0:00:10.03,0:00:12.12,Main,Muese,0,0,0,,I'm sure even a nation of monsters
-Dialogue: 0,0:00:12.12,0:00:14.87,Main,Muese,0,0,0,,wouldn't try to get out of \Npaying what they owe.
-Dialogue: 0,0:00:15.75,0:00:18.12,Main,Muese,0,0,0,,Isn't that right, Mjöllmile?
+Dialogue: 0,0:00:07.61,0:00:09.74,Main,Meusé,0,0,0,,Now, now, gentlemen.
+Dialogue: 0,0:00:10.03,0:00:12.12,Main,Meusé,0,0,0,,I'm sure even a nation of monsters
+Dialogue: 0,0:00:12.12,0:00:14.87,Main,Meusé,0,0,0,,wouldn't try to get out of \Npaying what they owe.
+Dialogue: 0,0:00:15.75,0:00:18.12,Main,Meusé,0,0,0,,Isn't that right, Mjöllmile?
 Dialogue: 0,0:00:18.12,0:00:21.63,Main,Mjöllmile,0,0,0,,It certainly is, Duke Meusé.
-Dialogue: 0,0:00:21.63,0:00:25.80,Main,Muese,0,0,0,,Then put these merchants' minds \Nat ease right now...
-Dialogue: 0,0:00:25.80,0:00:28.76,Main,Muese,0,0,0,,by paying them in dwarven gold coins.
+Dialogue: 0,0:00:21.63,0:00:25.80,Main,Meusé,0,0,0,,Then put these merchants' minds \Nat ease right now...
+Dialogue: 0,0:00:25.80,0:00:28.76,Main,Meusé,0,0,0,,by paying them in dwarven gold coins.
 Dialogue: 0,0:00:28.76,0:00:30.59,Main,Mjöllmile,0,0,0,,B-But as I said...
 Dialogue: 0,0:00:40.06,0:00:41.95,Main,Rimuru,0,0,0,,Sorry to keep you all waiting.
-Dialogue: 0,0:00:45.28,0:00:48.24,Main - Top,Muese,0,0,0,,A pleasure to meet you, \NYour Majesty Rimuru.
-Dialogue: 0,0:00:48.54,0:00:51.95,Main - Top,Muese,0,0,0,,I am Meusé, a duke \Nof the Kingdom of Ghastone.
+Dialogue: 0,0:00:45.28,0:00:48.24,Main - Top,Meusé,0,0,0,,A pleasure to meet you, \NYour Majesty Rimuru.
+Dialogue: 0,0:00:48.54,0:00:51.95,Main - Top,Meusé,0,0,0,,I am Meusé, a duke \Nof the Kingdom of Ghastone.
 Dialogue: 0,0:00:51.95,0:00:54.58,Main,Rimuru,0,0,0,,It seemed awfully noisy in here.
-Dialogue: 0,0:00:54.58,0:00:56.58,Main - Top,Muese,0,0,0,,These merchants came crying to me,
+Dialogue: 0,0:00:54.58,0:00:56.58,Main - Top,Meusé,0,0,0,,These merchants came crying to me,
 Dialogue: 0,0:00:54.95,0:00:59.66,Episode Title,,0,0,0,,{\an4\iclip(m 149.598 1003.698 l 152.557 992.649 149.501 992.241 b 147.204 998.129 145.183 1000.275 142.498 1000.381 141.399 1000.434 139.668 1000.488 137.905 1000.488 131.825 1000.488 130.677 1000.434 130.677 997.703 l 130.677 983.09 138.1 983.09 b 141.156 983.09 142.353 984.615 142.498 988.34 l 145.328 988.34 145.328 974.383 142.498 974.383 b 142.353 978.213 140.768 979.526 138.1 979.526 l 130.677 979.526 130.677 967.431 b 130.677 964.753 132.067 964.753 136.272 964.753 138.1 964.753 140.056 964.753 141.01 964.806 144.94 964.913 146.622 967.271 148.304 971.581 l 151.506 971.581 149.016 961.49 121.232 961.49 121.232 964.646 b 124.402 964.646 125.744 965.64 125.744 968.176 l 125.744 996.497 b 125.744 999.282 124.645 1000.541 121.006 1000.594 l 121.006 1003.698 c m 168.147 1018.187 l 168.147 1015.189 b 165.834 1014.977 163.586 1014.604 163.586 1012.192 l 163.586 1000.417 b 165.414 1003.006 167.856 1004.478 171.397 1004.478 180.518 1004.478 184.109 997.384 184.109 989.492 184.109 981.512 180.227 973.851 172.416 973.851 168.955 973.851 166.222 974.897 163.732 978.302 l 163.732 973.904 161.047 973.904 b 159.996 974.684 158.088 976.103 155.161 976.209 l 155.161 978.887 b 156.891 978.94 159.042 978.94 159.042 980.678 l 159.042 1012.086 b 159.042 1014.498 157.215 1015.083 155.015 1015.189 l 155.015 1018.187 c m 170.88 1000.949 b 166.125 1000.949 163.15 996.125 163.15 989.244 163.15 982.363 166.125 977.522 170.88 977.522 175.764 977.522 178.691 982.363 178.691 989.244 178.691 996.125 175.812 1000.949 170.88 1000.949 m 200.685 1003.751 l 200.685 1000.754 b 198.178 1000.647 196.221 1000.488 196.221 997.757 l 196.221 973.797 193.488 973.797 b 192.389 974.631 190.092 975.89 187.311 976.209 l 187.311 978.94 b 189.801 978.994 191.531 978.781 191.531 981.051 l 191.531 997.65 b 191.531 1000.434 189.655 1000.754 186.939 1000.807 l 186.939 1003.751 c m 193.65 967.91 b 195.51 967.91 197.24 965.959 197.24 963.707 197.24 961.614 195.51 959.716 193.65 959.716 191.774 959.716 190.141 961.561 190.141 963.707 190.141 965.959 191.774 967.91 193.65 967.91 m 207.186 1002.208 b 209.11 1003.627 211.746 1004.425 213.752 1004.425 221.563 1004.425 224.538 1000.222 224.538 995.912 224.538 990.503 220.754 988.304 214.431 986.194 211.471 985.254 208.156 984.367 208.156 981.264 208.156 978.639 210.355 977.007 213.428 977.007 217.746 977.007 219.606 980.572 220.139 982.789 l 222.63 982.789 222.436 974.329 220.479 974.329 219.04 975.11 b 217.261 974.329 215.159 973.851 213.428 973.851 207.914 973.851 203.935 976.795 203.935 982.044 203.935 986.885 207.299 989.35 211.989 990.716 218.83 992.702 219.509 994.759 219.509 996.586 219.509 999.69 216.97 1001.108 213.557 1001.108 209.773 1001.108 206.895 998.377 206.135 993.749 l 203.644 993.749 203.887 1003.893 205.601 1003.893 c m 241.6 1004.478 b 249.944 1004.478 254.925 997.579 254.925 989.12 254.925 980.714 249.944 973.833 241.6 973.833 233.352 973.833 228.322 980.714 228.322 989.12 228.322 997.579 233.352 1004.478 241.6 1004.478 m 233.691 989.084 b 233.74 982.133 236.327 977.096 241.648 977.096 247.211 977.096 249.556 982.186 249.556 989.084 249.508 996.072 246.92 1001.108 241.503 1001.108 235.939 1001.108 233.691 996.072 233.691 989.084 m 288.352 1003.751 l 288.352 1000.754 b 286.105 1000.7 284.471 999.973 284.471 997.083 l 284.471 958.883 282.078 958.883 b 280.978 959.663 279.021 960.816 275.609 961.135 l 275.609 963.919 b 278.019 964.026 279.927 964.079 279.927 966.118 l 279.927 978.16 b 277.825 975.003 274.606 973.797 271.598 973.797 264.175 973.797 258.709 980.678 258.709 989.297 258.709 999.601 264.418 1004.478 270.919 1004.478 274.946 1004.478 278.051 1002.953 279.975 1000.434 l 280.978 1003.698 c m 272.019 1000.913 b 266.909 1000.913 263.884 996.391 263.884 989.297 263.884 982.044 267.086 977.575 272.019 977.575 276.903 977.575 280.024 982.363 280.024 989.297 280.024 996.231 276.903 1000.913 272.019 1000.913 m 313.532 996.285 b 311.705 999.016 308.729 1000.754 305.624 1000.754 299.64 1000.754 296.568 996.604 296.568 989.51 l 314.68 989.457 b 315.44 989.457 315.634 988.978 315.634 988.357 315.489 978.426 311.042 973.797 304.233 973.797 296.083 973.797 291.538 980.732 291.538 989.563 291.538 998.501 296.228 1004.478 305.478 1004.478 308.875 1004.478 312.804 1002.634 315.489 999.707 m 296.616 986.194 b 296.713 981.671 299.155 977.061 304.233 977.061 308.454 977.061 310.605 980.519 310.605 985.147 310.605 985.875 310.168 986.194 309.457 986.194 m 364.215 961.49 l 339.294 961.49 336.9 974.879 340.199 974.879 b 341.364 969.47 342.464 966.846 345.1 966.846 348.205 966.846 358.894 966.739 358.894 966.739 358.231 967.59 345.471 983.924 344.178 1000.168 344.178 1000.364 344.129 1000.523 344.129 1000.736 344.129 1003.573 345.957 1004.726 347.347 1004.726 349.029 1004.726 350.646 1003.254 350.744 1000.062 351.18 979.88 363.358 966.26 364.215 965.214 m 393.906 1003.733 l 396.979 991.816 393.631 991.762 b 392.435 996.072 389.799 998.484 387.777 998.484 l 375.212 998.696 b 377.751 995.008 381.826 991.603 390.074 984.828 394.682 980.998 396.785 976.316 396.785 972.059 396.785 965.657 391.998 960.231 383.508 960.231 375.017 960.231 370.619 966.172 370.619 971.12 370.619 973.957 372.058 976.05 374.451 976.05 376.505 976.05 378.187 974.525 378.187 972.113 378.187 970.481 377.379 969.009 375.745 968.335 376.699 965.232 379.869 963.707 382.748 963.707 387.632 963.707 390.753 967.218 390.753 971.793 390.753 974.844 389.41 978.32 386.338 981.565 384.43 983.622 381.26 986.708 378.187 989.865 374.694 993.447 371.573 997.225 370.037 1000.168 l 369.988 1003.733 c m 408.089 982.576 b 410.24 982.576 411.97 980.625 411.97 978.213 411.97 975.855 410.24 973.904 408.089 973.904 405.938 973.904 404.208 975.855 404.208 978.213 404.208 980.625 405.938 982.576 408.089 982.576 m 408.089 1004.318 b 410.24 1004.318 411.97 1002.368 411.97 1000.009 411.97 997.597 410.24 995.646 408.089 995.646 405.938 995.646 404.208 997.597 404.208 1000.009 404.208 1002.368 405.938 1004.318 408.089 1004.318 m 471.37 1003.698 l 471.37 1000.7 b 468.831 1000.488 467.391 999.441 466.34 996.551 464.367 991.301 454.648 963.76 453.839 961.508 l 449.57 961.508 b 448.794 963.707 440.077 989.35 436.923 997.278 435.953 999.707 434.756 1000.541 432.606 1000.754 l 432.606 1003.698 443.861 1003.698 443.861 1000.754 b 441.565 1000.594 440.659 1000.062 440.659 998.909 440.659 998.555 440.74 998.129 440.886 997.65 441.371 995.965 442.567 992.826 443.279 990.663 l 458.335 990.663 b 458.804 992.294 459.92 995.398 460.34 996.71 460.583 997.491 460.728 998.182 460.728 998.75 460.728 999.973 460.017 1000.594 457.656 1000.7 l 457.656 1003.698 c m 457.284 986.885 l 444.524 986.885 450.961 968.122 c m 487.331 1003.751 l 487.331 1000.807 b 485.261 1000.647 482.641 1000.754 482.641 997.703 l 482.641 977.841 489.191 977.841 489.191 974.418 482.641 974.418 482.641 970.641 b 482.641 965.32 484.404 961.862 486.895 961.649 486.846 961.915 486.846 962.181 486.846 962.43 486.846 964.54 488.188 965.48 489.579 965.48 491.358 965.48 492.603 964.221 492.603 962.235 492.603 959.131 489.822 958.386 488.043 958.386 482.641 958.386 478 962.802 478 970.534 l 478 974.418 473.019 974.418 473.019 977.841 478 977.841 478 997.597 b 478 1000.434 475.849 1000.7 473.359 1000.807 l 473.359 1003.751 c m 507.805 1000.275 b 506.511 1000.647 505.411 1000.807 504.49 1000.807 502.145 1000.807 501.045 999.548 501.045 996.87 l 501.045 977.894 507.514 977.894 507.514 974.418 501.045 974.418 501.045 963.955 497.697 963.955 b 497.309 966.952 497.067 974.152 491.277 974.631 l 491.277 977.894 496.258 977.894 496.258 997.189 b 496.258 1004.478 501.708 1004.531 503.05 1004.531 504.829 1004.531 506.56 1004.105 508.177 1003.485 m 532.871 996.285 b 531.044 999.016 528.068 1000.754 524.963 1000.754 518.98 1000.754 515.907 996.604 515.907 989.51 l 534.019 989.457 b 534.779 989.457 534.974 988.978 534.974 988.357 534.828 978.426 530.381 973.797 523.572 973.797 515.422 973.797 510.877 980.732 510.877 989.563 510.877 998.501 515.567 1004.478 524.818 1004.478 528.214 1004.478 532.143 1002.634 534.828 999.707 m 515.955 986.194 b 516.052 981.671 518.494 977.061 523.572 977.061 527.793 977.061 529.944 980.519 529.944 985.147 529.944 985.875 529.507 986.194 528.796 986.194 m 551.065 1003.751 l 551.065 1000.7 b 548.849 1000.488 546.747 1000.381 546.747 997.703 l 546.747 985.147 b 546.747 980.838 550.579 977.415 554.364 977.415 l 554.558 977.415 b 554.558 977.628 554.509 977.788 554.509 977.947 554.509 980.093 555.851 981.086 557.194 981.086 558.973 981.086 560.218 979.668 560.218 977.734 560.218 975.429 558.39 973.851 555.803 973.851 552.261 973.851 548.849 975.323 546.747 978.196 l 546.747 973.904 544.062 973.904 b 543.011 974.684 541.297 975.784 538.321 976.156 l 538.321 978.994 b 540.52 979.047 542.105 979.206 542.105 980.466 l 542.105 997.544 b 542.105 1000.009 540.229 1000.647 538.079 1000.7 l 538.079 1003.751 c m 594.664 1000.275 b 593.37 1000.647 592.27 1000.807 591.349 1000.807 589.004 1000.807 587.904 999.548 587.904 996.87 l 587.904 977.894 594.373 977.894 594.373 974.418 587.904 974.418 587.904 963.955 584.556 963.955 b 584.168 966.952 583.926 974.152 578.136 974.631 l 578.136 977.894 583.117 977.894 583.117 997.189 b 583.117 1004.478 588.567 1004.531 589.909 1004.531 591.688 1004.531 593.419 1004.105 595.036 1003.485 m 627.913 1003.751 l 627.913 1000.807 b 625.277 1000.594 623.644 1000.594 623.644 997.544 l 623.644 986.034 b 623.644 978 620.587 973.904 614.297 973.904 610.464 973.904 607.359 975.837 605.774 978.728 l 605.774 958.883 603.138 958.883 b 602.038 959.663 600.081 960.816 597.154 961.188 l 597.154 963.919 b 599.645 964.079 601.084 964.185 601.084 966.278 l 601.084 997.384 b 601.084 1000.222 599.596 1000.647 596.912 1000.807 l 596.912 1003.751 609.995 1003.751 609.995 1000.807 b 607.504 1000.594 605.774 1000.275 605.774 997.544 l 605.774 985.609 b 605.774 981.405 609.267 977.628 612.954 977.628 617.563 977.628 618.809 980.678 618.809 986.992 l 618.809 997.384 b 618.809 1000.434 616.981 1000.7 614.588 1000.807 l 614.588 1003.751 c m 652.786 996.285 b 650.958 999.016 647.983 1000.754 644.878 1000.754 638.894 1000.754 635.821 996.604 635.821 989.51 l 653.934 989.457 b 654.694 989.457 654.888 988.978 654.888 988.357 654.742 978.426 650.295 973.797 643.487 973.797 635.336 973.797 630.792 980.732 630.792 989.563 630.792 998.501 635.482 1004.478 644.732 1004.478 648.128 1004.478 652.058 1002.634 654.742 999.707 m 635.87 986.194 b 635.967 981.671 638.409 977.061 643.487 977.061 647.708 977.061 649.859 980.519 649.859 985.147 649.859 985.875 649.422 986.194 648.71 986.194 m 688.994 1003.698 l 688.994 1000.754 b 685.825 1000.647 683.868 1000.222 683.868 997.384 l 683.868 983.25 691.679 983.25 b 694.93 983.25 695.641 985.307 695.884 988.393 l 698.762 988.393 698.762 974.525 695.932 974.525 b 695.641 977.522 694.93 979.579 691.679 979.579 l 683.868 979.579 683.868 967.537 b 683.868 965.64 684.628 964.913 686.504 964.859 687.701 964.806 689.56 964.806 691.291 964.806 697.129 964.806 699.247 965.072 701.738 971.527 l 705.037 971.527 702.595 961.49 674.197 961.49 674.197 964.54 b 677.593 964.7 678.887 965.445 678.887 968.495 l 678.887 997.331 b 678.887 999.707 677.448 1000.647 674.1 1000.647 l 674.1 1003.698 c m 729.586 996.285 b 727.758 999.016 724.783 1000.754 721.678 1000.754 715.694 1000.754 712.622 996.604 712.622 989.51 l 730.734 989.457 b 731.494 989.457 731.688 988.978 731.688 988.357 731.543 978.426 727.095 973.797 720.287 973.797 712.136 973.797 707.592 980.732 707.592 989.563 707.592 998.501 712.282 1004.478 721.532 1004.478 724.928 1004.478 728.858 1002.634 731.543 999.707 m 712.67 986.194 b 712.767 981.671 715.209 977.061 720.287 977.061 724.508 977.061 726.659 980.519 726.659 985.147 726.659 985.875 726.222 986.194 725.511 986.194 m 739.192 1002.208 b 741.116 1003.627 743.752 1004.425 745.758 1004.425 753.569 1004.425 756.544 1000.222 756.544 995.912 756.544 990.503 752.76 988.304 746.437 986.194 743.478 985.254 740.162 984.367 740.162 981.264 740.162 978.639 742.362 977.007 745.434 977.007 749.752 977.007 751.612 980.572 752.146 982.789 l 754.636 982.789 754.442 974.329 752.485 974.329 751.046 975.11 b 749.267 974.329 747.165 973.851 745.434 973.851 739.92 973.851 735.941 976.795 735.941 982.044 735.941 986.885 739.305 989.35 743.995 990.716 750.836 992.702 751.515 994.759 751.515 996.586 751.515 999.69 748.976 1001.108 745.564 1001.108 741.779 1001.108 738.901 998.377 738.141 993.749 l 735.65 993.749 735.893 1003.893 737.607 1003.893 c m 775.773 1000.275 b 774.479 1000.647 773.379 1000.807 772.458 1000.807 770.113 1000.807 769.013 999.548 769.013 996.87 l 769.013 977.894 775.482 977.894 775.482 974.418 769.013 974.418 769.013 963.955 765.665 963.955 b 765.277 966.952 765.035 974.152 759.245 974.631 l 759.245 977.894 764.226 977.894 764.226 997.189 b 764.226 1004.478 769.676 1004.531 771.018 1004.531 772.797 1004.531 774.527 1004.105 776.145 1003.485 m 791.637 1003.751 l 791.637 1000.754 b 789.131 1000.647 787.174 1000.488 787.174 997.757 l 787.174 973.797 784.441 973.797 b 783.341 974.631 781.045 975.89 778.263 976.209 l 778.263 978.94 b 780.754 978.994 782.484 978.781 782.484 981.051 l 782.484 997.65 b 782.484 1000.434 780.608 1000.754 777.891 1000.807 l 777.891 1003.751 c m 784.603 967.91 b 786.462 967.91 788.193 965.959 788.193 963.707 788.193 961.614 786.462 959.716 784.603 959.716 782.727 959.716 781.093 961.561 781.093 963.707 781.093 965.959 782.727 967.91 784.603 967.91 m 809.701 1003.733 b 809.701 1003.733 817.981 981.671 818.564 980.093 819.421 977.788 820.763 977.628 822.299 977.415 l 822.299 974.418 811.61 974.418 811.61 977.362 b 813.437 977.468 814.779 977.841 814.779 978.994 814.779 979.827 810.267 992.862 808.731 996.586 806.532 990.876 802.505 979.668 802.505 979.1 802.505 978 803.702 977.575 805.48 977.415 l 805.48 974.418 793.255 974.418 793.255 977.362 b 796.085 977.681 796.748 977.947 797.669 980.359 l 806.58 1003.733 c m 847.544 1003.804 b 848.417 1003.804 849.274 1003.644 850.374 1003.432 l 850.374 1000.381 b 850.05 1000.434 849.759 1000.434 849.516 1000.434 847.592 1000.434 846.88 999.441 846.88 997.278 l 846.88 984.314 b 846.88 977.539 843.387 973.851 837.582 973.851 829.059 973.851 826.229 978.16 826.229 980.785 826.229 983.108 827.523 984.101 829.059 984.101 830.337 984.101 832.067 983.055 832.067 980.732 832.067 980.324 831.97 979.685 831.776 979.1 832.827 976.901 836.482 976.901 836.725 976.901 840.751 976.901 842.191 980.111 842.191 985.094 840.654 985.467 839.118 985.733 837.63 986.034 830.919 987.364 825.032 989.563 825.032 996.551 825.032 1003.485 830.87 1004.425 833.7 1004.425 837.113 1004.425 840.363 1003.112 842.385 1000.541 842.66 1002.438 844.439 1003.804 847.366 1003.804 m 842.094 995.558 b 842.094 997.295 839.118 1000.807 835.528 1000.807 830.822 1000.807 829.916 997.81 829.916 995.77 829.916 990.769 835.334 989.723 838.552 989.084 839.555 988.872 840.897 988.623 842.094 988.304 m 865.899 1003.751 l 865.899 1000.7 b 863.408 1000.594 861.484 1000.115 861.484 997.65 l 861.484 958.865 858.654 958.865 b 857.554 959.645 854.966 961.011 852.476 961.33 l 852.476 964.168 b 855.258 964.274 856.794 964.274 856.794 966.633 l 856.794 997.544 b 856.794 1000.168 855.015 1000.7 852.33 1000.754 l 852.33 1003.751 c)\fad(1375,500)\fscx103.5\fscy113.5\bord1.2\shad2\3c&H111213&\blur2.5\pos(119.89,979.1)}Episode 72: After the Festival
 Dialogue: 1,0:00:54.95,0:00:59.66,Episode Title,,0,0,0,,{\an4\fscx103.5\fscy113.5\fad(1375,500)\pos(119.89,979.1)}Episode 72: After the Festival
-Dialogue: 0,0:00:56.58,0:01:00.12,Main - Top,Muese,0,0,0,,insisting you were trying \Nto avoid paying them.
+Dialogue: 0,0:00:56.58,0:01:00.12,Main - Top,Meusé,0,0,0,,insisting you were trying \Nto avoid paying them.
 Dialogue: 0,0:01:00.42,0:01:03.00,Main,Rimuru,0,0,0,,We should have plenty in the budget...
 Dialogue: 0,0:01:03.00,0:01:07.96,Main,Mjöllmile,0,0,0,,Yes, but they say they'll only accept \Npayment in dwarven gold coins.
-Dialogue: 0,0:01:07.96,0:01:13.30,Main,Muese,0,0,0,,I'm sure you're aware that dwarven gold is \Nthe only currency that merchants trust.
+Dialogue: 0,0:01:07.96,0:01:13.30,Main,Meusé,0,0,0,,I'm sure you're aware that dwarven gold is \Nthe only currency that merchants trust.
 Dialogue: 0,0:01:13.30,0:01:15.47,Main,MerchantA,0,0,0,,Besides, this is a nation of monsters.
 Dialogue: 0,0:01:15.47,0:01:18.47,Main,MerchantC,0,0,0,,Of course we'll only deal \Nin currency that we trust.
-Dialogue: 0,0:01:20.10,0:01:23.19,Main,Muese,0,0,0,,Your Majesty Rimuru, if this is a problem,
-Dialogue: 0,0:01:23.19,0:01:26.40,Main,Muese,0,0,0,,I would be happy to offer my advice.
+Dialogue: 0,0:01:20.10,0:01:23.19,Main,Meusé,0,0,0,,Your Majesty Rimuru, if this is a problem,
+Dialogue: 0,0:01:23.19,0:01:26.40,Main,Meusé,0,0,0,,I would be happy to offer my advice.
 Dialogue: 0,0:01:28.86,0:01:30.15,Flashback,Granville,0,0,0,,Listen well, Meusé.
 Dialogue: 0,0:01:30.65,0:01:33.28,Flashback,Granville,0,0,0,,You are to get close to Demon Lord Rimuru,
 Dialogue: 0,0:01:33.28,0:01:36.12,Flashback,Granville,0,0,0,,get him in your debt, and win his trust.
-Dialogue: 0,0:01:36.12,0:01:37.58,Flashback,Muese,0,0,0,,Leave it to me.
-Dialogue: 0,0:01:37.58,0:01:40.50,Flashback,Muese,0,0,0,,I swear on the Rozzo name \Nthat I will succeed.
-Dialogue: 0,0:01:42.25,0:01:43.92,Main,Muese,0,0,0,,Truly, this must be fate!
-Dialogue: 0,0:01:44.25,0:01:47.71,Main,Muese,0,0,0,,I will gladly arrange some \Ndwarven gold for you—
+Dialogue: 0,0:01:36.12,0:01:37.58,Flashback,Meusé,0,0,0,,Leave it to me.
+Dialogue: 0,0:01:37.58,0:01:40.50,Flashback,Meusé,0,0,0,,I swear on the Rozzo name \Nthat I will succeed.
+Dialogue: 0,0:01:42.25,0:01:43.92,Main,Meusé,0,0,0,,Truly, this must be fate!
+Dialogue: 0,0:01:44.25,0:01:47.71,Main,Meusé,0,0,0,,I will gladly arrange some \Ndwarven gold for you—
 Dialogue: 0,0:01:46.29,0:01:48.46,Main - Top,Rimuru,0,0,0,,No need for that. Come in.
 Dialogue: 0,0:01:52.59,0:01:53.97,Main,Rimuru,0,0,0,,Very well.
 Dialogue: 0,0:01:53.97,0:01:56.97,Main,Rimuru,0,0,0,,I'll pay you in dwarven gold coins, then.
-Dialogue: 0,0:01:58.89,0:02:02.23,Main,Muese,0,0,0,,W-Wait a moment! Are these coins real?!
+Dialogue: 0,0:01:58.89,0:02:02.23,Main,Meusé,0,0,0,,W-Wait a moment! Are these coins real?!
 Dialogue: 0,0:02:02.54,0:02:05.61,Main,Benimaru,0,0,0,,Oh? Are you implying they're fake?
-Dialogue: 0,0:02:07.61,0:02:10.86,Main,Muese,0,0,0,,D-Do forgive me... but...
+Dialogue: 0,0:02:07.61,0:02:10.86,Main,Meusé,0,0,0,,D-Do forgive me... but...
 Dialogue: 0,0:02:11.16,0:02:13.74,Main,Rimuru,0,0,0,,If you don't believe me, \Ngo ahead and appraise them.
-Dialogue: 0,0:02:14.26,0:02:15.07,Main,Muese,0,0,0,,In that case...
-Dialogue: 0,0:02:15.49,0:02:16.16,Main,Muese,0,0,0,,You!
+Dialogue: 0,0:02:14.26,0:02:15.07,Main,Meusé,0,0,0,,In that case...
+Dialogue: 0,0:02:15.49,0:02:16.16,Main,Meusé,0,0,0,,You!
 Dialogue: 0,0:02:16.16,0:02:16.66,Main,MerchantD,0,0,0,,Sir!
 Dialogue: 0,0:02:17.12,0:02:18.41,Main,Shuna,0,0,0,,Great Rimuru,
 Dialogue: 0,0:02:18.41,0:02:22.50,Main,Shuna,0,0,0,,these reporters wish to write \Nabout your negotiations.
@@ -86,8 +86,8 @@ Dialogue: 0,0:02:37.35,0:02:40.14,Main,MerchantD,0,0,0,,There's no doubt about i
 Dialogue: 0,0:02:43.14,0:02:45.02,Main,Rimuru,0,0,0,,Go ahead and pay them.
 Dialogue: 0,0:02:50.44,0:02:52.74,Main,MerchantE,0,0,0,,Th-Thank you so much.
 Dialogue: 0,0:02:53.16,0:02:58.87,Main,Mjöllmile,0,0,0,,And with that, all festival business \Ndealings have been paid for.
-Dialogue: 0,0:03:00.03,0:03:02.08,Main,Muese,0,0,0,,Well done, Your Majesty Rimuru!
-Dialogue: 0,0:03:02.08,0:03:05.96,Main,Muese,0,0,0,,How in the world did you \Nget so many gold coins?
+Dialogue: 0,0:03:00.03,0:03:02.08,Main,Meusé,0,0,0,,Well done, Your Majesty Rimuru!
+Dialogue: 0,0:03:02.08,0:03:05.96,Main,Meusé,0,0,0,,How in the world did you \Nget so many gold coins?
 Dialogue: 0,0:03:05.96,0:03:10.46,Main,MerchantA,0,0,0,,Well, as long as they're obeying \Ninternational law, we won't complain.
 Dialogue: 0,0:03:10.46,0:03:13.34,Main,MerchantC,0,0,0,,We hope to do business again in the future.
 Dialogue: 0,0:03:13.67,0:03:15.47,Main,Rimuru,0,0,0,,Yeah, I'm gonna pass on that.
@@ -98,26 +98,26 @@ Dialogue: 0,0:03:25.56,0:03:27.94,Main,Rimuru,0,0,0,,You can't trust a nation of
 Dialogue: 0,0:03:27.94,0:03:30.27,Main,Rimuru,0,0,0,,Weren't you the ones making \Na fuss about that?
 Dialogue: 0,0:03:30.61,0:03:34.36,Main,Rimuru,0,0,0,,We also only want to deal \Nwith people that we can trust.
 Dialogue: 0,0:03:35.49,0:03:40.62,Main,Rimuru,0,0,0,,Therefore, none of you will ever be permitted \Nto do business in this country again.
-Dialogue: 0,0:03:40.62,0:03:43.66,Main,Muese,0,0,0,,S-Such tyranny will not be overlooked!
-Dialogue: 0,0:03:43.66,0:03:47.50,Main,Muese,0,0,0,,These men did nothing but legitimately assert \Ntheir own rights under international law—
+Dialogue: 0,0:03:40.62,0:03:43.66,Main,Meusé,0,0,0,,S-Such tyranny will not be overlooked!
+Dialogue: 0,0:03:43.66,0:03:47.50,Main,Meusé,0,0,0,,These men did nothing but legitimately assert \Ntheir own rights under international law—
 Dialogue: 0,0:03:47.50,0:03:49.50,Main,Rimuru,0,0,0,,You seem to be mistaken.
 Dialogue: 0,0:03:49.50,0:03:52.75,Main,Rimuru,0,0,0,,My country hasn't joined the council yet,
 Dialogue: 0,0:03:52.75,0:03:55.30,Main,Rimuru,0,0,0,,and if we can't join, that's fine by me.
 Dialogue: 0,0:03:56.01,0:04:00.89,Main,Rimuru,0,0,0,,Because we're going to build a new, \Nhuge economy of our own, right here.
 Dialogue: 0,0:04:04.31,0:04:06.68,Main,Rimuru,0,0,0,,We don't need to go out of our \Nway to join the council.
-Dialogue: 0,0:04:06.68,0:04:08.39,Main,Muese,0,0,0,,Y-You can't do that!
-Dialogue: 0,0:04:08.39,0:04:12.90,Main,Muese,0,0,0,,I know! I will serve as mediator \Nbetween you and the council!
+Dialogue: 0,0:04:06.68,0:04:08.39,Main,Meusé,0,0,0,,Y-You can't do that!
+Dialogue: 0,0:04:08.39,0:04:12.90,Main,Meusé,0,0,0,,I know! I will serve as mediator \Nbetween you and the council!
 Dialogue: 0,0:04:13.21,0:04:15.27,Main,Rimuru,0,0,0,,I'm gonna pass on that, too.
 Dialogue: 0,0:04:15.27,0:04:17.90,Main,Rimuru,0,0,0,,I mean, you're about \Nto lose your standing, aren't you?
-Dialogue: 0,0:04:18.49,0:04:19.24,Main,Muese,0,0,0,,Huh?
+Dialogue: 0,0:04:18.49,0:04:19.24,Main,Meusé,0,0,0,,Huh?
 Dialogue: 0,0:04:19.78,0:04:24.54,Main,Rimuru,0,0,0,,All these reporters will go back to their \Nown countries to write their articles.
 Dialogue: 0,0:04:25.04,0:04:28.29,Main,Rimuru,0,0,0,,Merchants who only accept \Npayment in dwarven gold coins.
 Dialogue: 0,0:04:28.67,0:04:32.79,Main,Rimuru,0,0,0,,A high-ranking noble who rallies them, \Neven though it's none of his business.
 Dialogue: 0,0:04:33.22,0:04:38.30,Main,Rimuru,0,0,0,,What do you suppose the people \Nreading these articles will think?
-Dialogue: 0,0:04:38.68,0:04:40.93,Main,Muese,0,0,0,,W-Well...
+Dialogue: 0,0:04:38.68,0:04:40.93,Main,Meusé,0,0,0,,W-Well...
 Dialogue: 0,0:04:41.19,0:04:44.06,Main,Rimuru,0,0,0,,Anyway, take care \Nof the rest, Mjöllmile-kun.
 Dialogue: 0,0:04:44.06,0:04:45.56,Main,Mjöllmile,0,0,0,,You can count on me.
-Dialogue: 0,0:04:45.56,0:04:48.94,Main,Muese,0,0,0,,P-Please wait a moment, \NYour Majesty Rimuru!
+Dialogue: 0,0:04:45.56,0:04:48.94,Main,Meusé,0,0,0,,P-Please wait a moment, \NYour Majesty Rimuru!
 Dialogue: 0,0:04:50.02,0:04:53.36,Main,Mjöllmile,0,0,0,,All payments have now been \Nconcluded in a timely fashion.
 Dialogue: 0,0:04:53.36,0:04:56.40,Main,Mjöllmile,0,0,0,,I now kindly ask you all to leave.
 Dialogue: 0,0:05:02.03,0:05:06.08,Main,Rimuru,0,0,0,,We were able to conclude all business \Ndealings thanks to you, Elmesia-dono.
@@ -151,14 +151,14 @@ Dialogue: 0,0:06:32.58,0:06:34.18,Main,Rimuru,0,0,0,,Huh? It could?
 Dialogue: 0,0:06:34.46,0:06:37.21,Main,Rimuru,0,0,0,,I wish you'd told me that sooner...
 Dialogue: 0,0:06:37.21,0:06:38.59,Main,Gazel,0,0,0,,That's my line!
 Dialogue: 0,0:06:39.96,0:06:43.59,Main,Elmesia,0,0,0,,There are so many convenient things \Nin this country, aren't there?
-Dialogue: 0,0:06:43.88,0:06:47.72,Main,Eren,0,0,0,,Hey, El, there are a bunch of things \NI'd like you to implement at home!
+Dialogue: 0,0:06:43.88,0:06:47.72,Main,Elen,0,0,0,,Hey, El, there are a bunch of things \NI'd like you to implement at home!
 Dialogue: 0,0:06:48.10,0:06:50.06,Main,Elmesia,0,0,0,,Very well, Elen.
 Dialogue: 0,0:06:50.06,0:06:52.23,Main,Elmesia,0,0,0,,We can discuss it at length later.
 Dialogue: 0,0:06:52.23,0:06:55.23,Main,Erald,0,0,0,,Your Majesty! Please don't spoil her!
 Dialogue: 0,0:06:55.23,0:06:58.86,Main,Erald,0,0,0,,And Elen, you can't call \Nthe Heavenly Empress "El"!
 Dialogue: 0,0:06:59.15,0:07:01.15,Main,Elmesia,0,0,0,,You nag too much, Erald.
-Dialogue: 0,0:07:01.15,0:07:03.40,Main,Eren,0,0,0,,You're always so dramatic, Dad.
-Dialogue: 0,0:07:03.40,0:07:05.03,Main,Elmesia/Eren,0,0,0,,Right?
+Dialogue: 0,0:07:01.15,0:07:03.40,Main,Elen,0,0,0,,You're always so dramatic, Dad.
+Dialogue: 0,0:07:03.40,0:07:05.03,Main,Elmesia/Elen,0,0,0,,Right?
 Dialogue: 0,0:07:05.66,0:07:07.66,Main,Elmesia,0,0,0,,So on that note...
 Dialogue: 0,0:07:07.91,0:07:11.62,Main,Elmesia,0,0,0,,We'd like to bring some \Nof your technology to our country.
 Dialogue: 0,0:07:12.08,0:07:15.12,Main,Rimuru,0,0,0,,I guess the main challenge \Nwill be transportation.
@@ -175,8 +175,8 @@ Dialogue: 0,0:07:47.98,0:07:51.37,Main,Elmesia,0,0,0,,Of course! We'll give you 
 Dialogue: 0,0:07:51.37,0:07:53.08,Main,Elmesia,0,0,0,,Right, Erald?
 Dialogue: 0,0:07:53.58,0:07:55.33,Main,Erald,0,0,0,,I'll arrange it.
 Dialogue: 0,0:07:55.33,0:07:59.58,Main,Mjöllmile,0,0,0,,Looks like you're about to start \Ndoing some real joint research.
-Dialogue: 0,0:07:59.58,0:08:04.88,Main,Vesta,0,0,0,,So Thalion's magic-science \Nand Dwargon's spirit engineering
-Dialogue: 0,0:08:04.88,0:08:07.59,Main,Vesta,0,0,0,,will be coming together in Tempest, eh?
+Dialogue: 0,0:07:59.58,0:08:04.88,Main,Vester,0,0,0,,So Thalion's magic-science \Nand Dwargon's spirit engineering
+Dialogue: 0,0:08:04.88,0:08:07.59,Main,Vester,0,0,0,,will be coming together in Tempest, eh?
 Dialogue: 0,0:08:08.07,0:08:10.35,Main,Elmesia,0,0,0,,I hope it'll be completed soon!
 Dialogue: 0,0:08:10.35,0:08:13.47,Main,Rimuru,0,0,0,,I guess we'll start laying rails \Nto Thalion first, then.
 Dialogue: 0,0:08:14.03,0:08:16.23,Main,Rimuru,0,0,0,,That and the road construction \Ncan be done concurrently,
@@ -204,12 +204,12 @@ Dialogue: 0,0:09:05.36,0:09:07.50,Main,Momiji,0,0,0,,Oh, that will be fine...
 Dialogue: 0,0:09:07.50,0:09:10.99,Main,Momiji,0,0,0,,as long as he stops \Nby our village when he does.
 Dialogue: 0,0:09:11.45,0:09:15.12,Main,Rimuru,0,0,0,,I think that was her plan for a \Ncompromise all along, Benimaru-kun.
 Dialogue: 0,0:09:15.54,0:09:16.62,Main,Benimaru,0,0,0,,Uh-huh...
-Dialogue: 0,0:09:17.20,0:09:19.71,Main,Youm,0,0,0,,Hey, Master... I mean, Rimuru.
-Dialogue: 0,0:09:20.07,0:09:21.67,Main,Youm,0,0,0,,Can I say something, too?
+Dialogue: 0,0:09:17.20,0:09:19.71,Main,Yohm,0,0,0,,Hey, Master... I mean, Rimuru.
+Dialogue: 0,0:09:20.07,0:09:21.67,Main,Yohm,0,0,0,,Can I say something, too?
 Dialogue: 0,0:09:21.67,0:09:23.29,Main,Rimuru,0,0,0,,What is it, Yohm-dono?
-Dialogue: 0,0:09:24.04,0:09:27.88,Main,Youm,0,0,0,,Uh... I want to explain it, \Nbut sadly, I lack the education.
-Dialogue: 0,0:09:28.30,0:09:31.26,Main,Youm,0,0,0,,So I'd like to have my \Nwife explain it for me.
-Dialogue: 0,0:09:31.26,0:09:32.18,Main,Youm,0,0,0,,Is that okay?
+Dialogue: 0,0:09:24.04,0:09:27.88,Main,Yohm,0,0,0,,Uh... I want to explain it, \Nbut sadly, I lack the education.
+Dialogue: 0,0:09:28.30,0:09:31.26,Main,Yohm,0,0,0,,So I'd like to have my \Nwife explain it for me.
+Dialogue: 0,0:09:31.26,0:09:32.18,Main,Yohm,0,0,0,,Is that okay?
 Dialogue: 0,0:09:32.64,0:09:35.39,Main,Rimuru,0,0,0,,Of course. Go ahead, Queen Mjur.
 Dialogue: 0,0:09:35.64,0:09:37.77,Main,Mjur,0,0,0,,Thank you, Your Majesty Rimuru.
 Dialogue: 0,0:09:38.39,0:09:40.48,Main,Mjur,0,0,0,,It's about the plan for a road
@@ -242,7 +242,7 @@ Dialogue: 0,0:11:11.86,0:11:14.86,Main,Mjur,0,0,0,,will be the lifeline of the \
 Dialogue: 0,0:11:15.78,0:11:16.69,Main,Rimuru,0,0,0,,Yeah.
 Dialogue: 0,0:11:16.69,0:11:19.24,Main,Rimuru,0,0,0,,Cargo that took a week \Nto transport by carriage before
 Dialogue: 0,0:11:19.24,0:11:22.20,Main,Rimuru,0,0,0,,will get to its destination \Nin less than three hours.
-Dialogue: 0,0:11:22.20,0:11:23.12,Main,Youm,0,0,0,,What?!
+Dialogue: 0,0:11:22.20,0:11:23.12,Main,Yohm,0,0,0,,What?!
 Dialogue: 0,0:11:23.41,0:11:26.21,Main,Rimuru,0,0,0,,It can carry over a hundred times \Nmore cargo than a carriage, too!
 Dialogue: 0,0:11:27.79,0:11:30.75,Main,Mjur,0,0,0,,We should learn from your \Nexample so that we'll be ready
 Dialogue: 0,0:11:31.09,0:11:33.72,Main,Mjur,0,0,0,,for the new age that is soon to come.
@@ -11412,10 +11412,10 @@ Dialogue: 0,0:16:46.44,0:16:49.70,Main,Veldora,0,0,0,,Sounds like the dungeon's 
 Dialogue: 0,0:16:53.62,0:16:56.16,Main,Rimuru,0,0,0,,Well, have we covered \Neverything we needed to cover?
 Dialogue: 0,0:16:57.00,0:16:59.83,Main,Rimuru,0,0,0,,There's one last thing I want to \Ncheck on with all of you.
 Dialogue: 0,0:17:00.71,0:17:02.59,Main,Rimuru,0,0,0,,It's about the eastern merchants.
-Dialogue: 0,0:17:08.09,0:17:09.09,Main,Muese,0,0,0,,It's over...
-Dialogue: 0,0:17:09.88,0:17:11.72,Main,Muese,0,0,0,,I'm done for...
-Dialogue: 0,0:17:12.72,0:17:14.35,Main,Muese,0,0,0,,Demon Lord Rimuru...
-Dialogue: 0,0:17:14.35,0:17:18.39,Main,Muese,0,0,0,,I was never a match for you!
+Dialogue: 0,0:17:08.09,0:17:09.09,Main,Meusé,0,0,0,,It's over...
+Dialogue: 0,0:17:09.88,0:17:11.72,Main,Meusé,0,0,0,,I'm done for...
+Dialogue: 0,0:17:12.72,0:17:14.35,Main,Meusé,0,0,0,,Demon Lord Rimuru...
+Dialogue: 0,0:17:14.35,0:17:18.39,Main,Meusé,0,0,0,,I was never a match for you!
 Dialogue: 0,0:17:20.19,0:17:23.38,Main,Maribel,0,0,0,,As expected, he has failed, Grandfather.
 Dialogue: 0,0:17:23.38,0:17:25.19,Main,Granville,0,0,0,,Indeed, Maribel.
 Dialogue: 0,0:17:25.73,0:17:29.86,Main,Granville,0,0,0,,All because I thought it'd be \Na shame to destroy that country...
@@ -12343,8 +12343,8 @@ Dialogue: 0,0:18:31.42,0:18:33.55,Main,Elmesia,0,0,0,,But my country is safe, ri
 Dialogue: 0,0:18:33.55,0:18:34.93,Main,Erald,0,0,0,,But of course.
 Dialogue: 0,0:18:35.22,0:18:37.97,Main,Erald,0,0,0,,All foreign articles \Nare overseen centrally,
 Dialogue: 0,0:18:37.97,0:18:41.56,Main,Erald,0,0,0,,and the thirteen royal families \Nare not given any part in it.
-Dialogue: 0,0:18:42.23,0:18:44.77,Main,Youm,0,0,0,,The country that's \Nin the most danger is probably mine.
-Dialogue: 0,0:18:45.22,0:18:49.94,Main,Youm,0,0,0,,By the way, Razen checked out \Nthe ledgers, as Diablo ordered.
+Dialogue: 0,0:18:42.23,0:18:44.77,Main,Yohm,0,0,0,,The country that's \Nin the most danger is probably mine.
+Dialogue: 0,0:18:45.22,0:18:49.94,Main,Yohm,0,0,0,,By the way, Razen checked out \Nthe ledgers, as Diablo ordered.
 Dialogue: 0,0:18:49.94,0:18:54.74,Main,Mjur,0,0,0,,He intends to expose just how far their \Ninfluence reached and cut it off at the root.
 Dialogue: 0,0:18:55.40,0:18:56.16,Main,Rimuru,0,0,0,,Uh-huh.
 Dialogue: 0,0:18:57.41,0:18:58.41,Main,Rimuru,0,0,0,,And the guild?
@@ -12369,10 +12369,10 @@ Dialogue: 0,0:19:54.97,0:19:57.76,Main,Rimuru,0,0,0,,I'd like all our countries 
 Dialogue: 0,0:19:58.47,0:20:03.31,Main,Rimuru,0,0,0,,And with that, this meeting... \Nno, this festival is over!
 Dialogue: 0,0:20:03.31,0:20:05.48,Main,Rimuru,0,0,0,,Everyone get some good rest tonight.
 Dialogue: 0,0:20:05.48,0:20:08.15,Main,Elmesia,0,0,0,,Oh, I don't want to go home!
-Dialogue: 0,0:20:08.15,0:20:10.23,Main,Eren,0,0,0,,Then let's sleep together tonight!
+Dialogue: 0,0:20:08.15,0:20:10.23,Main,Elen,0,0,0,,Then let's sleep together tonight!
 Dialogue: 0,0:20:10.73,0:20:12.61,Main,Erald,0,0,0,,Elen! Do you know what you're saying?!
 Dialogue: 0,0:20:12.61,0:20:13.99,Main,Elmesia,0,0,0,,I'm in!
-Dialogue: 0,0:20:13.99,0:20:16.11,Main,Eren,0,0,0,,Your Majesty!
+Dialogue: 0,0:20:13.99,0:20:16.11,Main,Elen,0,0,0,,Your Majesty!
 Dialogue: 0,0:20:20.49,0:20:22.24,Main,Rimuru,0,0,0,,So there's no doubt about it now.
 Dialogue: 0,0:20:23.29,0:20:27.62,Main,Rimuru,0,0,0,,The guy Clayman was talking \Nabout must have been Yuuki.
 Dialogue: 0,0:20:29.38,0:20:31.42,Main,Diablo,0,0,0,,I believe so, as well.

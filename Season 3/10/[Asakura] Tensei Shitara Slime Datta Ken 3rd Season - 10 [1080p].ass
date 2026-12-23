@@ -47,7 +47,7 @@ Dialogue: 0,0:00:16.37,0:00:19.00,Main,Dena,0,0,0,,Unfortunately, we cannot abid
 Dialogue: 0,0:00:19.00,0:00:23.63,Main,Vena,0,0,0,,That woman, Hinata, \Nignored the will of the god Luminus.
 Dialogue: 0,0:00:23.63,0:00:28.47,Main,Vena,0,0,0,,This is an unforgivable outrage \Nthat demands divine punishment.
 Dialogue: 0,0:00:29.09,0:00:30.30,Main,Arnaud,0,0,0,,B-But...
-Dialogue: 0,0:00:30.30,0:00:34.06,Main,Ritus,0,0,0,,Please forgive Lady Hinata! \NShe had her reasons for—
+Dialogue: 0,0:00:30.30,0:00:34.06,Main,Litus,0,0,0,,Please forgive Lady Hinata! \NShe had her reasons for—
 Dialogue: 0,0:00:33.35,0:00:34.81,Main - Top,Renard,0,0,0,,That's enough of that.
 Dialogue: 0,0:00:35.81,0:00:39.19,Main,Renard,0,0,0,,You must be proud of yourselves \Nfor fooling me, Seven Days Clergy!
 Dialogue: 0,0:00:39.19,0:00:42.02,Main,Renard,0,0,0,,You planned to get rid \Nof Lady Hinata from the star—
@@ -137,7 +137,7 @@ Dialogue: 0,0:04:12.44,0:04:15.57,Main,Rimuru,0,0,0,,You're the ones who killed 
 Dialogue: 0,0:04:15.57,0:04:19.11,Main,Rimuru,0,0,0,,Sorry, but your attempt \Nto frame my butler failed.
 Dialogue: 0,0:04:19.45,0:04:21.32,Main,Rimuru,0,0,0,,I see everything you're doing!
 Dialogue: 0,0:04:22.08,0:04:22.95,Main,Bacchus,0,0,0,,Then...
-Dialogue: 0,0:04:22.95,0:04:24.91,Main,Ritus,0,0,0,,The Seven Days were behind all of this?!
+Dialogue: 0,0:04:22.95,0:04:24.91,Main,Litus,0,0,0,,The Seven Days were behind all of this?!
 Dialogue: 0,0:04:24.91,0:04:26.20,Main,Arnaud,0,0,0,,It can't be...
 Dialogue: 0,0:04:28.04,0:04:31.29,Main,Arze,0,0,0,,We didn't realized you \Nhad figured out that much!
 Dialogue: 0,0:04:31.29,0:04:34.46,Main,Vena,0,0,0,,But the Saint is already upon death's door.
@@ -318,7 +318,7 @@ Dialogue: 0,0:12:39.66,0:12:43.20,Main,Louis,0,0,0,,Stand down. \NI am the clois
 Dialogue: 0,0:12:43.20,0:12:47.21,Main,Louis,0,0,0,,and the one standing next \Nto me is our goddess...
 Dialogue: 0,0:12:48.33,0:12:50.58,Main,Louis,0,0,0,,Lady Luminus!
 Dialogue: 0,0:12:52.50,0:12:54.63,Main,Bacchus,0,0,0,,L-Lady Luminus?!
-Dialogue: 0,0:12:54.63,0:12:56.88,Main,Ritus,0,0,0,,That... is God?!
+Dialogue: 0,0:12:54.63,0:12:56.88,Main,Litus,0,0,0,,That... is God?!
 Dialogue: 0,0:12:58.42,0:13:01.14,Italics,Rimuru,0,0,0,,A Demon Lord is God? \NWhat kind of joke is this?
 Dialogue: 0,0:13:01.14,0:13:01.97,Italics_Top,Raphael,0,0,0,,Yes.
 Dialogue: 0,0:13:01.97,0:13:04.31,Italics_Top,Raphael,0,0,0,,This would likely create \Nthe most efficient environment
@@ -524,11 +524,11 @@ Dialogue: 0,0:21:19.34,0:21:23.47,Main,Veldora,0,0,0,,Argh! And here I was all f
 Dialogue: 0,0:21:26.72,0:21:29.31,Main,Veldora,0,0,0,,Well, hey, Demon Lord Luminus!
 Dialogue: 0,0:21:29.81,0:21:34.94,Main,Veldora,0,0,0,,How was that? I remembered \Nthis time, Demon Lord Luminus!
 Dialogue: 0,0:21:35.48,0:21:36.82,Main,Arnaud,0,0,0,,Lady Luminus...
-Dialogue: 0,0:21:36.82,0:21:39.07,Main,Ritus,0,0,0,,...is Demon Lord Luminus Valentine?
+Dialogue: 0,0:21:36.82,0:21:39.07,Main,Litus,0,0,0,,...is Demon Lord Luminus Valentine?
 Dialogue: 0,0:21:41.03,0:21:43.07,Main,Luminus,0,0,0,,You stupid lizard!
 Dialogue: 0,0:21:43.07,0:21:47.16,Main,Luminus,0,0,0,,Every single time I see you, \Nyou're getting in my way!
 Dialogue: 0,0:22:00.43,0:22:03.30,Main,Luminus,0,0,0,,It's time I settled this grudge \NI've long had against you!
-Dialogue: 0,0:22:03.97,0:22:05.56,Main,Luminism,0,0,0,,Embrace Drain!
+Dialogue: 0,0:22:03.97,0:22:05.56,Main,Luminus,0,0,0,,Embrace Drain!
 Dialogue: 0,0:22:09.06,0:22:09.77,Italics_Top,Raphael,0,0,0,,Answer.
 Dialogue: 0,0:22:10.10,0:22:11.69,Italics_Top,Raphael,0,0,0,,This attack absorbs the energy—
 Dialogue: 0,0:22:11.69,0:22:14.69,Italics_Top,Raphael,0,0,0,,that is, it absorbs the target's energy
@@ -581,7 +581,7 @@ Dialogue: 0,0:22:23.36,0:22:25.03,Main,Veldora,0,0,0,,L-Let's talk this over!
 Dialogue: 0,0:22:25.03,0:22:26.74,Main,Fritz,0,0,0,,So that's Veldora?
 Dialogue: 0,0:22:26.74,0:22:29.41,Main,Arnaud,0,0,0,,The Storm Dragon we were so afraid of?
 Dialogue: 0,0:22:29.41,0:22:30.87,Main,Bacchus,0,0,0,,I don't believe it.
-Dialogue: 0,0:22:30.87,0:22:32.96,Main,Ritus,0,0,0,,I actually feel sorry for him.
+Dialogue: 0,0:22:30.87,0:22:32.96,Main,Litus,0,0,0,,I actually feel sorry for him.
 Dialogue: 0,0:22:32.96,0:22:36.34,Main,Veldora,0,0,0,,R-Rimuru! Get this pigheaded woman off me!
 Dialogue: 0,0:22:36.34,0:22:39.21,Main,Luminus,0,0,0,,Oh? It seems you're still \Nlucid enough to complain.
 Dialogue: 0,0:22:41.93,0:22:44.59,Italics,Rimuru,0,0,0,,And that's how Luminus \Nand I reconciled our differences,

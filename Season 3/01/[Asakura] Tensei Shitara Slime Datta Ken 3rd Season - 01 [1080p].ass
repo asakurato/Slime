@@ -197,8 +197,8 @@ Dialogue: 0,0:07:33.98,0:07:35.52,Flashback,Diablo,0,0,0,,What a hassle.
 Dialogue: 0,0:07:36.85,0:07:40.44,Flashback,Diablo,0,0,0,,Healing magic is not even effective on you.
 Dialogue: 0,0:07:40.44,0:07:45.86,Flashback,Diablo,0,0,0,,What sort of skill bends all \Nthe rules to this extent?
 Dialogue: 0,0:07:47.70,0:07:51.37,Flashback,Diablo,0,0,0,,I'll need to take some drastic \Nmeasures. Try to endure it.
-Dialogue: 0,0:07:56.71,0:08:01.29,Flashback,Youm,0,0,0,,You think the three in that carriage \Nare gonna make it to Farmus in one piece?
-Dialogue: 0,0:08:01.29,0:08:04.01,Flashback,Grucius,0,0,0,,I'm not sure you could say \Nthey're in one piece {\i1}now{\i0}.
+Dialogue: 0,0:07:56.71,0:08:01.29,Flashback,Yohm,0,0,0,,You think the three in that carriage \Nare gonna make it to Farmus in one piece?
+Dialogue: 0,0:08:01.29,0:08:04.01,Flashback,Gruecith,0,0,0,,I'm not sure you could say \Nthey're in one piece {\i1}now{\i0}.
 Dialogue: 0,0:08:06.05,0:08:07.26,Flashback,Reyhiem,0,0,0,,Thank you!
 Dialogue: 0,0:08:07.26,0:08:10.05,Flashback,Reyhiem,0,0,0,,Thank you, Lord Diablo!
 Dialogue: 0,0:08:10.05,0:08:11.76,Flashback,Diablo,0,0,0,,Shut up, trash.
@@ -252,13 +252,13 @@ Dialogue: 0,0:10:44.17,0:10:44.21,Skills 3,Text,0,0,0,,{\c&HA8B2C9&\3c&H000000&\
 Dialogue: 0,0:10:44.21,0:10:44.25,Skills 3,Text,0,0,0,,{\c&HA8B2C9&\3c&H000000&\b0\an4\fscx81\fscy86\pos(884.77,180.34)\blur0.8}TEMP{\alpha&HA0&}TER
 Dialogue: 0,0:10:44.25,0:10:45.38,Skills 3,Text,0,0,0,,{\c&HA8B2C9&\3c&H000000&\b0\an4\fscx81\fscy86\pos(884.77,180.34)\blur0.8}TEMPTER
 Dialogue: 0,0:10:45.38,0:10:48.38,Flashback,Diablo,0,0,0,,preventing betrayal is a simple matter.
-Dialogue: 0,0:10:50.09,0:10:52.47,Flashback,Youm,0,0,0,,Hey, Diablo!
-Dialogue: 0,0:10:52.47,0:10:54.68,Flashback,Youm,0,0,0,,The prisoners are alive, right?
+Dialogue: 0,0:10:50.09,0:10:52.47,Flashback,Yohm,0,0,0,,Hey, Diablo!
+Dialogue: 0,0:10:52.47,0:10:54.68,Flashback,Yohm,0,0,0,,The prisoners are alive, right?
 Dialogue: 0,0:10:54.68,0:10:56.97,Flashback,Diablo,0,0,0,,Not to worry, Sir Yohm.
 Dialogue: 0,0:10:57.26,0:10:59.47,Flashback,Diablo,0,0,0,,We will soon reach the capital of Farmus.
 Dialogue: 0,0:10:59.47,0:11:01.14,Flashback,Diablo,0,0,0,,Taking over a country is trivial.
 Dialogue: 0,0:11:01.14,0:11:03.43,Flashback,Diablo,0,0,0,,Let us get it over with quickly.
-Dialogue: 0,0:11:03.43,0:11:04.69,Flashback,Youm,0,0,0,,S-Sure.
+Dialogue: 0,0:11:03.43,0:11:04.69,Flashback,Yohm,0,0,0,,S-Sure.
 Dialogue: 0,0:11:13.44,0:11:15.61,Flashback,Minister1,0,0,0,,No matter what magic we use,
 Dialogue: 0,0:11:15.61,0:11:17.99,Flashback,Minister1,0,0,0,,he won't return to his original form...
 Dialogue: 0,0:11:17.99,0:11:21.37,Flashback,Minister2,0,0,0,,Shogo, what is the meaning of this?
@@ -289,8 +289,8 @@ Dialogue: 0,0:12:30.23,0:12:33.44,Flashback,Razen,0,0,0,,all the knights and mon
 Dialogue: 0,0:12:33.86,0:12:35.82,Flashback,Razen,0,0,0,,We were the only ones left.
 Dialogue: 0,0:12:35.82,0:12:36.69,Flashback,Minister2,0,0,0,,Impossible!
 Dialogue: 0,0:12:36.69,0:12:37.74,Flashback,Minister4,0,0,0,,It can't be...
-Dialogue: 0,0:12:40.87,0:12:42.66,Flashback,Youm,0,0,0,,Sorry I'm late.
-Dialogue: 0,0:12:45.91,0:12:49.37,Flashback,Youm,0,0,0,,I managed to convince you-know-who.
+Dialogue: 0,0:12:40.87,0:12:42.66,Flashback,Yohm,0,0,0,,Sorry I'm late.
+Dialogue: 0,0:12:45.91,0:12:49.37,Flashback,Yohm,0,0,0,,I managed to convince you-know-who.
 Dialogue: 0,0:12:52.00,0:12:53.75,Flashback,Carlos,0,0,0,,Who do you think you are?!
 Dialogue: 0,0:12:53.75,0:12:55.67,Flashback,Carlos,0,0,0,,How dare a bunch \Nof commoners barge in here?!
 Dialogue: 0,0:12:55.67,0:12:57.84,Flashback,Razen,0,0,0,,Please hold, Lord Carlos.
@@ -330,34 +330,34 @@ Dialogue: 0,0:14:45.91,0:14:49.45,Flashback,Minister1,0,0,0,,They are powerful m
 Dialogue: 0,0:14:49.45,0:14:51.87,Flashback,Minister2,0,0,0,,He even commands beings as powerful as them?
 Dialogue: 0,0:14:52.21,0:14:55.38,Flashback,Minister1,0,0,0,,If this Rimuru can negotiate with the Evil Dragon,
 Dialogue: 0,0:14:55.38,0:15:00.13,Flashback,Minister1,0,0,0,,we definitely do not want to make an enemy of him.
-Dialogue: 0,0:15:01.41,0:15:05.13,Flashback,Youm,0,0,0,,Whoa, guys. You don't \Nhave to worry about that.
-Dialogue: 0,0:15:05.56,0:15:10.81,Flashback,Youm,0,0,0,,I worked with Rimuru \Nwhen I defeated the Orc Lord.
-Dialogue: 0,0:15:11.27,0:15:13.31,Flashback,Youm,0,0,0,,He's friendlier than you'd think,
-Dialogue: 0,0:15:13.31,0:15:15.85,Flashback,Youm,0,0,0,,and he wants to live in harmony with humans.
+Dialogue: 0,0:15:01.41,0:15:05.13,Flashback,Yohm,0,0,0,,Whoa, guys. You don't \Nhave to worry about that.
+Dialogue: 0,0:15:05.56,0:15:10.81,Flashback,Yohm,0,0,0,,I worked with Rimuru \Nwhen I defeated the Orc Lord.
+Dialogue: 0,0:15:11.27,0:15:13.31,Flashback,Yohm,0,0,0,,He's friendlier than you'd think,
+Dialogue: 0,0:15:13.31,0:15:15.85,Flashback,Yohm,0,0,0,,and he wants to live in harmony with humans.
 Dialogue: 0,0:15:16.10,0:15:21.48,Flashback,Carlos,0,0,0,,Oh, then you can serve as the mediator \Nwho conveys our demands to him.
 Dialogue: 0,0:15:21.48,0:15:24.32,Flashback,Carlos,0,0,0,,I will let you know what they are later.
 Dialogue: 0,0:15:24.32,0:15:25.86,Flashback,Carlos,0,0,0,,Wait in another room for now.
-Dialogue: 0,0:15:26.49,0:15:28.49,Flashback,Youm,0,0,0,,Hang on just a minute.
-Dialogue: 0,0:15:28.49,0:15:32.54,Flashback,Youm,0,0,0,,He's friendly under normal \Ncircumstances, but not now.
-Dialogue: 0,0:15:32.54,0:15:35.37,Flashback,Youm,0,0,0,,And I'm pretty sure you know why.
+Dialogue: 0,0:15:26.49,0:15:28.49,Flashback,Yohm,0,0,0,,Hang on just a minute.
+Dialogue: 0,0:15:28.49,0:15:32.54,Flashback,Yohm,0,0,0,,He's friendly under normal \Ncircumstances, but not now.
+Dialogue: 0,0:15:32.54,0:15:35.37,Flashback,Yohm,0,0,0,,And I'm pretty sure you know why.
 Dialogue: 0,0:15:35.37,0:15:36.88,Flashback,Carlos,0,0,0,,Excuse me?!
-Dialogue: 0,0:15:36.88,0:15:41.13,Flashback,Youm,0,0,0,,You're the ones who declared war \Non Rimuru's nation, aren't you?
-Dialogue: 0,0:15:41.13,0:15:42.63,Flashback,Youm,0,0,0,,That was a bad idea.
-Dialogue: 0,0:15:43.13,0:15:46.38,Flashback,Youm,0,0,0,,Some of Rimuru's friends \Ndied because of that.
-Dialogue: 0,0:15:46.38,0:15:48.68,Flashback,Youm,0,0,0,,He's pissed as hell right now.
+Dialogue: 0,0:15:36.88,0:15:41.13,Flashback,Yohm,0,0,0,,You're the ones who declared war \Non Rimuru's nation, aren't you?
+Dialogue: 0,0:15:41.13,0:15:42.63,Flashback,Yohm,0,0,0,,That was a bad idea.
+Dialogue: 0,0:15:43.13,0:15:46.38,Flashback,Yohm,0,0,0,,Some of Rimuru's friends \Ndied because of that.
+Dialogue: 0,0:15:46.38,0:15:48.68,Flashback,Yohm,0,0,0,,He's pissed as hell right now.
 Dialogue: 0,0:15:49.30,0:15:51.64,Flashback,Carlos,0,0,0,,Watch your tongue, commoner!
 Dialogue: 0,0:15:51.64,0:15:54.64,Flashback,Carlos,0,0,0,,If you have clout with this Rimuru, \Nthat suits our purposes!
 Dialogue: 0,0:15:54.64,0:15:57.06,Flashback,Carlos,0,0,0,,It's your duty as champion \Nto mediate for us!
 Dialogue: 0,0:15:57.06,0:15:58.27,Flashback,Carlos,0,0,0,,So do something!
 Dialogue: 0,0:15:59.02,0:16:00.90,Flashback,Razen,0,0,0,,Lord Carlos, stand down!
-Dialogue: 0,0:16:00.90,0:16:04.40,Flashback,Youm,0,0,0,,Okay, first of all, listen to me.
-Dialogue: 0,0:16:04.40,0:16:07.61,Flashback,Youm,0,0,0,,You sent Otherworlders \Nto wreak havoc in his nation
-Dialogue: 0,0:16:07.61,0:16:10.53,Flashback,Youm,0,0,0,,without sending messengers \Nor declaring war first, right?
-Dialogue: 0,0:16:10.95,0:16:13.54,Flashback,Youm,0,0,0,,I went out there to try to make peace,
-Dialogue: 0,0:16:13.54,0:16:16.33,Flashback,Youm,0,0,0,,but when I heard about that, I was shocked.
-Dialogue: 0,0:16:16.75,0:16:20.63,Flashback,Youm,0,0,0,,Still, I was born here \Nin the Kingdom of Farmus.
-Dialogue: 0,0:16:20.63,0:16:23.30,Flashback,Youm,0,0,0,,I didn't want to see my \Nhomeland get destroyed,
-Dialogue: 0,0:16:23.30,0:16:26.59,Flashback,Youm,0,0,0,,so I pleaded with him \Nto make some sort of deal.
+Dialogue: 0,0:16:00.90,0:16:04.40,Flashback,Yohm,0,0,0,,Okay, first of all, listen to me.
+Dialogue: 0,0:16:04.40,0:16:07.61,Flashback,Yohm,0,0,0,,You sent Otherworlders \Nto wreak havoc in his nation
+Dialogue: 0,0:16:07.61,0:16:10.53,Flashback,Yohm,0,0,0,,without sending messengers \Nor declaring war first, right?
+Dialogue: 0,0:16:10.95,0:16:13.54,Flashback,Yohm,0,0,0,,I went out there to try to make peace,
+Dialogue: 0,0:16:13.54,0:16:16.33,Flashback,Yohm,0,0,0,,but when I heard about that, I was shocked.
+Dialogue: 0,0:16:16.75,0:16:20.63,Flashback,Yohm,0,0,0,,Still, I was born here \Nin the Kingdom of Farmus.
+Dialogue: 0,0:16:20.63,0:16:23.30,Flashback,Yohm,0,0,0,,I didn't want to see my \Nhomeland get destroyed,
+Dialogue: 0,0:16:23.30,0:16:26.59,Flashback,Yohm,0,0,0,,so I pleaded with him \Nto make some sort of deal.
 Dialogue: 0,0:16:26.59,0:16:30.68,Flashback,Carlos,0,0,0,,A commoner has no right \Nto speak of our kingdom's cause!
 Dialogue: 0,0:16:30.68,0:16:32.39,Flashback,Carlos,0,0,0,,Listen here! I refuse to—
 Dialogue: 0,0:16:32.39,0:16:33.81,Flashback,Razen,0,0,0,,I told you to stand down!

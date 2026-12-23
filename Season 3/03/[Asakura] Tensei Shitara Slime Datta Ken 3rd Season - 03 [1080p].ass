@@ -2803,37 +2803,37 @@ Dialogue: 0,0:08:04.23,0:08:05.38,Main,Gobta,0,0,0,,Great Rimuru!
 Dialogue: 0,0:08:05.38,0:08:06.42,Main,Rimuru,0,0,0,,What is it?
 Dialogue: 0,0:08:06.77,0:08:09.59,Main,Gobta,0,0,0,,The refugees and prisoners have arrived!
 Dialogue: 0,0:08:15.93,0:08:18.14,Main,Rimuru,0,0,0,,They got here sooner than I expected.
-Dialogue: 0,0:08:18.14,0:08:19.48,Main,Albis,0,0,0,,Great Rimuru.
+Dialogue: 0,0:08:18.14,0:08:19.48,Main,Alvis,0,0,0,,Great Rimuru.
 Dialogue: 0,0:08:19.48,0:08:21.44,Main,Rimuru,0,0,0,,Alvis, Sufia.
-Dialogue: 0,0:08:21.44,0:08:25.44,Main,Albis,0,0,0,,Thank you for allowing our people to come here.
+Dialogue: 0,0:08:21.44,0:08:25.44,Main,Alvis,0,0,0,,Thank you for allowing our people to come here.
 Dialogue: 0,0:08:25.44,0:08:26.99,Main,Rimuru,0,0,0,,Oh, it's cool.
 Dialogue: 0,0:08:26.99,0:08:29.57,Main,Rimuru,0,0,0,,Wait, Phobio isn't with you?
-Dialogue: 0,0:08:29.57,0:08:33.03,Main,Suphia,0,0,0,,Phobio's keeping an eye \Non the prisoners who haven't left.
-Dialogue: 0,0:08:33.03,0:08:37.33,Main,Albis,0,0,0,,He's using his authority to prevent \Nthe majin from rebelling.
+Dialogue: 0,0:08:29.57,0:08:33.03,Main,Sufia,0,0,0,,Phobio's keeping an eye \Non the prisoners who haven't left.
+Dialogue: 0,0:08:33.03,0:08:37.33,Main,Alvis,0,0,0,,He's using his authority to prevent \Nthe majin from rebelling.
 Dialogue: 0,0:08:37.71,0:08:40.83,Italics,Rimuru,0,0,0,,In other words, they stuck him \Nwith the scut work.
 Dialogue: 0,0:08:40.83,0:08:43.34,Italics,Rimuru,0,0,0,,My condolences, Phobio-kun.
 Dialogue: 0,0:08:43.59,0:08:45.96,Main,Rimuru,0,0,0,,We're all ready here.
 Dialogue: 0,0:08:45.96,0:08:48.97,Main,Rimuru,0,0,0,,Inspections of the temporary \Nhousing are complete,
 Dialogue: 0,0:08:48.97,0:08:52.30,Main,Rimuru,0,0,0,,and we're working out how \Nto distribute jobs among them.
 Dialogue: 0,0:08:52.97,0:08:54.97,Main,Rimuru,0,0,0,,I'll give you more details later.
-Dialogue: 0,0:08:54.97,0:08:55.56,Main,Suphia,0,0,0,,Sure.
-Dialogue: 0,0:08:55.56,0:08:57.64,Main,Albis,0,0,0,,If you'll excuse us, then.
-Dialogue: 0,0:09:00.65,0:09:02.90,Main,Gabiru,0,0,0,,Great Rimuru!
-Dialogue: 0,0:09:02.90,0:09:04.57,Main,Gabiru,0,0,0,,I have returned.
+Dialogue: 0,0:08:54.97,0:08:55.56,Main,Sufia,0,0,0,,Sure.
+Dialogue: 0,0:08:55.56,0:08:57.64,Main,Alvis,0,0,0,,If you'll excuse us, then.
+Dialogue: 0,0:09:00.65,0:09:02.90,Main,Gabil,0,0,0,,Great Rimuru!
+Dialogue: 0,0:09:02.90,0:09:04.57,Main,Gabil,0,0,0,,I have returned.
 Dialogue: 0,0:09:04.57,0:09:06.28,Main,Rimuru,0,0,0,,Hey, thanks for all your effort.
-Dialogue: 0,0:09:06.61,0:09:08.82,Main,fRimuru,0,0,0,,I hear you played a big role in the war.
-Dialogue: 0,0:09:08.82,0:09:11.91,Main,Gabiru,0,0,0,,Oh, no! I did very little, really!
-Dialogue: 0,0:09:12.20,0:09:15.33,Main,Gabiru,0,0,0,,Middray beat me to a pulp.
+Dialogue: 0,0:09:06.61,0:09:08.82,Main,Rimuru,0,0,0,,I hear you played a big role in the war.
+Dialogue: 0,0:09:08.82,0:09:11.91,Main,Gabil,0,0,0,,Oh, no! I did very little, really!
+Dialogue: 0,0:09:12.20,0:09:15.33,Main,Gabil,0,0,0,,Middray beat me to a pulp.
 Dialogue: 0,0:09:15.33,0:09:17.41,Main,Rimuru,0,0,0,,Oh, yeah. Benimaru told me.
 Dialogue: 0,0:09:17.41,0:09:20.83,Main,Rimuru,0,0,0,,He's a crazy strong Dragonewt, after all.
 Dialogue: 0,0:09:21.42,0:09:24.42,Main,Rimuru,0,0,0,,But they're the sort of people who worship Milim.
 Dialogue: 0,0:09:24.42,0:09:26.67,Main,Rimuru,0,0,0,,I guess they just like to fight.
 Dialogue: 0,0:09:26.67,0:09:29.92,Main,Rimuru,0,0,0,,And it's not like you're weak. \NYou'll get there one day.
-Dialogue: 0,0:09:29.92,0:09:30.63,Main,Gabiru,0,0,0,,Yes!
-Dialogue: 0,0:09:30.63,0:09:35.18,Main,Gabiru,0,0,0,,I, Gabil, will do my best \Nto live up to your expectations!
-Dialogue: 0,0:09:35.60,0:09:36.76,Main,Gabiru,0,0,0,,By the way...
+Dialogue: 0,0:09:29.92,0:09:30.63,Main,Gabil,0,0,0,,Yes!
+Dialogue: 0,0:09:30.63,0:09:35.18,Main,Gabil,0,0,0,,I, Gabil, will do my best \Nto live up to your expectations!
+Dialogue: 0,0:09:35.60,0:09:36.76,Main,Gabil,0,0,0,,By the way...
 Dialogue: 0,0:09:36.76,0:09:37.93,Main,Rimuru,0,0,0,,What's that?
-Dialogue: 0,0:09:37.93,0:09:41.23,Main,Gabiru,0,0,0,,Lady Milim instructed me to deliver this to you.
+Dialogue: 0,0:09:37.93,0:09:41.23,Main,Gabil,0,0,0,,Lady Milim instructed me to deliver this to you.
 Dialogue: 0,0:09:41.23,0:09:42.94,Main,Rimuru,0,0,0,,It's from Milim?
 Dialogue: 0,0:09:44.44,0:09:45.86,Main,Milim,0,0,0,,Milim here!
 Dialogue: 0,0:09:45.86,0:09:47.44,Main,Milim,0,0,0,,Next time I come to visit you,
@@ -2843,32 +2843,32 @@ Dialogue: 0,0:09:54.99,0:09:56.95,Main,Milim,0,0,0,,I'm making an earnest reques
 Dialogue: 0,0:09:56.95,0:09:59.54,Main,Milim,0,0,0,,As my bestie, I want you to take care of it!
 Dialogue: 0,0:09:59.54,0:10:02.08,Main,Milim,0,0,0,,Please, please, pretty please!
 Dialogue: 0,0:10:03.25,0:10:06.25,Main,Rimuru,0,0,0,,Did she tell you what this is about?
-Dialogue: 0,0:10:06.25,0:10:09.01,Main,Gabiru,0,0,0,,Yes, just a bit.
-Dialogue: 0,0:10:09.01,0:10:13.05,Main,Gabiru,0,0,0,,I became acquainted with Hermes, \None of the Dragon Faithful.
-Dialogue: 0,0:10:13.05,0:10:17.68,Main,Gabiru,0,0,0,,He is a free spirit who has visited the \NDwarven Kingdom and the Western Nations,
-Dialogue: 0,0:10:17.68,0:10:20.02,Main,Gabiru,0,0,0,,and he is very understanding.
-Dialogue: 0,0:10:20.02,0:10:22.10,Main,Gabiru,0,0,0,,And according to Hermes,
-Dialogue: 0,0:10:22.51,0:10:25.65,Main,Gabiru,0,0,0,,the Dragon Faithful live very modest lives.
-Dialogue: 0,0:10:25.65,0:10:29.86,Main,Gabiru,0,0,0,,The food they serve to Lady Milim \Nis not cooked or prepared in any way.
+Dialogue: 0,0:10:06.25,0:10:09.01,Main,Gabil,0,0,0,,Yes, just a bit.
+Dialogue: 0,0:10:09.01,0:10:13.05,Main,Gabil,0,0,0,,I became acquainted with Hermes, \None of the Dragon Faithful.
+Dialogue: 0,0:10:13.05,0:10:17.68,Main,Gabil,0,0,0,,He is a free spirit who has visited the \NDwarven Kingdom and the Western Nations,
+Dialogue: 0,0:10:17.68,0:10:20.02,Main,Gabil,0,0,0,,and he is very understanding.
+Dialogue: 0,0:10:20.02,0:10:22.10,Main,Gabil,0,0,0,,And according to Hermes,
+Dialogue: 0,0:10:22.51,0:10:25.65,Main,Gabil,0,0,0,,the Dragon Faithful live very modest lives.
+Dialogue: 0,0:10:25.65,0:10:29.86,Main,Gabil,0,0,0,,The food they serve to Lady Milim \Nis not cooked or prepared in any way.
 Dialogue: 0,0:10:29.86,0:10:31.11,Main,Rimuru,0,0,0,,I see.
-Dialogue: 0,0:10:31.32,0:10:37.12,Main,Gabiru,0,0,0,,Perhaps they see a man like me, \Nwho eats fish raw, as a supreme being!
+Dialogue: 0,0:10:31.32,0:10:37.12,Main,Gabil,0,0,0,,Perhaps they see a man like me, \Nwho eats fish raw, as a supreme being!
 Dialogue: 0,0:10:37.41,0:10:39.87,Main,Rimuru,0,0,0,,I don't think that's quite right...
-Dialogue: 0,0:10:39.87,0:10:40.91,Main,Gabiru,0,0,0,,Huh?
+Dialogue: 0,0:10:39.87,0:10:40.91,Main,Gabil,0,0,0,,Huh?
 Dialogue: 0,0:10:40.91,0:10:44.08,Main,Rimuru,0,0,0,,Dragonewts have the same sense \Nof taste as humans, right?
-Dialogue: 0,0:10:44.08,0:10:45.17,Main,Gabiru,0,0,0,,Yes!
-Dialogue: 0,0:10:45.17,0:10:48.71,Main,Gabiru,0,0,0,,Evolving gave me access \Nto a rich sense of taste!
-Dialogue: 0,0:10:48.71,0:10:53.63,Main,Gabiru,0,0,0,,The bland food I used to eat \Nis a source of pleasure now!
+Dialogue: 0,0:10:44.08,0:10:45.17,Main,Gabil,0,0,0,,Yes!
+Dialogue: 0,0:10:45.17,0:10:48.71,Main,Gabil,0,0,0,,Evolving gave me access \Nto a rich sense of taste!
+Dialogue: 0,0:10:48.71,0:10:53.63,Main,Gabil,0,0,0,,The bland food I used to eat \Nis a source of pleasure now!
 Dialogue: 0,0:10:53.63,0:10:54.68,Main,Rimuru,0,0,0,,Right?
 Dialogue: 0,0:10:54.68,0:11:00.39,Main,Rimuru,0,0,0,,So if you eat something tasty, \Nyou want to eat more food like it, right?
-Dialogue: 0,0:11:00.39,0:11:02.14,Main,Gabiru,0,0,0,,Of course!
-Dialogue: 0,0:11:02.14,0:11:05.40,Main,Gabiru,0,0,0,,So that's what Hermes was talking about!
+Dialogue: 0,0:11:00.39,0:11:02.14,Main,Gabil,0,0,0,,Of course!
+Dialogue: 0,0:11:02.14,0:11:05.40,Main,Gabil,0,0,0,,So that's what Hermes was talking about!
 Dialogue: 0,0:11:05.40,0:11:10.15,Main,Shion,0,0,0,,But couldn't Lady Milim \Nsimply order them to cook?
 Dialogue: 0,0:11:10.15,0:11:13.57,Main,Rimuru,0,0,0,,She's more sympathetic than she seems.
 Dialogue: 0,0:11:14.03,0:11:14.74,Main,Rimuru,0,0,0,,Okay.
 Dialogue: 0,0:11:14.74,0:11:17.91,Main,Rimuru,0,0,0,,If that's what she wants, \Nwe'll show them our finest hospitality.
-Dialogue: 0,0:11:17.91,0:11:18.83,Main,Gabiru,0,0,0,,Yes!
-Dialogue: 0,0:11:18.83,0:11:20.66,Main,Gabiru,0,0,0,,I think that is the best thing to do!
-Dialogue: 0,0:11:20.66,0:11:22.95,Main,Gabiru,0,0,0,,I shall be on my way now! Hup!
+Dialogue: 0,0:11:17.91,0:11:18.83,Main,Gabil,0,0,0,,Yes!
+Dialogue: 0,0:11:18.83,0:11:20.66,Main,Gabil,0,0,0,,I think that is the best thing to do!
+Dialogue: 0,0:11:20.66,0:11:22.95,Main,Gabil,0,0,0,,I shall be on my way now! Hup!
 Dialogue: 0,0:11:41.22,0:11:44.18,Main,Gobta,0,0,0,,There's so much excitement \Nin town right now.
 Dialogue: 0,0:11:44.18,0:11:46.10,Main,Rimuru,0,0,0,,It's been a month since Walpurgis.
 Dialogue: 0,0:11:46.10,0:11:50.44,Main,Rimuru,0,0,0,,Looks like the guests who've come here \Nsince then have gotten used to things.
@@ -3033,7 +3033,7 @@ Dialogue: 0,0:20:16.24,0:20:20.12,Main,Kaijin,0,0,0,,That means the Demon Lords 
 Dialogue: 0,0:20:20.12,0:20:24.95,Main,Kaijin,0,0,0,,gathered in the forest belong \Nto Rimuru, right?
 Dialogue: 0,0:20:24.95,0:20:30.38,Main,Rigurd,0,0,0,,Gathering resources there \Nhas always been carried out implicitly...
 Dialogue: 0,0:20:30.38,0:20:36.34,Main,Kaijin,0,0,0,,But now, they'll need Rimuru's \Npermission just to live in the forest.
-Dialogue: 0,0:20:36.34,0:20:39.84,Main,Gabiru,0,0,0,,And there are many already living there.
+Dialogue: 0,0:20:36.34,0:20:39.84,Main,Gabil,0,0,0,,And there are many already living there.
 Dialogue: 0,0:20:39.84,0:20:45.02,Main,Rimuru,0,0,0,,So you mean they're all gonna \Nstart coming to me for permission?
 Dialogue: 0,0:20:45.02,0:20:46.64,Main,Shun,0,0,0,,That is likely.
 Dialogue: 0,0:20:46.64,0:20:49.52,Main,Shuna,0,0,0,,Now that you've officially \Nbecome a Demon Lord,
@@ -3041,16 +3041,16 @@ Dialogue: 0,0:20:49.52,0:20:52.61,Main,Shuna,0,0,0,,any who don't come to greet 
 Dialogue: 0,0:20:52.94,0:20:54.86,Main,Rimuru,0,0,0,,After all this time, though?
 Dialogue: 0,0:20:54.86,0:20:56.11,Main,Rigurd,0,0,0,,No, no!
 Dialogue: 0,0:20:56.11,0:21:00.03,Main,Rigurd,0,0,0,,That is just how much power \Na Demon Lord holds!
-Dialogue: 0,0:21:00.03,0:21:05.75,Main,Gabiru,0,0,0,,Even Lizardmen would give anything \Nto have a Demon Lord's protection!
-Dialogue: 0,0:21:05.75,0:21:08.41,Main,Gabiru,0,0,0,,It never even occurred to us \Nto consider them enemies.
-Dialogue: 0,0:21:08.41,0:21:11.29,Main,Gabiru,0,0,0,,To ignore a Demon Lord is simply \Nthe pinnacle of foolishness!
+Dialogue: 0,0:21:00.03,0:21:05.75,Main,Gabil,0,0,0,,Even Lizardmen would give anything \Nto have a Demon Lord's protection!
+Dialogue: 0,0:21:05.75,0:21:08.41,Main,Gabil,0,0,0,,It never even occurred to us \Nto consider them enemies.
+Dialogue: 0,0:21:08.41,0:21:11.29,Main,Gabil,0,0,0,,To ignore a Demon Lord is simply \Nthe pinnacle of foolishness!
 Dialogue: 0,0:21:11.58,0:21:14.59,Main,Rimuru,0,0,0,,None of that really matters to me, though...
-Dialogue: 0,0:21:15.07,0:21:18.55,Main,Gabiru,0,0,0,,The Lizardmen will be coming \Nto greet you, at least.
-Dialogue: 0,0:21:18.55,0:21:22.89,Main,Gabiru,0,0,0,,I have informed my father \Nthat you are a Demon Lord now!
+Dialogue: 0,0:21:15.07,0:21:18.55,Main,Gabil,0,0,0,,The Lizardmen will be coming \Nto greet you, at least.
+Dialogue: 0,0:21:18.55,0:21:22.89,Main,Gabil,0,0,0,,I have informed my father \Nthat you are a Demon Lord now!
 Dialogue: 0,0:21:23.25,0:21:24.64,Main,Rimuru,0,0,0,,Abil-san's coming here?
-Dialogue: 0,0:21:24.64,0:21:27.48,Main,Gabiru,0,0,0,,Yes! I did inform Shion, as well...
+Dialogue: 0,0:21:24.64,0:21:27.48,Main,Gabil,0,0,0,,Yes! I did inform Shion, as well...
 Dialogue: 0,0:21:27.48,0:21:27.93,Main,Rimuru,0,0,0,,Oh?
-Dialogue: 0,0:21:27.93,0:21:32.40,Main,Gabiru,0,0,0,,But Father has said that he \Nwants to greet you in person!
+Dialogue: 0,0:21:27.93,0:21:32.40,Main,Gabil,0,0,0,,But Father has said that he \Nwants to greet you in person!
 Dialogue: 0,0:21:33.57,0:21:35.73,Main,Shion,0,0,0,,Of course. Anyone would want to \Ndo that for Great Rimuru.
 Dialogue: 0,0:21:35.73,0:21:37.78,Main,Rimuru,0,0,0,,Uh, no, you didn't tell me \Nabout this, Shion!
 Dialogue: 0,0:21:38.53,0:21:42.66,Italics,Rimuru,0,0,0,,But if the Lizardmen are coming all \Nthe way out here to see me,

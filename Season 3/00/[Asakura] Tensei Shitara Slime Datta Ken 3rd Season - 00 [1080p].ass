@@ -1874,9 +1874,9 @@ Dialogue: 2,0:09:00.14,0:09:00.19,Map,Text,0,0,0,,{\pos(764.48,690.07)\fscx184.7
 Dialogue: 2,0:09:00.19,0:09:00.23,Map,Text,0,0,0,,{\pos(764.66,689.91)\fscx184.78\fscy176.74\fs42\c&H112341&\4a&HFF&\blur1}Beast Kingdom\Nof Eurazania
 Dialogue: 2,0:09:00.23,0:09:01.06,Map,Text,0,0,0,,{\pos(764.67,689.92)\fscx184.78\fscy176.75\fs42\c&H112341&\4a&HFF&\blur1}Beast Kingdom\Nof Eurazania
 Dialogue: 0,0:09:01.52,0:09:03.23,Main,Rimuru,0,0,0,,The Beast Kingdom?
-Dialogue: 0,0:09:04.15,0:09:06.53,Main,Suphia,0,0,0,,Are you saying it's Eurazania he's after?!
-Dialogue: 0,0:09:06.53,0:09:08.61,Main,Suphia,0,0,0,,But the capital's been destroyed,
-Dialogue: 0,0:09:08.61,0:09:11.99,Main,Suphia,0,0,0,,and only refugees remain in the \Nsurrounding towns and villages...
+Dialogue: 0,0:09:04.15,0:09:06.53,Main,Sufia,0,0,0,,Are you saying it's Eurazania he's after?!
+Dialogue: 0,0:09:06.53,0:09:08.61,Main,Sufia,0,0,0,,But the capital's been destroyed,
+Dialogue: 0,0:09:08.61,0:09:11.99,Main,Sufia,0,0,0,,and only refugees remain in the \Nsurrounding towns and villages...
 Dialogue: 0,0:09:11.99,0:09:13.83,Main,Phobio,0,0,0,,Why would he do that?
 Dialogue: 0,0:09:15.62,0:09:16.83,Italics_Top,Raphael,0,0,0,,Answer.
 Dialogue: 0,0:09:15.95,0:09:17.12,Skills,Text,0,0,0,,{\pos(969.6,909.2)\fscx122\fscy131\c&H01024D&\blur0.6\t(526,651,\blur5)\t(651,735,\blur0.6)\t(735,1068,\blur10\c&H100E77&)\t(568,651,\fscx120\fscy120)\t(651,735,\fscx122\fscy131)}Answer

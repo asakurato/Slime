@@ -209,7 +209,7 @@ Dialogue: 0,0:09:09.20,0:09:11.49,Main,Benimaru,0,0,0,,We should notify the othe
 Dialogue: 0,0:09:11.49,0:09:12.37,Main,Rimuru,0,0,0,,Yeah.
 Dialogue: 0,0:09:12.37,0:09:16.08,Main,Rimuru,0,0,0,,We should remain on high alert \Nas far as this whole mess goes.
 Dialogue: 0,0:09:17.54,0:09:20.79,Main,Shuna,0,0,0,,Today's snack is scones and fried potatoes.
-Dialogue: 0,0:09:20.79,0:09:21.83,Main,SHuna,0,0,0,,Enjoy.
+Dialogue: 0,0:09:20.79,0:09:21.83,Main,Shuna,0,0,0,,Enjoy.
 Dialogue: 0,0:09:24.96,0:09:28.17,Main,Rimuru,0,0,0,,Now, as for our two nations' \Nrelationship going forward...
 Dialogue: 0,0:09:28.84,0:09:32.01,Main,Hinata,0,0,0,,There's one thing I'd like \Nto be very clear of first.
 Dialogue: 0,0:09:32.34,0:09:36.18,Main,Hinata,0,0,0,,You accepted our apology \Non this matter, correct?
@@ -249,8 +249,8 @@ Dialogue: 0,0:11:00.72,0:11:02.93,Main,Fritz,0,0,0,,we'd all be dead already.
 Dialogue: 0,0:11:04.03,0:11:05.14,Main,Arnaud,0,0,0,,You're right.
 Dialogue: 0,0:11:05.14,0:11:07.23,Main,Arnaud,0,0,0,,We can trust Rimuru and his people.
 Dialogue: 0,0:11:07.52,0:11:09.77,Main,Arnaud,0,0,0,,We should discard our biased \Nviews of him as a monster.
-Dialogue: 0,0:11:10.19,0:11:11.69,Main,Ritus,0,0,0,,I agree.
-Dialogue: 0,0:11:12.32,0:11:15.45,Main,Ritus,0,0,0,,Sir Soei was quite the gentleman.
+Dialogue: 0,0:11:10.19,0:11:11.69,Main,Litus,0,0,0,,I agree.
+Dialogue: 0,0:11:12.32,0:11:15.45,Main,Litus,0,0,0,,Sir Soei was quite the gentleman.
 Dialogue: 0,0:11:17.24,0:11:19.16,Main,Renard,0,0,0,,There is a problem, however.
 Dialogue: 0,0:11:19.16,0:11:21.70,Main,Renard,0,0,0,,What should we do about our creed?
 Dialogue: 0,0:11:21.70,0:11:26.33,Main,Renard,0,0,0,,Trust in the Western Holy Church may be \Nshaken if we take the wrong approach.
@@ -290,9 +290,9 @@ Dialogue: 0,0:13:08.43,0:13:11.81,Main,Hinata,0,0,0,,I gratefully accept your su
 Dialogue: 0,0:13:11.81,0:13:13.27,Main,Fritz,0,0,0,,While we're at it,
 Dialogue: 0,0:13:13.27,0:13:16.94,Main,Fritz,0,0,0,,we might as well announce to everyone \Nthat the people of this country aren't evil!
 Dialogue: 0,0:13:17.28,0:13:20.36,Main,Arnaud,0,0,0,,Indeed. They really are good-natured folks.
-Dialogue: 0,0:13:20.79,0:13:25.24,Main,Ritus,0,0,0,,There were debates before about \Nwhether demihumans counted as monsters,
-Dialogue: 0,0:13:25.37,0:13:28.96,Main,Ritus,0,0,0,,but that seems to be discrimination \Nborn from prejudice...
-Dialogue: 0,0:13:29.58,0:13:31.88,Main,Ritus,0,0,0,,At least, that's what I think.
+Dialogue: 0,0:13:20.79,0:13:25.24,Main,Litus,0,0,0,,There were debates before about \Nwhether demihumans counted as monsters,
+Dialogue: 0,0:13:25.37,0:13:28.96,Main,Litus,0,0,0,,but that seems to be discrimination \Nborn from prejudice...
+Dialogue: 0,0:13:29.58,0:13:31.88,Main,Litus,0,0,0,,At least, that's what I think.
 Dialogue: 0,0:13:31.88,0:13:35.63,Main,Bacchus,0,0,0,,Demihumans who are hostile \Ntoward humans are a problem,
 Dialogue: 0,0:13:35.63,0:13:38.97,Main,Bacchus,0,0,0,,but I'd say dwarves should \Nundeniably be counted as humans.
 Dialogue: 0,0:13:39.35,0:13:41.72,Main,Rimuru,0,0,0,,Then why don't we bring King Gazel into this

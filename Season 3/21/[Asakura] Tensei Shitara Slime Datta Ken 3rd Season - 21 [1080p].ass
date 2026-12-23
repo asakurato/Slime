@@ -120,7 +120,7 @@ Dialogue: 0,0:04:28.25,0:04:29.73,Main,Soei,0,0,0,,Because of him.
 Dialogue: 0,0:04:29.73,0:04:32.25,Main,Soei,0,0,0,,That man, a companion of Masayuki's,
 Dialogue: 0,0:04:32.25,0:04:34.34,Main,Soei,0,0,0,,mowed down the competition in the
 Dialogue: 0,0:04:34.34,0:04:36.76,Main,Soei,0,0,0,,preliminaries and gave \Nhis victory to the Hero.
-Dialogue: 0,0:04:37.42,0:04:41.72,Main,Soai,0,0,0,,That's how Masayuki won his way to \Nthe top without even drawing his sword.
+Dialogue: 0,0:04:37.42,0:04:41.72,Main,Soei,0,0,0,,That's how Masayuki won his way to \Nthe top without even drawing his sword.
 Dialogue: 0,0:04:42.47,0:04:46.27,Main,Rimuru,0,0,0,,So we still don't know what \Nthe Hero's really capable of, huh?
 Dialogue: 0,0:04:46.81,0:04:49.94,Main - Top,Soka,0,0,0,,Third, the Flowing Swordsman: Gaiye!
 Dialogue: 0,0:04:49.94,0:04:51.65,Main - Top,Soka,0,0,0,,Amid a vibrant rain of blood,
@@ -367,7 +367,7 @@ Dialogue: 0,0:19:08.75,0:19:09.92,Main,Gobta,0,0,0,,Well, Ranga is!
 Dialogue: 0,0:19:15.76,0:19:17.55,Main,Lion Mask,0,0,0,,Elephant Stampede!
 Dialogue: 0,0:19:19.60,0:19:22.77,Main,Soka,0,0,0,,Lion Mask is shooting his aura \Nin a rapid-fire barrage from the sky!
 Dialogue: 0,0:19:22.77,0:19:25.40,Main,Soka,0,0,0,,Are Gobta and Ranga left \Nwith nowhere to run?!
-Dialogue: 0,0:19:27.36,0:19:29.98,Main,Roka,0,0,0,,R-Ranga has fled out of bounds?!
+Dialogue: 0,0:19:27.36,0:19:29.98,Main,Soka,0,0,0,,R-Ranga has fled out of bounds?!
 Dialogue: 0,0:19:29.98,0:19:30.82,Main,Lion Mask,0,0,0,,Huh?
 Dialogue: 0,0:19:30.82,0:19:32.74,Main,Gobta,0,0,0,,He's open! Get him!
 Dialogue: 0,0:19:35.11,0:19:37.24,Main,Lion Mask,0,0,0,,But you were just out of bounds!
@@ -408,8 +408,8 @@ Dialogue: 0,0:21:22.89,0:21:26.93,Main,Alice,0,0,0,,Master Masayuki looked so am
 Dialogue: 0,0:21:26.93,0:21:29.35,Main,Gail,0,0,0,,I think I liked Lion Mask more.
 Dialogue: 0,0:21:29.35,0:21:33.15,Main,Kenya,0,0,0,,I liked Geld! Those two were just unreal!
 Dialogue: 0,0:21:33.15,0:21:36.40,Main,Tiss,0,0,0,,Oh, Sir Lion Mask...
-Dialogue: 0,0:21:37.44,0:21:39.99,Main,Carrion,0,0,0,,It looks like they've seen how awesome I am.
-Dialogue: 0,0:21:40.41,0:21:42.12,Main,Carrion,0,0,0,,Those kids have good eyes.
+Dialogue: 0,0:21:37.44,0:21:39.99,Main,Carillon,0,0,0,,It looks like they've seen how awesome I am.
+Dialogue: 0,0:21:40.41,0:21:42.12,Main,Carillon,0,0,0,,Those kids have good eyes.
 Dialogue: 0,0:21:42.12,0:21:45.37,Main,Milim,0,0,0,,What are you talking about? \NYou couldn't even win!
 Dialogue: 0,0:21:53.13,0:21:55.63,Main,Shion,0,0,0,,It seems the excitement \Nstill hasn't died down.
 Dialogue: 0,0:21:55.63,0:21:58.09,Main,Mjöllmile,0,0,0,,The stalls have been flooded \Nwith customers, too!

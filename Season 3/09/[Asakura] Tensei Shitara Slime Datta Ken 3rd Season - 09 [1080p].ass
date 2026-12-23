@@ -360,10 +360,10 @@ Dialogue: 0,0:18:18.62,0:18:20.41,Main,Grigori,0,0,0,,You damned dog!
 Dialogue: 0,0:18:22.58,0:18:26.34,Main,Gaston,0,0,0,,He's coming! \NS-Sir Grigori, what shall we do?!
 Dialogue: 0,0:18:27.38,0:18:29.34,Main,Grigori,0,0,0,,Immovable!
 Dialogue: 0,0:18:31.72,0:18:33.97,Main,Gobta,0,0,0,,That Ranga works way too fast.
-Dialogue: 0,0:18:33.97,0:18:37.97,Main,Gabiru,0,0,0,,Indeed. At this rate, \Nthere will be nothing left for us to do.
+Dialogue: 0,0:18:33.97,0:18:37.97,Main,Gabil,0,0,0,,Indeed. At this rate, \Nthere will be nothing left for us to do.
 Dialogue: 0,0:18:37.97,0:18:41.31,Main,Soka,0,0,0,,Brother, stop complaining \Nand go after him already.
 Dialogue: 0,0:18:41.56,0:18:43.39,Main,Gobta,0,0,0,,Okay, I'm going on ahead!
-Dialogue: 0,0:18:43.39,0:18:44.65,Main,Gabiru,0,0,0,,Understood!
+Dialogue: 0,0:18:43.39,0:18:44.65,Main,Gabil,0,0,0,,Understood!
 Dialogue: 0,0:18:55.20,0:18:55.87,Main,Gobta,0,0,0,,Huh?
 Dialogue: 0,0:18:57.91,0:19:00.16,Main,Gaston,0,0,0,,S-Sir Grigori...
 Dialogue: 0,0:19:00.66,0:19:02.21,Main,Gobta,0,0,0,,Hey!
@@ -371,8 +371,8 @@ Dialogue: 0,0:19:02.21,0:19:05.79,Main,Gobta,0,0,0,,You gotta stop, Ranga! \NKee
 Dialogue: 0,0:19:05.79,0:19:07.92,Main,Soka,0,0,0,,Oh, no! We must treat him!
 Dialogue: 0,0:19:08.13,0:19:11.71,Main,Ranga,0,0,0,,Hm? But doesn't he want to play some more?
 Dialogue: 0,0:19:11.71,0:19:14.18,Main,Gobta,0,0,0,,Uh, no, no, no, no! No chance of that!
-Dialogue: 0,0:19:14.18,0:19:15.51,Main,Gabiru,0,0,0,,That's right!
-Dialogue: 0,0:19:15.51,0:19:18.64,Main,Gabiru,0,0,0,,You'd better stop, \Nor Great Rimuru will be furious!
+Dialogue: 0,0:19:14.18,0:19:15.51,Main,Gabil,0,0,0,,That's right!
+Dialogue: 0,0:19:15.51,0:19:18.64,Main,Gabil,0,0,0,,You'd better stop, \Nor Great Rimuru will be furious!
 Dialogue: 0,0:19:19.18,0:19:20.89,Main,Ranga,0,0,0,,That would be bad...
 Dialogue: 0,0:19:23.02,0:19:25.69,Main,Soka,0,0,0,,If you withdraw your \Ntroops now, we won't pursue.
 Dialogue: 0,0:19:25.69,0:19:26.65,Main,Soka,0,0,0,,What'll it be?
@@ -415,7 +415,7 @@ Dialogue: 0,0:22:16.98,0:22:20.95,Main,Arnaud,0,0,0,,O-Only holy magic works on 
 Dialogue: 0,0:22:20.95,0:22:23.20,Main,Rimuru,0,0,0,,What?! Then don't just stand there!
 Dialogue: 0,0:22:23.20,0:22:24.91,Main,Rimuru,0,0,0,,Cast something that'll work! Now!
 Dialogue: 0,0:22:25.20,0:22:26.78,Main,Arnaud,0,0,0,,Litus! Healing magic!
-Dialogue: 0,0:22:26.78,0:22:27.99,Main,Ritus,0,0,0,,R-Right!
+Dialogue: 0,0:22:26.78,0:22:27.99,Main,Litus,0,0,0,,R-Right!
 Dialogue: 0,0:22:34.13,0:22:38.09,Main,Dena,0,0,0,,Demon Lord Rimuru. \NA pleasure to make your acquaintance.
 Dialogue: 0,0:22:38.46,0:22:41.88,Main,Dena,0,0,0,,We are known as the Seven Days Clergy.
 Dialogue: 0,0:22:44.68,0:22:51.77,Main,Vena,0,0,0,,We have come to eliminate Hinata \NSakaguchi due to her violation of orders.

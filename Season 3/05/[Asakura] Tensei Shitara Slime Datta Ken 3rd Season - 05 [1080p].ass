@@ -91,28 +91,28 @@ Dialogue: 0,0:02:16.49,0:02:19.58,Main,Hinata,0,0,0,,This is not the time \Nto f
 Dialogue: 0,0:02:22.73,0:02:27.34,Main,Hinata,0,0,0,,Saare, if you want to switch positions, \NI'll give you mine anytime.
 Dialogue: 0,0:02:27.69,0:02:30.84,Main,Hinata,0,0,0,,But I will have to test your skills first.
 Dialogue: 0,0:02:32.01,0:02:32.97,Main,Saare,0,0,0,,Tch.
-Dialogue: 0,0:02:33.68,0:02:35.09,Main - Top,Ritus,0,0,0,,I bring a report.
-Dialogue: 0,0:02:35.09,0:02:37.72,Main - Top,Ritus,0,0,0,,The Great Forest of Jura \Nis as peaceful as can be,
-Dialogue: 0,0:02:38.10,0:02:41.72,Main - Top,Ritus,0,0,0,,and many merchants have been seen \Nentering and leaving the monster nation.
+Dialogue: 0,0:02:33.68,0:02:35.09,Main - Top,Litus,0,0,0,,I bring a report.
+Dialogue: 0,0:02:35.09,0:02:37.72,Main - Top,Litus,0,0,0,,The Great Forest of Jura \Nis as peaceful as can be,
+Dialogue: 0,0:02:38.10,0:02:41.72,Main - Top,Litus,0,0,0,,and many merchants have been seen \Nentering and leaving the monster nation.
 Dialogue: 0,0:02:41.72,0:02:45.02,Main - Top,Fritz,0,0,0,,They're doing business with a Demon Lord?
 Dialogue: 0,0:02:45.02,0:02:46.81,Main - Top,Garde,0,0,0,,The greater concern is Veldora.
 Dialogue: 0,0:02:47.23,0:02:50.48,Main - Top,Garde,0,0,0,,There's no sign of him going \Non a rampage yet, but...
 Dialogue: 0,0:02:50.82,0:02:53.44,Main,Hinata,0,0,0,,Let her finish her report.
-Dialogue: 0,0:02:53.82,0:02:55.61,Main,Ritus,0,0,0,,Yes. I will continue.
-Dialogue: 0,0:02:56.74,0:03:00.70,Main,Ritus,0,0,0,,The nation of monsters had \Nprogressed more than expected.
-Dialogue: 0,0:03:01.40,0:03:03.54,Main,Ritus,0,0,0,,The roads were beautifully maintained,
-Dialogue: 0,0:03:03.54,0:03:05.71,Main,Ritus,0,0,0,,and they were clearly protected.
-Dialogue: 0,0:03:06.17,0:03:08.71,Main,Ritus,0,0,0,,The magicule density was \Na bit high, of course,
-Dialogue: 0,0:03:09.10,0:03:11.71,Main,Ritus,0,0,0,,but not enough so as to affect the human body,
-Dialogue: 0,0:03:12.04,0:03:15.22,Main,Ritus,0,0,0,,and there were no signs \Nof magical beasts appearing.
-Dialogue: 0,0:03:15.73,0:03:20.97,Main,Ritus,0,0,0,,It seems Demon Lord Rimuru's desire to establish \Nfriendly relations with humans is genuine.
+Dialogue: 0,0:02:53.82,0:02:55.61,Main,Litus,0,0,0,,Yes. I will continue.
+Dialogue: 0,0:02:56.74,0:03:00.70,Main,Litus,0,0,0,,The nation of monsters had \Nprogressed more than expected.
+Dialogue: 0,0:03:01.40,0:03:03.54,Main,Litus,0,0,0,,The roads were beautifully maintained,
+Dialogue: 0,0:03:03.54,0:03:05.71,Main,Litus,0,0,0,,and they were clearly protected.
+Dialogue: 0,0:03:06.17,0:03:08.71,Main,Litus,0,0,0,,The magicule density was \Na bit high, of course,
+Dialogue: 0,0:03:09.10,0:03:11.71,Main,Litus,0,0,0,,but not enough so as to affect the human body,
+Dialogue: 0,0:03:12.04,0:03:15.22,Main,Litus,0,0,0,,and there were no signs \Nof magical beasts appearing.
+Dialogue: 0,0:03:15.73,0:03:20.97,Main,Litus,0,0,0,,It seems Demon Lord Rimuru's desire to establish \Nfriendly relations with humans is genuine.
 Dialogue: 0,0:03:20.97,0:03:21.93,Main,Hinata,0,0,0,,I see.
 Dialogue: 0,0:03:22.60,0:03:24.60,Main,Hinata,0,0,0,,And what of Veldora?
-Dialogue: 0,0:03:24.60,0:03:27.23,Main,Ritus,0,0,0,,Well, about that...
-Dialogue: 0,0:03:27.23,0:03:30.52,Main,Ritus,0,0,0,,Entry into the Sealed Cave is forbidden,
-Dialogue: 0,0:03:31.15,0:03:33.32,Main,Ritus,0,0,0,,so I could not confirm his presence.
+Dialogue: 0,0:03:24.60,0:03:27.23,Main,Litus,0,0,0,,Well, about that...
+Dialogue: 0,0:03:27.23,0:03:30.52,Main,Litus,0,0,0,,Entry into the Sealed Cave is forbidden,
+Dialogue: 0,0:03:31.15,0:03:33.32,Main,Litus,0,0,0,,so I could not confirm his presence.
 Dialogue: 0,0:03:33.99,0:03:35.03,Main,Hinata,0,0,0,,Hm...
-Dialogue: 0,0:03:35.81,0:03:37.41,Main,Ritus,0,0,0,,That concludes my report.
+Dialogue: 0,0:03:35.81,0:03:37.41,Main,Litus,0,0,0,,That concludes my report.
 Dialogue: 0,0:03:37.41,0:03:39.16,Main,Hinata,0,0,0,,Thank you, Litus.
 Dialogue: 0,0:03:40.78,0:03:45.16,Main,Fritz,0,0,0,,So the thing about Veldora \Nbeing back was clearly wron—
 Dialogue: 0,0:03:45.16,0:03:46.83,Main,Hinata,0,0,0,,The oracle is absolute.
@@ -215,7 +215,7 @@ Dialogue: 0,0:09:47.94,0:09:50.45,Main,Grigori,0,0,0,,Not Lubelius's!
 Dialogue: 0,0:09:50.45,0:09:51.49,Main,Hinata,0,0,0,,Yes.
 Dialogue: 0,0:09:52.07,0:09:55.70,Main,Hinata,0,0,0,,Which is why I intend to proclaim that \NI was solely responsible for all of it.
 Dialogue: 0,0:09:55.70,0:09:56.74,Main,Saare,0,0,0,,What?!
-Dialogue: 0,0:09:56.74,0:09:58.04,Main,Ritus,0,0,0,,Lady Hinata?!
+Dialogue: 0,0:09:56.74,0:09:58.04,Main,Litus,0,0,0,,Lady Hinata?!
 Dialogue: 0,0:10:05.92,0:10:07.25,Main,Hinata,0,0,0,,Don't worry.
 Dialogue: 0,0:10:07.63,0:10:11.38,Main,Hinata,0,0,0,,I doubt he wants to fight us.
 Dialogue: 0,0:10:11.73,0:10:14.39,Main,Saare,0,0,0,,You think we can trust him that much?
@@ -226,7 +226,7 @@ Dialogue: 0,0:10:25.52,0:10:28.65,Main,Saare,0,0,0,,He's an Otherworlder?! \NYou
 Dialogue: 0,0:10:28.65,0:10:32.61,Main,Hinata,0,0,0,,Apparently, he died in his world \Nand reincarnated here as a slime.
 Dialogue: 0,0:10:33.15,0:10:35.62,Main,Hinata,0,0,0,,I believe that story is true.
 Dialogue: 0,0:10:36.28,0:10:40.41,Main,Hinata,0,0,0,,Looking back now, I almost \Nfeel as if I've wronged him.
-Dialogue: 0,0:10:40.95,0:10:42.37,Main,Ritus,0,0,0,,What do you mean?
+Dialogue: 0,0:10:40.95,0:10:42.37,Main,Litus,0,0,0,,What do you mean?
 Dialogue: 0,0:10:43.08,0:10:47.04,Main,Hinata,0,0,0,,I was being used, too. \NBy the eastern merchants.
 Dialogue: 0,0:10:47.67,0:10:53.38,Main,Hinata,0,0,0,,They said there was a monster using a human \Ndisguise to deceive neighboring nations,
 Dialogue: 0,0:10:53.80,0:10:58.89,Main,Hinata,0,0,0,,and that this monster, Rimuru, \Nwas the one who killed my mentor.
@@ -242,7 +242,7 @@ Dialogue: 0,0:11:25.67,0:11:28.79,Main,Hinata,0,0,0,,I'm even willing to apologi
 Dialogue: 0,0:11:29.54,0:11:30.25,Main,Arnaud,0,0,0,,You can't!
 Dialogue: 0,0:11:30.25,0:11:31.13,Main,Renard,0,0,0,,It's too dangerous!
 Dialogue: 0,0:11:31.13,0:11:34.13,Main,Renard,0,0,0,,You could fall into a trap and get killed!
-Dialogue: 0,0:11:34.13,0:11:38.05,Main,Ritus,0,0,0,,And even if you don't, if the \Nmonsters who serve him attack you...
+Dialogue: 0,0:11:34.13,0:11:38.05,Main,Litus,0,0,0,,And even if you don't, if the \Nmonsters who serve him attack you...
 Dialogue: 0,0:11:38.05,0:11:39.64,Main,Hinata,0,0,0,,Calm down.
 Dialogue: 0,0:11:40.10,0:11:43.35,Main,Hinata,0,0,0,,Understanding what Demon Lord Rimuru \Nis thinking must come first.
 Dialogue: 0,0:11:46.44,0:11:50.40,Italics,Hinata,0,0,0,,I don't expect this to become as serious \Na problem as they're thinking.
@@ -325,7 +325,7 @@ Dialogue: 0,0:16:58.08,0:16:59.42,Main,Arnaud,0,0,0,,Be calm!
 Dialogue: 0,0:16:59.42,0:17:01.17,Main,Arnaud,0,0,0,,If Demon Lord Rimuru is a former human
 Dialogue: 0,0:17:01.17,0:17:03.34,Main,Arnaud,0,0,0,,and wishes to coexist with mankind,
 Dialogue: 0,0:17:03.34,0:17:05.59,Main,Arnaud,0,0,0,,there should be no need \Nto fight him without reason!
-Dialogue: 0,0:17:05.59,0:17:09.09,Main,Ritus,0,0,0,,You're right. We should watch \Nand see what he does.
+Dialogue: 0,0:17:05.59,0:17:09.09,Main,Litus,0,0,0,,You're right. We should watch \Nand see what he does.
 Dialogue: 0,0:17:09.09,0:17:13.81,Main,Renard,0,0,0,,But if it's true that he slaughtered \N20,000 knights without hesitation,
 Dialogue: 0,0:17:13.81,0:17:15.44,Main,Renard,0,0,0,,he is a clear threat.
 Dialogue: 0,0:17:15.89,0:17:19.05,Main,Renard,0,0,0,,Can we really trust Demon Lord Rimuru?
@@ -346,10 +346,10 @@ Dialogue: 0,0:18:10.78,0:18:13.99,Main,Saare,0,0,0,,Hinata just said we're \Nnot
 Dialogue: 0,0:18:13.99,0:18:17.04,Main,Saare,0,0,0,,If we do, the other Demon Lords \Naren't gonna let it slide.
 Dialogue: 0,0:18:17.04,0:18:19.41,Main,Saare,0,0,0,,And if he really is awakened,
 Dialogue: 0,0:18:19.41,0:18:22.71,Main,Saare,0,0,0,,we're probably better off \Naccepting his offer peacefully.
-Dialogue: 0,0:18:22.71,0:18:24.25,Main,Ritus,0,0,0,,He's right, Arnaud.
-Dialogue: 0,0:18:24.25,0:18:26.71,Main,Ritus,0,0,0,,Besides, he has \Nthe Storm Dragon on his side.
-Dialogue: 0,0:18:27.00,0:18:29.13,Main,Ritus,0,0,0,,If we took a punitive force \Nto eliminate him,
-Dialogue: 0,0:18:29.13,0:18:32.72,Main,Ritus,0,0,0,,it could lead to a great war \Ninvolving all of the Western Nations.
+Dialogue: 0,0:18:22.71,0:18:24.25,Main,Litus,0,0,0,,He's right, Arnaud.
+Dialogue: 0,0:18:24.25,0:18:26.71,Main,Litus,0,0,0,,Besides, he has \Nthe Storm Dragon on his side.
+Dialogue: 0,0:18:27.00,0:18:29.13,Main,Litus,0,0,0,,If we took a punitive force \Nto eliminate him,
+Dialogue: 0,0:18:29.13,0:18:32.72,Main,Litus,0,0,0,,it could lead to a great war \Ninvolving all of the Western Nations.
 Dialogue: 0,0:18:33.72,0:18:35.60,Italics,Hinata,0,0,0,,What is this all about?
 Dialogue: 0,0:18:36.35,0:18:38.47,Italics,Hinata,0,0,0,,He finally got Clayman out of his way,
 Dialogue: 0,0:18:38.47,0:18:40.68,Italics,Hinata,0,0,0,,and now it's my turn?

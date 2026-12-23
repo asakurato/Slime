@@ -155,7 +155,7 @@ Dialogue: 9,0:07:30.35,0:07:33.06,Main,Rimuru,0,0,0,,and ideally, the ability to
 Dialogue: 9,0:07:33.06,0:07:36.44,Main,Shuna,0,0,0,,But if we need someone who has all that...
 Dialogue: 9,0:07:39.69,0:07:40.48,Main,Rimuru,0,0,0,,Diablo?
 Dialogue: 9,0:07:40.48,0:07:41.61,Main,Benimaru,0,0,0,,Of course!
-Dialogue: 9,0:07:41.61,0:07:43.53,Main,Vesta,0,0,0,,That might be a good idea.
+Dialogue: 9,0:07:41.61,0:07:43.53,Main,Vester,0,0,0,,That might be a good idea.
 Dialogue: 9,0:07:43.53,0:07:46.36,Main,Shion,0,0,0,,Yes! If we send that pest away,
 Dialogue: 9,0:07:46.36,0:07:49.03,Main,Shion,0,0,0,,the first secretary's job \Nwill be all the more vital!
 Dialogue: 9,0:07:49.03,0:07:51.03,Main,Shion,0,0,0,,There could be no one better \Nsuited for the role!
@@ -283,27 +283,27 @@ Dialogue: 9,0:14:33.52,0:14:36.23,Main,Rimuru,0,0,0,,I hear you've been giving \
 Dialogue: 9,0:14:36.23,0:14:38.90,Main,Mjur,0,0,0,,Considering our national \Ninterests, I must.
 Dialogue: 9,0:14:39.34,0:14:41.24,Main,Mjur,0,0,0,,If we happen to be suddenly \Nstricken with famine,
 Dialogue: 9,0:14:41.24,0:14:44.41,Main,Mjur,0,0,0,,we'll be able to get help \Nto the people quickly.
-Dialogue: 9,0:14:45.78,0:14:49.83,Main,Youm,0,0,0,,Amazing, right? She's leaving \Nme with nothing to do.
+Dialogue: 9,0:14:45.78,0:14:49.83,Main,Yohm,0,0,0,,Amazing, right? She's leaving \Nme with nothing to do.
 Dialogue: 9,0:14:50.16,0:14:53.71,Main,Rimuru,0,0,0,,But you're keeping up your \Nstudies as king, right?
-Dialogue: 9,0:14:54.12,0:14:55.96,Main,Youm,0,0,0,,Well, about that...
-Dialogue: 9,0:14:55.96,0:14:59.38,Main,Youm,0,0,0,,My teachers are unbelievably strict.
-Dialogue: 9,0:14:59.38,0:15:02.47,Main,Youm,0,0,0,,I envy how you can just walk around alone.
-Dialogue: 9,0:15:02.88,0:15:05.34,Main,Youm,0,0,0,,As soon as Edgar's grown up and ready,
-Dialogue: 9,0:15:05.34,0:15:09.22,Main,Youm,0,0,0,,I'll be set free from this \Nsuffocating king gig.
+Dialogue: 9,0:14:54.12,0:14:55.96,Main,Yohm,0,0,0,,Well, about that...
+Dialogue: 9,0:14:55.96,0:14:59.38,Main,Yohm,0,0,0,,My teachers are unbelievably strict.
+Dialogue: 9,0:14:59.38,0:15:02.47,Main,Yohm,0,0,0,,I envy how you can just walk around alone.
+Dialogue: 9,0:15:02.88,0:15:05.34,Main,Yohm,0,0,0,,As soon as Edgar's grown up and ready,
+Dialogue: 9,0:15:05.34,0:15:09.22,Main,Yohm,0,0,0,,I'll be set free from this \Nsuffocating king gig.
 Dialogue: 9,0:15:09.22,0:15:13.23,Main,Edgar,0,0,0,,Your Majesty, you mustn't say such things!
 Dialogue: 9,0:15:13.23,0:15:15.73,Main,Edgar,0,0,0,,Queen Mjur is expecting now.
 Dialogue: 9,0:15:15.73,0:15:18.57,Main,Edgar,0,0,0,,It is only natural that her \Nchild should be the next king.
 Dialogue: 9,0:15:18.57,0:15:21.65,Main,Rimuru,0,0,0,,Wait, did you say "expecting"?!
 Dialogue: 9,0:15:22.53,0:15:23.86,Main,Edgar,0,0,0,,Your Majesty,
 Dialogue: 9,0:15:23.86,0:15:26.99,Main,Edgar,0,0,0,,you hadn't even told Great Rimuru, \Nthe one you are so indebted to?!
-Dialogue: 9,0:15:27.32,0:15:29.74,Main,Youm,0,0,0,,Well, I mean... you know...
+Dialogue: 9,0:15:27.32,0:15:29.74,Main,Yohm,0,0,0,,Well, I mean... you know...
 Dialogue: 9,0:15:30.70,0:15:35.50,Main,Mjur,0,0,0,,I was a bit embarrassed \Nto bring it up myself.
 Dialogue: 9,0:15:37.00,0:15:38.50,Main,Edgar,0,0,0,,Honestly...
 Dialogue: 9,0:15:38.50,0:15:42.42,Main,Rimuru,0,0,0,,Congratulations, you two! \NFrom the bottom of my heart!
-Dialogue: 9,0:15:42.42,0:15:43.38,Main,Youm,0,0,0,,Thanks!
+Dialogue: 9,0:15:42.42,0:15:43.38,Main,Yohm,0,0,0,,Thanks!
 Dialogue: 9,0:15:43.92,0:15:45.43,Main,Mjur,0,0,0,,Thank you.
 Dialogue: 9,0:15:46.47,0:15:48.85,Main,Rimuru,0,0,0,,Wait, so what about Gruecith?
-Dialogue: 9,0:15:48.85,0:15:50.26,Main,Youm,0,0,0,,Ah...
+Dialogue: 9,0:15:48.85,0:15:50.26,Main,Yohm,0,0,0,,Ah...
 Dialogue: 9,0:15:50.26,0:15:51.85,Main,Mjur,0,0,0,,Captain Gruecith... well...
 Dialogue: 9,0:15:52.18,0:15:54.60,Main,Mjur,0,0,0,,It seems the shock was too much for him.
 Dialogue: 9,0:15:54.60,0:15:56.35,Main,Rimuru,0,0,0,,I... I see.
@@ -337,13 +337,13 @@ Dialogue: 9,0:17:31.57,0:17:34.99,Main,Rimuru,0,0,0,,How is it running?! \NThe p
 Dialogue: 9,0:17:35.41,0:17:36.24,Italics_Top,Raphael,0,0,0,,Notice.
 Dialogue: 9,0:17:36.24,0:17:40.71,Italics_Top,Raphael,0,0,0,,The Magitrain's elemental core \Nserves as its power source.
 Dialogue: 9,0:17:40.71,0:17:42.83,Main,Rimuru,0,0,0,,An elemental core?!
-Dialogue: 9,0:17:42.83,0:17:44.59,Main,Vesta,0,0,0,,That's Great Rimuru for you.
+Dialogue: 9,0:17:42.83,0:17:44.59,Main,Vester,0,0,0,,That's Great Rimuru for you.
 Dialogue: 9,0:17:45.04,0:17:47.09,Main,Kaijin,0,0,0,,You get it, eh?
 Dialogue: 9,0:17:47.60,0:17:50.97,Main,Rimuru,0,0,0,,How, though? \NThis is not an easy thing to do!
 Dialogue: 9,0:17:50.97,0:17:53.93,Main,Kaijin,0,0,0,,That's what we thought, too.
 Dialogue: 9,0:17:53.93,0:17:58.89,Main,Ramiris,0,0,0,,But we found a way, thanks \Nto my Elemental Colossus!
-Dialogue: 9,0:17:59.23,0:18:02.94,Main,Vesta,0,0,0,,The power reactor in \NLady Ramiris's Elemental Colossus
-Dialogue: 9,0:18:02.94,0:18:07.40,Main,Vesta,0,0,0,,works the same, theoretically, \Nas an elemental core.
+Dialogue: 9,0:17:59.23,0:18:02.94,Main,Vester,0,0,0,,The power reactor in \NLady Ramiris's Elemental Colossus
+Dialogue: 9,0:18:02.94,0:18:07.40,Main,Vester,0,0,0,,works the same, theoretically, \Nas an elemental core.
 Dialogue: 9,0:18:07.40,0:18:10.40,Main,Rimuru,0,0,0,,Oh, yeah! Now that you mention it...
 Dialogue: 9,0:18:10.74,0:18:14.91,Main,Kaijin,0,0,0,,So then we analyzed your master core,
 Dialogue: 9,0:18:14.91,0:18:16.99,Main,Kaijin,0,0,0,,and wouldn't you know it?
@@ -353,8 +353,8 @@ Dialogue: 9,0:18:24.00,0:18:26.42,Main,Rimuru,0,0,0,,That's a lot to finish \Nin
 Dialogue: 9,0:18:26.42,0:18:27.75,Main,Veldora,0,0,0,,Ahem!
 Dialogue: 9,0:18:28.05,0:18:31.26,Main,Veldora,0,0,0,,I can't have you forgetting \Nthe role I played in this.
 Dialogue: 9,0:18:31.59,0:18:33.51,Main,Rimuru,0,0,0,,Veldora's role?
-Dialogue: 9,0:18:33.78,0:18:38.26,Main,Vesta,0,0,0,,Yes. It still requires a great \Ndeal of firepower to use,
-Dialogue: 9,0:18:38.26,0:18:41.06,Main,Vesta,0,0,0,,so he summoned a Salamander for us.
+Dialogue: 9,0:18:33.78,0:18:38.26,Main,Vester,0,0,0,,Yes. It still requires a great \Ndeal of firepower to use,
+Dialogue: 9,0:18:38.26,0:18:41.06,Main,Vester,0,0,0,,so he summoned a Salamander for us.
 Dialogue: 9,0:18:41.06,0:18:44.90,Main,Veldora,0,0,0,,That means the train never \Nwould have run without me!
 Dialogue: 9,0:18:47.40,0:18:50.40,Main,Rimuru,0,0,0,,Veldora summoned a Salamander?
 Dialogue: 9,0:18:50.40,0:18:53.15,Main,Kaijin,0,0,0,,Sure was hard work, though.
@@ -364,12 +364,12 @@ Dialogue: 9,0:19:01.16,0:19:04.67,Main,Kaijin,0,0,0,,but our spirit engineering 
 Dialogue: 9,0:19:05.06,0:19:06.55,Main,Rimuru,0,0,0,,Power control?
 Dialogue: 9,0:19:18.43,0:19:21.85,Main,Rimuru,0,0,0,,Wow! Even the boiler pressure is stable!
 Dialogue: 9,0:19:22.37,0:19:24.89,Main,Rimuru,0,0,0,,It's perfectly under control!
-Dialogue: 9,0:19:25.44,0:19:27.94,Main,Vesta,0,0,0,,I don't know if I'm happy or sad.
-Dialogue: 9,0:19:27.94,0:19:31.65,Main,Vesta,0,0,0,,To think the elemental core I \Nwanted to use in my Magisoldier
-Dialogue: 9,0:19:31.65,0:19:34.07,Main,Vesta,0,0,0,,could be completed so quickly...
+Dialogue: 9,0:19:25.44,0:19:27.94,Main,Vester,0,0,0,,I don't know if I'm happy or sad.
+Dialogue: 9,0:19:27.94,0:19:31.65,Main,Vester,0,0,0,,To think the elemental core I \Nwanted to use in my Magisoldier
+Dialogue: 9,0:19:31.65,0:19:34.07,Main,Vester,0,0,0,,could be completed so quickly...
 Dialogue: 9,0:19:34.65,0:19:39.37,Main,Kaijin,0,0,0,,Yeah, but we got this done thanks to that.
 Dialogue: 9,0:19:39.91,0:19:44.16,Main,Kaijin,0,0,0,,So what we were lacking \Nback then wasn't theory.
-Dialogue: 9,0:19:46.56,0:19:49.79,Main,Vesta,0,0,0,,We did get our power \Nreactor thanks to that.
+Dialogue: 9,0:19:46.56,0:19:49.79,Main,Vester,0,0,0,,We did get our power \Nreactor thanks to that.
 Dialogue: 9,0:19:49.79,0:19:50.80,Main,Rimuru,0,0,0,,Hey, so...
 Dialogue: 9,0:19:51.30,0:19:53.34,Main,Rimuru,0,0,0,,have you started doing verification tests?
 Dialogue: 9,0:19:53.34,0:19:54.42,Main,Treyni,0,0,0,,Yes.

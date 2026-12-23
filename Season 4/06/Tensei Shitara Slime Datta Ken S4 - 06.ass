@@ -382,7 +382,7 @@ Dialogue: 0,0:04:42.80,0:04:44.89,Italics,Rimuru INT,0,0,0,,After a Demon Lord j
 Dialogue: 0,0:04:44.89,0:04:47.68,Italics,Rimuru INT,0,0,0,,They look like they still\Nhave a plan in mind.
 Dialogue: 0,0:04:47.68,0:04:48.73,Italics,Soei,0,0,0,,Great Rimuru.
 Dialogue: 0,0:04:49.19,0:04:52.31,Italics,Soei,0,0,0,,An armed group is approaching the venue.
-Dialogue: 0,0:04:55.40,0:04:57.07,Main,Elric,0,0,0,,Do pardon me.
+Dialogue: 0,0:04:55.40,0:04:57.07,Main,Elrick,0,0,0,,Do pardon me.
 Dialogue: 0,0:04:57.35,0:04:58.74,Main,Lester,0,0,0,,What is the meaning of this?!
 Dialogue: 0,0:04:58.74,0:05:00.66,Main,Lester,0,0,0,,The Council is currently in session!
 Dialogue: 0,0:05:02.45,0:05:05.12,Italics,Rimuru INT,0,0,0,,And look at all these guys traipsing in.
@@ -405,24 +405,24 @@ Dialogue: 0,0:05:53.79,0:05:55.96,Main,Johann,0,0,0,,But you can't just...
 Dialogue: 0,0:05:55.96,0:05:59.38,Main,Lester,0,0,0,,Your Majesty Rimuru!\NThis is all a misunderstanding!
 Dialogue: 0,0:05:59.38,0:06:01.88,Main,Lester,0,0,0,,The Council did not wish for this!
 Dialogue: 0,0:06:02.22,0:06:05.89,Main,Hinata,0,0,0,,Your Highness, just what\Nis the meaning of this?
-Dialogue: 0,0:06:06.72,0:06:09.67,Main,Elric,0,0,0,,Hinata, you disappoint me.
-Dialogue: 0,0:06:10.18,0:06:13.27,Main,Elric,0,0,0,,One of the guardians of humanity,\Nso afraid of a Demon Lord
-Dialogue: 0,0:06:13.27,0:06:15.81,Main,Elric,0,0,0,,that she abandons her duty?
+Dialogue: 0,0:06:06.72,0:06:09.67,Main,Elrick,0,0,0,,Hinata, you disappoint me.
+Dialogue: 0,0:06:10.18,0:06:13.27,Main,Elrick,0,0,0,,One of the guardians of humanity,\Nso afraid of a Demon Lord
+Dialogue: 0,0:06:13.27,0:06:15.81,Main,Elrick,0,0,0,,that she abandons her duty?
 Dialogue: 0,0:06:16.69,0:06:17.77,Main,Hinata,0,0,0,,Excuse me?
-Dialogue: 0,0:06:18.19,0:06:20.40,Main,Elric,0,0,0,,If you had only cooperated with me,
-Dialogue: 0,0:06:20.40,0:06:22.86,Main,Elric,0,0,0,,I could have shown you proper etiquette.
-Dialogue: 0,0:06:22.86,0:06:24.16,Main,Elric,0,0,0,,Let me introduce you.
-Dialogue: 0,0:06:24.16,0:06:27.08,Main,Elric,0,0,0,,This is Gaiye, an exceptionally\Ntalented mercenary
-Dialogue: 0,0:06:27.41,0:06:31.83,Main,Elric,0,0,0,,and leader of the renowned mercenary\Nband Vert, and its other members.
+Dialogue: 0,0:06:18.19,0:06:20.40,Main,Elrick,0,0,0,,If you had only cooperated with me,
+Dialogue: 0,0:06:20.40,0:06:22.86,Main,Elrick,0,0,0,,I could have shown you proper etiquette.
+Dialogue: 0,0:06:22.86,0:06:24.16,Main,Elrick,0,0,0,,Let me introduce you.
+Dialogue: 0,0:06:24.16,0:06:27.08,Main,Elrick,0,0,0,,This is Gaiye, an exceptionally\Ntalented mercenary
+Dialogue: 0,0:06:27.41,0:06:31.83,Main,Elrick,0,0,0,,and leader of the renowned mercenary\Nband Vert, and its other members.
 Dialogue: 0,0:06:32.41,0:06:34.04,Italics,Rimuru INT,0,0,0,,Now I get it.
 Dialogue: 0,0:06:34.04,0:06:36.92,Italics,Rimuru INT,0,0,0,,So that's the boss of Team Green Fury.
-Dialogue: 0,0:06:37.59,0:06:42.97,Main,Elric,0,0,0,,And this is my personal knight,\Nthe strongest man in Englesia
-Dialogue: 0,0:06:42.97,0:06:45.30,Main,Elric,0,0,0,,and captain of the Knights of Englesia...
-Dialogue: 0,0:06:45.30,0:06:46.84,Main,Elric,0,0,0,,Reiner!
-Dialogue: 0,0:06:47.27,0:06:51.60,Main,Elric,0,0,0,,I gathered the strongest men I could\Nfind to take down the Demon Lord.
-Dialogue: 0,0:06:52.14,0:06:55.90,Main,Elric,0,0,0,,It's awfully conceited of him to think\Nhe is the only strong one around.
-Dialogue: 0,0:06:56.38,0:06:59.98,Main,Elric,0,0,0,,Lady Hinata, you can just keep quiet\Nand watch us fell this Demon Lord.
-Dialogue: 0,0:06:59.98,0:07:04.24,Main,Elric,0,0,0,,The Western Holy Church, and by extension\NLubelius, will not be tormented by—
+Dialogue: 0,0:06:37.59,0:06:42.97,Main,Elrick,0,0,0,,And this is my personal knight,\Nthe strongest man in Englesia
+Dialogue: 0,0:06:42.97,0:06:45.30,Main,Elrick,0,0,0,,and captain of the Knights of Englesia...
+Dialogue: 0,0:06:45.30,0:06:46.84,Main,Elrick,0,0,0,,Reiner!
+Dialogue: 0,0:06:47.27,0:06:51.60,Main,Elrick,0,0,0,,I gathered the strongest men I could\Nfind to take down the Demon Lord.
+Dialogue: 0,0:06:52.14,0:06:55.90,Main,Elrick,0,0,0,,It's awfully conceited of him to think\Nhe is the only strong one around.
+Dialogue: 0,0:06:56.38,0:06:59.98,Main,Elrick,0,0,0,,Lady Hinata, you can just keep quiet\Nand watch us fell this Demon Lord.
+Dialogue: 0,0:06:59.98,0:07:04.24,Main,Elrick,0,0,0,,The Western Holy Church, and by extension\NLubelius, will not be tormented by—
 Dialogue: 0,0:07:04.24,0:07:06.49,Main,Hinata,0,0,0,,I cannot allow you to do that.
 Dialogue: 0,0:07:06.95,0:07:10.33,Main,Hinata,0,0,0,,I am here as a third-party witness.
 Dialogue: 0,0:07:10.33,0:07:13.20,Main,Hinata,0,0,0,,It would be one thing if this\Nwere the will of the Council,
@@ -431,42 +431,42 @@ Dialogue: 0,0:07:17.92,0:07:20.42,Main,Reiner,0,0,0,,I don't care if you're the 
 Dialogue: 0,0:07:20.42,0:07:22.88,Main,Reiner,0,0,0,,You couldn't even take\Nout this puny Demon Lord,
 Dialogue: 0,0:07:22.88,0:07:25.84,Main,Reiner,0,0,0,,and now you're just licking each\Nother's wounds. What a joke.
 Dialogue: 0,0:07:26.26,0:07:30.26,Main,Reiner,0,0,0,,I bet you pissed your panties\Nand ran from him, didn't you?
-Dialogue: 0,0:07:32.31,0:07:37.15,Main,Elric,0,0,0,,Councilors! Now is the time\Nto make your position known!
-Dialogue: 0,0:07:37.15,0:07:39.81,Main,Elric,0,0,0,,Will you be a hero who assists\Nin slaying a Demon Lord,
-Dialogue: 0,0:07:39.81,0:07:42.48,Main,Elric,0,0,0,,or will you become\Nan enemy of all mankind?
-Dialogue: 0,0:07:43.16,0:07:50.49,Main,Elric,0,0,0,,I, Elrick von Englesia, have faith that\Nyou will all make the right choice!
+Dialogue: 0,0:07:32.31,0:07:37.15,Main,Elrick,0,0,0,,Councilors! Now is the time\Nto make your position known!
+Dialogue: 0,0:07:37.15,0:07:39.81,Main,Elrick,0,0,0,,Will you be a hero who assists\Nin slaying a Demon Lord,
+Dialogue: 0,0:07:39.81,0:07:42.48,Main,Elrick,0,0,0,,or will you become\Nan enemy of all mankind?
+Dialogue: 0,0:07:43.16,0:07:50.49,Main,Elrick,0,0,0,,I, Elrick von Englesia, have faith that\Nyou will all make the right choice!
 Dialogue: 0,0:07:51.24,0:07:52.49,Main,Rimuru,0,0,0,,Oh, come on.
 Dialogue: 0,0:07:52.95,0:07:56.87,Main,Rimuru,0,0,0,,After all this,\N{\i1}now{\i0} you're gonna take a vote?
-Dialogue: 0,0:07:57.25,0:08:00.75,Main,Elric,0,0,0,,But of course. This is a Council meeting.
-Dialogue: 0,0:08:00.75,0:08:05.13,Main,Elric,0,0,0,,I hardly think a vote is\Neven necessary, though.
-Dialogue: 0,0:08:05.13,0:08:07.38,Main,Elric,0,0,0,,Now, let us commence the vote.
-Dialogue: 0,0:08:07.84,0:08:10.50,Main,Elric,0,0,0,,We defeat and take control of\Nthe Demon Lord here and now!
-Dialogue: 0,0:08:10.99,0:08:13.39,Main,Elric,0,0,0,,All who agree, please rise!
-Dialogue: 0,0:08:13.68,0:08:18.48,Main,Elric,0,0,0,,I'd like you all to think once\Nmore about what Lord Gaban said.
+Dialogue: 0,0:07:57.25,0:08:00.75,Main,Elrick,0,0,0,,But of course. This is a Council meeting.
+Dialogue: 0,0:08:00.75,0:08:05.13,Main,Elrick,0,0,0,,I hardly think a vote is\Neven necessary, though.
+Dialogue: 0,0:08:05.13,0:08:07.38,Main,Elrick,0,0,0,,Now, let us commence the vote.
+Dialogue: 0,0:08:07.84,0:08:10.50,Main,Elrick,0,0,0,,We defeat and take control of\Nthe Demon Lord here and now!
+Dialogue: 0,0:08:10.99,0:08:13.39,Main,Elrick,0,0,0,,All who agree, please rise!
+Dialogue: 0,0:08:13.68,0:08:18.48,Main,Elrick,0,0,0,,I'd like you all to think once\Nmore about what Lord Gaban said.
 Dialogue: 0,0:08:18.48,0:08:20.98,Italics,Rimuru INT,0,0,0,,He sure is confident.
-Dialogue: 0,0:08:18.48,0:08:23.15,Main - Top,Elric,0,0,0,,If we defeat Demon Lord\NRimuru right here and now...
+Dialogue: 0,0:08:18.48,0:08:23.15,Main - Top,Elrick,0,0,0,,If we defeat Demon Lord\NRimuru right here and now...
 Dialogue: 0,0:08:20.98,0:08:23.15,Italics,Rimuru INT,0,0,0,,I hope I'm wrong, but...
 Dialogue: 0,0:08:23.53,0:08:24.65,Italics_Top,Raphael,0,0,0,,Affirmative.
 Dialogue: 0,0:08:23.53,0:08:24.65,Skills,Text,0,0,0,,{\an5\org(795.92,498.93)\blur0.7\c&HCDE1ED&\fscx85\fscy85\frz44.34\pos(807.61,467)\t(641,766,1,\blur4\fscx100\fscy100)\t(766,849,1,\blur0.9\fscx85\fscy85)\t(849,1058,1,\blur8\fscx100\fscy100\c&H1F1B7B&)\t(1058,1100,1,\c&H6B2D01&)}Affirmative
 Dialogue: 0,0:08:24.65,0:08:28.99,Italics_Top,Raphael,0,0,0,,The individual named Soei has\Nfound evidence of bribery
 Dialogue: 0,0:08:28.99,0:08:31.16,Italics_Top,Raphael,0,0,0,,while investigating each country.
 Dialogue: 0,0:08:31.16,0:08:32.70,Italics,Rimuru INT,0,0,0,,I thought so.
-Dialogue: 0,0:08:31.16,0:08:33.70,Main - Top,Elric,0,0,0,,I already have the power to do it!
+Dialogue: 0,0:08:31.16,0:08:33.70,Main - Top,Elrick,0,0,0,,I already have the power to do it!
 Dialogue: 0,0:08:32.70,0:08:36.50,Italics,Rimuru INT,0,0,0,,Don't they know buying off a foreign\Ncouncilor is an international issue?
-Dialogue: 0,0:08:33.70,0:08:36.50,Main - Top,Elric,0,0,0,,I only need you to take\Npity on your home nations
+Dialogue: 0,0:08:33.70,0:08:36.50,Main - Top,Elrick,0,0,0,,I only need you to take\Npity on your home nations
 Dialogue: 0,0:08:36.50,0:08:39.29,Italics,Rimuru INT,0,0,0,,And I have the evidence\Nhere in my belly, right?
-Dialogue: 0,0:08:36.50,0:08:40.29,Main - Top,Elric,0,0,0,,and declare your intent to\Ndefeat this Demon King!
+Dialogue: 0,0:08:36.50,0:08:40.29,Main - Top,Elrick,0,0,0,,and declare your intent to\Ndefeat this Demon King!
 Dialogue: 0,0:08:39.29,0:08:40.29,Italics,Raphael,0,0,0,,Affirmative.
 Dialogue: 0,0:08:40.29,0:08:43.29,Italics,Rimuru INT,0,0,0,,So once I present that, we're done.
-Dialogue: 0,0:08:41.75,0:08:45.67,Main - Top,Elric,0,0,0,,Then I, Elrick von Englesia, will bring\Ndown the hammer of justice upon him!
+Dialogue: 0,0:08:41.75,0:08:45.67,Main - Top,Elrick,0,0,0,,Then I, Elrick von Englesia, will bring\Ndown the hammer of justice upon him!
 Dialogue: 0,0:08:43.29,0:08:46.34,Italics,Raphael,0,0,0,,Notice. That will not be necessary.
-Dialogue: 0,0:08:45.67,0:08:49.22,Main - Top,Elric,0,0,0,,Now is the time for us\Nhumans to take a stand!
+Dialogue: 0,0:08:45.67,0:08:49.22,Main - Top,Elrick,0,0,0,,Now is the time for us\Nhumans to take a stand!
 Dialogue: 0,0:08:46.34,0:08:49.22,Italics,Raphael,0,0,0,,You have won, Master,\Neven without presenting evidence.
-Dialogue: 0,0:08:50.18,0:08:54.18,Main,Elric,0,0,0,,Let us defeat this Demon Lord\Ntogether and become heroes!
+Dialogue: 0,0:08:50.18,0:08:54.18,Main,Elrick,0,0,0,,Let us defeat this Demon Lord\Ntogether and become heroes!
 Dialogue: 0,0:08:54.18,0:08:55.97,Italics,Rimuru INT,0,0,0,,Ah, I get it.
-Dialogue: 0,0:08:55.97,0:08:58.35,Main,Elric,0,0,0,,And the vote is in!
-Dialogue: 0,0:08:58.35,0:09:02.69,Main,Elric,0,0,0,,With a majority vote,\Nthe motion has passed.
-Dialogue: 0,0:09:03.27,0:09:06.99,Main,Elric,0,0,0,,This is an Orb of Domination,\Nan item capable of controlling monsters.
+Dialogue: 0,0:08:55.97,0:08:58.35,Main,Elrick,0,0,0,,And the vote is in!
+Dialogue: 0,0:08:58.35,0:09:02.69,Main,Elrick,0,0,0,,With a majority vote,\Nthe motion has passed.
+Dialogue: 0,0:09:03.27,0:09:06.99,Main,Elrick,0,0,0,,This is an Orb of Domination,\Nan item capable of controlling monsters.
 Dialogue: 0,0:09:07.49,0:09:10.03,Italics,Rimuru INT,0,0,0,,Wait, Orb of Domination?
 Dialogue: 0,0:09:10.03,0:09:13.83,Italics,Rimuru INT,0,0,0,,The thing Milim pretended to be\Ncontrolled by during Walpurgis?
 Dialogue: 0,0:09:13.83,0:09:15.12,Italics_Top,Raphael,0,0,0,,Affirmative.
@@ -510,21 +510,21 @@ Dialogue: 1,0:09:18.12,0:09:18.16,Skills,Text,0,0,0,,{\an4\c&HC7D8DE&\fscx74\fsc
 Dialogue: 1,0:09:18.16,0:09:18.20,Skills,Text,0,0,0,,{\an4\c&HC7D8DE&\fscx74\fscy74\pos(1187.82,898.2)\alpha&HFF&\t(-1372,-1252,\alpha&H00&)}A{\alpha&HFF&\t(-1330,-1210,\alpha&H00&)}n {\alpha&HFF&\t(-1288,-1168,\alpha&H00&)}O{\alpha&HFF&\t(-1245,-1125,\alpha&H00&)}r{\alpha&HFF&\t(-1203,-1083,\alpha&H00&)}b {\alpha&HFF&\t(-1160,-1040,\alpha&H00&)}o{\alpha&HFF&\t(-1118,-998,\alpha&H00&)}f {\alpha&HFF&\t(-1075,-955,\alpha&H00&)}D{\alpha&HFF&\t(-1033,-913,\alpha&H00&)}o{\alpha&HFF&\t(-991,-871,\alpha&H00&)}m{\alpha&HFF&\t(-948,-828,\alpha&H00&)}i{\alpha&HFF&\t(-906,-786,\alpha&H00&)}n{\alpha&HFF&\t(-863,-743,\alpha&H00&)}a{\alpha&HFF&\t(-821,-701,\alpha&H00&)}t{\alpha&HFF&\t(-778,-658,\alpha&H00&)}i{\alpha&HFF&\t(-736,-616,\alpha&H00&)}o{\alpha&HFF&\t(-694,-574,\alpha&H00&)}n {\alpha&HFF&\t(-651,-531,\alpha&H00&)}i{\alpha&HFF&\t(-609,-489,\alpha&H00&)}s {\alpha&HFF&\t(-566,-446,\alpha&H00&)}n{\alpha&HFF&\t(-524,-404,\alpha&H00&)}o{\alpha&HFF&\t(-481,-361,\alpha&H00&)}t {\alpha&HFF&\t(-439,-319,\alpha&H00&)}c{\alpha&HFF&\t(-397,-277,\alpha&H00&)}a{\alpha&HFF&\t(-354,-234,\alpha&H00&)}p{\alpha&HFF&\t(-312,-192,\alpha&H00&)}a{\alpha&HFF&\t(-269,-149,\alpha&H00&)}b{\alpha&HFF&\t(-227,-107,\alpha&H00&)}l{\alpha&HFF&\t(-184,-64,\alpha&H00&)}e {\alpha&HFF&\t(-142,-22,\alpha&H00&)}o{\alpha&HFF&\t(-99,21,\alpha&H00&)}m
 Dialogue: 1,0:09:18.20,0:09:20.42,Skills,Text,0,0,0,,{\an4\c&HC7D8DE&\fscx74\fscy74\pos(1187.82,898.2)}An Orb of Domination is not capable of
 Dialogue: 1,0:09:19.04,0:09:20.42,Skills,Text,0,0,0,,{=22}{\c&HC7D8DE&\fscx74\fscy74\pos(1498.8,980)\t(19,61,1,\alpha&HF0&)\t(61,144,1,\alpha&H00&)}controlling Master.
-Dialogue: 0,0:09:20.83,0:09:22.63,Main,Elric,0,0,0,,Demon Lord Rimuru!
-Dialogue: 0,0:09:22.63,0:09:25.17,Main,Elric,0,0,0,,If you will put this on without a fight,
-Dialogue: 0,0:09:25.17,0:09:26.96,Main,Elric,0,0,0,,I won't get rough with you.
-Dialogue: 0,0:09:26.96,0:09:29.88,Main,Elric,0,0,0,,A king must be magnanimous enough to know
-Dialogue: 0,0:09:29.88,0:09:32.59,Main,Elric,0,0,0,,when resistance is futile and\Nsimply accept reality, yes?
+Dialogue: 0,0:09:20.83,0:09:22.63,Main,Elrick,0,0,0,,Demon Lord Rimuru!
+Dialogue: 0,0:09:22.63,0:09:25.17,Main,Elrick,0,0,0,,If you will put this on without a fight,
+Dialogue: 0,0:09:25.17,0:09:26.96,Main,Elrick,0,0,0,,I won't get rough with you.
+Dialogue: 0,0:09:26.96,0:09:29.88,Main,Elrick,0,0,0,,A king must be magnanimous enough to know
+Dialogue: 0,0:09:29.88,0:09:32.59,Main,Elrick,0,0,0,,when resistance is futile and\Nsimply accept reality, yes?
 Dialogue: 0,0:09:32.93,0:09:36.17,Main,Rimuru,0,0,0,,I could say the same\Nto you, Your Highness.
 Dialogue: 0,0:09:36.60,0:09:39.89,Main,Rimuru,0,0,0,,Aren't you the one who\Nneeds to accept reality?
-Dialogue: 0,0:09:41.23,0:09:41.90,Main,Elric,0,0,0,,What are you...
+Dialogue: 0,0:09:41.23,0:09:41.90,Main,Elrick,0,0,0,,What are you...
 Dialogue: 0,0:09:47.48,0:09:49.44,Main,CouncillorP,0,0,0,,This isn't what we agreed on!
-Dialogue: 0,0:09:50.82,0:09:52.45,Main,Elric,0,0,0,,What's wrong with all of you?!
+Dialogue: 0,0:09:50.82,0:09:52.45,Main,Elrick,0,0,0,,What's wrong with all of you?!
 Dialogue: 0,0:09:53.03,0:09:54.49,Italics,Rimuru INT,0,0,0,,Well, how fun!
 Dialogue: 0,0:09:54.49,0:09:57.74,Italics,Rimuru INT,0,0,0,,He thought he could win with\Nbribes and Mental Interference,
 Dialogue: 0,0:09:57.74,0:10:00.79,Italics,Rimuru INT,0,0,0,,but the councilors he was in cahoots\Nwith came back to their senses
 Dialogue: 0,0:10:00.79,0:10:03.54,Italics,Rimuru INT,0,0,0,,and realized how stupid they were being.
-Dialogue: 0,0:10:03.54,0:10:06.09,Main,Elric,0,0,0,,You people dare betray me?!
+Dialogue: 0,0:10:03.54,0:10:06.09,Main,Elrick,0,0,0,,You people dare betray me?!
 Dialogue: 0,0:10:06.54,0:10:08.96,Main,Gaban,0,0,0,,Prince Elrick is right!
 Dialogue: 0,0:10:08.96,0:10:12.59,Main,Gaban,0,0,0,,If you break your promise,\Ndon't count on any help from my—
 Dialogue: 0,0:10:12.59,0:10:15.14,Main,Lester,0,0,0,,What do you mean by that?
@@ -545,7 +545,7 @@ Dialogue: 0,0:10:56.01,0:10:58.10,Main,Reiner,0,0,0,,Enough of these games!
 Dialogue: 0,0:10:58.10,0:11:02.18,Main,Reiner,0,0,0,,Prince Elrick, there's no need\Nto give up on your goal.
 Dialogue: 0,0:11:02.18,0:11:04.64,Main,Reiner,0,0,0,,If I take down the Demon Lord myself,
 Dialogue: 0,0:11:04.64,0:11:06.60,Main,Reiner,0,0,0,,everything will be resolved!
-Dialogue: 0,0:11:06.60,0:11:08.48,Main,Elric,0,0,0,,Oh! Reiner!
+Dialogue: 0,0:11:06.60,0:11:08.48,Main,Elrick,0,0,0,,Oh! Reiner!
 Dialogue: 0,0:11:08.48,0:11:12.99,Main,Gaban,0,0,0,,That's right! We still\Nhave you, our trump card!
 Dialogue: 0,0:11:13.90,0:11:15.14,Main,Girard,0,0,0,,Prince Elrick.
 Dialogue: 0,0:11:15.47,0:11:19.33,Main,Girard,0,0,0,,Per our contract, we only promised\Nthat we would escort you.
@@ -604,8 +604,8 @@ Dialogue: 0,0:14:04.16,0:14:06.49,Main,Reiner,0,0,0,,But I guess that goes for t
 Dialogue: 0,0:14:06.49,0:14:09.70,Main,Reiner,0,0,0,,'Cause it's gonna be over\Nin the blink of an eye!
 Dialogue: 0,0:14:25.64,0:14:27.81,Main,Hinata,0,0,0,,On your feet. Now.
 Dialogue: 0,0:14:28.39,0:14:31.81,Main,Hinata,0,0,0,,You're the strongest man\Nin Englesia, aren't you?
-Dialogue: 0,0:14:35.31,0:14:38.02,Main,Elric,0,0,0,,Wh-What is the matter with you?!\NYou are my knight!
-Dialogue: 0,0:14:38.40,0:14:41.53,Main,Elric,0,0,0,,Hinata the Saint\Nshould be no match for you!
+Dialogue: 0,0:14:35.31,0:14:38.02,Main,Elrick,0,0,0,,Wh-What is the matter with you?!\NYou are my knight!
+Dialogue: 0,0:14:38.40,0:14:41.53,Main,Elrick,0,0,0,,Hinata the Saint\Nshould be no match for you!
 Dialogue: 0,0:14:41.53,0:14:44.95,Main,Reiner,0,0,0,,N-No way! It's not happening!
 Dialogue: 0,0:14:44.95,0:14:46.16,Main,Reiner,0,0,0,,I can't beat her!
 Dialogue: 0,0:14:49.49,0:14:50.91,Main,Gaiye,0,0,0,,Take this!
@@ -633,11 +633,11 @@ Dialogue: 0,0:16:30.47,0:16:34.27,Main,Shuna,0,0,0,,I guess I shouldn't use spel
 Dialogue: 0,0:16:34.68,0:16:36.94,Main,Shuna,0,0,0,,My skills are still quite underdeveloped,
 Dialogue: 0,0:16:36.94,0:16:38.44,Main,Shuna,0,0,0,,so that one misfired.
 Dialogue: 0,0:16:39.02,0:16:42.94,Main,Rimuru,0,0,0,,She says after executing that\Nwith such flawless control.
-Dialogue: 0,0:16:43.44,0:16:45.90,Main,Elric,0,0,0,,Th-This can't be...
+Dialogue: 0,0:16:43.44,0:16:45.90,Main,Elrick,0,0,0,,Th-This can't be...
 Dialogue: 0,0:16:45.90,0:16:47.20,Main,Rimuru,0,0,0,,Yeah, so...
 Dialogue: 0,0:16:47.74,0:16:50.45,Main,Rimuru,0,0,0,,Prince... Elrick, was it?
 Dialogue: 0,0:16:50.45,0:16:52.16,Main,Rimuru,0,0,0,,You wanna keep going?
-Dialogue: 0,0:16:52.16,0:16:53.83,Main,Elric,0,0,0,,Ah... no...
+Dialogue: 0,0:16:52.16,0:16:53.83,Main,Elrick,0,0,0,,Ah... no...
 Dialogue: 0,0:16:53.83,0:16:57.41,Italics,Rimuru INT,0,0,0,,Now, how should I make him pay for that?
 Dialogue: 0,0:16:57.87,0:16:58.87,Italics_Top,Raphael,0,0,0,,Notice.
 Dialogue: 0,0:16:58.87,0:17:01.33,Italics_Top,Raphael,0,0,0,,I have detected the intent to\Nkill from some distance away.
@@ -659,27 +659,27 @@ Dialogue: 0,0:17:55.31,0:17:58.20,Main,Hinata,0,0,0,,They probably intended to\N
 Dialogue: 0,0:17:58.87,0:18:01.73,Main,Hinata,0,0,0,,If Prince Elrick were to be killed\Nin the midst of all that,
 Dialogue: 0,0:18:01.73,0:18:03.77,Main,Hinata,0,0,0,,he would be the prime suspect.
 Dialogue: 0,0:18:06.77,0:18:11.15,Main,Hinata,0,0,0,,Those idiots were merely being\Nused as disposable pawns.
-Dialogue: 0,0:18:11.45,0:18:14.82,Main,Elric,0,0,0,,Am I going to be a target forever?
+Dialogue: 0,0:18:11.45,0:18:14.82,Main,Elrick,0,0,0,,Am I going to be a target forever?
 Dialogue: 0,0:18:14.82,0:18:17.20,Main,Rimuru,0,0,0,,Oh, I think you'll be fine.
 Dialogue: 0,0:18:17.20,0:18:19.87,Main,Rimuru,0,0,0,,Whoever it was, their plan's\Nalready been stopped.
-Dialogue: 0,0:18:19.87,0:18:24.21,Main,Elric,0,0,0,,B-But... I'm useful to them as\Nthe next in line for the throne!
+Dialogue: 0,0:18:19.87,0:18:24.21,Main,Elrick,0,0,0,,B-But... I'm useful to them as\Nthe next in line for the throne!
 Dialogue: 0,0:18:24.21,0:18:28.00,Main,Rimuru,0,0,0,,I don't think Englesia is so naïve\Nas to keep a prince at the top
 Dialogue: 0,0:18:28.00,0:18:30.47,Main,Rimuru,0,0,0,,after he's done something this stupid.
 Dialogue: 0,0:18:33.01,0:18:36.72,Main,Rimuru,0,0,0,,But hey, becoming king\Nisn't everything in life.
 Dialogue: 0,0:18:36.72,0:18:38.60,Main,Rimuru,0,0,0,,Why don't you repent for all this
 Dialogue: 0,0:18:38.60,0:18:42.10,Main,Rimuru,0,0,0,,and then take a good,\Nlong look at how you want to live?
-Dialogue: 0,0:18:43.69,0:18:48.73,Main,Elric,0,0,0,,I thought a Demon Lord would be more\Nterrifying and resentful of humans.
+Dialogue: 0,0:18:43.69,0:18:48.73,Main,Elrick,0,0,0,,I thought a Demon Lord would be more\Nterrifying and resentful of humans.
 Dialogue: 0,0:18:49.36,0:18:52.40,Main,Rimuru,0,0,0,,Well, I'm generally a pacifist.
-Dialogue: 0,0:18:55.66,0:18:58.16,Main,Elric,0,0,0,,I was a fool to be deceived so easily.
-Dialogue: 0,0:18:58.87,0:19:01.91,Main,Elric,0,0,0,,Gaban! We must take\Nresponsibility for this!
+Dialogue: 0,0:18:55.66,0:18:58.16,Main,Elrick,0,0,0,,I was a fool to be deceived so easily.
+Dialogue: 0,0:18:58.87,0:19:01.91,Main,Elrick,0,0,0,,Gaban! We must take\Nresponsibility for this!
 Dialogue: 0,0:19:03.29,0:19:05.75,Main,Gaban,0,0,0,,What ever do you mean?
 Dialogue: 0,0:19:05.75,0:19:08.34,Main,Gaban,0,0,0,,I don't know anything at all.
-Dialogue: 0,0:19:09.09,0:19:11.67,Main,Elric,0,0,0,,You were the one who approached\Nme with that plan!
+Dialogue: 0,0:19:09.09,0:19:11.67,Main,Elrick,0,0,0,,You were the one who approached\Nme with that plan!
 Dialogue: 0,0:19:12.01,0:19:15.18,Main,Gaban,0,0,0,,Oh? And do you have proof of that?
 Dialogue: 0,0:19:15.18,0:19:19.48,Italics,Rimuru INT,0,0,0,,Well, this isn't good.\NHow do we make him talk?
 Dialogue: 0,0:19:20.89,0:19:23.35,Main,Knight,0,0,0,,His Majesty King Aegil approaches!
 Dialogue: 0,0:19:23.73,0:19:26.81,Main,Knight,0,0,0,,All of you, stand down!
-Dialogue: 0,0:19:28.82,0:19:30.57,Main,Elric,0,0,0,,F-Father!
+Dialogue: 0,0:19:28.82,0:19:30.57,Main,Elrick,0,0,0,,F-Father!
 Dialogue: 0,0:19:31.40,0:19:33.49,Italics,Rimuru INT,0,0,0,,So the king's here now?
 Dialogue: 0,0:19:41.95,0:19:44.00,Main,Aegil,0,0,0,,Demon Lord of Tempest,
 Dialogue: 0,0:19:44.00,0:19:47.25,Main,Aegil,0,0,0,,it appears my son has caused\Ngreat trouble for you.
@@ -691,9 +691,9 @@ Dialogue: 0,0:20:02.68,0:20:03.85,Main,Aegil,0,0,0,,Understood.
 Dialogue: 0,0:20:04.64,0:20:09.19,Main,Aegil,0,0,0,,I wish to build a favorable\Nrelationship with you, as well.
 Dialogue: 0,0:20:09.73,0:20:11.52,Main,Aegil,0,0,0,,I hope you will accept.
 Dialogue: 0,0:20:11.52,0:20:12.86,Main,Rimuru,0,0,0,,Of course.
-Dialogue: 0,0:20:17.24,0:20:18.41,Main,Elric,0,0,0,,Father...
+Dialogue: 0,0:20:17.24,0:20:18.41,Main,Elrick,0,0,0,,Father...
 Dialogue: 0,0:20:19.28,0:20:22.87,Main,Aegil,0,0,0,,No matter. You will be re-educated.
-Dialogue: 0,0:20:23.49,0:20:25.91,Main,Elric,0,0,0,,Yes, Father. I understand.
+Dialogue: 0,0:20:23.49,0:20:25.91,Main,Elrick,0,0,0,,Yes, Father. I understand.
 Dialogue: 0,0:20:26.96,0:20:28.04,Main,Aegil,0,0,0,,Gaban.
 Dialogue: 0,0:20:29.13,0:20:32.00,Main,Aegil,0,0,0,,I have questions for you,
 Dialogue: 0,0:20:32.00,0:20:34.76,Main,Aegil,0,0,0,,but I see you have no intention\Nof answering honestly.

@@ -142,13 +142,13 @@ Dialogue: 0,0:06:10.40,0:06:13.06,Main,Rimuru,0,0,0,,Yep! Hinata will be here, t
 Dialogue: 0,0:06:13.06,0:06:16.15,Main,Rimuru,0,0,0,,so I plan to set aside time \Nfor a discussion after the festival.
 Dialogue: 0,0:06:16.15,0:06:19.69,Main,Gazel,0,0,0,,Very well. I'll inform \Nmy travel companions.
 Dialogue: 0,0:06:20.01,0:06:21.82,Main,Gazel,0,0,0,,Bet it'll spook them silly.
-Dialogue: 0,0:06:26.66,0:06:28.37,Main,Youm,0,0,0,,Long time no see, Master.
-Dialogue: 0,0:06:28.37,0:06:30.95,Main,Youm,0,0,0,,I became king, just like I promised.
+Dialogue: 0,0:06:26.66,0:06:28.37,Main,Yohm,0,0,0,,Long time no see, Master.
+Dialogue: 0,0:06:28.37,0:06:30.95,Main,Yohm,0,0,0,,I became king, just like I promised.
 Dialogue: 0,0:06:30.95,0:06:34.17,Main,Rimuru,0,0,0,,You sure do clean up nice, Yohm-kun.
 Dialogue: 0,0:06:34.17,0:06:35.96,Main,Rimuru,0,0,0,,I'll be counting on you for a while yet.
-Dialogue: 0,0:06:37.21,0:06:39.13,Main,Youm,0,0,0,,I could say the same to you.
-Dialogue: 0,0:06:39.50,0:06:43.13,Main,Youm,0,0,0,,You're the one who made \Na king out of a guy like me.
-Dialogue: 0,0:06:43.68,0:06:46.14,Main,Youm,0,0,0,,Better keep an eye on \Nme until the very end.
+Dialogue: 0,0:06:37.21,0:06:39.13,Main,Yohm,0,0,0,,I could say the same to you.
+Dialogue: 0,0:06:39.50,0:06:43.13,Main,Yohm,0,0,0,,You're the one who made \Na king out of a guy like me.
+Dialogue: 0,0:06:43.68,0:06:46.14,Main,Yohm,0,0,0,,Better keep an eye on \Nme until the very end.
 Dialogue: 0,0:06:47.35,0:06:50.35,Italics,Rimuru,0,0,0,,The Kingdom of Farmus, \Nwith its long history, has fallen.
 Dialogue: 0,0:06:51.64,0:06:55.69,Italics_Top,Rimuru,0,0,0,,It was renamed "Farminus," inspired by
 Dialogue: 0,0:06:55.69,0:06:57.98,Italics_Top,Rimuru,0,0,0,,the menace that led to its birth,
@@ -157,32 +157,32 @@ Dialogue: 0,0:07:03.99,0:07:06.07,Main,Mjur,0,0,0,,Forgive my delayed introducti
 Dialogue: 0,0:07:06.51,0:07:10.58,Main - Top,Mjur,0,0,0,,I am Mjur Farminus, \Nwife of King Yohm of Farminus.
 Dialogue: 0,0:07:10.95,0:07:13.30,Main,Mjur,0,0,0,,It's a pleasure to make your acquaintance.
 Dialogue: 0,0:07:13.55,0:07:16.46,Main,Rimuru,0,0,0,,Being a queen suits you, Mjurran!
-Dialogue: 0,0:07:16.46,0:07:20.09,Main,Youm,0,0,0,,Doesn't it? \NShe's the cultured type, unlike me.
+Dialogue: 0,0:07:16.46,0:07:20.09,Main,Yohm,0,0,0,,Doesn't it? \NShe's the cultured type, unlike me.
 Dialogue: 0,0:07:21.55,0:07:24.30,Main,Mjur,0,0,0,,I do have some experience, \Ndespite how I may seem.
 Dialogue: 0,0:07:24.63,0:07:27.89,Main,Mjur,0,0,0,,Clayman insisted that his people \Ndemonstrate proper etiquette.
 Dialogue: 0,0:07:28.14,0:07:30.72,Main,Rimuru,0,0,0,,I guess everything's worth experiencing.
 Dialogue: 0,0:07:30.97,0:07:34.48,Main,Rimuru,0,0,0,,You know, I'm struggling a lot with that.
 Dialogue: 0,0:07:34.77,0:07:38.94,Main,Rimuru,0,0,0,,All the races living in the Great Forest \Nof Jura came to meet me not long ago,
 Dialogue: 0,0:07:38.94,0:07:42.28,Main,Rimuru,0,0,0,,and I felt like some sort of \Ndecoration up there. It was rough.
-Dialogue: 0,0:07:42.57,0:07:44.32,Main,Youm,0,0,0,,Yeah, I get it.
-Dialogue: 0,0:07:44.61,0:07:48.28,Main,Youm,0,0,0,,The nobles are constantly asking \Nfor audiences with me.
-Dialogue: 0,0:07:48.57,0:07:53.16,Main,Youm,0,0,0,,I dunno what I'm gonna do about \Nthe idiots looking to start factional feuds.
+Dialogue: 0,0:07:42.57,0:07:44.32,Main,Yohm,0,0,0,,Yeah, I get it.
+Dialogue: 0,0:07:44.61,0:07:48.28,Main,Yohm,0,0,0,,The nobles are constantly asking \Nfor audiences with me.
+Dialogue: 0,0:07:48.57,0:07:53.16,Main,Yohm,0,0,0,,I dunno what I'm gonna do about \Nthe idiots looking to start factional feuds.
 Dialogue: 0,0:07:53.62,0:07:56.46,Main,Rimuru,0,0,0,,And that's why you became \Nthe knight captain?
-Dialogue: 0,0:07:56.83,0:07:59.04,Main,Grucius,0,0,0,,I turned him down, actually.
-Dialogue: 0,0:07:59.04,0:08:01.54,Main,Grucius,0,0,0,,But he just wouldn't shut up about it.
-Dialogue: 0,0:08:01.92,0:08:06.80,Main - Top,Grucius,0,0,0,,I still consider myself one of Lord \NCarillon's Animal King's Brigade.
-Dialogue: 0,0:08:07.12,0:08:11.14,Main,Grucius,0,0,0,,I'll keep looking out for this \Ndoofus for a while, though.
-Dialogue: 0,0:08:11.14,0:08:13.06,Main,Youm,0,0,0,,Shut up! You're the doofus!
-Dialogue: 0,0:08:13.06,0:08:14.52,Main,Grucius,0,0,0,,Excuse me, Yohm the Idiot?!
-Dialogue: 0,0:08:14.52,0:08:16.77,Main,Youm,0,0,0,,You're the idiot!
-Dialogue: 0,0:08:16.10,0:08:16.77,Main,Grucius,0,0,0,,What?!
+Dialogue: 0,0:07:56.83,0:07:59.04,Main,Gruecith,0,0,0,,I turned him down, actually.
+Dialogue: 0,0:07:59.04,0:08:01.54,Main,Gruecith,0,0,0,,But he just wouldn't shut up about it.
+Dialogue: 0,0:08:01.92,0:08:06.80,Main - Top,Gruecith,0,0,0,,I still consider myself one of Lord \NCarillon's Animal King's Brigade.
+Dialogue: 0,0:08:07.12,0:08:11.14,Main,Gruecith,0,0,0,,I'll keep looking out for this \Ndoofus for a while, though.
+Dialogue: 0,0:08:11.14,0:08:13.06,Main,Yohm,0,0,0,,Shut up! You're the doofus!
+Dialogue: 0,0:08:13.06,0:08:14.52,Main,Gruecith,0,0,0,,Excuse me, Yohm the Idiot?!
+Dialogue: 0,0:08:14.52,0:08:16.77,Main,Yohm,0,0,0,,You're the idiot!
+Dialogue: 0,0:08:16.10,0:08:16.77,Main,Gruecith,0,0,0,,What?!
 Dialogue: 0,0:08:16.77,0:08:19.65,Main,Edgar,0,0,0,,Please, King Yohm and Captain Gruecith!
 Dialogue: 0,0:08:19.65,0:08:21.86,Main - Top,Edgar,0,0,0,,You're being rude to Demon Lord Rimuru!
-Dialogue: 0,0:08:22.52,0:08:23.69,Main - Top,Youm,0,0,0,,Edgar...
-Dialogue: 0,0:08:23.90,0:08:25.69,Main,Youm,0,0,0,,You're such a stick in the mud.
-Dialogue: 0,0:08:26.82,0:08:28.24,Main,Grucius,0,0,0,,Aw, he's fine.
-Dialogue: 0,0:08:28.24,0:08:30.17,Main,Grucius,0,0,0,,He's got a better head \Non his shoulders than you.
-Dialogue: 0,0:08:30.17,0:08:32.49,Main,Grucius,0,0,0,,He's the perfect candidate \Nto be your successor.
+Dialogue: 0,0:08:22.52,0:08:23.69,Main - Top,Yohm,0,0,0,,Edgar...
+Dialogue: 0,0:08:23.90,0:08:25.69,Main,Yohm,0,0,0,,You're such a stick in the mud.
+Dialogue: 0,0:08:26.82,0:08:28.24,Main,Gruecith,0,0,0,,Aw, he's fine.
+Dialogue: 0,0:08:28.24,0:08:30.17,Main,Gruecith,0,0,0,,He's got a better head \Non his shoulders than you.
+Dialogue: 0,0:08:30.17,0:08:32.49,Main,Gruecith,0,0,0,,He's the perfect candidate \Nto be your successor.
 Dialogue: 0,0:08:32.49,0:08:34.20,Main,Edgar,0,0,0,,Captain Gruecith!
 Dialogue: 0,0:08:34.20,0:08:36.62,Main,Edgar,0,0,0,,You mustn't make such jokes!
 Dialogue: 0,0:08:36.62,0:08:38.87,Main,Edgar,0,0,0,,I'm working my hardest as King Yohm's aide
@@ -195,7 +195,7 @@ Dialogue: 0,0:08:57.06,0:09:01.44,Main,Rimuru,0,0,0,,Now, since you kept your pr
 Dialogue: 0,0:09:01.98,0:09:02.73,Main,Rimuru,0,0,0,,Diablo.
 Dialogue: 0,0:09:03.07,0:09:04.44,Main,Diablo,0,0,0,,At once, Great Rimuru.
 Dialogue: 0,0:09:05.02,0:09:06.07,Main,Diablo,0,0,0,,Here it is.
-Dialogue: 0,0:09:11.95,0:09:13.87,Main,Youm,0,0,0,,What's this, Master?
+Dialogue: 0,0:09:11.95,0:09:13.87,Main,Yohm,0,0,0,,What's this, Master?
 Dialogue: 0,0:09:13.87,0:09:14.58,Main,Edgar,0,0,0,,Y...
 Dialogue: 0,0:09:14.99,0:09:18.04,Main,Edgar,0,0,0,,You're going to cancel what remains \Nof the reparations we owe?!
 Dialogue: 0,0:09:18.25,0:09:19.12,Main,Rimuru,0,0,0,,Yeah.
@@ -205,10 +205,10 @@ Dialogue: 0,0:09:26.59,0:09:27.67,Main,Edgar,0,0,0,,Wait a moment!
 Dialogue: 0,0:09:27.67,0:09:29.76,Main,Edgar,0,0,0,,That would make King Yohm the king
 Dialogue: 0,0:09:29.76,0:09:32.89,Main,Edgar,0,0,0,,who bargained with a Demon Lord \Nto lower his reparations!
 Dialogue: 0,0:09:34.18,0:09:37.31,Main,Rimuru,0,0,0,,Which will boost your \Nreputation even more, Yohm-kun.
-Dialogue: 0,0:09:38.93,0:09:40.98,Main,Youm,0,0,0,,I don't really get it,
-Dialogue: 0,0:09:40.98,0:09:43.77,Main,Youm,0,0,0,,but if you say so, it must be correct.
-Dialogue: 0,0:09:44.77,0:09:47.32,Main,Youm,0,0,0,,Anyway, let's get together \Nfor drinks later.
-Dialogue: 0,0:09:47.82,0:09:48.90,Main,Youm,0,0,0,,Let's go, people!
+Dialogue: 0,0:09:38.93,0:09:40.98,Main,Yohm,0,0,0,,I don't really get it,
+Dialogue: 0,0:09:40.98,0:09:43.77,Main,Yohm,0,0,0,,but if you say so, it must be correct.
+Dialogue: 0,0:09:44.77,0:09:47.32,Main,Yohm,0,0,0,,Anyway, let's get together \Nfor drinks later.
+Dialogue: 0,0:09:47.82,0:09:48.90,Main,Yohm,0,0,0,,Let's go, people!
 Dialogue: 0,0:09:54.70,0:09:56.62,Italics,Rimuru,0,0,0,,I finally got some free time,
 Dialogue: 0,0:09:56.62,0:09:58.83,Italics,Rimuru,0,0,0,,so I paid a visit to Englesia.
 Dialogue: 0,0:10:00.54,0:10:02.58,Main,Yuuki,0,0,0,,Rimuru-san! Long time no see!

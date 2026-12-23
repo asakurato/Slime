@@ -258,7 +258,7 @@ Dialogue: 0,0:04:27.04,0:04:28.16,Main,Rimuru,0,0,0,,Hey!
 Dialogue: 0,0:04:28.16,0:04:29.21,Main,Rigurd,0,0,0,,Great Rimuru!
 Dialogue: 0,0:04:29.75,0:04:32.25,Main,Rimuru,0,0,0,,I brought refreshments for everyone.
 Dialogue: 0,0:04:32.25,0:04:32.96,Main,Rigurd,0,0,0,,Great!
-Dialogue: 0,0:04:33.55,0:04:35.71,Main,Gobkyu,0,0,0,,Thank you for always looking out for us.
+Dialogue: 0,0:04:33.55,0:04:35.71,Main,Gobkyuu,0,0,0,,Thank you for always looking out for us.
 Dialogue: 1,0:04:35.71,0:04:38.72,General Title,Text,0,0,0,,{\blur0.6\pos(991.66,919.79)\fscx40\fscy40\c&H010000&}Future Magitrain Station Site
 Dialogue: 0,0:04:42.64,0:04:45.35,Main,Rimuru,0,0,0,,So there's gonna be a \Ntrain station here, huh?
 Dialogue: 0,0:04:46.73,0:04:48.73,Main,Rimuru,0,0,0,,This is every man's dream!
@@ -275,7 +275,7 @@ Dialogue: 0,0:05:16.17,0:05:19.51,Main,Rimuru,0,0,0,,Oh, the one they're making 
 Dialogue: 0,0:05:19.51,0:05:20.80,Main,Rigurd,0,0,0,,Yes!
 Dialogue: 0,0:05:20.80,0:05:24.05,Main,Rigurd,0,0,0,,We must make your tremendous \Npower known far and wide!
 Dialogue: 0,0:05:24.39,0:05:28.56,Main,Rimuru,0,0,0,,W-Well, it's good that the \Ncity's seeing some progress.
-Dialogue: 0,0:05:28.85,0:05:32.31,Main,Gobkyu,0,0,0,,Speaking of, I hear development of the \Ndungeon is moving rapidly, as well.
+Dialogue: 0,0:05:28.85,0:05:32.31,Main,Gobkyuu,0,0,0,,Speaking of, I hear development of the \Ndungeon is moving rapidly, as well.
 Dialogue: 0,0:05:32.31,0:05:35.57,Main,Rimuru,0,0,0,,Oh, yeah! I'm glad you brought that up!
 Dialogue: 0,0:05:36.08,0:05:39.57,Main,Rimuru,0,0,0,,We moved Gabil's research \Nteam out of that cave,
 Dialogue: 0,0:05:39.57,0:05:44.62,Main,Rimuru,0,0,0,,and we built a members-only \NElf bar on floor 95!
@@ -382,7 +382,7 @@ Dialogue: 0,0:11:16.76,0:11:20.95,Main,Yuuki,0,0,0,,His side came to me for help
 Dialogue: 0,0:11:20.95,0:11:22.04,Main,Laplace,0,0,0,,Huh?!
 Dialogue: 0,0:11:22.33,0:11:26.04,Main,Yuuki,0,0,0,,They want the guild to promote it \Nand the prize money being offered.
 Dialogue: 0,0:11:26.04,0:11:28.59,Main,Laplace,0,0,0,,Whoa, whoa! That sounds way too shady!
-Dialogue: 0,0:11:28.59,0:11:30.46,Main,Tear,0,0,0,,It's obviously a trap!
+Dialogue: 0,0:11:28.59,0:11:30.46,Main,Teare,0,0,0,,It's obviously a trap!
 Dialogue: 0,0:11:30.88,0:11:33.17,Main,Yuuki,0,0,0,,I'm not so sure.
 Dialogue: 0,0:11:33.17,0:11:36.89,Main,Yuuki,0,0,0,,It really seemed like they were just \Nhoping to balance profits and losses.
 Dialogue: 0,0:11:37.47,0:11:41.47,Main,Yuuki,0,0,0,,Anyway, we'll keep an eye on \Nthings while doing what we can.

@@ -44,9 +44,9 @@ Dialogue: 0,0:00:31.54,0:00:34.43,Main,Yuuki,0,0,0,,I should have acted with mor
 Dialogue: 0,0:00:34.43,0:00:36.35,Main,Laplace,0,0,0,,If that's how you're gonna talk...
 Dialogue: 0,0:00:36.35,0:00:38.18,Main,Laplace,0,0,0,,I'm the one who suggested it.
 Dialogue: 0,0:00:38.39,0:00:41.19,Main,Laplace,0,0,0,,Never would've thought it'd end like this, y'know?
-Dialogue: 0,0:00:41.54,0:00:45.11,Main,Tear,0,0,0,,S-Still, it's such a relief that you're okay, Laplace!
-Dialogue: 0,0:00:45.11,0:00:48.70,Main,Tear,0,0,0,,Valentine is the Demon Lord who was once \Nan even match for the president, right?
-Dialogue: 0,0:00:48.70,0:00:50.32,Main,Tear,0,0,0,,It's amazing that you won!
+Dialogue: 0,0:00:41.54,0:00:45.11,Main,Teare,0,0,0,,S-Still, it's such a relief that you're okay, Laplace!
+Dialogue: 0,0:00:45.11,0:00:48.70,Main,Teare,0,0,0,,Valentine is the Demon Lord who was once \Nan even match for the president, right?
+Dialogue: 0,0:00:48.70,0:00:50.32,Main,Teare,0,0,0,,It's amazing that you won!
 Dialogue: 0,0:00:50.32,0:00:54.41,Main,Laplace,0,0,0,,Well, it was a new moon, \Na night when vampires' powers wane.
 Dialogue: 0,0:00:54.41,0:00:56.33,Main,Laplace,0,0,0,,I was lucky.
 Dialogue: 0,0:00:56.33,0:00:57.58,Main,Laplace,0,0,0,,Plus...
@@ -78,16 +78,16 @@ Dialogue: 0,0:02:04.81,0:02:06.27,Main,Yuuki,0,0,0,,True.
 Dialogue: 0,0:02:06.27,0:02:08.02,Main,Yuuki,0,0,0,,We lost everything we entrusted to Clayman—
 Dialogue: 0,0:02:08.02,0:02:12.78,Main,Yuuki,0,0,0,,the bases, the army, the funds, \Nthe treasures... all of it.
 Dialogue: 0,0:02:12.78,0:02:14.07,Main,Yuuki,0,0,0,,It's a huge loss.
-Dialogue: 0,0:02:14.07,0:02:16.03,Main,Tear,0,0,0,,Huh? What do you mean?
-Dialogue: 0,0:02:16.03,0:02:19.74,Main,Tear,0,0,0,,Even if it's true that \Nthe Demon Lords killed Clayman,
-Dialogue: 0,0:02:19.74,0:02:21.50,Main,Tear,0,0,0,,the stronghold is safe, isn't it?
+Dialogue: 0,0:02:14.07,0:02:16.03,Main,Teare,0,0,0,,Huh? What do you mean?
+Dialogue: 0,0:02:16.03,0:02:19.74,Main,Teare,0,0,0,,Even if it's true that \Nthe Demon Lords killed Clayman,
+Dialogue: 0,0:02:19.74,0:02:21.50,Main,Teare,0,0,0,,the stronghold is safe, isn't it?
 Dialogue: 0,0:02:21.50,0:02:24.00,Main,Footman,0,0,0,,Indeed, the army was annihilated,
 Dialogue: 0,0:02:24.00,0:02:26.38,Main,Footman,0,0,0,,but we can still make a comeback, can we not?
 Dialogue: 0,0:02:26.38,0:02:29.63,Main,Yuuki,0,0,0,,That's why I called you all here today.
 Dialogue: 0,0:02:29.63,0:02:34.51,Main,Kazalim,0,0,0,,The base I entrusted to Clayman \Nwas destroyed overnight, as well.
 Dialogue: 0,0:02:34.51,0:02:35.55,Main,Laplace,0,0,0,,Say what?!
 Dialogue: 0,0:02:35.95,0:02:40.89,Main,Kazalim,0,0,0,,Unbelievably, that slime had sent only \Na small number of his followers.
-Dialogue: 0,0:02:40.89,0:02:41.72,Main,Tear,0,0,0,,You're kidding!
+Dialogue: 0,0:02:40.89,0:02:41.72,Main,Teare,0,0,0,,You're kidding!
 Dialogue: 0,0:02:41.72,0:02:42.81,Main,Footman,0,0,0,,It can't be!
 Dialogue: 0,0:02:42.81,0:02:46.73,Main,Footman,0,0,0,,You mean all the majin we saw on \Nthat battlefield were not their full force?
 Dialogue: 0,0:02:46.73,0:02:47.87,Main,Kazalim,0,0,0,,Exactly.
@@ -99,15 +99,15 @@ Dialogue: 0,0:03:01.23,0:03:04.75,Main,Yuuki,0,0,0,,if we want to fulfill our \N
 Dialogue: 0,0:03:05.04,0:03:06.58,Main,Kazalim,0,0,0,,I agree.
 Dialogue: 0,0:03:06.58,0:03:10.38,Main,Kazalim,0,0,0,,It would seem we let ourselves \Nget a bit too arrogant.
 Dialogue: 0,0:03:10.38,0:03:11.92,Main,Laplace,0,0,0,,For sure.
-Dialogue: 0,0:03:12.38,0:03:13.09,Main,Tear,0,0,0,,Yeah.
-Dialogue: 0,0:03:13.09,0:03:14.34,Main,Tear,0,0,0,,I hate to say it,
-Dialogue: 0,0:03:14.34,0:03:17.51,Main,Tear,0,0,0,,but I feel like if we get \Nimpatient now, we'll blow it.
+Dialogue: 0,0:03:12.38,0:03:13.09,Main,Teare,0,0,0,,Yeah.
+Dialogue: 0,0:03:13.09,0:03:14.34,Main,Teare,0,0,0,,I hate to say it,
+Dialogue: 0,0:03:14.34,0:03:17.51,Main,Teare,0,0,0,,but I feel like if we get \Nimpatient now, we'll blow it.
 Dialogue: 0,0:03:17.51,0:03:19.55,Main,Footman,0,0,0,,I hate to agree with you,
 Dialogue: 0,0:03:19.55,0:03:21.85,Main,Footman,0,0,0,,but perhaps patience is the answer.
 Dialogue: 0,0:03:22.06,0:03:25.60,Main,Yuuki,0,0,0,,That said, I hate to just roll over \Nand accept this defeat.
 Dialogue: 0,0:03:25.98,0:03:29.52,Main,Yuuki,0,0,0,,I think we should do a little \Nsomething to get back at that slime
 Dialogue: 0,0:03:29.52,0:03:32.11,Main,Yuuki,0,0,0,,for taking everything away from Clayman.
-Dialogue: 0,0:03:32.11,0:03:35.74,Main,Tear,0,0,0,,Huh? But you just said we \Nshould lay low for now...
+Dialogue: 0,0:03:32.11,0:03:35.74,Main,Teare,0,0,0,,Huh? But you just said we \Nshould lay low for now...
 Dialogue: 0,0:03:35.74,0:03:39.24,Main,Yuuki,0,0,0,,I won't {\i1}do{\i0} anything, \Nbut I can {\i1}say{\i0} something.
 Dialogue: 0,0:03:39.24,0:03:40.99,Main,Kazalim,0,0,0,,What are you planning?
 Dialogue: 0,0:03:40.99,0:03:44.75,Main,Laplace,0,0,0,,Oh, brother. Got some \Nnasty scheme cookin' again?
